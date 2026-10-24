@@ -1,0 +1,291 @@
+{
+  "archive": "TalkObj_USen",
+  "file": "OBJ_Cafe_Telephone.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000_01",
+      "src": "Seems like this phone can't reach\nanyone right now.",
+      "dst": ""
+    },
+    {
+      "label": "000_02",
+      "src": "I'm here to have fun\non {TAG:0e006e0008000000} now, so I'm\nnot going to use this phone.",
+      "dst": ""
+    },
+    {
+      "label": "000_03",
+      "src": "I'm using {TAG:0e000000030002000000}Party Play {TAG:0e00000003000200ffff}right now,{TAG:0e000a0002000000} so I'll\nplace a call later.",
+      "dst": ""
+    },
+    {
+      "label": "000_04",
+      "src": "I might get company, so I'll place a\ncall some other time.",
+      "dst": ""
+    },
+    {
+      "label": "000_05",
+      "src": "I have company on the island right\nnow, so I'll place a call later.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "Hello.{TAG:0e000a0002000000} You have reached the {TAG:0e000000030002000100}amiibo\n{TAG:0e00000003000200ffff}Call Center.{TAG:0e00000004000000}You can use an Animal Crossing\ncharacter's {TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} to invite them\nto the Roost.\nWould you like to invite someone\nnow?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "{TAG:0e0028002700040000cd0000}Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "Hello.{TAG:0e000a0002000000} You have reached the {TAG:0e000000030002000100}amiibo\n{TAG:0e00000003000200ffff}Call Center.{TAG:0e00000004000000}Would you like to use an Animal\nCrossing character's {TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} to\ninvite them to the Roost?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "{TAG:0e0028002700040000cd0000}Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "Hello.{TAG:0e000a0002000000} You have reached the {TAG:0e000000030002000100}amiibo\n{TAG:0e00000003000200ffff}Call Center.{TAG:0e000a0004000000} Currently, a customer\nyou invited is visiting the Roost.{TAG:0e00000004000000}Would you like that customer to leave{TAG:0e000a0002000000}\nso you can invite someone else?",
+      "dst": ""
+    },
+    {
+      "label": "103_01_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": ""
+    },
+    {
+      "label": "103_01_b",
+      "src": "{TAG:0e0028002700040000cd0000}Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "103_02",
+      "src": "Hello.{TAG:0e000a0002000000} You have reached the {TAG:0e000000030002000100}amiibo\n{TAG:0e00000003000200ffff}Call Center.{TAG:0e000a0004000000} Currently, customers you\ninvited are visiting the Roost.{TAG:0e00000004000000}Would you like those customers to\nleave so you can invite someone\nelse?",
+      "dst": ""
+    },
+    {
+      "label": "103_02_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": ""
+    },
+    {
+      "label": "103_02_b",
+      "src": "{TAG:0e0028002700040000cd0000}Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "Would you like to invite someone\nelse?",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": ""
+    },
+    {
+      "label": "104_b",
+      "src": "{TAG:0e0028002700040000cd0000}Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "Thank you for your patronage.\nWe'll be here when you need us.",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "Please ready the {TAG:0e000000030002000100}amiibo {TAG:0e00000003000200ffff}for the\ncustomer you want to contact.",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "The customer you want to contact is\ncurrently inside the Roost.{TAG:0e000a0002000000} Please\nspeak with them directly.",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "The customers you want to contact\nare currently inside the Roost.{TAG:0e000a0002000000}\nPlease speak with them directly.",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff} is working at the Roost.{TAG:0e000a0002000000}\nPlease speak with him directly.",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e000000030002000300}K.K.{TAG:0e00000003000200ffff} seems to be unreachable right\nnow.{TAG:0e000a0002000000} Please wait and try again later.",
+      "dst": ""
+    },
+    {
+      "label": "202_05",
+      "src": "{TAG:0e000000030002000300}DJ KK{TAG:0e00000003000200ffff} seems to be unreachable right\nnow.{TAG:0e000a0002000000} Please wait and try again later.",
+      "dst": ""
+    },
+    {
+      "label": "202_06",
+      "src": "Due to unforeseen circumstances,\naccess is restricted today.{TAG:0e000a0002000000} Please try\nagain tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "Are you sure you'd like to contact\nthis customer?",
+      "dst": "Bạn có chắc chắn không?"
+    },
+    {
+      "label": "203_01_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, I am.",
+      "dst": ""
+    },
+    {
+      "label": "203_01_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "203_02",
+      "src": "Are you sure you'd like to contact\nthese customers?",
+      "dst": "Bạn có chắc chắn không?"
+    },
+    {
+      "label": "203_02_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, I am.",
+      "dst": ""
+    },
+    {
+      "label": "203_02_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "203_03",
+      "src": "Should we contact {TAG:0e000000030002000300}Cece{TAG:0e00000003000200ffff} or {TAG:0e000000030002000300}Viché{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "203_03_a",
+      "src": "Cece.",
+      "dst": ""
+    },
+    {
+      "label": "203_03_b",
+      "src": "Viché.",
+      "dst": ""
+    },
+    {
+      "label": "203_03_c",
+      "src": "{TAG:0e0028002700040000cd0000}No, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "Please wait while we process your\nrequest{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "205_01",
+      "src": "Thank you for waiting.\nWe've contacted {TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "205_02",
+      "src": "Thank you for waiting.\nWe've contacted {TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "205_03",
+      "src": "Thank you for waiting.\nWe've contacted {TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff} and {TAG:0e000000030002000300}Tommy{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}They will be here shortly.{TAG:0e000a0002000000} Please wait\ninside for their arrival.",
+      "dst": ""
+    },
+    {
+      "label": "206_01",
+      "src": "The customer you contacted will\nbe here shortly.{TAG:0e000a0002000000} Please wait inside\nfor their arrival.",
+      "dst": ""
+    },
+    {
+      "label": "206_02",
+      "src": "The customer you contacted is\nbringing company along.{TAG:0e000a0002000000} Please wait\ninside for their arrival.",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}Unfortunately, {TAG:0e0073000100020000cd}\ncannot come to the phone.{TAG:0e00000004000000}It is possible that {TAG:0e00320007000e000400680065000600730068006500} is asleep, so\nplease try again later.",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}Unfortunately, {TAG:0e0073000100020000cd}\ncannot come to the phone.{TAG:0e00000004000000}It is possible {TAG:0e00320007000e000400680065000600730068006500} has already gone\nto sleep,{TAG:0e000a0002000000} so please try again\nanother day.",
+      "dst": ""
+    },
+    {
+      "label": "209",
+      "src": "Thank you for waiting. Unfortunately,\n{TAG:0e0073000100020000cd} is not acquainted\nwith you.{TAG:0e00000004000000}Therefore, {TAG:0e00320007000e000400680065000600730068006500} will not accept an\ninvitation even if called.{TAG:0e00000004000000}Perhaps you should visit {TAG:0e003200070010000600680069006d000600680065007200} and\nintroduce yourself, then invite {TAG:0e003200070010000600680069006d000600680065007200}\nlater on.",
+      "dst": ""
+    },
+    {
+      "label": "210",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}Unfortunately, {TAG:0e0073000100020000cd} is\nnot feeling {TAG:0e0032000700100006006800690073000600680065007200} best today.{TAG:0e00000004000000}{TAG:0e00320007000e000400480065000600530068006500} asked that you please invite {TAG:0e003200070010000600680069006d000600680065007200}\nagain once {TAG:0e00320007000e000400680065000600730068006500} is feeling better.",
+      "dst": ""
+    },
+    {
+      "label": "211",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}{TAG:0e0073000100020000cd} is having a\nbirthday party today, so {TAG:0e00320007000e000400680065000600730068006500} cannot\ngo out.{TAG:0e00000004000000}{TAG:0e00320007000e000400480065000600530068006500} did ask that you please invite\n{TAG:0e003200070010000600680069006d000600680065007200} again another day.",
+      "dst": ""
+    },
+    {
+      "label": "212",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}{TAG:0e0073000100020000cd} just moved in\ntoday and is very busy\nwith unpacking.{TAG:0e00000004000000}{TAG:0e00320007000e000400480065000600530068006500} asked that you please invite\n{TAG:0e003200070010000600680069006d000600680065007200} again another day.",
+      "dst": ""
+    },
+    {
+      "label": "213",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}{TAG:0e0073000100020000cd} is moving away\ntoday and is very busy\nwith packing.{TAG:0e00000004000000}{TAG:0e00320007000e000400480065000600530068006500} said {TAG:0e00320007000e000400680065000600730068006500} will be happy to visit if\nyou call again after {TAG:0e00320007001600080068006500270073000a0073006800650027007300} moved.{TAG:0e000a0001000000}\nSo please try again another day.",
+      "dst": ""
+    },
+    {
+      "label": "214",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}{TAG:0e0073000100020000cd} left the island\ntoday and is currently in\nthe middle of moving.{TAG:0e00000004000000}{TAG:0e00320007000e000400480065000600530068006500} said {TAG:0e00320007000e000400680065000600730068006500} will be happy to visit if\nyou call again after the move is done,{TAG:0e000a0001000000}\nso please try again another day.",
+      "dst": ""
+    },
+    {
+      "label": "215",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}Unfortunately, {TAG:0e0073000100020000cd}\ncannot come to the phone\nright now.{TAG:0e00000004000000}His phone does get broken quite\noften,{TAG:0e000a0002000000} so it may be out of order\nagain today{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "215_01",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}Unfortunately, someone claiming to\nbe a pirate answered. We are unable\nto reach {TAG:0e0073000100020000cd}.{TAG:0e00000004000000}His communicator is not the most\nreliable tool. {TAG:0e000a0002000000}Perhaps he has run\ninto some sort of trouble{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "216",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}Unfortunately, {TAG:0e0073000100020000cd} is\nhaving an emergency.{TAG:0e00000004000000}He asked to relay a message: \"When\nyou're done resting in the café,\nplease look for my spirit pieces!\"",
+      "dst": ""
+    },
+    {
+      "label": "217",
+      "src": "Thank you for waiting.{TAG:0e00000004000000}{TAG:0e0073000100020000cd} wants to explore\n{TAG:0e006e0022000000} right now and\nisn't interested in the café.{TAG:0e00000004000000}However, {TAG:0e00320007000e000400680065000600730068006500} also mentioned {TAG:0e00320007000e000400680065000600730068006500}\nwould be more than happy to visit\nthe café another time.",
+      "dst": ""
+    }
+  ]
+}

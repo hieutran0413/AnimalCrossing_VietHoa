@@ -1,0 +1,41 @@
+{
+  "archive": "TalkFtr_USen",
+  "file": "FTR_DressingTable.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Should I change up my look with\nthis {TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Change it up!",
+      "dst": "Thay đổi nào!"
+    },
+    {
+      "label": "001_b",
+      "src": "Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Should I change up my look with\nthis {TAG:0e007d00000002000000}?\n{TAG:0e000000030002000000}(You'll change back when you wake.){TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Change it up!",
+      "dst": "Thay đổi nào!"
+    },
+    {
+      "label": "002_b",
+      "src": "Nah, I'm good.",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "archive": "TalkSys_USen",
+  "file": "SYS_CloseMenu.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "",
+      "dst": "Bạn muốn làm gì? "
+    },
+    {
+      "label": "001_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Kết thúc phiên. "
+    },
+    {
+      "label": "001_b",
+      "src": "",
+      "dst": "Xem hộ chiếu của người khác. "
+    },
+    {
+      "label": "001_c",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "002",
+      "src": "",
+      "dst": "Bạn muốn làm gì? "
+    },
+    {
+      "label": "002_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Kết thúc phiên. "
+    },
+    {
+      "label": "002_b",
+      "src": "",
+      "dst": "Xem hộ chiếu của người khác. "
+    },
+    {
+      "label": "002_c",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Báo cáo. "
+    },
+    {
+      "label": "002_d",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "004",
+      "src": "",
+      "dst": "Bạn muốn làm gì? "
+    },
+    {
+      "label": "004_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Trở về đảo của ta. "
+    },
+    {
+      "label": "004_b",
+      "src": "",
+      "dst": "Xem hộ chiếu của người khác."
+    },
+    {
+      "label": "004_c",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "005",
+      "src": "",
+      "dst": "Cậu muốn làm gì?"
+    },
+    {
+      "label": "005_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000}Trở về đảo của ta."
+    },
+    {
+      "label": "005_b",
+      "src": "",
+      "dst": "Xem hộ chiếu của người khác."
+    },
+    {
+      "label": "005_c",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000}Báo cáo."
+    },
+    {
+      "label": "005_d",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "006",
+      "src": "",
+      "dst": "Bạn có muốn kết thúc phiên này không?"
+    },
+    {
+      "label": "006_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000}Kết thúc phiên."
+    },
+    {
+      "label": "006_b",
+      "src": "",
+      "dst": "Xem hộ chiếu của người khác."
+    },
+    {
+      "label": "006_c",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Báo cáo. "
+    },
+    {
+      "label": "006_d",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "007",
+      "src": "",
+      "dst": "Tôi nên đợi cho đến khi buổi biểu diễn\nkết thúc. "
+    },
+    {
+      "label": "011",
+      "src": "",
+      "dst": "Sẵn sàng để kết thúc mọi thứ bây giờ? "
+    },
+    {
+      "label": "011_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Lưu và kết thúc. "
+    },
+    {
+      "label": "011_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Tiếp tục chơi. "
+    },
+    {
+      "label": "012",
+      "src": "",
+      "dst": "Lưu thành công. {TAG:0e000a0002000000}\nHẹn gặp lại! "
+    },
+    {
+      "label": "013",
+      "src": "",
+      "dst": "Bạn không thể lưu ngay bây giờ. "
+    },
+    {
+      "label": "019",
+      "src": "",
+      "dst": "Bạn không thể lưu ngay bây giờ. "
+    },
+    {
+      "label": "020",
+      "src": "",
+      "dst": "Bạn có muốn kết thúc mọi thứ ở đây không?\n{TAG:0e000000030002000000} (Lần sau khi bạn bắt đầu trò chơi, bạn\nsẽ bắt đầu từ nhà của mình.) {TAG:0e00000003000200ffff} "
+    },
+    {
+      "label": "020_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Lưu và kết thúc. "
+    },
+    {
+      "label": "020_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Tiếp tục chơi. "
+    },
+    {
+      "label": "021",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "021_a",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "021_b",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "",
+      "dst": "Bạn có muốn báo cáo giấc mơ này không? "
+    },
+    {
+      "label": "025_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Báo cáo. "
+    },
+    {
+      "label": "025_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không. "
+    },
+    {
+      "label": "026",
+      "src": "",
+      "dst": "Giấc mơ mà bạn đã trải nghiệm\nđã được báo cáo. {TAG:0e000a00000002002800} Bây giờ bạn\nsẽ được đưa trở lại giường của mình. "
+    },
+    {
+      "label": "027",
+      "src": "",
+      "dst": "Có vẻ như ta không thể gửi\nbáo cáo về giấc mơ này... "
+    },
+    {
+      "label": "028",
+      "src": "",
+      "dst": "Bạn muốn làm gì? "
+    },
+    {
+      "label": "028_a",
+      "src": "",
+      "dst": "Ta muốn thức dậy. "
+    },
+    {
+      "label": "028_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Báo cáo. "
+    },
+    {
+      "label": "028_c",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "100",
+      "src": "",
+      "dst": "Bạn không thể lưu được. "
+    },
+    {
+      "label": "101",
+      "src": "",
+      "dst": "Bạn đã sẵn sàng kết thúc mọi thứ bây giờ chưa?\n{TAG:0e000000030002000000} (Lần sau bạn bắt đầu trò chơi, bạn\nsẽ bắt đầu từ nhà của mình.) {TAG:0e00000003000200ffff} "
+    },
+    {
+      "label": "101_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Lưu và kết thúc. "
+    },
+    {
+      "label": "101_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Tiếp tục chơi. "
+    },
+    {
+      "label": "102",
+      "src": "",
+      "dst": "Bạn đã sẵn sàng kết thúc mọi thứ bây giờ chưa?\n{TAG:0e000000030002000000} (Thiết kế của bạn sẽ được lưu lại để bạn\ncó thể tiếp tục làm việc trên nó sau này.) {TAG:0e00000003000200ffff} "
+    },
+    {
+      "label": "102_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Lưu và kết thúc. "
+    },
+    {
+      "label": "102_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Tiếp tục chơi. "
+    },
+    {
+      "label": "103",
+      "src": "",
+      "dst": "Bạn đang tham quan một địa điểm. {TAG:0e000a0002000000}\nBạn muốn làm gì? "
+    },
+    {
+      "label": "103_a",
+      "src": "",
+      "dst": "Kết thúc chuyến tham quan. "
+    },
+    {
+      "label": "103_b",
+      "src": "",
+      "dst": "Báo cáo. "
+    },
+    {
+      "label": "103_c",
+      "src": "",
+      "dst": "Không có gì. "
+    },
+    {
+      "label": "103_01",
+      "src": "",
+      "dst": "Bạn đang tham quan một địa điểm. {TAG:0e000a0002000000}\nBạn muốn làm gì? "
+    },
+    {
+      "label": "103_01_a",
+      "src": "",
+      "dst": "Kết thúc chuyến tham quan. "
+    },
+    {
+      "label": "103_01_b",
+      "src": "",
+      "dst": "Không có gì. "
+    },
+    {
+      "label": "104",
+      "src": "",
+      "dst": "Bạn có muốn kết thúc chuyến tham quan và\nquay lại Phòng trưng bày? "
+    },
+    {
+      "label": "104_a",
+      "src": "",
+      "dst": "Quay lại Phòng trưng bày. "
+    },
+    {
+      "label": "104_b",
+      "src": "",
+      "dst": "Tiếp tục tham quan. "
+    },
+    {
+      "label": "105",
+      "src": "",
+      "dst": "Bạn có muốn gửi báo cáo về\nbất động sản bạn đang tham quan không? "
+    },
+    {
+      "label": "105_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Báo cáo. "
+    },
+    {
+      "label": "105_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Không sao. "
+    },
+    {
+      "label": "106",
+      "src": "",
+      "dst": "Bất động sản bạn đang tham quan đã\nđược báo cáo. {TAG:0e000a00000002002800} Chuyến tham quan sẽ kết thúc, {TAG:0e000a0001000000} và\nbạn sẽ quay lại Phòng trưng bày. "
+    },
+    {
+      "label": "107",
+      "src": "",
+      "dst": "Bạn có muốn kết thúc chuyến tham quan và\nquay lại trang hồ sơ không? "
+    },
+    {
+      "label": "107_a",
+      "src": "",
+      "dst": "Quay lại hồ sơ. "
+    },
+    {
+      "label": "107_b",
+      "src": "",
+      "dst": "Tiếp tục tham quan. "
+    },
+    {
+      "label": "108",
+      "src": "",
+      "dst": "Bạn không thể lưu ngay bây giờ. Hãy thử lưu\nkhi bạn quay lại văn phòng. "
+    },
+    {
+      "label": "109",
+      "src": "",
+      "dst": "Bạn không thể báo cáo tài sản của chính mình. "
+    },
+    {
+      "label": "110",
+      "src": "",
+      "dst": "Bạn đã sẵn sàng kết thúc mọi thứ bây giờ chưa?\n{TAG:0e000000030002000000} (Trạng thái thiết kế, không bao gồm lỗi, sẽ\nđược lưu để bạn có thể tiếp tục sau.) {TAG:0e00000003000200ffff} "
+    },
+    {
+      "label": "110_a",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Lưu và kết thúc. "
+    },
+    {
+      "label": "110_b",
+      "src": "",
+      "dst": "{TAG:0e0028000000040001cd0000} Tiếp tục chơi. "
+    },
+    {
+      "label": "111",
+      "src": "",
+      "dst": "Bạn không thể lưu ngay bây giờ. "
+    }
+  ]
+}

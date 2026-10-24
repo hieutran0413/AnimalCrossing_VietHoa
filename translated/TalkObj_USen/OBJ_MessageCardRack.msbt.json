@@ -1,0 +1,51 @@
+{
+  "archive": "TalkObj_USen",
+  "file": "OBJ_MessageCardRack.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "A sign reads, \"Message cards\ncoming soon!\"",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "Hmm{TAG:0e006e0000000000} They have a card stand here.{TAG:0e000a0002000000}\nLooks like I can send a message on\na card for {TAG:0e000000030002000100}200 Bells{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "I can't afford to send one right now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "090",
+      "src": "They have message cards here, but\nit looks like only residents of this\nisland can use them{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "091",
+      "src": "There are message cards here, but\nI'll think about those later. We have\ncompany, so{TAG:0e000a0001000000} the staff is pretty busy.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "100_b",
+      "src": "",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "archive": "TalkSys_USen",
+  "file": "SYS_Get_Fish_BeyDailyQ.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "",
+      "dst": "Bắt đầu đếm chuỗi chiến thắng của bạn nào! {TAG:0e000a0002000000}\nChỉ cần bắt được {TAG:0e005a00000002000400} con liên tiếp thôi! "
+    },
+    {
+      "label": "002",
+      "src": "",
+      "dst": "Đó là {TAG:0e000000030002000100} {TAG:0e005a00000002000100} {TAG:0e00000003000200ffff} ! {TAG:0e000a0002000000} Tiếp tục nào\nvà bắt được {TAG:0e000000030002000100} {TAG:0e005a00000002000400} con liên tiếp {TAG:0e00000003000200ffff} ! "
+    },
+    {
+      "label": "003",
+      "src": "",
+      "dst": "Tuyệt vời, {TAG:0e000000030002000100} {TAG:0e005a00000002000100} con liên tiếp {TAG:0e00000003000200ffff} ! {TAG:0e000a0002000000} Điều đó có nghĩa là...\nbạn vừa hoàn thành thử thách\n! {TAG:0e000a0002000000} Đi báo cho {TAG:0e000000030002000300} C.J. {TAG:0e00000003000200ffff} ! "
+    },
+    {
+      "label": "004",
+      "src": "",
+      "dst": "Nhưng đây...không phải cá. {TAG:0e000a0002000000} Vậy là\nthử thách thất bại. Không còn cách nào khác ngoài\nbắt đầu lại! "
+    },
+    {
+      "label": "010",
+      "src": "",
+      "dst": "Đó là {TAG:0e000000030002000100} {TAG:0e005a00000002000100} {TAG:0e000000030002000100} con cá khủng {TAG:0e000000030002000100} {TAG:0e00000003000200ffff} ! {TAG:0e000a0002000000}\nTiếp tục nào và cố gắng bắt được {TAG:0e000000030002000100} {TAG:0e005a00000002000000} con liên tiếp {TAG:0e00000003000200ffff} ! "
+    },
+    {
+      "label": "011",
+      "src": "",
+      "dst": "Đó là {TAG:0e000000030002000100} {TAG:0e005a00000002000100} {TAG:0e000000030002000100} con cá khủng {TAG:0e000000030002000100} {TAG:0e00000003000200ffff} ! {TAG:0e000a0002000000}\nĐiều đó có nghĩa là...bạn vừa hoàn thành\nthử thách! Đi báo cho {TAG:0e000000030002000300} C.J. {TAG:0e00000003000200ffff} ! "
+    },
+    {
+      "label": "012",
+      "src": "",
+      "dst": "Đó là số {TAG:0e005a00000002000100}{TAG:0e000a0001000000} trong chuỗi bắt cá lớn của bạn!{TAG:0e000a0002000000} Tiếp tục và cố gắng đạt được {TAG:0e005a00000002000000} liên tiếp!"
+    },
+    {
+      "label": "013",
+      "src": "",
+      "dst": "Tuy nhiên, đây không phải là một con cá lớn... {TAG:0e00000003000200ffff} Hãy kéo nó vào và thử lại! \n"
+    },
+    {
+      "label": "020",
+      "src": "",
+      "dst": "Đó là con cá con thứ {TAG:0e00000003000200ffff}{TAG:0e000000030002000100} {TAG:0e005a00000002000100} {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}\nTiếp tục và cố gắng câu {TAG:0e000000030002000100} {TAG:0e005a00000002000000} con liên tiếp! {TAG:0e00000003000200ffff}"
+    },
+    {
+      "label": "021",
+      "src": "",
+      "dst": "Đó là con cá con thứ {TAG:0e00000003000200ffff}{TAG:0e000000030002000100} {TAG:0e005a00000002000100} {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}\nĐiều đó có nghĩa là... bạn vừa hoàn thành thử thách! Hãy đi nói với C.J.! \n"
+    },
+    {
+      "label": "022",
+      "src": "",
+      "dst": "Đó là số {TAG:0e005a00000002000100}{TAG:0e000a0001000000} trong chuỗi bắt cá con của bạn!{TAG:0e000a0002000000} Tiếp tục và cố gắng đạt được {TAG:0e005a00000002000000} liên tiếp!"
+    },
+    {
+      "label": "023",
+      "src": "",
+      "dst": "Tuy nhiên, đây không phải là một con cá con... {TAG:0e00000003000200ffff} {TAG:0e000a0002000000} Hãy kéo nó vào và thử lại! \n"
+    }
+  ]
+}

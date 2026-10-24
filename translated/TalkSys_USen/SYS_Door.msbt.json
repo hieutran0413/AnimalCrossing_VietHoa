@@ -1,0 +1,296 @@
+{
+  "archive": "TalkSys_USen",
+  "file": "SYS_Door.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "Sleep_BO",
+      "src": "",
+      "dst": "Tôi đang ngủ...\nLàm ơn đừng đánh thức tôi, được chứ?\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_HA",
+      "src": "",
+      "dst": "Tôi đang trong chế độ phục hồi sau tập luyện.\nHãy đến đánh thức tôi sau nhé!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_KO",
+      "src": "",
+      "dst": "Tôi đang ngủ say.\nĐỪNG đánh thức tôi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_ZK",
+      "src": "",
+      "dst": "Làm ơn đừng làm phiền tôi.\nTôi cần giấc ngủ ngon!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_FU",
+      "src": "",
+      "dst": "Tôi đang ngủ.\nHãy quay lại sau nhé.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_GE",
+      "src": "",
+      "dst": "Tôi đang ngủ say, nhưng chúng ta\ncó thể nói chuyện sau!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_OT",
+      "src": "",
+      "dst": "Tôi đang nghỉ ngơi, các bạn yêu quý.\nLàm ơn đừng làm phiền.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sleep_AN",
+      "src": "",
+      "dst": "Tôi đang ngủ!\nHãy ghé thăm khi tôi thức dậy!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_BO",
+      "src": "",
+      "dst": "Tôi đang đi kiếm đồ ăn nhẹ!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_HA",
+      "src": "",
+      "dst": "Ta đang vui vẻ ở nơi khác!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_KO",
+      "src": "",
+      "dst": "Ta không ở đây!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_ZK",
+      "src": "",
+      "dst": "Ta đang khám phá hòn đảo.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_FU",
+      "src": "",
+      "dst": "Ta không ở nhà lúc này.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_GE",
+      "src": "",
+      "dst": "Ra ngoài chơi! Hãy tìm ta!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_OT",
+      "src": "",
+      "dst": "Ta không ở nhà lúc này.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Out_AN",
+      "src": "",
+      "dst": "Tôi ra ngoài một lát! Nếu bạn cần tôi,\ncứ thử tìm tôi!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_BO",
+      "src": "",
+      "dst": "Tôi không khỏe...\nHãy quay lại sau.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_HA",
+      "src": "",
+      "dst": "Tôi bị ốm.\nHãy thử lại vào một lúc khác.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_KO",
+      "src": "",
+      "dst": "Tránh xa!\nTôi bị ốm.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_ZK",
+      "src": "",
+      "dst": "Đừng vào. Tôi bị ốm.\nTôi không muốn bạn bị cảm lạnh.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_FU",
+      "src": "",
+      "dst": "Tôi đang rất ốm.\nBạn không nên vào.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_GE",
+      "src": "",
+      "dst": "Tôi bị cảm lạnh nặng.\nHãy quay lại khi tôi khỏe hơn.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_OT",
+      "src": "",
+      "dst": "Tôi rất ốm.\nKhông cho phép khách vào.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Sick_AN",
+      "src": "",
+      "dst": "Tôi bị cảm lạnh...\nTôi không muốn bất kỳ ai đến thăm!\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_BO",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_HA",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_KO",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_ZK",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_FU",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_GE",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_OT",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "Move_AN",
+      "src": "",
+      "dst": "Ta đã dọn đi.\n– {TAG:0e0073000100020000cd} "
+    },
+    {
+      "label": "VisitN",
+      "src": "",
+      "dst": "Ta nghĩ ai đó đã hứa sẽ đến thăm người cư dân\nsống ở đây. Ta có lẽ\nkhông nên xông vào {TAG:0e006e0000000000} "
+    },
+    {
+      "label": "VisitP",
+      "src": "",
+      "dst": "Ta nghĩ ai đó đã hứa sẽ đến thăm người cư dân\nsống ở đây. Ta có lẽ\nkhông nên xông vào {TAG:0e006e0000000000} "
+    },
+    {
+      "label": "Sleep_Tent",
+      "src": "",
+      "dst": "Phải là giờ ngủ rồi. "
+    },
+    {
+      "label": "Out_Tent",
+      "src": "",
+      "dst": "Có vẻ như không ai ở đây. "
+    },
+    {
+      "label": "Sick_Tent",
+      "src": "",
+      "dst": "Ta nghe tiếng ho. {TAG:0e000a0002000000} Tốt hơn là ta nên để họ yên. "
+    },
+    {
+      "label": "100",
+      "src": "",
+      "dst": "Ta đoán ta nên đi theo những người khác để\nchúng ta không bị lạc. "
+    },
+    {
+      "label": "101",
+      "src": "",
+      "dst": "Trước hết—ta cần phải làm những gì\nta có thể để biến hòn đảo này thành nhà. "
+    },
+    {
+      "label": "111",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Cửa hàng Nook {TAG:0e00000003000200ffff}\nGiờ mở cửa: 8 AM - 10 PM "
+    },
+    {
+      "label": "111_00_01",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Cửa hàng Nook's Cranny {TAG:0e00000003000200ffff}\nGiờ mở cửa: 7 AM - 10 PM "
+    },
+    {
+      "label": "111_00_02",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Cửa hàng Nook's Cranny {TAG:0e00000003000200ffff}\nGiờ mở cửa: 8 AM - 11 PM "
+    },
+    {
+      "label": "111_01",
+      "src": "",
+      "dst": "Do những lý do bất khả kháng, giờ mở cửa\ncủa chúng tôi hôm nay đã thay đổi.\n– {TAG:0e000000030002000100} Cửa hàng Nook's Cranny {TAG:0e00000003000200ffff} "
+    },
+    {
+      "label": "111_02",
+      "src": "",
+      "dst": "Do những lý do bất thường, chúng tôi\nsẽ đóng cửa hôm nay.\n– {TAG:0e000000030002000100} Cửa hàng Nook's Cranny {TAG:0e00000003000200ffff} "
+    },
+    {
+      "label": "112",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Chị Em Able\n{TAG:0e00000003000200ffff} Giờ mở cửa: 9 AM - 9 PM "
+    },
+    {
+      "label": "112_00_01",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Chị Em Able {TAG:0e00000003000200ffff}\nGiờ mở cửa: 8 AM - 9 PM "
+    },
+    {
+      "label": "112_00_02",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Chị Em Able {TAG:0e00000003000200ffff}\nGiờ mở cửa: 9 AM - 10 PM "
+    },
+    {
+      "label": "112_01",
+      "src": "",
+      "dst": "Chúng tôi đã thay đổi giờ mở cửa\ncủa cửa hàng hôm nay.\n– Chị Em Able "
+    },
+    {
+      "label": "112_02",
+      "src": "",
+      "dst": "Do những trường hợp bất thường, chúng ta sẽ đóng cửa hôm nay. – Các Chị Em Able"
+    },
+    {
+      "label": "113",
+      "src": "",
+      "dst": "Con tàu này trông hơi đáng ngờ.\nTôi không nên lên tàu mà không hỏi {TAG:0e006e0000000000}"
+    },
+    {
+      "label": "114",
+      "src": "",
+      "dst": "Lưu ý: {TAG:0e00320003000000}{TAG:0e006e0008000000}\nDịch vụ Cư dân không khả dụng.\n –Dịch vụ Cư dân"
+    },
+    {
+      "label": "115",
+      "src": "",
+      "dst": "Có vẻ như không ai ở trong đó..."
+    },
+    {
+      "label": "116",
+      "src": "",
+      "dst": "Lưu ý: {TAG:0e00320003000000}{TAG:0e006e0008000000}\nDịch vụ Cư dân không khả dụng.\n –Dịch vụ Cư dân"
+    },
+    {
+      "label": "117",
+      "src": "",
+      "dst": "Có vẻ như cửa bị khóa rồi {TAG:0e006e0000000000}"
+    },
+    {
+      "label": "201",
+      "src": "",
+      "dst": "Có vẻ như cửa bị khóa rồi {TAG:0e006e0000000000}"
+    },
+    {
+      "label": "902",
+      "src": "",
+      "dst": "Tom Nook vẫn cần phải nói với ta một vài điều, vì vậy ta sẽ kiểm tra sau."
+    },
+    {
+      "label": "903",
+      "src": "",
+      "dst": "Ta nên nói chuyện với Tom Nook trước khi đi ngủ."
+    }
+  ]
+}

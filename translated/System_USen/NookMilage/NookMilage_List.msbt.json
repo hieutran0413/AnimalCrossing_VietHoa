@@ -1,0 +1,971 @@
+{
+  "archive": "System_USen",
+  "file": "NookMilage/NookMilage_List.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000_0",
+      "src": "",
+      "dst": "Câu Cá Hoàn Hảo! "
+    },
+    {
+      "label": "000_1",
+      "src": "",
+      "dst": "Học cách câu cá là một kỹ năng cần thiết\nđể sinh sống trên một hòn đảo hẻo lánh, phải không? Nook Inc.\nkhuyến khích tất cả cư dân đảo\nmuốn trở thành bậc thầy câu cá! "
+    },
+    {
+      "label": "001_0",
+      "src": "",
+      "dst": "Bạn đã bắt được con bọ "
+    },
+    {
+      "label": "001_1",
+      "src": "",
+      "dst": "Kiếm dặm chỉ bằng cách bắt những con vật bò\nđáng sợ! Mỗi con bọ bạn bắt được là một con\nsẽ không khiến ai đó ngạc nhiên trong\nngăn kéo tất của họ. "
+    },
+    {
+      "label": "002_0",
+      "src": "",
+      "dst": "Bậc thầy Ném "
+    },
+    {
+      "label": "002_1",
+      "src": "",
+      "dst": "Cẩn thận thả câu nếu bạn muốn kéo\nphần thưởng này về - bạn sẽ cần phải bắt một loạt cá\nliên tiếp mà không để con nào thoát khỏi\nđể kiếm được những dặm này. "
+    },
+    {
+      "label": "003_0",
+      "src": "",
+      "dst": "Nhà ngư học đảo "
+    },
+    {
+      "label": "003_1",
+      "src": "",
+      "dst": "Hoàn thành Bách khoa toàn thư về động vật của bạn với cá và\nkiếm dặm trên đường đi. Bạn có thể\nphân loại từng loại cá\nbơi trong vùng biển của hòn đảo của bạn, phải không? "
+    },
+    {
+      "label": "004_0",
+      "src": "",
+      "dst": "Côn trùng không làm phiền tôi "
+    },
+    {
+      "label": "004_1",
+      "src": "",
+      "dst": "Bạn có thể kiếm dặm bằng cách hoàn thành\nBách khoa toàn thư về động vật của bạn! Bạn có thể tìm thấy mọi loại côn trùng và\nmở khóa mọi mục nhập? Vâng, vâng, bạn có thể! Và\nlàm ơn {TAG:0e000000030002000300} hãy xem xét việc hỗ trợ {TAG:0e00000003000200ffff} Blathers bằng cách\nquyên góp côn trùng cho bảo tàng. "
+    },
+    {
+      "label": "005_0",
+      "src": "",
+      "dst": "Trời mưa kho báu! "
+    },
+    {
+      "label": "005_1",
+      "src": "",
+      "dst": "Không ai biết ai gửi những món quà\ngắn vào bóng bay đến hòn đảo của chúng ta,\nnhưng bạn có thể kiếm được dặm bằng cách bắn\nchúng xuống và thu thập những gì bên trong. \n"
+    },
+    {
+      "label": "006_0",
+      "src": "",
+      "dst": "Sức mạnh của hoa "
+    },
+    {
+      "label": "006_1",
+      "src": "",
+      "dst": "Trồng hoa làm cho hòn đảo của chúng ta\nđẹp hơn và có thể giúp bạn\nkiếm được dặm. Vì vậy ... hãy phát triển hoang dã! Vâng, vâng! "
+    },
+    {
+      "label": "007_0",
+      "src": "",
+      "dst": "Rễ trái cây "
+    },
+    {
+      "label": "007_1",
+      "src": "",
+      "dst": "{TAG:0e00320003000000} {TAG:0e006e0009000000} món ngon trái cây địa phương là một điều kỳ diệu, chắc chắn rồi. Nhưng nếu bạn trồng các giống mới, đoán xem\nđiều gì sẽ xảy ra? Đúng rồi! Bạn sẽ \"trồng\"\nmột số Dặm Nook! Những gì bạn làm với trái cây\nsau đó là tùy thuộc vào bạn. "
+    },
+    {
+      "label": "008_0",
+      "src": "",
+      "dst": "Cây mai sau hôm nay "
+    },
+    {
+      "label": "008_1",
+      "src": "",
+      "dst": "Để xây dựng một cuộc sống bền vững trên hòn đảo này,\nchúng ta sẽ cần phải trồng rất nhiều cây!\nBạn càng trồng nhiều, bạn càng có thể\nkiếm được nhiều dặm. "
+    },
+    {
+      "label": "009_0",
+      "src": "",
+      "dst": "Dặm Nook cho những người mua củ cải "
+    },
+    {
+      "label": "009_1",
+      "src": "",
+      "dst": "Ta có Dặm Nook để tặng cho bất kỳ cư dân\nnào mua củ cải. Mua chúng với giá thấp, bán\nchúng với giá cao, và kiếm lời!\nChúng sẽ thối trong một tuần, vì vậy hãy cẩn thận. "
+    },
+    {
+      "label": "010_0",
+      "src": "",
+      "dst": "Kiểm soát thị trường củ cải "
+    },
+    {
+      "label": "010_1",
+      "src": "",
+      "dst": "Những thế lực tối cao đã theo dõi các giao dịch củ cải của bạn\n... và hãy nói rằng\nbạn đã thu hoạch được phần lợi nhuận của mình!\nHãy tận hưởng một vài Dặm Nook vì đã giúp\nđóng góp cho nền kinh tế của hòn đảo. "
+    },
+    {
+      "label": "011_0",
+      "src": "",
+      "dst": "Người rung chuông "
+    },
+    {
+      "label": "011_1",
+      "src": "",
+      "dst": "Chi tiêu Chuông của bạn trên đảo giúp\nhồi sinh nền kinh tế địa phương, đúng vậy!\nTa sẽ thưởng cho bạn những dặm dựa trên số lượng Chuông mà bạn đã chi tiêu. "
+    },
+    {
+      "label": "012_0",
+      "src": "",
+      "dst": "Người mua lần đầu "
+    },
+    {
+      "label": "012_1",
+      "src": "",
+      "dst": "Bạn sẽ không nhận được dặm mỗi khi bạn mua\nthứ gì đó trên đảo, nhưng lần đầu tiên\ncủa bạn là đặc biệt! Hãy tận hưởng những dặm này,\ndo Nook Inc. cung cấp. "
+    },
+    {
+      "label": "013_0",
+      "src": "",
+      "dst": "Người bán đồ không cần "
+    },
+    {
+      "label": "013_1",
+      "src": "",
+      "dst": "Bán những thứ bạn không cần là một cách tuyệt vời\nđể giữ cho ngôi nhà gọn gàng và kiếm thêm một ít\nChuông. Và, trong trường hợp này, thêm một vài\ndặm! Hò reo cho giao dịch đầu tiên của bạn! "
+    },
+    {
+      "label": "014_0",
+      "src": "",
+      "dst": "Tân trang đồ nội thất "
+    },
+    {
+      "label": "014_1",
+      "src": "",
+      "dst": "Tạo cho đồ nội thất của bạn một nét riêng\nvà bạn có thể mở khóa dặm. Càng nhiều món đồ\nbạn tân trang, bạn càng có thể\nnhận được nhiều dặm, hm? "
+    },
+    {
+      "label": "015_0",
+      "src": "",
+      "dst": "Bộ sưu tập đang phát triển "
+    },
+    {
+      "label": "015_1",
+      "src": "",
+      "dst": "Bạn biết rằng đồ nội thất và quần áo\nbạn mua được thêm vào danh mục mua sắm Nook\ncủa bạn, phải không? Bạn cũng biết rằng bạn\ncó thể kiếm dặm cho một danh mục lớn? Chà,\nbạn chắc chắn biết điều đó bây giờ! "
+    },
+    {
+      "label": "016_0",
+      "src": "",
+      "dst": "Mua sắm "
+    },
+    {
+      "label": "016_1",
+      "src": "",
+      "dst": "Sống trên một hòn đảo hẻo lánh không có nghĩa là\nbạn phải sống thiếu những thứ xa xỉ của cuộc sống.\nMua sắm theo ý thích của bạn {TAG:0e000000030002000100} với Nook\n{TAG:0e00000003000200ffff} Shopping và bạn sẽ kiếm được Nook Miles! "
+    },
+    {
+      "label": "017_0",
+      "src": "",
+      "dst": "K.K. Mania "
+    },
+    {
+      "label": "017_1",
+      "src": "",
+      "dst": "K.K. ủng hộ hòn đảo của chúng ta với dòng nhạc folk rock sôi động\ncủa hắn, vì vậy chúng ta nên ủng hộ\nhắn! Càng nhiều buổi biểu diễn của K.K. bạn tham dự, bạn càng\nkiếm được nhiều Dặm Nook. "
+    },
+    {
+      "label": "018_0",
+      "src": "",
+      "dst": "Hòn đảo và Vùng đất của bạn "
+    },
+    {
+      "label": "018_1",
+      "src": "",
+      "dst": "Hãy ủng hộ những hòn đảo lân cận bằng\nmột chuyến thăm thường xuyên. Càng nhiều lần bạn\nghé thăm, bạn càng kiếm được nhiều Dặm Nook!\nTại đây, ở Nook Inc., chúng tôi thích thưởng cho\ntinh thần phiêu lưu của bạn, hm? "
+    },
+    {
+      "label": "019_0",
+      "src": "",
+      "dst": "Chủ nhà đông khách nhất "
+    },
+    {
+      "label": "019_1",
+      "src": "",
+      "dst": "Để khuyến khích bạn mời nhiều khách\nđến hòn đảo, chúng tôi đang cung cấp dặm như một\nđộng lực. Càng đông càng vui - và điều đó\ncũng đúng với Dặm Nook! "
+    },
+    {
+      "label": "021_0",
+      "src": "",
+      "dst": "Cư dân tích cực của hòn đảo "
+    },
+    {
+      "label": "021_1",
+      "src": "",
+      "dst": "Cuộc sống trên đảo đầy hứa hẹn, hm?\nĐể minh họa điều này, tôi sẽ tặng bạn một số Dặm Nook\ndựa trên số ngày hoạt động\nbạn đã dành ở đây. Hãy nhận lấy và\ntận hưởng chúng. "
+    },
+    {
+      "label": "023_0",
+      "src": "",
+      "dst": "Người chăm sóc hoa "
+    },
+    {
+      "label": "023_1",
+      "src": "",
+      "dst": "Nếu bạn khuyến khích sự phát triển của hoa bằng cách\ntưới nước cho hoa trên đảo bằng\nnước, ta sẽ khuyến khích sự phát triển của bạn bằng cách\ntặng bạn Dặm Nook! "
+    },
+    {
+      "label": "024_0",
+      "src": "",
+      "dst": "Loại bỏ vết chích "
+    },
+    {
+      "label": "024_1",
+      "src": "",
+      "dst": "Bị ong bắp cày chích rất đau! Bị chích\nlại trước khi bạn hồi phục sẽ khiến bạn\nngất! Nhưng ít nhất bạn cũng nhận được một số dặm cho\nđiều đó. Ta không muốn bạn khó chịu, {TAG:0e000000030002000100}\nvì vậy hãy uống một ít {TAG:0e00000003000200ffff} thuốc để chữa lành! "
+    },
+    {
+      "label": "025_0",
+      "src": "",
+      "dst": "Ký ức về Ve sầu "
+    },
+    {
+      "label": "025_1",
+      "src": "",
+      "dst": "À, xác ve sầu vào mùa hè. Chúng\nkhông thực sự hữu ích lắm, nhưng việc thu thập\nchúng giúp tạo ra những kỷ niệm mùa hè\nsẽ theo bạn suốt đời. "
+    },
+    {
+      "label": "026_0",
+      "src": "",
+      "dst": "Bọ chét nhảy "
+    },
+    {
+      "label": "026_1",
+      "src": "",
+      "dst": "Bọ chét ngứa ngáy thực sự là một phiền toái. Nếu bạn thấy một\nngười bạn trên đảo đang vật lộn với bọ chét, hãy\ngiúp họ. Không chỉ là một việc tốt đẹp\nđể làm, mà bạn cũng sẽ nhận được một số dặm\ncho việc làm việc tốt. "
+    },
+    {
+      "label": "027_0",
+      "src": "",
+      "dst": "Yếu tim "
+    },
+    {
+      "label": "027_1",
+      "src": "",
+      "dst": "Hòn đảo này là nhà của những con vật bò\nđáng sợ có thể khiến bất kỳ ai cũng chóng mặt.\nCó lẽ cầm lưới sẽ khiến bạn ít\ncó khả năng ngất xỉu... "
+    },
+    {
+      "label": "031_0",
+      "src": "",
+      "dst": "Thước đo phản ứng "
+    },
+    {
+      "label": "031_1",
+      "src": "",
+      "dst": "Bạn đã học được một Phản ứng! Hãy cùng ăn mừng\nsự kiện trọng đại này với...Nook Miles,\nhm? Phản ứng giúp bạn thể hiện bản thân, vì vậy\nthật tốt khi học chúng. "
+    },
+    {
+      "label": "032_0",
+      "src": "",
+      "dst": "Câu cá rác "
+    },
+    {
+      "label": "032_1",
+      "src": "",
+      "dst": "Bạn làm việc chăm chỉ để giữ cho hòn đảo của chúng ta\nsạch sẽ, thậm chí còn đi câu\nrác từ vùng nước xinh đẹp của chúng ta. Vì vậy, bạn\nsẽ nhận được một số Nook Miles để giữ cho\nhòn đảo thêm gọn gàng, đúng vậy, đúng vậy! "
+    },
+    {
+      "label": "033_0",
+      "src": "",
+      "dst": "Phí di chuyển đã thanh toán! "
+    },
+    {
+      "label": "033_1",
+      "src": "",
+      "dst": "Cảm ơn bạn đã thanh toán tất cả phí của bạn cho\nviệc chuyển đến hòn đảo! Nhận một khoản hoàn lại Nook Miles\nnhư một món quà và tự thưởng cho mình một cái vỗ nhẹ\nvào lưng, hm? "
+    },
+    {
+      "label": "034_0",
+      "src": "",
+      "dst": "Không Còn Phải Trả Nợ! "
+    },
+    {
+      "label": "034_1",
+      "src": "",
+      "dst": "Cậu thấy cách thức hoạt động rồi chứ? Cậu trả hết nợ \n, cậu sẽ nhận được một số Dặm Nook! Cảm ơn bạn\nđã làm ăn với Nook Inc.! "
+    },
+    {
+      "label": "035_0",
+      "src": "",
+      "dst": "Thiết Kế Tùy Chỉnh Đầu Tiên! "
+    },
+    {
+      "label": "035_1",
+      "src": "",
+      "dst": "Học cách sử dụng ứng dụng Thiết Kế Tùy Chỉnh cho phép bạn\ncá nhân hóa quần áo và\nđồ nội thất. Quá nhiều niềm vui để tận hưởng, phải không, phải không! "
+    },
+    {
+      "label": "036_0",
+      "src": "",
+      "dst": "Thiết Kế Tùy Chỉnh Pro! "
+    },
+    {
+      "label": "036_1",
+      "src": "",
+      "dst": "Cậu đã nâng cấp lên phiên bản Pro của ứng dụng Thiết Kế Tùy Chỉnh \n, phải không? Điều đó khiến bạn\ntrở thành một Nhà Thiết Kế Tùy Chỉnh Pro tài ba. Phải, phải!\nTa sẽ thưởng cho bạn Dặm Nook để\nkỷ niệm màn ra mắt Pro của bạn! "
+    },
+    {
+      "label": "037_0",
+      "src": "",
+      "dst": "Kẻ Cắt Cỏ Tham Lam "
+    },
+    {
+      "label": "037_1",
+      "src": "",
+      "dst": "Nook Inc. chào mừng bạn vì những nỗ lực làm đẹp\ncủa bạn. Nook Inc. thưởng cho bạn Dặm Nook\nvì việc bán cỏ dại. Nook Inc. khá\nhào phóng, phải không? "
+    },
+    {
+      "label": "039_0",
+      "src": "",
+      "dst": "Bệ Rạng Rỡ "
+    },
+    {
+      "label": "039_1",
+      "src": "",
+      "dst": "Nếu dụng cụ của bạn lấp lánh vàng, tài khoản của bạn\nsẽ sớm tràn ngập Chuông. Các\ncon đường dẫn đến những dụng cụ này rất đa dạng và bí mật,\nnhưng bạn sẽ kiếm được một số Dặm Nook cho\nviệc thu thập tất cả chúng. "
+    },
+    {
+      "label": "040_0",
+      "src": "",
+      "dst": "Nhà trang trí được trang trí "
+    },
+    {
+      "label": "040_1",
+      "src": "",
+      "dst": "Bạn đã đạt được xếp hạng S từ Học viện Nhà Hạnh phúc \n! Kỹ năng trang trí của bạn thực sự\nlà nguồn cảm hứng, và bạn xứng đáng nhận được một số Dặm Nook \n. "
+    },
+    {
+      "label": "041_0",
+      "src": "",
+      "dst": "Giải đấu câu cá!  "
+    },
+    {
+      "label": "041_1",
+      "src": "",
+      "dst": "Hãy tham gia Giải đấu câu cá,\nđược tổ chức vào mỗi mùa xuân, hè, thu và\nđông! Ta sẽ tặng bạn Dặm Nook làm phần thưởng\nlần đầu tiên bạn tham gia mỗi mùa. "
+    },
+    {
+      "label": "042_0",
+      "src": "",
+      "dst": "Cuộc thi bắt côn trùng!  "
+    },
+    {
+      "label": "042_1",
+      "src": "",
+      "dst": "Sự kiện mùa hè nào đáng mong chờ nhất?\nĐúng rồi...Cuộc thi bắt côn trùng! Nook Inc. sẽ tặng bạn Nook Miles khi tham gia, vì vậy hãy tham gia vui chơi! "
+    },
+    {
+      "label": "043_0",
+      "src": "",
+      "dst": "Những cuộc phiêu lưu của Gulliver "
+    },
+    {
+      "label": "043_1",
+      "src": "",
+      "dst": "Khi bạn gặp ai đó gặp rắc rối\ntrên bãi biển, bạn giúp họ, tạo ra một tấm gương tốt đẹp\ncho tất cả cư dân trên đảo. Lòng tốt như vậy\nchắc chắn sẽ quay trở lại với bạn.\n"
+    },
+    {
+      "label": "044_0",
+      "src": "",
+      "dst": "Bí mật của Đảo Wispy "
+    },
+    {
+      "label": "044_1",
+      "src": "",
+      "dst": "Nếu bạn tình cờ gặp một trong những\nbí mật của hòn đảo, có lẽ chỉ nên giữ nó cho riêng mình.\nChúng ta không muốn làm ai sợ hãi\nrời khỏi đây. Chắc chắn điều đó có trong hợp đồng đảo của bạn...\n"
+    },
+    {
+      "label": "045_0",
+      "src": "",
+      "dst": "Snowmaestro "
+    },
+    {
+      "label": "045_1",
+      "src": "",
+      "dst": "Cái gì thế này? Bạn nhận được Nook Miles dựa trên\nsố lượng người tuyết chất lượng mà bạn đã xây dựng?\nĐó là một giao dịch khá tốt chỉ vì đã\nvui chơi một chút trong tuyết. "
+    },
+    {
+      "label": "046_0",
+      "src": "",
+      "dst": "Chúc mừng sinh nhật! "
+    },
+    {
+      "label": "046_1",
+      "src": "",
+      "dst": "Chúc mừng sinh nhật bạn! Nhận\nmột số Nook Miles, woo-hoo!\nChúc mừng sinh nhật bạn-oo! Nhận\nmột số Nook Miles, woo-hoo! (Tự mua cho mình một món gì đó thật đẹp.)\n"
+    },
+    {
+      "label": "047_0",
+      "src": "",
+      "dst": "Lễ kỷ niệm sinh nhật "
+    },
+    {
+      "label": "047_1",
+      "src": "",
+      "dst": "Tổ chức sinh nhật cho một người bạn cùng\ncư trú là một điều tuyệt vời. Nook Inc.\nsẽ kỷ niệm mối quan hệ của bạn với một số\nphần thưởng Nook Miles. "
+    },
+    {
+      "label": "048_0",
+      "src": "",
+      "dst": "Lễ hội đếm ngược "
+    },
+    {
+      "label": "048_1",
+      "src": "",
+      "dst": "Điều duy nhất tốt hơn là đón chào\nnăm mới là đón chào năm mới\nvới một số Nook Miles! Chúc bạn sống để\nthấy nhiều năm và nhiều dặm hơn nữa! "
+    },
+    {
+      "label": "049_0",
+      "src": "",
+      "dst": "Công cụ bị hỏng "
+    },
+    {
+      "label": "049_1",
+      "src": "",
+      "dst": "Sử dụng một công cụ cho đến khi nó hỏng là bằng chứng về\nsự chăm chỉ của bạn! Để ca ngợi những việc tốt đẹp của bạn, bạn sẽ nhận được Nook Miles dựa\ntrên số lượng công cụ bạn đã làm hỏng. "
+    },
+    {
+      "label": "050_0",
+      "src": "",
+      "dst": "Bạn bè qua thư nổi tiếng "
+    },
+    {
+      "label": "050_1",
+      "src": "",
+      "dst": "Tôi sẽ thưởng cho bạn bằng dặm nếu bạn gửi nhiều\nthư. Hãy tiếp tục gửi thư cho\nmọi người và tiếp tục vun đắp\ntình bạn. Vâng, vâng! "
+    },
+    {
+      "label": "051_0",
+      "src": "",
+      "dst": "Bữa tiệc đáng thương "
+    },
+    {
+      "label": "051_1",
+      "src": "",
+      "dst": "Hãy tận hưởng một số Dặm Nook thưởng để\nkỷ niệm việc tạo ra cái hố đầu tiên của bạn. Chỉ cần đảm bảo bạn không\ntrở thành nạn nhân của chính tác phẩm của mình! "
+    },
+    {
+      "label": "052_0",
+      "src": "",
+      "dst": "Vượt qua những cạm bẫy "
+    },
+    {
+      "label": "052_1",
+      "src": "",
+      "dst": "Cuộc sống đầy rẫy những đỉnh cao và thung lũng, đồi núi và\nhố sâu. Khi bạn rơi vào hố, cậu học được một\nbài học, phải không? Hãy cẩn thận hơn vào lần sau, được chứ?\nĐừng quá buồn, dù sao bạn cũng nhận được\nmột số Dặm Nook thưởng cho cú ngã của mình. "
+    },
+    {
+      "label": "053_0",
+      "src": "",
+      "dst": "{TAG:0e00320003000000} {TAG:0e006e0009000000} Dặm! "
+    },
+    {
+      "label": "053_1",
+      "src": "",
+      "dst": "Bạn đã đi một chặng đường dài chỉ để chuyển đến\nhòn đảo nhỏ bé của chúng ta, và bạn đã đăng ký tham gia\nChương trình Dặm Nook. Vì vậy, bạn đã kiếm được\nnhững dặm đầu tiên của mình! Có rất nhiều cách để kiếm\ndặm chỉ bằng cách tận hưởng cuộc sống trên đảo! "
+    },
+    {
+      "label": "054_0",
+      "src": "",
+      "dst": "Những người bạn thực sự "
+    },
+    {
+      "label": "054_1",
+      "src": "",
+      "dst": "Đó là tin tốt cho Nook Inc. khi cư dân trên đảo\nhòa thuận với nhau. Những mối quan hệ tốt đẹp\nlà nền tảng cho sự phát triển của đảo! "
+    },
+    {
+      "label": "055_0",
+      "src": "",
+      "dst": "Chúc bạn làm DIY vui vẻ! "
+    },
+    {
+      "label": "055_1",
+      "src": "",
+      "dst": "Nook Inc. sẽ trao Nook Miles cho\nsố lượng công thức DIY mà bạn đã thu thập.\nHãy suy nghĩ về điều đó. Bạn đang kiếm được...cho\nviệc học hỏi! Đúng vậy, đúng vậy! "
+    },
+    {
+      "label": "056_0",
+      "src": "",
+      "dst": "Chiếc điện thoại thông minh tuyệt vời "
+    },
+    {
+      "label": "056_1",
+      "src": "",
+      "dst": "Không có gì khiến nhà sản xuất điện thoại thông minh\nhạnh phúc hơn một người dùng tận dụng tối đa\nthiết bị. Ít nhất, đó là cách Nook Inc.\ncảm nhận về NookPhone. Vì vậy, chúng tôi đang trao\ncho bạn những dặm chỉ vì sử dụng điện thoại của bạn! "
+    },
+    {
+      "label": "057_0",
+      "src": "",
+      "dst": "Vô địch Bẻ đá "
+    },
+    {
+      "label": "057_1",
+      "src": "",
+      "dst": "Bạn đã đánh vào một tảng đá duy nhất tám lần liên tiếp\nvà làm rơi một số thứ. Nhưng bạn có\nbiết rằng việc đập đá là hoạt động\nmang lại lợi ích liên tục? Đúng vậy, đúng vậy! Bạn đang nhận được\nmột số Nook Miles ngay bây giờ! "
+    },
+    {
+      "label": "058_0",
+      "src": "",
+      "dst": "Nook Miles cho Miles! "
+    },
+    {
+      "label": "058_1",
+      "src": "",
+      "dst": "Kiếm Nook Miles để kiếm Nook Miles?\nĐúng vậy, đúng vậy! Bạn vừa kiếm được dặm cho việc hoàn thành\nmục tiêu Nook Miles +! Nhưng nó sẽ kết thúc ở đâu? "
+    },
+    {
+      "label": "059_0",
+      "src": "",
+      "dst": "Hòn đảo Nụ cười "
+    },
+    {
+      "label": "059_1",
+      "src": "",
+      "dst": "Việc tốt là phần thưởng của chính nó. Nhưng hãy cứ\ntiến lên và nhận thêm một số Dặm Nook cho\nviệc hoàn thành các yêu cầu từ cư dân đảo khác. Đúng vậy, đúng vậy! "
+    },
+    {
+      "label": "060_0",
+      "src": "",
+      "dst": "Tìm được vàng rồi! "
+    },
+    {
+      "label": "060_1",
+      "src": "",
+      "dst": "Ta cá là bạn không nghĩ mình sẽ tìm thấy\nChuông chôn ở đây, phải không? Nhưng đây là một hòn đảo, sau\ntất cả. Kho báu chôn giấu và những thứ tương tự. Hãy tận hưởng\nmột số Dặm Nook từ Nook Inc. để kỷ niệm\nkhám phá của bạn. "
+    },
+    {
+      "label": "061_0",
+      "src": "",
+      "dst": "Người tìm xương chính hiệu! "
+    },
+    {
+      "label": "061_1",
+      "src": "",
+      "dst": "Chúc mừng bạn đã tìm thấy hóa thạch đầu tiên của mình!\nTất nhiên, bạn sẽ cần một số Dặm Nook để\nkỷ niệm sự kiện này. Nhưng đừng ăn mừng\nquá sớm. Còn nhiều hóa thạch khác để đào lên!\nĐúng vậy, đúng vậy! "
+    },
+    {
+      "label": "062_0",
+      "src": "",
+      "dst": "Đánh giá hóa thạch "
+    },
+    {
+      "label": "062_1",
+      "src": "",
+      "dst": "Đúng vậy, đúng vậy! Bạn đang nhận được Dặm Nook dựa\ntrên số lượng hóa thạch bạn đã được\nđánh giá. Đào lên càng nhiều càng tốt và\ntìm ra chúng là gì! "
+    },
+    {
+      "label": "063_0",
+      "src": "",
+      "dst": "Bình tĩnh và thu thập "
+    },
+    {
+      "label": "063_1",
+      "src": "",
+      "dst": "Đào sò, thu thập Dặm Nook. Thật sự\nđơn giản như vậy. Phần thưởng thực sự ở đây là bạn\nđược đi dạo dọc bờ biển cho việc này. "
+    },
+    {
+      "label": "064_0",
+      "src": "",
+      "dst": "Nhà trang trí ngoại thất "
+    },
+    {
+      "label": "064_1",
+      "src": "",
+      "dst": "Bạn có thể trưng bày đồ nội thất bên ngoài, phải không?\nVâng, đây là một chút động lực để bạn\nkhoe những gì bạn có - bạn sẽ kiếm được Dặm Nook\ndựa trên số lượng đồ nội thất bạn đặt\nbên ngoài. "
+    },
+    {
+      "label": "067_0",
+      "src": "",
+      "dst": "Thô sơ "
+    },
+    {
+      "label": "067_1",
+      "src": "",
+      "dst": "Phát triển đảo là mục tiêu của Nook Inc.\nChúng ta cần rất nhiều vật liệu để làm cho điều đó\nxảy ra, vì vậy chúng tôi đang tặng Dặm Nook\ndựa trên lượng gỗ bạn đã chặt\ntừ cây. "
+    },
+    {
+      "label": "068_0",
+      "src": "",
+      "dst": "Sự gắn kết trên đảo "
+    },
+    {
+      "label": "068_1",
+      "src": "",
+      "dst": "Một trong những mục tiêu của Nook Inc. là sự gắn kết của cư dân \n. Sáng kiến chào hỏi vui vẻ\ncủa chúng tôi nhằm mục đích thưởng cho bạn bằng Dặm Nook\nchỉ vì trò chuyện với cư dân. Hãy thử\nnói chuyện với tất cả hàng xóm của bạn mỗi ngày! "
+    },
+    {
+      "label": "069_0",
+      "src": "",
+      "dst": "Cứ tự nhiên mà làm. Hãy ích kỷ đi! "
+    },
+    {
+      "label": "069_1",
+      "src": "",
+      "dst": "Bạn có thể kiếm được Dặm Nook dựa trên số lượng vỏ sò bạn bán. (Nói thật khó đấy!) Và nhớ: Bạn sẽ nhận được số chuông khác nhau cho các loại vỏ sò khác nhau. Nên chú ý nhé!"
+    },
+    {
+      "label": "070_0",
+      "src": "",
+      "dst": "Chọn Lựa Tốt Nhất"
+    },
+    {
+      "label": "070_1",
+      "src": "",
+      "dst": "Bạn sẽ nhận được Dặm Nook dựa trên số lượng trái cây bạn đã bán. Nhớ: Nếu bạn bán trái cây đặc sản của hòn đảo chúng ta trên các hòn đảo khác, bạn có thể nhận được giá tốt hơn!"
+    },
+    {
+      "label": "071_0",
+      "src": "",
+      "dst": "Càng Lưới Càng Tốt!"
+    },
+    {
+      "label": "071_1",
+      "src": "",
+      "dst": "Thật ấn tượng khi ai đó có thể bắt được năm con ong bắp cày liên tiếp—thật ấn tượng, đến nỗi bạn sẽ kiếm được một số Dặm Nook nếu bạn có thể làm được điều đó!"
+    },
+    {
+      "label": "072_0",
+      "src": "",
+      "dst": "Công Cụ Tự Làm"
+    },
+    {
+      "label": "072_1",
+      "src": "",
+      "dst": "Nếu công cụ của bạn bị hỏng, hãy tự làm thêm! Và để giảm bớt sự khó chịu, bạn sẽ kiếm được Dặm Nook dựa trên số lượng công cụ bạn chế tạo. Thỏa thuận tuyệt vời!"
+    },
+    {
+      "label": "073_0",
+      "src": "",
+      "dst": "Nội Thất Tự Làm"
+    },
+    {
+      "label": "073_1",
+      "src": "",
+      "dst": "Đây là một tình huống đôi bên cùng có lợi: Tự chế tạo\nđồ nội thất của bạn. (Thắng!) Tận hưởng\ntác phẩm của bạn. (Thắng!) Kiếm Dặm Nook cho\nđồ nội thất bạn đã chế tạo. (Thắng!)\nCòn gì tuyệt vời hơn thế? "
+    },
+    {
+      "label": "075_0",
+      "src": "",
+      "dst": "Nhiếp ảnh gia đảo "
+    },
+    {
+      "label": "075_1",
+      "src": "",
+      "dst": "Chúc mừng bạn đã chụp bức ảnh đảo đầu tiên của mình! Hãy khoe những bức ảnh tuyệt vời của bạn, cho dù đó là những bức ảnh chụp ngẫu hứng hay những tác phẩm xuất sắc. "
+    },
+    {
+      "label": "076_0",
+      "src": "",
+      "dst": "Cuộc sống NookPhone "
+    },
+    {
+      "label": "076_1",
+      "src": "",
+      "dst": "Bạn đã quen với việc sử dụng NookPhone của mình chưa? Việc bạn đang đọc điều này có nghĩa là bạn đã quen rồi! Hãy tiếp tục sử dụng nó và tận hưởng một số Dặm Nook chỉ vì đã làm quen với nó. "
+    },
+    {
+      "label": "077_0",
+      "src": "",
+      "dst": "Những điều tốt đẹp trong cửa hàng! "
+    },
+    {
+      "label": "077_1",
+      "src": "",
+      "dst": "Ta sẽ thưởng cho bạn bằng dặm dựa trên số lượng vật phẩm bạn có trong kho, hm?\nSử dụng tính năng lưu trữ tiện lợi sẽ giúp cuộc sống trên đảo dễ chịu hơn! "
+    },
+    {
+      "label": "078_0",
+      "src": "",
+      "dst": "Phần thưởng tích trữ "
+    },
+    {
+      "label": "078_1",
+      "src": "",
+      "dst": "Hãy đặt thêm đồ nội thất vào nhà của bạn! Nook Inc.\nsẽ tặng bạn Nook Miles dựa trên số lượng\nđồ nội thất trong nhà bạn. Vì vậy\nbạn đang kiếm được phần thưởng khi biến ngôi nhà của bạn\nthành một tổ ấm! "
+    },
+    {
+      "label": "079_0",
+      "src": "",
+      "dst": "Lắc Lư Bóng Đêm "
+    },
+    {
+      "label": "079_1",
+      "src": "",
+      "dst": "Có tin đồn rằng ai đó trên hòn đảo này\nthích giấu đồ nội thất trong cây. Đúng vậy, đúng vậy!\nTa sẽ tặng bạn Nook Miles dựa trên\nsố lượng đồ nội thất bạn lắc ra khỏi\ncây. Vì vậy hãy ra ngoài và lắc! "
+    },
+    {
+      "label": "080_0",
+      "src": "",
+      "dst": "Kho Báu Mất Tích "
+    },
+    {
+      "label": "080_1",
+      "src": "",
+      "dst": "Ôi trời. Bạn đã bắn vỡ một quả bóng bay bằng một cú bắn điêu luyện \n, nhưng phần thưởng đính kèm đã rơi xuống\nnước! Có lẽ một số Nook Miles sẽ giúp bạn\nphục hồi từ cảm giác chìm xuống, phải không? "
+    },
+    {
+      "label": "081_0",
+      "src": "",
+      "dst": "Người Cải Tạo Phi Thường "
+    },
+    {
+      "label": "081_1",
+      "src": "",
+      "dst": "Bạn đã hoàn thành việc cải tạo ngôi nhà của mình, phải không?\nNó trông giống như một ngôi nhà hoàn toàn mới bây giờ!\nTa sẽ tặng bạn phần thưởng dựa trên số lượng\nlần cải tạo bạn thực hiện, vì vậy hãy tiếp tục! "
+    },
+    {
+      "label": "082_0",
+      "src": "",
+      "dst": "Ngôi Nhà Trong Mơ "
+    },
+    {
+      "label": "082_1",
+      "src": "",
+      "dst": "Một ngôi nhà do bạn tự xây dựng sẽ mang lại cho bạn\nkhả năng sinh sống tốt hơn—nó ở một\ncấp độ hoàn toàn khác! Ta sẽ tặng Nook Miles cho những ai xây dựng\nhoặc mở rộng ngôi nhà của họ để nếm trải cuộc sống tốt đẹp. "
+    },
+    {
+      "label": "083_0",
+      "src": "",
+      "dst": "Lợi ích của Bảng thông báo "
+    },
+    {
+      "label": "083_1",
+      "src": "",
+      "dst": "Hãy tưởng tượng điều này: Nhận Nook Miles từ Nook\nInc. lần đầu tiên bạn viết gì đó lên\nbảng thông báo của đảo. Hãy tiếp tục sử dụng\nbảng thông báo để giao tiếp với\nmọi người trên đảo! Đúng vậy, đúng vậy! "
+    },
+    {
+      "label": "084_0",
+      "src": "",
+      "dst": "Thay đổi "
+    },
+    {
+      "label": "084_1",
+      "src": "",
+      "dst": "Một tủ quần áo là một vật dụng cần thiết cho một\nngười dẫn đầu xu hướng thời trang. Ta sẽ tặng Nook Miles cho bất kỳ ai\ncó tủ quần áo và thay đổi trang phục, do đó\ntăng cơ hội cho một xu hướng thời trang của đảo\nlan truyền. "
+    },
+    {
+      "label": "085_0",
+      "src": "",
+      "dst": "Ước mơ thành hiện thực "
+    },
+    {
+      "label": "085_1",
+      "src": "",
+      "dst": "Bạn có ước muốn có Nook Miles lần cuối\ncùng bạn nhìn thấy sao băng không? Hm? Bởi vì\nNook Inc. ở đây để thực hiện điều ước của bạn. Nhiều\nđiều ước hơn, nhiều dặm hơn! Đúng vậy, đúng vậy! "
+    },
+    {
+      "label": "086_0",
+      "src": "",
+      "dst": "{TAG:0e00320004000000} {TAG:0e006e0009000000} Biểu tượng "
+    },
+    {
+      "label": "086_1",
+      "src": "",
+      "dst": "Tại Dịch vụ Cư dân, chúng ta muốn những ý tưởng mới cho\nlá cờ đảo và giai điệu đảo. Chúng ta có\nDặm Nook dành cho những người sáng tạo\ncó thể thiết kế lại và viết lại! Thật tốt khi\ntự hào về các biểu tượng đảo của chúng ta. "
+    },
+    {
+      "label": "087_0",
+      "src": "",
+      "dst": "Chỉnh sửa Tín dụng "
+    },
+    {
+      "label": "087_1",
+      "src": "",
+      "dst": "Hộ chiếu của bạn có một số thông tin bạn có thể\nchỉnh sửa! Nook Inc. sẽ tặng Dặm Nook cho\nnhững người tùy chỉnh hồ sơ của họ. Hãy\ntừ từ, suy nghĩ về nó, và biến nó thành của riêng bạn. "
+    },
+    {
+      "label": "088_0",
+      "src": "",
+      "dst": "Nhà thiết kế đảo "
+    },
+    {
+      "label": "088_1",
+      "src": "",
+      "dst": "Tại Nook Inc., chúng tôi khuyến khích sử dụng {TAG:0e000000030002000100} ứng dụng\nThiết kế Đảo để {TAG:0e00000003000200ffff} làm cho hòn đảo thêm sinh động.\nChúng tôi đang tặng dặm lần đầu tiên bạn\nsử dụng giấy phép cho đường đi, sông hoặc vách đá! "
+    },
+    {
+      "label": "089_0",
+      "src": "",
+      "dst": "Vui vẻ với Hàng rào "
+    },
+    {
+      "label": "089_1",
+      "src": "",
+      "dst": "Bạn có thể có một sân vườn tuyệt vời trong thời gian ngắn bằng cách\nxây dựng hàng rào và bao quanh nhà hoặc\nkhu vườn của bạn. Vâng, vâng! Nook Inc. sẽ trao tặng Dặm Nook\ncho những người lắp đặt hàng rào lành nghề. "
+    },
+    {
+      "label": "090_0",
+      "src": "",
+      "dst": "Bị lừa! "
+    },
+    {
+      "label": "090_1",
+      "src": "",
+      "dst": "Ôi trời. Bạn có bị lừa không? Tác phẩm\nnghệ thuật mà bạn cố gắng quyên góp hóa ra là một\ntác phẩm giả mạo, và nó thật cay đắng. Con mắt nghệ thuật của bạn đang\nđược thử nghiệm! Vâng, vâng! Hãy\nan ủi một chút với những dặm mà tôi đang tặng bạn. "
+    },
+    {
+      "label": "091_0",
+      "src": "",
+      "dst": "Bậc thầy nghệ thuật đích thực "
+    },
+    {
+      "label": "091_1",
+      "src": "",
+      "dst": "Việc sưu tầm tác phẩm nghệ thuật góp phần nâng cao\nchất lượng văn hóa {TAG:0e006e0009000000} của , và Nook Inc. sẽ tặng\ndặm cho những người chứng tỏ mình\nlà những người sành sỏi. "
+    },
+    {
+      "label": "092_0",
+      "src": "",
+      "dst": "Sự nhộn nhịp của bụi cây "
+    },
+    {
+      "label": "092_1",
+      "src": "",
+      "dst": "Các loại cây bụi khác nhau mang đến\ncác mùa khác nhau với những bông hoa của chúng, phải rồi,\nphải rồi! Những người trồng nhiều cây bụi sẽ\nnhận được vẻ đẹp và dặm như một phần thưởng. "
+    },
+    {
+      "label": "095_0",
+      "src": "",
+      "dst": "Học việc dưới nước "
+    },
+    {
+      "label": "095_1",
+      "src": "",
+      "dst": "Vẫn còn nhiều sinh vật mà chúng ta\nchưa khám phá được ở đáy\nbiển, phải không? Kiếm dặm bằng cách lặn sâu,\nbắt sinh vật và hoàn thành\nBách khoa toàn thư sinh vật của bạn. Phải rồi, phải rồi! "
+    },
+    {
+      "label": "096_0",
+      "src": "",
+      "dst": "Bạn nên biết "
+    },
+    {
+      "label": "096_1",
+      "src": "",
+      "dst": "Nếu bạn gặp một người bạn nhàn nhã trôi nổi trong\nbiển, hãy cân nhắc chia sẻ một số con sò của bạn với hắn. Bạn không bao giờ biết bạn\ncó thể học được gì từ hắn...và một món quà nhỏ\ncũng không bao giờ là thừa! "
+    },
+    {
+      "label": "098_0",
+      "src": "",
+      "dst": "Lặn sâu "
+    },
+    {
+      "label": "098_1",
+      "src": "",
+      "dst": "Biển lấp lánh bao quanh hòn đảo của chúng ta\nlà nơi sinh sống của vô số sinh vật hấp dẫn \n. Mặc bộ đồ lặn, lặn xuống,\nvà xem bạn có thể thu thập được gì để kiếm dặm.\nXem những gì tôi đã làm ở đó, hả? "
+    },
+    {
+      "label": "100_0",
+      "src": "",
+      "dst": "Nảy mầm to tiếng "
+    },
+    {
+      "label": "100_1",
+      "src": "",
+      "dst": "Trồng những mầm cây của bạn trên khắp hòn đảo\nđể có một vụ mùa tươi tốt! Cho dù\nđó là một khu vườn nhỏ ở nhà hay một cánh đồng rộng lớn,\nhãy hỗ trợ Nook Inc. với tất cả sức mạnh trồng trọt của bạn! Vâng, vâng! "
+    },
+    {
+      "label": "102_0",
+      "src": "",
+      "dst": "Nhà sản xuất điều hành "
+    },
+    {
+      "label": "102_1",
+      "src": "",
+      "dst": "Không có gì tuyệt vời hơn là thu hoạch sản phẩm\nmà bạn đã trồng bằng mồ hôi công sức, vâng,\nvâng! Bây giờ hãy tận hưởng thành quả lao động của bạn\n- và cả bí ngô, cà rốt, mía,\nvà khoai tây nữa! "
+    },
+    {
+      "label": "103_0",
+      "src": "",
+      "dst": "Khởi hành cho cuộc phiêu lưu "
+    },
+    {
+      "label": "103_1",
+      "src": "",
+      "dst": "Những món đồ hiếm và những cuộc phiêu lưu thú vị đang\nchờ đợi bạn khi bạn tham gia một chuyến du lịch đặc biệt\nvới một thủy thủ kỳ cựu, vâng, vâng! "
+    },
+    {
+      "label": "104_0",
+      "src": "",
+      "dst": "Máy Lấy Gyroid "
+    },
+    {
+      "label": "104_1",
+      "src": "",
+      "dst": "Thu thập các loại gyroid khác nhau, và kiếm\ndặm để đổi! Ta nghi ngờ rằng một khi bạn\ntrải nghiệm cuộc sống trong sự hiện diện của chúng, bạn sẽ\nthấy khó cưỡng lại việc săn lùng thêm, phải không? "
+    },
+    {
+      "label": "105_0",
+      "src": "",
+      "dst": "Viết một cuốn sách nấu ăn? "
+    },
+    {
+      "label": "105_1",
+      "src": "",
+      "dst": "Những công thức nấu ăn trong bộ sưu tập của bạn có thể trải dài\nhàng dặm, vì vậy hãy để ta giới thiệu bạn với\nnhững dặm này! Làm say lòng mắt và dạ dày\ncủa những người hàng xóm của bạn với tất cả những sáng tạo ngon miệng\ncủa bạn, hả? "
+    },
+    {
+      "label": "106_0",
+      "src": "",
+      "dst": "Rất vui được gặp bạn, Gyroid! "
+    },
+    {
+      "label": "106_1",
+      "src": "",
+      "dst": "Bạn đã khám phá ra gyroid đầu tiên của mình! Dịp đặc biệt này xứng đáng với hàng dặm, đúng vậy, đúng vậy. Ta\nhy vọng bạn sẽ cảm thấy được truyền cảm hứng để thu thập tất cả các loại\ngyroid tuyệt vời khác nhau bây giờ. "
+    },
+    {
+      "label": "107_0",
+      "src": "",
+      "dst": "Mmm-Mmm-Miles! "
+    },
+    {
+      "label": "107_1",
+      "src": "",
+      "dst": "Thu thập nguyên liệu và tạo ra những món ngon\nlà một niềm vui lớn, phải không? Vâng, vâng, ta\ntin rằng các đầu bếp của chúng ta ngoài kia xứng đáng được miles cho\ntất cả những lần họ đã chuẩn bị một món gì đó\nngon tuyệt! "
+    },
+    {
+      "label": "108_0",
+      "src": "",
+      "dst": "Về Nhà Nướng "
+    },
+    {
+      "label": "108_1",
+      "src": "",
+      "dst": "{TAG:0e000000030002000100} Quán Roost, nằm trên {TAG:0e00000003000200ffff} tầng hai của\nbảo tàng, {TAG:0e000000030002000100} khá kén chọn {TAG:0e00000003000200ffff} về cà phê\nmà họ phục vụ, đúng vậy! Hãy ghé thăm để thưởng thức một\ntách và kiếm thêm dặm rang đen! "
+    },
+    {
+      "label": "109_0",
+      "src": "",
+      "dst": "Duỗi người để làm mới! "
+    },
+    {
+      "label": "109_1",
+      "src": "",
+      "dst": "Sức khỏe của cư dân là ưu tiên hàng đầu,\nđúng vậy, đúng vậy! Vì vậy, chúng ta sẽ tổ chức các buổi tập thể dục\nở quảng trường. Ta sẽ cung cấp dặm mỗi\nngày cho những người tham gia, và sẽ có một\nmáy ghi âm cho âm nhạc. Ta hy vọng sẽ gặp bạn ở đó! "
+    }
+  ]
+}

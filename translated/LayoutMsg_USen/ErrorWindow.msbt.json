@@ -1,0 +1,46 @@
+{
+  "archive": "LayoutMsg_USen",
+  "file": "ErrorWindow.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "00000",
+      "src": "A communication error has occurred.",
+      "dst": ""
+    },
+    {
+      "label": "00001",
+      "src": "A communication error has occurred.\nYour communications environment could be\nunstable. If you continue to see this error,\nplease visit the Nintendo Support website.",
+      "dst": ""
+    },
+    {
+      "label": "00002",
+      "src": "Communication with the destination\nlocale has been interrupted.",
+      "dst": ""
+    },
+    {
+      "label": "00003",
+      "src": "You can't join at this time because the\ndestination locale is full.",
+      "dst": ""
+    },
+    {
+      "label": "00004",
+      "src": "Communication was interrupted.",
+      "dst": ""
+    },
+    {
+      "label": "00005",
+      "src": "Game play has stopped because an error\noccurred. Please return to the HOME Menu\nand close the game.",
+      "dst": ""
+    },
+    {
+      "label": "00006",
+      "src": "This session is ending since there aren't\nenough controllers connected for everyone.\n\n*The game will return to the state it was in at\nthe last auto-save.",
+      "dst": ""
+    }
+  ]
+}

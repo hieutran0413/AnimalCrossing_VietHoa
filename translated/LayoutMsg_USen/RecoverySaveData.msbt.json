@@ -1,0 +1,81 @@
+{
+  "archive": "LayoutMsg_USen",
+  "file": "RecoverySaveData.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "0001",
+      "src": "{TAG:0e00320003000000}{TAG:0e0073000200020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0002",
+      "src": "Data created",
+      "dst": ""
+    },
+    {
+      "label": "0003",
+      "src": ": ",
+      "dst": ""
+    },
+    {
+      "label": "0004",
+      "src": "{TAG:0e005a002300020000cd} {TAG:0e005a002400020000cd}, {TAG:0e005a002200020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0005",
+      "src": "Backed up",
+      "dst": ""
+    },
+    {
+      "label": "0006",
+      "src": ": ",
+      "dst": ""
+    },
+    {
+      "label": "0007",
+      "src": "{TAG:0e005a002300020000cd} {TAG:0e005a002400020000cd}, {TAG:0e005a002200020000cd} {TAG:0e005a002500020000cd}:{TAG:0e005a002600020000cd} {TAG:0e006e001500020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0101",
+      "src": "Player who enabled backups:",
+      "dst": ""
+    },
+    {
+      "label": "0102",
+      "src": "{TAG:0e0073000000020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0103",
+      "src": "Born {TAG:0e005a002300020000cd} {TAG:0e005a002400020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0201",
+      "src": "Other residents: ",
+      "dst": ""
+    },
+    {
+      "label": "0202",
+      "src": "{TAG:0e0073000000020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0301",
+      "src": "Back",
+      "dst": "Quay lại"
+    },
+    {
+      "label": "0302",
+      "src": "Recover Data",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "archive": "LayoutMsg_USen",
+  "file": "LoadGoOut.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "0030",
+      "src": "Passenger",
+      "dst": ""
+    },
+    {
+      "label": "0040",
+      "src": "Arriving From",
+      "dst": ""
+    },
+    {
+      "label": "0010",
+      "src": "Airline",
+      "dst": ""
+    },
+    {
+      "label": "0060",
+      "src": "{TAG:0e00320003000000}{TAG:0e0073000000020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0070",
+      "src": "{TAG:0e0073000500020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "0000",
+      "src": "Flight Information",
+      "dst": ""
+    },
+    {
+      "label": "0050",
+      "src": "Starting\nDescent",
+      "dst": ""
+    },
+    {
+      "label": "0080",
+      "src": "{TAG:0e008c001000020000cd}",
+      "dst": ""
+    }
+  ]
+}
