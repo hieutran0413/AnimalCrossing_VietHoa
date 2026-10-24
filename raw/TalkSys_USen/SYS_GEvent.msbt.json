@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_GEvent.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Start party with this set?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Start",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Never Mind",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "End party?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "End",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Continue Party",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "I need to put a set together to start\nthe party.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "I need to call some guests to start\nthe party.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "I need to wake up {TAG:0e000000030002000300}Reese {TAG:0e00000003000200ffff}and{TAG:0e000000030002000300} Cyrus\n{TAG:0e00000003000200ffff}to start the party.",
+      "dst": ""
+    }
+  ]
+}

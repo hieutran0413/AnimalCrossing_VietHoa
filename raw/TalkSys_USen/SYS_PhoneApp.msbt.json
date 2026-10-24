@@ -1,0 +1,1436 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_PhoneApp.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000",
+      "src": "Huh?{TAG:0e000a0001000000} \"Outside Service Area\"?{TAG:0e000a0002000000} Guess\nI can't use the app here.",
+      "dst": ""
+    },
+    {
+      "label": "001",
+      "src": "Call Rescue Service?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e0028000000040001cd0000}Call!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "{TAG:0e0028000000040001cd0000}Nope.",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "                    {TAG:0e000a000c000000}{TAG:0e00640002000000}{TAG:0e00640005000000}{TAG:0e000000020002009600}See ya!{TAG:0e000000020002006400}{TAG:0f0064000500}{TAG:0f0064000200}{TAG:0e000a000700040014000000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e00640005000000}{TAG:0e000a000c000000}                     {TAG:0e000000020002009600}Hello!{TAG:0e000000020002006400}{TAG:0e000a00070004002d000000}{TAG:0e00000004000000}Thanks for your call.{TAG:0e000a00000002001e00} You've reached\nthe {TAG:0e000a0001000000}{TAG:0e000000030002000100}Rescue Service {TAG:0e00000003000200ffff}hotline.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e00640005000000}Let's see,{TAG:0e000a0002000000} you are{TAG:0e006e0000000000}{TAG:0f0064000500}{TAG:0e000a00070004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "{TAG:0e00640005000000}Your current location is{TAG:0e006e0000000000}{TAG:0f0064000500}{TAG:0e000a00070004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e00640005000000}Dirt clods!{TAG:0e000a00000002001e00} I dunno what's goin' on\nwith this thing!{TAG:0e000a0002000000} Signal's bouncin'\naround like crazy{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e00640005000000}Tell me somethin', pal. {TAG:0e000a0002000000}You got a\nvisitor? {TAG:0e000a0002000000}Or maybe ya got the gate\nopen at the airport or somethin'?{TAG:0e00000004000000}'Cause here's the deal—ya get too\nmany signals jumbled together,{TAG:0e000a0001000000}\nand things don't work so well{TAG:0e006e0000000000}{TAG:0e00000004000000}If this is really an emergency-type{TAG:0e000a00000002001e00}\nsituation, open the {TAG:0e000000030002000100} Button{TAG:0e00000003000200ffff} menu,{TAG:0e000a0002000000}\nand select {TAG:0e000000030002000100}End Session{TAG:0e00000003000200ffff}, will ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "{TAG:0e00640005000000}Tell me somethin', pal{TAG:0e006e0000000000}{TAG:0e000a0002000000} Are you,\nby chance,{TAG:0e000a0002000000} off visitin' somebody\nelse's island?{TAG:0e00000004000000}'Cause listen up—I get too many\nsignals smackin' into each other,\n{TAG:0e000a0001000000}an' things can get{TAG:0e006e0000000000}messy.{TAG:0e00000004000000}If you're really, truly in a jam,{TAG:0e000a00000002001e00} ya\ngotta select {TAG:0e000000030002000100}Return to my island {TAG:0e00000003000200ffff}on\nthe {TAG:0e000000030002000100} Button{TAG:0e00000003000200ffff} menu. Got it?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e00640005000000}Hold up. {TAG:0e000a0002000000}Are you, uh,{TAG:0e000a0002000000} currently\ninside a building?{TAG:0e00000004000000}Hate to break it to ya, bud,{TAG:0e000a0002000000}\nbut this is one o' those\noutdoor-only services.{TAG:0e00000004000000}Listen{TAG:0e006e0000000000}{TAG:0e000a0002000000}ya whack your noggin on\nthe ceiling,{TAG:0e000a0002000000} ya got a major headache,\nam I right?{TAG:0e000a0002000000} No one wants that.{TAG:0e00000004000000}So {TAG:0e000a0002000000}ya wanna use this service,{TAG:0e000a0002000000} ya\ngotta {TAG:0e000a0002000000}step outside, capisce?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e00640005000000}I got it.{TAG:0e000a0002000000} This is {TAG:0e006e0001000000}\nof {TAG:0e006e0021000000}, right?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e00640005000000}Just gimme a sec...{TAG:0e000a0001000000} OK! Got it!{TAG:0e000a0002000000}\n{TAG:0e00320003000000}{TAG:0e006e0001000000} from over\non {TAG:0e006e0021000000}, right?\n{TAG:0e000a00000002001e00}In a bit of a jam, huh?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_03",
+      "src": "{TAG:0e00640005000000}Huh? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0002000000}\nAgain? Got yourself in another\npickle, huh?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_04",
+      "src": "{TAG:0e00640005000000}I got it. {TAG:0e000a0002000000}This is {TAG:0e006e0001000000}\nof {TAG:0e006e0022000000}, right?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_05",
+      "src": "{TAG:0e00640005000000}Just gimme a sec...{TAG:0e000a0001000000} OK! Got it!{TAG:0e000a0002000000}\n{TAG:0e00320003000000}{TAG:0e006e0001000000} from over on\n{TAG:0e006e0022000000}, right?\n{TAG:0e000a00000002001e00}In a bit of a jam, huh?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e00640005000000}Hey, pal. {TAG:0e000a0002000000}You're a first-time user,\nright? {TAG:0e000a00000002001e00}Let me lay out the nuts and\nbolts of the service for ya.{TAG:0e00000004000000}We're here to {TAG:0e000a0001000000}help ya out when{TAG:0e000a0002000000}\nya get yourself stuck somewhere.\nGive us a call, and{TAG:0e006e0000000000}{TAG:0e00000004000000}faster than you can say {TAG:0e000a0002000000}\"earthworm\nsandwich,\" {TAG:0e000a0001000000}we transport you\nsomeplace nice and safe.{TAG:0e00000004000000}Revolutionary tech! {TAG:0e000a00000002001e00}How's it work?{TAG:0e000a0002000000}\nTrade secret, ya nosy noodle!{TAG:0e000a0002000000}\nSeriously. Leave it alone.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_01",
+      "src": "{TAG:0e00640005000000}Fee structure's simple. {TAG:0e000a0001000000}A single\nrescue'll cost ya {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles{TAG:0e006e0000000000}{TAG:0e000a0002000000} That's\n100 Nook Miles{TAG:0e006e0000000000} Whaddaya say?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_01_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes! Help!",
+      "dst": ""
+    },
+    {
+      "label": "023_01_b",
+      "src": "{TAG:0e0028002700040001cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "023_02",
+      "src": "{TAG:0e00640005000000}It's {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles per rescue.{TAG:0e000a0002000000}\nWhaddaya say?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_02_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes! Help!",
+      "dst": ""
+    },
+    {
+      "label": "023_02_b",
+      "src": "{TAG:0e0028002700040001cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "023_03",
+      "src": "{TAG:0e00640005000000}Oh yeah{TAG:0e006e0000000000} That reminds me.\nLast time you didn't have enough\nmiles, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nI hope history ain't repeatin' itself{TAG:0e006e0000000000}{TAG:0e00000004000000}The fee is {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles a pop. That's\n100 Nook Miles.{TAG:0e000a0002000000} Whaddaya say?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_03_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes! Help!",
+      "dst": ""
+    },
+    {
+      "label": "023_03_b",
+      "src": "{TAG:0e0028002700040001cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "{TAG:0e00640005000000}What's that? {TAG:0e000a0002000000}You're good?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "031_02",
+      "src": "{TAG:0e00640005000000}What? {TAG:0e000a0002000000}You're good?{TAG:0e000a00000002002800} Listen{TAG:0e006e0000000000}{TAG:0e000a0001000000}\nI'm not irked 'bout your previous\nmiles issue{TAG:0e006e0000000000}{TAG:0e000a0002000000} Ya know that, right?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "032_01",
+      "src": "{TAG:0e00640005000000}If you're in a jam,{TAG:0e000a0002000000} just say the word!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "032_02",
+      "src": "{TAG:0e00640005000000}Ain't got the Nook Miles or somethin'\nlike that? {TAG:0e000a0001000000}No big deal. We can work\nsomethin' out{TAG:0e006e0000000000}\nIf you're in a jam, just say the word!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "041_01",
+      "src": "{TAG:0e00640005000000}Good call!{TAG:0e000a0004000000} Lemme just take those\n{TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles up front{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "041_02",
+      "src": "{TAG:0e00640005000000}Smart thinkin'! {TAG:0e000a0004000000}Looks like you ain't\nshort on Nook Miles,{TAG:0e000a0001000000} so lemme just\ntake those {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles up front{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "042_01",
+      "src": "{TAG:0e00640005000000}Good choice!{TAG:0e000a0003000000} First, {TAG:0e000a0002000000}lemme just get\nthe {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles up front, and{TAG:0e006e0000000000}{TAG:0f0064000500}{TAG:0e000a00070004004b000000}",
+      "dst": ""
+    },
+    {
+      "label": "042_02",
+      "src": "{TAG:0e00640005000000}{TAG:0e000a000a000000}{TAG:0e000a000c000000}                      {TAG:0e000000020002009600}HEY!{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e00000004000000}What's the big idea?{TAG:0e000a00000002002800} Listen, pal.{TAG:0e000a0002000000}\nYou ain't got the Nook Miles!{TAG:0e00000004000000}C'mon! {TAG:0e000a0002000000}Deep breath, {TAG:0e000000030002000300}Resetti{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e000a0002000000} OK{TAG:0e006e0000000000}\nSeeing as this is an emergency,{TAG:0e000a0002000000} I'll\ncover ya. No charge!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "042_03",
+      "src": "{TAG:0e00640005000000}{TAG:0e000a000a000000}{TAG:0e000a000c000000}                      {TAG:0e000000020002009600}HEY!{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e00000004000000}What's goin' on here?{TAG:0e000a00000002002800} You ain't\ngot the Nook Miles!{TAG:0e000a0002000000} Again!{TAG:0e00000004000000}Sheesh! {TAG:0e000a0002000000}Ain't you a piece of work?{TAG:0e000a0002000000}\nOK{TAG:0e006e0000000000} Seeing as this is an emergency,{TAG:0e000a0002000000}\nI'll cover ya. No charge!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "042_04",
+      "src": "{TAG:0e00640005000000}Since I'm doin' this outta the\nkindness of my heart, {TAG:0e000a0002000000}you'll go where\nI put ya. {TAG:0e000a0002000000}Beggars can't be choosers.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e00640005000000}One more thing.{TAG:0e000a0002000000} Since you're not\ntraveling alone,{TAG:0e000a00000002001e00} I gotta send ya to\nthe {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_01",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI send ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_01_a",
+      "src": "Home.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_c",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_d",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "044_02",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI send ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_02_a",
+      "src": "My tent.",
+      "dst": ""
+    },
+    {
+      "label": "044_02_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "044_02_c",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "044_02_d",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "044_03",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI send ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_03_a",
+      "src": "Home.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_c",
+      "src": "The shop.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_d",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_e",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e00640005000000}By the way, seeing as ya ain't settled\non a place to call home{TAG:0e006e0000000000}ya gotta tell\nme where we're headed!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "045_a",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "045_b",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "045_c",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e00640005000000}By the way, seeing as ya ain't settled\non a place to call home{TAG:0e006e0000000000}ya gotta tell\nme where we're headed!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "046_a",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "046_b",
+      "src": "The shop.",
+      "dst": ""
+    },
+    {
+      "label": "046_c",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "046_d",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI send ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "047_a",
+      "src": "My tent.",
+      "dst": ""
+    },
+    {
+      "label": "047_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "047_c",
+      "src": "The shop.",
+      "dst": ""
+    },
+    {
+      "label": "047_d",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "047_e",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "048",
+      "src": "{TAG:0e00640005000000}Huh?{TAG:0e000a0003000000} Hey, pal{TAG:0e006e0000000000}{TAG:0e000a0001000000} You're out and\nabout, ain't ya?{TAG:0e00000004000000}I can't get no good map data off that\nisland, so I'm gonna drop ya {TAG:0e000000030002000100}where\nthe planes land.{TAG:0e00000003000200ffff}{TAG:0e000a0002000000} Ya good with that?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "048_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "048_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "048_01",
+      "src": "{TAG:0e00640005000000}Huh?{TAG:0e000a0003000000} Hey, pal{TAG:0e006e0000000000}{TAG:0e000a0001000000} You're out and\nabout, ain't ya?{TAG:0e00000004000000}I got no map data of that place,{TAG:0e000a0002000000} so\nI'll drop ya {TAG:0e000000030002000100}where the boat's parked\non that island{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Ya good with that?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "048_01_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "048_01_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "049",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Hey! You're on one of them\n{TAG:0e000000030002000100}maze islands {TAG:0e00000003000200ffff}{TAG:0e000000030002000300}Tom Nook {TAG:0e00000003000200ffff}set up,\nain't ya?{TAG:0e00000004000000}In that case, I'm supposed to drop\nya {TAG:0e000000030002000100}where the planes land{TAG:0e00000003000200ffff} so you can\nstart over{TAG:0e006e0000000000} You good with that?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "049_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "049_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "049_01",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Hey! You're on one of them\n{TAG:0e000000030002000100}maze islands {TAG:0e00000003000200ffff}{TAG:0e000000030002000300}Tom Nook {TAG:0e00000003000200ffff}set up,\nain't ya?{TAG:0e00000004000000}In that case, I'm supposed to drop\nya {TAG:0e000000030002000100}where the planes land{TAG:0e00000003000200ffff} so you can\nstart over!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "049_02",
+      "src": "{TAG:0e00640005000000}What's going on here? {TAG:0e000a0002000000}Hey, pal{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nYou diggin' in strange tunnels?{TAG:0e000a00000002002800}\nLike tryin' to look through mud here.\nWell, {TAG:0e000a0001000000}I ain't got much choice.{TAG:0e000a0002000000}\nI gotta drop ya at the {TAG:0e000000030002000100}nearest\nplaza{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Ya good with that?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "049_02_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "049_02_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "049_03",
+      "src": "{TAG:0e00640005000000}Glad that's settled. {TAG:0e000a0002000000}I'll go ahead and\ndrop ya at the plaza on {TAG:0e000a0001000000}whatever\n{TAG:0e006e0020000000} you're on.\nSince I ain't givin' ya a choice in\nlocations, {TAG:0e000a0001000000}this one's on me.{TAG:0e000a0002000000} Ya can\nkeep those miles for another day!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_01",
+      "src": "{TAG:0e00640005000000}Your tent? {TAG:0e000a0002000000}No sweat.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_02",
+      "src": "{TAG:0e00640005000000}Your place, huh? {TAG:0e000a0002000000}Easy peasy.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_03",
+      "src": "{TAG:0e00640005000000}The plaza? {TAG:0e000a0002000000}You got it!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_04",
+      "src": "{TAG:0e00640005000000}The ol' island shop, eh? {TAG:0e000a0002000000}Sure thing!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_05",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "050_06",
+      "src": "{TAG:0e00640005000000}Gotcha.{TAG:0e000a00000002001e00} Buckle up, buttercup.{TAG:0e000a0002000000}\nHere we go!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_07",
+      "src": "{TAG:0e00640005000000}Airport it is! {TAG:0e000a0002000000}Roger wilco and all that.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "051_01",
+      "src": "{TAG:0e00640005000000}Uh{TAG:0e006e0000000000}\n{TAG:0e000000020002004b00}Which button was it{TAG:0e006e0000000000}?{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "051_02",
+      "src": "{TAG:0e00640005000000}Let's see{TAG:0e006e0000000000} Huh?{TAG:0e000000020002004b00}{TAG:0e000a0001000000}\nThis is the right button, ain't it{TAG:0e006e0000000000}?{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "051_03",
+      "src": "{TAG:0e00640005000000}Err{TAG:0e006e0000000000} Dirt clods!{TAG:0e000000020002004b00}{TAG:0e000a0001000000}\nI ain't no good with these gizmos{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e00640005000000}I think this is it. {TAG:0e000a0001000000}Only one way to\nfind out{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e000a000c000000}　       {TAG:0e00640002000000}{TAG:0e000000020002009600}RANGERS, GO!{TAG:0e000000020002006400}{TAG:0f0064000200}{TAG:0e000a00080004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e00640005000000}Open your eyes, kid! {TAG:0e000a0002000000}Trip's over!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e00640005000000}Oh yeah. {TAG:0e000a0001000000}One last thing{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "063",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "063_01",
+      "src": "{TAG:0e00640005000000}Islands are like potato sacks.{TAG:0e000a0001000000} Cram\ntoo much into 'em, and they burst!{TAG:0e000a0004000000}\nModeration's the key, pal.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "063_02",
+      "src": "{TAG:0e00640005000000}So ya got \"auto-saving,\" huh?{TAG:0e000a00000002001e00}\nMeans ya can't {TAG:0e000a0002000000}reset things here\non {TAG:0e006e0021000000}.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "063_03",
+      "src": "{TAG:0e00640005000000}Results ain't everything.{TAG:0e000a0002000000}{TAG:0e0064000300020000cd} What you\nput in is what you get out!{TAG:0e000a0004000000} This\nisland? Your life?{TAG:0e000a0001000000} Keep 'em tidy!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "064",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "064_01",
+      "src": "{TAG:0e00640005000000}Islands are like potato sacks.{TAG:0e000a0001000000} Cram\ntoo much into 'em, and they burst!{TAG:0e000a0004000000}\nModeration's the key, pal.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "064_02",
+      "src": "{TAG:0e00640005000000}So ya got \"auto-saving,\" huh?{TAG:0e000a00000002001e00}\nMeans ya can't {TAG:0e000a0002000000}reset things here\non {TAG:0e006e0021000000}.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "064_03",
+      "src": "{TAG:0e00640005000000}So. Nook Miles, right?{TAG:0e000a0002000000} There are\nways to stack 'em up, and it ain't\nrocket science!{TAG:0e00000004000000}To begin with, {TAG:0e000a0001000000}ya get miles just by\naccessing the {TAG:0e000000030002000100}Nook Stop {TAG:0e00000003000200ffff}on the\ndaily.{TAG:0e000a0002000000} Remember that!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "065",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "065_01",
+      "src": "{TAG:0e00640005000000}Oh, and about this freebie?{TAG:0e000a00000002002800} Dream\non if you think THAT'S gonna be a\nregular deal. {TAG:0e000a0002000000}Hah!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "071",
+      "src": "{TAG:0e006e0000000000}{TAG:0e000a0001000000}I can't seem to connect right now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "Should I start up the {TAG:0e000000030002000100}Island Designer\n{TAG:0e00000003000200ffff}app and do some construction work?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Start construction!",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "Request cleanup.",
+      "dst": ""
+    },
+    {
+      "label": "201_c",
+      "src": "Check the manual.",
+      "dst": ""
+    },
+    {
+      "label": "201_d",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "Getting permission for construction{TAG:0e006e0000000000}{TAG:0e000a00080004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "The {TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff} app is ready!\nRemember to wear a helmet during\nconstruction, and work safely!",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "Am I done building for now?",
+      "dst": ""
+    },
+    {
+      "label": "205_a",
+      "src": "Yeah, I'm done.",
+      "dst": ""
+    },
+    {
+      "label": "205_b",
+      "src": "Request cleanup.",
+      "dst": ""
+    },
+    {
+      "label": "205_c",
+      "src": "Check the manual.",
+      "dst": ""
+    },
+    {
+      "label": "205_d",
+      "src": "Nah, I'll keep going.",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e006e0000000000}{TAG:0e000a0003000000}Connection error!{TAG:0e000a00080004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "Is the reception bad or what? Maybe\nI should {TAG:0e000000030002000100}stand up {TAG:0e00000003000200ffff}and try again.",
+      "dst": ""
+    },
+    {
+      "label": "207_01",
+      "src": "Is the reception bad, or what?\nMaybe I should try again when\nI'm {TAG:0e000000030002000100}back on land{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "209",
+      "src": "You're {TAG:0e000000030002000100}outside of the valid service\narea{TAG:0e00000003000200ffff}. You can't use this app here.",
+      "dst": ""
+    },
+    {
+      "label": "210",
+      "src": "Commencing wrap-up sequence{TAG:0e006e0000000000}{TAG:0e000a00080004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "211",
+      "src": "Construction controls terminated!\nPlease feel free to use our services\nagain.",
+      "dst": ""
+    },
+    {
+      "label": "212",
+      "src": "I can't use the {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app\nwhen the airport gate is open.",
+      "dst": ""
+    },
+    {
+      "label": "213",
+      "src": "I can't use the {TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff} app\nwhen company is visiting the island.",
+      "dst": ""
+    },
+    {
+      "label": "214",
+      "src": "I can't use the {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app\nwhen communications are active.{TAG:0e00000004000000}I'll need to shut them off at the\nairport first.",
+      "dst": ""
+    },
+    {
+      "label": "220",
+      "src": "When outdoors on a Slumber Island,\nI can use the Island Designer app by\npressing {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "220_01",
+      "src": "Only the cleanup service is available\nfrom this app right now.{TAG:0e000a0002000000} {TAG:0e000000030002000000}It cannot be\nused while playing with others.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "220_01_a",
+      "src": "Request cleanup.",
+      "dst": ""
+    },
+    {
+      "label": "220_01_b",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "220_02",
+      "src": "If you are stuck due to an item,{TAG:0e000a0001000000} or an\nobject is out of reach on a cliff,{TAG:0e000a0001000000} this\ncan {TAG:0e000000030002000100}clear {TAG:0e00000003000200ffff}the area next to you.",
+      "dst": ""
+    },
+    {
+      "label": "220_03",
+      "src": "On Slumber Islands,{TAG:0e000a0001000000} the cleanup\nservice removes any trees, furniture,\nfences, and rocks {TAG:0e000000030002000100}next to you{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Do you wish to remove the things\nnext to you?",
+      "dst": ""
+    },
+    {
+      "label": "220_03_a",
+      "src": "Do it!",
+      "dst": ""
+    },
+    {
+      "label": "220_03_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "220_04",
+      "src": "Cleanup complete!",
+      "dst": ""
+    },
+    {
+      "label": "220_05",
+      "src": "There were no items to remove.{TAG:0e00000004000000}Only items that are {TAG:0e000000030002000100}right next to\nyou{TAG:0e00000003000200ffff}—like furniture, fences, trees,\nand rocks—will be removed.",
+      "dst": ""
+    },
+    {
+      "label": "220_06",
+      "src": "Only the cleanup service is available\nfrom this app right now.{TAG:0e000a0002000000} {TAG:0e000000030002000000}It cannot be\nused while playing with others.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "220_07",
+      "src": "The cleanup service is only available\nwhile outdoors.",
+      "dst": ""
+    },
+    {
+      "label": "221",
+      "src": "{TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}is ready!",
+      "dst": ""
+    },
+    {
+      "label": "221_01",
+      "src": "Use the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}to switch between\ndifferent construction options.\nPlease {TAG:0e000000030002000100}check the manual{TAG:0e00000003000200ffff} for info.",
+      "dst": ""
+    },
+    {
+      "label": "221_02",
+      "src": "Press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}or {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to switch between\nconstruction options when using\na horizontal Joy-Con.\nPlease {TAG:0e000000030002000100}check the manual{TAG:0e00000003000200ffff} for info.",
+      "dst": ""
+    },
+    {
+      "label": "222",
+      "src": "{TAG:0e000000030002000000}App Notification{TAG:0e00000003000200ffff}:\n{TAG:0e000000030002000100}Waterscaping permit {TAG:0e00000003000200ffff}added.",
+      "dst": ""
+    },
+    {
+      "label": "223",
+      "src": "{TAG:0e000000030002000000}App Notification{TAG:0e00000003000200ffff}:\n{TAG:0e000000030002000100}Cliff-construction permit {TAG:0e00000003000200ffff}added.",
+      "dst": ""
+    },
+    {
+      "label": "224",
+      "src": "{TAG:0e000000030002000000}App Notification{TAG:0e00000003000200ffff}:\n{TAG:0e000000030002000100}Waterscaping {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}cliff-construction\npermits {TAG:0e00000003000200ffff}added.",
+      "dst": ""
+    },
+    {
+      "label": "225",
+      "src": "Press the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}to switch\nbetween options. {TAG:0e000000030002000100}Check the manual\n{TAG:0e00000003000200ffff}in the app for more information.",
+      "dst": ""
+    },
+    {
+      "label": "225_01",
+      "src": "You can press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}or {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to switch\nbetween options when using a\nhorizontal Joy-Con.\nPlease {TAG:0e000000030002000100}check the manual{TAG:0e00000003000200ffff} for info.",
+      "dst": ""
+    },
+    {
+      "label": "241",
+      "src": "About the {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}App{TAG:0e00000004000000}{TAG:0e000000030002000000}Starting and Stopping Construction{TAG:0e00000003000200ffff}\nPlease use the app to properly\nbegin and end construction.",
+      "dst": ""
+    },
+    {
+      "label": "241_01_00",
+      "src": "{TAG:0e000000030002000000}Switching Between Permits{TAG:0e00000003000200ffff}\nDuring construction, you can press\nthe {TAG:0e000000030002000100} Button{TAG:0e00000003000200ffff} to switch permits.",
+      "dst": ""
+    },
+    {
+      "label": "241_01_01",
+      "src": "{TAG:0e000000030002000000}Switching Between Permits{TAG:0e00000003000200ffff}\nWhen using a horizontal Joy-Con,\nswitch construction permits by...\npressing {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}or {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "241_02",
+      "src": "Please note: Your permits for the\n{TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app are only valid for\nuse on {TAG:0e006e0009000000}.\nIf you leave the island,\nconstruction will end.{TAG:0e00000004000000}Always wear a helmet, and always\nwork with safety in mind!",
+      "dst": ""
+    },
+    {
+      "label": "242",
+      "src": "Path Construction Guide\nPress {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}while on grassy areas\nto create or remove paths.",
+      "dst": ""
+    },
+    {
+      "label": "242_00_01",
+      "src": "Path Construction Guide\nPress {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}while on grassy areas\nto create or remove paths.",
+      "dst": ""
+    },
+    {
+      "label": "242_01_00",
+      "src": "{TAG:0e000000030002000000}Selecting Path Designs{TAG:0e00000003000200ffff}\nPress the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}to select from\npath designs you've obtained.",
+      "dst": ""
+    },
+    {
+      "label": "242_01_01",
+      "src": "{TAG:0e000000030002000000}Selecting Path Designs{TAG:0e00000004000000}{TAG:0e00000003000200ffff}When using a horizontal Joy-Con,\npress {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}or{TAG:0e000000030002000100}  {TAG:0e00000003000200ffff}to select from path\ndesigns you've obtained.",
+      "dst": ""
+    },
+    {
+      "label": "243",
+      "src": "Waterscaping Construction Guide{TAG:0e00000004000000}Press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to dig into the ground and\ncreate new rivers, ponds, etc. You\ncan also fill them in.\n{TAG:0e000000030002000000}Creating Waterfalls{TAG:0e00000003000200ffff}\nTry digging atop a cliff\nto create a {TAG:0e000000030002000100}waterfall{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "243_01",
+      "src": "Waterscaping Construction Guide{TAG:0e00000004000000}Press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to dig into the ground and\ncreate new rivers, ponds, etc. You\ncan also fill them in.\n{TAG:0e000000030002000000}Creating Waterfalls{TAG:0e00000003000200ffff}\nTry digging atop a cliff\nto create a {TAG:0e000000030002000100}waterfall{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "244",
+      "src": "Cliff Construction Guide{TAG:0e00000004000000}Press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to create cliffs, round the\nedges of existing cliffs, or destroy\nexisting cliffs.\n{TAG:0e000000030002000000}Building Cliffs on Top of Cliffs{TAG:0e00000003000200ffff}\nYou can stack cliffs, but not right at\nthe edge. No building giant walls!\nStart by making a big base\nwith lots of surface area before\nmoving up to the next tier.\n{TAG:0e000000030002000000}Destroying Waterfalls{TAG:0e00000003000200ffff}\nFirst use the waterscaping\npermit to fill in the waterfall.\nAfter that, you can destroy\nthe cliff at will.",
+      "dst": ""
+    },
+    {
+      "label": "244_01",
+      "src": "Cliff Construction Guide{TAG:0e00000004000000}Press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to create cliffs, round the\nedges of existing cliffs, or destroy\nexisting cliffs.\n{TAG:0e000000030002000000}Building Cliffs on Top of Cliffs{TAG:0e00000003000200ffff}\nYou can stack cliffs, but not right at\nthe edge. No building giant walls!\nStart by making a big base\nwith lots of surface area before\nmoving up to the next tier.\n{TAG:0e000000030002000000}Destroying Waterfalls{TAG:0e00000003000200ffff}\nFirst use the waterscaping\npermit to fill in the waterfall.\nAfter that, you can destroy\nthe cliff at will.",
+      "dst": ""
+    },
+    {
+      "label": "245",
+      "src": "{TAG:0e000000030002000100}Cleanup Service Guide{TAG:0e00000003000200ffff}{TAG:0e00000004000000}Sometimes, when you're working on\nconstruction projects, you might\naccidentally find yourself in a pinch.{TAG:0e00000004000000}Perhaps something you put out\nkeeps you from moving around, or\nyou can't grab an item up on a cliff.{TAG:0e00000004000000}The cleanup service is for these\nmoments where you need the items\naround you cleaned up a bit.{TAG:0e00000004000000}The cleanup service will only work\non placed items, fencing, and trees\n{TAG:0e000000030002000100}in your immediate vicinity{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Make sure you get close to the items\ncausing you trouble before you apply\nfor the service.{TAG:0e00000004000000}Items picked up by the service will be\ndeposited in the {TAG:0e000000030002000100}recycle box {TAG:0e00000003000200ffff}at\nResident Services.{TAG:0e00000004000000}So don't delay in picking up those\nitems from the box!",
+      "dst": ""
+    },
+    {
+      "label": "251",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "251_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "251_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_c",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "251_d",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "251_01",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "251_01_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "251_01_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_01_c",
+      "src": "Waterscaping.",
+      "dst": ""
+    },
+    {
+      "label": "251_01_d",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "251_01_e",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "251_02",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "251_02_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "251_02_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_02_c",
+      "src": "Cliff construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_02_d",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "251_02_e",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "251_03",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "251_03_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "251_03_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_03_c",
+      "src": "Waterscaping.",
+      "dst": ""
+    },
+    {
+      "label": "251_03_d",
+      "src": "Cliff construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_03_e",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "251_03_f",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "251_04",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "251_04_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "251_04_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "251_04_c",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "252",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "252_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "252_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "252_c",
+      "src": "Handy skills.",
+      "dst": ""
+    },
+    {
+      "label": "252_d",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "252_e",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "252_01",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "252_01_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "252_01_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "252_01_c",
+      "src": "Waterscaping.",
+      "dst": ""
+    },
+    {
+      "label": "252_01_d",
+      "src": "Handy skills.",
+      "dst": ""
+    },
+    {
+      "label": "252_01_e",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "252_01_f",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "252_02",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "252_02_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "252_02_b",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "252_02_c",
+      "src": "Cliff construction.",
+      "dst": ""
+    },
+    {
+      "label": "252_02_d",
+      "src": "Handy skills.",
+      "dst": ""
+    },
+    {
+      "label": "252_02_e",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "252_02_f",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "252_03",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "252_03_a",
+      "src": "Basic user guide.",
+      "dst": ""
+    },
+    {
+      "label": "252_03_b",
+      "src": "Construction work.",
+      "dst": ""
+    },
+    {
+      "label": "252_03_c",
+      "src": "Handy skills.",
+      "dst": ""
+    },
+    {
+      "label": "252_03_d",
+      "src": "Cleanup service.",
+      "dst": ""
+    },
+    {
+      "label": "252_03_e",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "253",
+      "src": "What should I read up on?",
+      "dst": ""
+    },
+    {
+      "label": "253_a",
+      "src": "Path construction.",
+      "dst": ""
+    },
+    {
+      "label": "253_b",
+      "src": "Waterscaping.",
+      "dst": ""
+    },
+    {
+      "label": "253_c",
+      "src": "Cliff construction.",
+      "dst": ""
+    },
+    {
+      "label": "253_d",
+      "src": "I'm done reading.",
+      "dst": ""
+    },
+    {
+      "label": "261",
+      "src": "Sometimes while doing construction,\nyou might find yourself in a little bit\nof trouble.{TAG:0e00000004000000}Perhaps you can't pick up an item\nplaced on top of a cliff.{TAG:0e00000004000000}Maybe a decoration in a narrow area\nis keeping you from moving around.{TAG:0e00000004000000}The cleanup service can help by\npicking up items placed immediately\naround you.{TAG:0e00000004000000}Any cleaned-up items will be placed\nin the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff} inside {TAG:0e000000030002000100}Resident\nServices{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Please check the manual for details.",
+      "dst": ""
+    },
+    {
+      "label": "262",
+      "src": "Use the cleanup service to\nsend items around you to\nthe recycle box?",
+      "dst": ""
+    },
+    {
+      "label": "262_a",
+      "src": "Yes, clean things up!",
+      "dst": ""
+    },
+    {
+      "label": "262_b",
+      "src": "No, not right now.",
+      "dst": ""
+    },
+    {
+      "label": "263",
+      "src": "Understood!{TAG:0e000a0002000000} Please wait as we clean\nup the items around you.",
+      "dst": ""
+    },
+    {
+      "label": "264",
+      "src": "Cleanup complete!{TAG:0e000a0002000000}\nPlease note only items and fencing\nare sent to the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "265",
+      "src": "We couldn't find anything to\nclean up.{TAG:0e00000004000000}The cleanup service will only work\non placed items, fencing, and trees\nin your immediate vicinity.",
+      "dst": ""
+    },
+    {
+      "label": "266",
+      "src": "You're {TAG:0e000000030002000100}outside of the valid service\narea{TAG:0e00000003000200ffff} for the cleanup service.{TAG:0e00000004000000}This service can only be used\noutdoors on {TAG:0e006e0009000000}.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "Looks like the map app won't work\nfor this island.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "Looks like the map app won't work\nwhile I'm swimming...",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "Hm? It says \"Outside service area.\"\nGuess I can't use it here.",
+      "dst": ""
+    },
+    {
+      "label": "321",
+      "src": "Looks like I can't use the Chat Log\napp during Party Play{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "332",
+      "src": "Oh, I don't think I can use this\napp while I'm dreaming...",
+      "dst": ""
+    },
+    {
+      "label": "333",
+      "src": "Hmm{TAG:0e006e0000000000}the reception isn't great in\nhere.{TAG:0e000a0002000000} It doesn't seem like you can\nopen the app right now.",
+      "dst": ""
+    },
+    {
+      "label": "340",
+      "src": "The {TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff} can't be\nused when the airport gate is open.",
+      "dst": ""
+    },
+    {
+      "label": "341",
+      "src": "The {TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff} can't\nbe used when company is visiting\nthe island.",
+      "dst": ""
+    },
+    {
+      "label": "342",
+      "src": "The {TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff} can't\nbe used when communications\nare active.{TAG:0e00000004000000}I'll need to shut them off at the\nairport first.",
+      "dst": ""
+    },
+    {
+      "label": "343",
+      "src": "The {TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff} can't\nbe used{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}when visiting other\npeople's islands.",
+      "dst": ""
+    },
+    {
+      "label": "344",
+      "src": "The {TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff} can't be\nused{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}during Party Play.",
+      "dst": ""
+    },
+    {
+      "label": "345",
+      "src": "Everyone's celebrating your birthday.\nMaybe you should do this later...",
+      "dst": ""
+    },
+    {
+      "label": "346",
+      "src": "You can't use this app while you're\non a tour. Try again once you get\nback to your island.",
+      "dst": ""
+    },
+    {
+      "label": "347",
+      "src": "You can't use this app while\nyou're dreaming. Use the kiosk\nin the plaza instead.",
+      "dst": ""
+    },
+    {
+      "label": "348",
+      "src": "You can't use this app while\nyou're dreaming.",
+      "dst": ""
+    },
+    {
+      "label": "349",
+      "src": "You can't do that right now.",
+      "dst": ""
+    },
+    {
+      "label": "360",
+      "src": "Would you like to access the {TAG:0e000000030002000100}Custom\nDesigns Portal {TAG:0e00000003000200ffff}online?",
+      "dst": ""
+    },
+    {
+      "label": "360_a",
+      "src": "Access the portal.",
+      "dst": ""
+    },
+    {
+      "label": "360_b",
+      "src": "No, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "362",
+      "src": "You can't use this app feature until\n\"free communication with others\" is\nenabled in Parental Controls.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "Here, you can adjust the settings\nfor the {TAG:0e000000030002000100}Happy Home Network{TAG:0e00000003000200ffff}. What\nwould you like to adjust?",
+      "dst": ""
+    },
+    {
+      "label": "401_a",
+      "src": "HHN ID Display Setup.",
+      "dst": ""
+    },
+    {
+      "label": "401_b",
+      "src": "Showroom Display Setup.",
+      "dst": ""
+    },
+    {
+      "label": "401_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "Currently, your Happy Home Network\nID is {TAG:0e000000030002000100}visible{TAG:0e00000003000200ffff} in your Passport to other\nplayers you've played with.{TAG:0e00000004000000}Do you want to change this setting\nso that your Happy Home Network ID\nis {TAG:0e000000030002000100}hidden{TAG:0e00000003000200ffff} on your Passport?",
+      "dst": ""
+    },
+    {
+      "label": "402_a",
+      "src": "Hide my ID.",
+      "dst": ""
+    },
+    {
+      "label": "402_b",
+      "src": "No. Leave it as is.",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "Currently, your Happy Home Network\nID is {TAG:0e000000030002000100}hidden {TAG:0e00000003000200ffff}in your Passport.{TAG:0e00000004000000}Do you want to make your HHN ID\n{TAG:0e000000030002000100}visible {TAG:0e00000003000200ffff}on your Passport to other\nplayers you've played with?",
+      "dst": ""
+    },
+    {
+      "label": "403_a",
+      "src": "Display my ID.",
+      "dst": ""
+    },
+    {
+      "label": "403_b",
+      "src": "No. Leave it as is.",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "Your setting will be left as is.",
+      "dst": ""
+    },
+    {
+      "label": "405",
+      "src": "Your Happy Home Network ID is\nnow {TAG:0e000000030002000100}hidden from others{TAG:0e00000003000200ffff} who view\nyour Passport.",
+      "dst": ""
+    },
+    {
+      "label": "406",
+      "src": "Your Happy Home Network ID can\nnow {TAG:0e000000030002000100}be seen by others {TAG:0e00000003000200ffff}who view\nyour Passport.",
+      "dst": ""
+    },
+    {
+      "label": "407",
+      "src": "Currently, properties you've posted\non your profile page are {TAG:0e000000030002000100}displayed{TAG:0e00000003000200ffff} in\nthe Showroom property list.{TAG:0e00000004000000}You can change this so that your\nproperties are {TAG:0e000000030002000100}not displayed{TAG:0e00000003000200ffff} in the\nVacation Homes and Facilities lists.{TAG:0e00000004000000}Do you want to change this setting?\n(They will still display under Timeline.)",
+      "dst": ""
+    },
+    {
+      "label": "407_a",
+      "src": "Do not display them.",
+      "dst": ""
+    },
+    {
+      "label": "407_b",
+      "src": "No. Leave it as is.",
+      "dst": ""
+    },
+    {
+      "label": "408",
+      "src": "Currently, properties on your profile\npage are {TAG:0e000000030002000100}not shown {TAG:0e00000003000200ffff}in the Vacation\nHomes and Facilities lists.{TAG:0e00000004000000}Do you want to change this setting{TAG:0e000a0002000000}\nto{TAG:0e000000030002000100} display {TAG:0e00000003000200ffff}your properties in the\nVacation Homes and Facilities lists?",
+      "dst": ""
+    },
+    {
+      "label": "408_a",
+      "src": "Display them.",
+      "dst": ""
+    },
+    {
+      "label": "408_b",
+      "src": "No. Leave it as is.",
+      "dst": ""
+    },
+    {
+      "label": "409",
+      "src": "Your properties will {TAG:0e000000030002000100}not be\ndisplayed {TAG:0e00000003000200ffff}in the Vacation\nHomes and Facilities lists.",
+      "dst": ""
+    },
+    {
+      "label": "410",
+      "src": "Your properties {TAG:0e000000030002000100}will be\ndisplayed {TAG:0e00000003000200ffff}in the Vacation\nHomes and Facilities lists.",
+      "dst": ""
+    },
+    {
+      "label": "411",
+      "src": "What would you like to adjust?",
+      "dst": ""
+    },
+    {
+      "label": "411_a",
+      "src": "HHN ID display settings.",
+      "dst": ""
+    },
+    {
+      "label": "411_b",
+      "src": "Showroom display settings.",
+      "dst": ""
+    },
+    {
+      "label": "411_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "413",
+      "src": "The {TAG:0e000000030002000100}Happy Home Network{TAG:0e00000003000200ffff} app\ncannot be used while the airport\ngate is open.",
+      "dst": ""
+    },
+    {
+      "label": "414",
+      "src": "The {TAG:0e000000030002000100}Happy Home Network{TAG:0e00000003000200ffff} app\ncannot be used while company is\nvisiting the island.",
+      "dst": ""
+    },
+    {
+      "label": "415",
+      "src": "The {TAG:0e000000030002000100}Happy Home Network{TAG:0e00000003000200ffff} app\ncannot be used while network\ncommunications are active.{TAG:0e00000004000000}I'll need to shut them off at the\nairport first.",
+      "dst": ""
+    },
+    {
+      "label": "416",
+      "src": "The {TAG:0e000000030002000100}Happy Home Network{TAG:0e00000003000200ffff} app\ncannot be used{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}while I'm visiting\nother people's islands.",
+      "dst": ""
+    },
+    {
+      "label": "417",
+      "src": "The {TAG:0e000000030002000100}Happy Home Network{TAG:0e00000003000200ffff} app\ncannot be used{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}during Party Play.",
+      "dst": ""
+    },
+    {
+      "label": "418",
+      "src": "Saving settings...",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e006e0000000000}{TAG:0e000a0002000000}It doesn't seem like you can\nconnect right now.",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "There is no room data in the app, so\nyou can't import anything right now.",
+      "dst": ""
+    },
+    {
+      "label": "999",
+      "src": "{TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles",
+      "dst": ""
+    }
+  ]
+}

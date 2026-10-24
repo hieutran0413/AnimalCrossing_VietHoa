@@ -1,0 +1,2211 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_Player.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "...Huh?{TAG:0e000a00000002001400} My pockets are full already!{TAG:0e000a00000002001e00}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Drop it!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Look!{TAG:0e000a00000002000500} I dug up\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "...But{TAG:0e000a00000002000500} I can't carry anything else!{TAG:0e000a00000002001400}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Bury it again.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "...Huh?{TAG:0e000a00000002001400} My pockets are full already!{TAG:0e000a00000002001e00}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "003_01_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "003_01_b",
+      "src": "Bury it again.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "...But{TAG:0e000a00000002000500} I can't carry anything else!{TAG:0e000a00000002001400}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Let it go.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "...But{TAG:0e000a00000002000500} I can't carry anything else!{TAG:0e000a00000002001400}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "Drop it.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "...But{TAG:0e000a00000002000500} I can't carry anything else!{TAG:0e000a00000002001400}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "006_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "006_b",
+      "src": "Forget it.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": ".{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}But I don't have any room for it!{TAG:0e000a00000002000a00}\nOh well.{TAG:0e000a00000002000500} I guess I'll let it go.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": ".{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}But I don't have any room for it!{TAG:0e000a00000002000a00}\nOh well.{TAG:0e000a00000002000500} I guess I'll let it go, then.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "I won't have room for this in\nmy pockets if I pluck it, so I'll\njust leave it the way it is.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "I won't have room for this in\nmy pockets if I pluck it, so I'll\njust leave it the way it is.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "I was going to clean up a\nbit, {TAG:0e000a00000002000a00}but my pockets are full,{TAG:0e000a00000002000a00}\nso I'll just leave it like it is.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "There's not enough room in my wallet{TAG:0e000a00000002000a00}\nand I can't carry this around with me\nright now,{TAG:0e000a00000002000a00} so I'll just leave it.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "...Huh?{TAG:0e000a0001000000} My pockets are full!{TAG:0e000a0003000000}\nGuess I'll just leave this here, then.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": ".{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}But I don't have any room for it!{TAG:0e000a00000002000a00}\nGuess I'll just forget it, then.",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "...Huh?{TAG:0e000a00000002001400} My pockets are full already!{TAG:0e000a00000002001e00}\nShould I swap it with something?",
+      "dst": ""
+    },
+    {
+      "label": "017_a",
+      "src": "Swap it!",
+      "dst": ""
+    },
+    {
+      "label": "017_b",
+      "src": "Bury it again.",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "I was going to clean up a\nbit, {TAG:0e000a00000002000a00}but my pockets are full,{TAG:0e000a00000002000a00}\nso I'll just leave it like it is.",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "My pockets are full,{TAG:0e000a0001000000} so I can't take\nthat {TAG:0e00320000000400000103cd}vine with me right now.",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "My pockets are full,{TAG:0e000a0001000000} so I can't take\nthat {TAG:0e00320000000400000403cd}glowing moss with me right now.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "Ow! Ow ow ow{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}\nI got stung by wasps!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "Aw, that itches!{TAG:0e000a00000002001400}\nI got bit by a mosquito{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a00000002000500}.{TAG:0e000a0007000400b4000000}",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "Oh, good!{TAG:0e00000004000000}All the pesky cockroaches are\nGONE! {TAG:0e000a00000002001400}I feel so much better now!",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "I picked up a {TAG:0e00320000000400000103cd}wasp nest!",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "I could probably use this {TAG:0e00320000000400000103cd}wasp nest\nfor something cool, like{TAG:0e006e0000000000} Yeah!\nI just came up with a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "I found treasure!",
+      "dst": ""
+    },
+    {
+      "label": "100_01",
+      "src": "I found treasure!{TAG:0e00000004000000}It probably belongs to an island\nresident. I guess I'll leave it here.\nFor now...",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "I picked up {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}!{TAG:0e00000004000000}I should probably try to\nreunite this with its owner!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "Somebody lost their\n{TAG:0e007d00000002000000}!{TAG:0e00000004000000}I bet it belongs to a resident of this\nisland. I don't want to accidentally\ntake it home, so I'll leave it here.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "Somebody lost their\n{TAG:0e007d00000002000000}!{TAG:0e00000004000000}I wonder who lost it.{TAG:0e000a00000002002800} I don't want\nto cause the owner any extra\ntrouble, so I'll just leave it here.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "This is someone else's treasure.{TAG:0e000a0002000000}\nIt'd be rude to open it.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "Someone lost this...",
+      "dst": ""
+    },
+    {
+      "label": "110_01",
+      "src": "A well-used, well-loved picture\nbook.{TAG:0e000a00000002002800} There are little broken bits\n{TAG:0e000a0001000000}of candy between the pages...{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "110_02",
+      "src": "This book is hard to read. The pages\nare warped, like they've gotten wet\nbefore.{TAG:0e000a0002000000} I think it's an exercise book.",
+      "dst": ""
+    },
+    {
+      "label": "110_03",
+      "src": "There are lots of pictures of potted\ntrees inside.{TAG:0e000a00000002002800} It looks like an\nintroductory guide to bonsai trees.",
+      "dst": ""
+    },
+    {
+      "label": "110_04",
+      "src": "It's a novel.{TAG:0e000a0002000000} The author was obviously\ntrying to be fancy by using lots\nof foreign words. I don't get it.",
+      "dst": ""
+    },
+    {
+      "label": "110_05",
+      "src": "This novel looks really difficult.{TAG:0e000a00000002002800} It's\nthe kind of book only a voracious\nreader would think to pick up.",
+      "dst": ""
+    },
+    {
+      "label": "110_06",
+      "src": "It's a comic.{TAG:0e000a00000002002800} There's a girl with\nbig, sparkling eyes on the cover.\nShe's probably the hero.",
+      "dst": ""
+    },
+    {
+      "label": "110_07",
+      "src": "It's one of those love stories that are\nso popular nowadays.{TAG:0e000a00000002002800} It has a subtle\naroma too.{TAG:0e000a00000002002800} Or is that my imagination?",
+      "dst": ""
+    },
+    {
+      "label": "110_08",
+      "src": "A book with pressed flowers inside.{TAG:0e000a00000002001e00}\nOH!{TAG:0e000a0002000000} It still has the price sticker on it!",
+      "dst": ""
+    },
+    {
+      "label": "110_09",
+      "src": "This looks like someone's diary.{TAG:0e000a00000002002800}\nIs this stain {TAG:0e000a0002000000}from drool?{TAG:0e000a00000002002800} Maybe\nthey fell asleep on it while writing.",
+      "dst": ""
+    },
+    {
+      "label": "110_10",
+      "src": "Somebody scribbled something\non the cover in pencil. Looks\nlike it reads,{TAG:0e000a00000002002800} \"xtreme xercises\"?",
+      "dst": ""
+    },
+    {
+      "label": "110_11",
+      "src": "An old planner that's seen plenty of\nwear and tear.{TAG:0e000a00000002002800} The last page has tally\nmarks{TAG:0e006e0000000000}{TAG:0e000a00000002002800} They are up to 12 now.",
+      "dst": ""
+    },
+    {
+      "label": "110_12",
+      "src": "The cover of the book says\n\"Mi diario secreto.\" {TAG:0e000a00000002002800}I get the\nfeeling I shouldn't look inside.",
+      "dst": ""
+    },
+    {
+      "label": "110_13",
+      "src": "It reads \"My Journal\" in tiny letters\non the cover.{TAG:0e000a00000002002800} It's hard not to, but\nI probably shouldn't peek inside.",
+      "dst": ""
+    },
+    {
+      "label": "110_14",
+      "src": "It's an autograph book, but it's\ncovered with all kinds of sparkly\nstickers.{TAG:0e000a00000002002800} It's making my eyes hurt.",
+      "dst": ""
+    },
+    {
+      "label": "110_15",
+      "src": "I think it's a personal planner.{TAG:0e000a0002000000} Every\nline is filled in with precise, perfect\nhandwriting.{TAG:0e000a00000002002800} Err{TAG:0e006e0000000000} I should close this.",
+      "dst": ""
+    },
+    {
+      "label": "110_16",
+      "src": "This looks like somebody's notebook.{TAG:0e000a0002000000}\nThe handwriting is mostly illegible,\nbut I can make out the word \"Band.\"",
+      "dst": ""
+    },
+    {
+      "label": "110_17",
+      "src": "This pouch is stuffed with\nsomething that smells delicious\nand is probably full of sugar.",
+      "dst": ""
+    },
+    {
+      "label": "110_18",
+      "src": "A very simple bag{TAG:0e006e0000000000}{TAG:0e000a00000002002800}that's a tad open.\n{TAG:0e000a0002000000}I spot some gym clothes, I think.",
+      "dst": ""
+    },
+    {
+      "label": "110_19",
+      "src": "A sturdy, old-fashioned sort\nof bag.{TAG:0e000a00000002002800} It gets full points for\nutility and zero points for style.",
+      "dst": ""
+    },
+    {
+      "label": "110_20",
+      "src": "It's a stylish bag.{TAG:0e000a00000002002800} The complex\ndesign says more about style\nthan it does about function.",
+      "dst": ""
+    },
+    {
+      "label": "110_21",
+      "src": "An adorable handcrafted bag with\nsomething hard and rectangular\ninside.{TAG:0e000a00000002002800} Maybe it's a book?",
+      "dst": ""
+    },
+    {
+      "label": "110_22",
+      "src": "A bag made from a soft printed fabric\nfeaturing cartoon characters.{TAG:0e000a00000002002800} It's all\nlumpy from being packed too full.",
+      "dst": ""
+    },
+    {
+      "label": "110_23",
+      "src": "Maybe this is someone's makeup\nbag?{TAG:0e000a00000002002800} It smells like lovely perfume.",
+      "dst": ""
+    },
+    {
+      "label": "110_24",
+      "src": "A stylish bag{TAG:0e000a0001000000} adorned with gold\nmetal spikes.{TAG:0e000a00000002001e00} It's got attitude!",
+      "dst": ""
+    },
+    {
+      "label": "110_25",
+      "src": "This pouch looks like it's starting to\ntear in places.{TAG:0e000a00000002002800} It's a little sticky too.{TAG:0e000a0002000000}\nDid someone spill juice on it?",
+      "dst": ""
+    },
+    {
+      "label": "110_26",
+      "src": "A dusty, well-used bag.{TAG:0e000a00000002002800} It vaguely\nsmells like those minty sports creams\nthat athletes use.",
+      "dst": ""
+    },
+    {
+      "label": "110_27",
+      "src": "This classic pouch was built with\nfunctionality in mind, nothing more.{TAG:0e000a00000002002800}\nIt's the work of a craftsman.{TAG:0e000a0002000000} Maybe.",
+      "dst": ""
+    },
+    {
+      "label": "110_28",
+      "src": "A stylish bag that looks like it could\nbe popular.{TAG:0e000a00000002002800} Whether it actually is\npopular might depend on the owner...",
+      "dst": ""
+    },
+    {
+      "label": "110_29",
+      "src": "A bag with a simple design.{TAG:0e000a00000002001e00} I can tell\nit was painstakingly made by hand.",
+      "dst": ""
+    },
+    {
+      "label": "110_30",
+      "src": "A snappy bag{TAG:0e000a0002000000} covered with buttons\nand pins of different pop stars.",
+      "dst": ""
+    },
+    {
+      "label": "110_31",
+      "src": "A pretty bag that's been well-loved.{TAG:0e000a0002000000}\nIt looks like it's been customized a\nnumber of times.",
+      "dst": ""
+    },
+    {
+      "label": "110_32",
+      "src": "The front of the bag has embroidered\nlettering in gold thread. The words\nare...\"Bikers Are More Fun.\"",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "My new life is underway...{TAG:0e000a00000002001e00}\nI can do whatever I want!{TAG:0e000a00000002001e00}\nWOO-HOO!",
+      "dst": ""
+    },
+    {
+      "label": "200_01",
+      "src": "My move is complete...{TAG:0e000a00000002001e00}\nDeserted-island life begins anew!",
+      "dst": ""
+    },
+    {
+      "label": "204_02",
+      "src": "Yes!{TAG:0e000a00000002001e00} I finished paying\noff my home loan!",
+      "dst": ""
+    },
+    {
+      "label": "204_03",
+      "src": "Sweet!{TAG:0e000a00000002001e00} I finally finished paying\noff my very last home loan!",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "210",
+      "src": "I see. This totally makes sense!",
+      "dst": ""
+    },
+    {
+      "label": "210_01",
+      "src": "I learned some {TAG:0e000000030002000100}pop hairstyles{TAG:0e00000003000200ffff}!\nI bet I could change up my look\nwith a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "210_02",
+      "src": "I learned some {TAG:0e000000030002000100}cool hairstyles{TAG:0e00000003000200ffff}!\nI bet I could change up my look\nwith a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "210_03",
+      "src": "I learned how to make some new\n{TAG:0e000000030002000100}hair colors{TAG:0e00000003000200ffff}! I bet I could change up\nmy look with a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "210_04",
+      "src": "I learned some tricks for organizing\nmy belongings! I bet I can carry\na bit more stuff now!",
+      "dst": ""
+    },
+    {
+      "label": "210_05",
+      "src": "I've mastered the art of organizing!\nI bet I can carry a lot of stuff now!",
+      "dst": ""
+    },
+    {
+      "label": "210_06",
+      "src": "I learned how to easily switch tools!",
+      "dst": ""
+    },
+    {
+      "label": "210_06_01",
+      "src": "When {TAG:0e000000030002000100}I'm outside{TAG:0e00000003000200ffff}, I can press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to\nuse the {TAG:0e000000030002000100}Tool Ring{TAG:0e00000003000200ffff} now.",
+      "dst": ""
+    },
+    {
+      "label": "210_06_02",
+      "src": "When {TAG:0e000000030002000100}I'm outside{TAG:0e00000003000200ffff}, I can press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to\nuse the {TAG:0e000000030002000100}Tool Ring{TAG:0e00000003000200ffff}! {TAG:0e000000030002000000}(On a horizontal\nJoy-Con, use  +  instead.){TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "210_07",
+      "src": "I can make stronger tools that won't\nbreak so easily now! This is gonna be\na material-gathering game changer!",
+      "dst": ""
+    },
+    {
+      "label": "210_08",
+      "src": "I've got the {TAG:0e000000030002000100}Pro{TAG:0e00000003000200ffff} edition of the\n{TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff} app now! I'm gonna\nmake my debut as a pro designer!",
+      "dst": ""
+    },
+    {
+      "label": "210_09",
+      "src": "I learned new {TAG:0e000000030002000100}body paint{TAG:0e00000003000200ffff} techniques!{TAG:0e000a0003000000}\nI bet I could change up my look with\na {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "210_10",
+      "src": "I learned about new {TAG:0e000000030002000100}eye color{TAG:0e00000003000200ffff}\noptions!{TAG:0e000a0003000000} I bet I could change up\nmy look with a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "210_12",
+      "src": "Now I can make even more items with\nPro {TAG:0e000000030002000100}custom designs{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} I can't wait to\nstart creating lots of new designs!",
+      "dst": ""
+    },
+    {
+      "label": "210_13",
+      "src": "I learned some new {TAG:0e000000030002000100}hairstyles{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nI bet I could change up my look even\nmore with a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}...",
+      "dst": ""
+    },
+    {
+      "label": "210_14",
+      "src": "Whoa, I learned some new {TAG:0e000000030002000100}Reactions{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nI can press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to see all of them and\nchoose how to express myself.",
+      "dst": ""
+    },
+    {
+      "label": "210_15",
+      "src": "Yes!{TAG:0e000a0002000000} Now I can access the\n{TAG:0e000000030002000100}Custom Designs Portal {TAG:0e00000003000200ffff}from\nmy {TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff} app!",
+      "dst": ""
+    },
+    {
+      "label": "210_16",
+      "src": "Oh, cool! My {TAG:0e000000030002000100}DIY Recipes {TAG:0e00000003000200ffff}app was\nupgraded to{TAG:0e000000030002000100} DIY Recipes+{TAG:0e00000003000200ffff}. {TAG:0e000a0001000000}Time to\nfind a kitchen and get cooking!",
+      "dst": ""
+    },
+    {
+      "label": "210_17",
+      "src": "Ooh, now I can use {TAG:0e000000030002000100}patterns{TAG:0e00000003000200ffff} with the\n{TAG:0e000000030002000100}Custom Designs {TAG:0e00000003000200ffff}app! {TAG:0e000a0001000000}I can totally\nchange up my home's vibe!",
+      "dst": ""
+    },
+    {
+      "label": "210_18",
+      "src": "Ooh, now I can use {TAG:0e000000030002000100}patterns{TAG:0e00000003000200ffff} with the\n{TAG:0e000000030002000100}Custom Designs {TAG:0e00000003000200ffff}app{TAG:0e006e0000000000}including\n{TAG:0e000000030002000300}Sable{TAG:0e00000003000200ffff}'s handmade patterns!",
+      "dst": ""
+    },
+    {
+      "label": "210_19",
+      "src": "Looks like my {TAG:0e000000030002000100}Camera {TAG:0e00000003000200ffff}app got\nupgraded with a new mode! {TAG:0e000a0001000000}I can't\nwait to take some more photos!",
+      "dst": ""
+    },
+    {
+      "label": "210_20",
+      "src": "I got my {TAG:0e000000030002000100}Pro Decorating License{TAG:0e00000003000200ffff}!\nNow I can use accent walls and\nceiling items to realize my vision...",
+      "dst": ""
+    },
+    {
+      "label": "210_21",
+      "src": "Whoa, I can {TAG:0e000000030002000100}customize fencing{TAG:0e00000003000200ffff}!{TAG:0e000a0001000000}\nNow there are no barriers to mixing\nthings up with colorful fencing!",
+      "dst": ""
+    },
+    {
+      "label": "210_22",
+      "src": "I learned some new {TAG:0e000000030002000100}hairstyles{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nI bet I'll look pretty fab with these.\nI just need a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or a {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "210_23",
+      "src": "Whoa, I learned some new {TAG:0e000000030002000100}Reactions{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nI can press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to see all of them and\nshow everyone what I'm thinking!",
+      "dst": ""
+    },
+    {
+      "label": "210_24",
+      "src": "I installed {TAG:0e000000030002000100}Island Life 101{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} Now I'll\nget lots of helpful advice and info on\nliving here through my NookPhone.",
+      "dst": ""
+    },
+    {
+      "label": "210_25",
+      "src": "I got the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Pro Construction License{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}\nNow we can install two more bridges\nand inclines for a total of {TAG:0e000000030002000100}10 each{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "211_01",
+      "src": "Now I can do {TAG:0e000000030002000100}river construction\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_02",
+      "src": "Now I can do {TAG:0e000000030002000100}cliff construction\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_03",
+      "src": "Now I can make {TAG:0e000000030002000100}custom design\npaths{TAG:0e00000003000200ffff} with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_04",
+      "src": "Now I can make {TAG:0e000000030002000100}stone paths\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_05",
+      "src": "Now I can make {TAG:0e000000030002000100}brick paths\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_06",
+      "src": "Now I can make {TAG:0e000000030002000100}dark dirt paths\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_07",
+      "src": "Now I can make {TAG:0e000000030002000100}arched tile paths\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_08",
+      "src": "Now I can make {TAG:0e000000030002000100}sand paths\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_09",
+      "src": "Now I can make {TAG:0e000000030002000100}terra-cotta tiles\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "211_10",
+      "src": "Now I can make {TAG:0e000000030002000100}wooden paths\n{TAG:0e00000003000200ffff}with my {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app!",
+      "dst": ""
+    },
+    {
+      "label": "212",
+      "src": "Wow!{TAG:0e000a0003000000} Well, now that {TAG:0e000000030002000300}K.K. {TAG:0e00000003000200ffff}has\nperformed, it's time to focus on\nmaking island life better and better.\nThat means living each day to\nthe fullest, doing things I like,\nand having lots of fun!",
+      "dst": ""
+    },
+    {
+      "label": "213",
+      "src": "Whew! All the home and furnishing\nprep work is done!",
+      "dst": ""
+    },
+    {
+      "label": "214",
+      "src": "Wait{TAG:0e006e0000000000} This means{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "214_01",
+      "src": "All the home and furnishing\nprep work is done!",
+      "dst": ""
+    },
+    {
+      "label": "215",
+      "src": "Alright! We reached\nour donation goal!",
+      "dst": ""
+    },
+    {
+      "label": "216",
+      "src": "Now I've got the {TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff} app\non my {TAG:0e000000030002000100}NookPhone{TAG:0e00000003000200ffff}! I can shop\nwhenever I want, wherever I want!",
+      "dst": ""
+    },
+    {
+      "label": "217",
+      "src": "{TAG:0e000000030002000300}Harriet{TAG:0e00000003000200ffff} taught me a new {TAG:0e000000030002000100}hairstyle{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nI can choose it whenever I want\nat a {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff} or {TAG:0e000000030002000100}mirror{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "290",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "290_01",
+      "src": "Oh no!{TAG:0e000a0002000000} I guess that's it for\nmy {TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}...",
+      "dst": ""
+    },
+    {
+      "label": "290_02",
+      "src": "Oh no!{TAG:0e000a0002000000} Thank you for your service,\nfaithful {TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}...",
+      "dst": ""
+    },
+    {
+      "label": "290_03",
+      "src": "Oh no!{TAG:0e000a0002000000} It's the end of the line for my\ntrusty {TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}...",
+      "dst": ""
+    },
+    {
+      "label": "505",
+      "src": "{TAG:0e0028000d00040000cd0000}This {TAG:0e00320000000400000203cd}old tire could be repurposed{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}I've got an idea for a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "506",
+      "src": "{TAG:0e0028000d00040000cd0000}This {TAG:0e00320000000400000203cd}empty can could be\nrepurposed{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000} I've got an idea\nfor a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "507",
+      "src": "{TAG:0e0028000d00040000cd0000}This {TAG:0e00320000000400000103cd}boot could be repurposed{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}I've got an idea for a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "508",
+      "src": "{TAG:0e0028000d00040000cd0000}This {TAG:0e00320000000400000103cd}manila clam could be used as\nfishing bait{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000} I've got an idea for a\nDIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "509",
+      "src": "Huh... OK!{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "509_01",
+      "src": "SWEET!{TAG:0e000a0002000000} I learned a DIY recipe for\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "509_02",
+      "src": "YUM! Now I can make {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "511",
+      "src": "{TAG:0e0028000d00040000cd0000}Huh.{TAG:0e000a0002000000} So that's how it's done{TAG:0e006e0000000000}{TAG:0e000a0003000000}\n{TAG:0e0028001e00040000cd0000}I just discovered a recipe for\nmaking a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pitfall seed{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "512",
+      "src": "{TAG:0e0028001e00040000cd0000}AH!{TAG:0e000a0002000000} I{TAG:0e006e0000000000}I just came up with\na recipe for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}golden axe{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "513",
+      "src": "{TAG:0e0028000d00040000cd0000}I could probably wear these if I found\nanother {TAG:0e00320000000400000103cd}boot, right?{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000} I've got an idea\nfor a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "514",
+      "src": "{TAG:0e0028000d00040000cd0000}I sure have fished up a lot of trash{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}I've got an idea for a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "515",
+      "src": "{TAG:0e0028000d00040000cd0000}If I made good use of the egg's\npatterning{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000} Oh!{TAG:0e000a0001000000} I've got some\nDIY recipe ideas!",
+      "dst": ""
+    },
+    {
+      "label": "518",
+      "src": "{TAG:0e0028000d00040000cd0000}If I combine the ideas behind the\neggshell recipes I've learned so far{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}I've got an idea for a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "520",
+      "src": "{TAG:0e0028000d00040000cd0000}Looking at this shiny gold nugget\nis making me feel{TAG:0e006e0000000000}like royalty.{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}I've got an idea for a DIY recipe!",
+      "dst": ""
+    },
+    {
+      "label": "521",
+      "src": "{TAG:0e0028000d00040000cd0000}I could cook something with this fish.{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Yeah! {TAG:0e000a0001000000}I've come up with a recipe for\n{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "522",
+      "src": "{TAG:0e0028000d00040000cd0000}I'm inspired thinking about how\nanchovies swim in groups{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Ah!\nI've got ideas for some recipes!",
+      "dst": ""
+    },
+    {
+      "label": "523",
+      "src": "{TAG:0e0028000d00040000cd0000}I could cook something really\ndifferent looking with {TAG:0e00320000000400000103cd}squid ink{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}I've got ideas for some recipes!",
+      "dst": ""
+    },
+    {
+      "label": "524",
+      "src": "{TAG:0e0028000d00040000cd0000}Salmon has such a distinctive taste,\nI should find a way to take advantage\nof it in a dish{TAG:0e006e0000000000}\n{TAG:0e0028001e00040000cd0000}Yes!{TAG:0e000a0001000000} I've got ideas for some recipes!",
+      "dst": ""
+    },
+    {
+      "label": "600",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "600_01",
+      "src": "Mmm... That's the stuff.{TAG:0e00000004000000}I knew I could count on {TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}\nto create the perfect blend.",
+      "dst": ""
+    },
+    {
+      "label": "600_02",
+      "src": "Oh, that is heavenly...{TAG:0e00000004000000}It's rich and balanced with subtle\nfloral notes. I'm in love!",
+      "dst": ""
+    },
+    {
+      "label": "600_03",
+      "src": "WOW.{TAG:0e00000004000000}It's got depth and perfectly balanced\nacidity. I love it!",
+      "dst": ""
+    },
+    {
+      "label": "600_04",
+      "src": "Oh! Yum...{TAG:0e00000004000000}I've found the blend I want to drink\nfor the rest of my life...",
+      "dst": ""
+    },
+    {
+      "label": "600_05",
+      "src": "YESSSS!{TAG:0e00000004000000}I'm blissing out on this coffee right\nnow. The scent alone is enough to\nwake me up!",
+      "dst": ""
+    },
+    {
+      "label": "601",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "601_01",
+      "src": "It's so mellow!{TAG:0e00000004000000}The milk makes it creamy and\nsmooth. Delicious!",
+      "dst": ""
+    },
+    {
+      "label": "601_02",
+      "src": "It's so sweet and mild...{TAG:0e00000004000000}It must be the magic of the pigeon\nmilk that makes it so dreamy.",
+      "dst": ""
+    },
+    {
+      "label": "601_03",
+      "src": "Now THAT'S coffee!{TAG:0e00000004000000}It's mild, but the full-bodied flavor\nstill shines through. Delightful!",
+      "dst": ""
+    },
+    {
+      "label": "602",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "602_01",
+      "src": "The flavor is out of this world!{TAG:0e00000004000000}It doesn't need a thing. I'll drink it\njust as it's brewed.",
+      "dst": ""
+    },
+    {
+      "label": "602_02",
+      "src": "Mmm...it's just a bit bitter.{TAG:0e00000004000000}And that's how I like it!",
+      "dst": ""
+    },
+    {
+      "label": "602_03",
+      "src": "It's perfect just as it is.{TAG:0e00000004000000}Just the right amount of acidity and\nfull-bodied flavor. I wouldn't add a\nsingle thing.",
+      "dst": ""
+    },
+    {
+      "label": "603",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "603_01",
+      "src": "Yowza!{TAG:0e00000004000000}Drink it while it's hot! That's when it's\nat its freshest.",
+      "dst": ""
+    },
+    {
+      "label": "603_02",
+      "src": "Hot, hot, hot!{TAG:0e00000004000000}It almost burned my tongue...but\nthat's how I like it. Scorching!",
+      "dst": ""
+    },
+    {
+      "label": "603_03",
+      "src": "Mmm...warm...{TAG:0e00000004000000}Nothing like a fresh cup of HOT\ncoffee to warm my whole body.",
+      "dst": ""
+    },
+    {
+      "label": "604",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "604_01",
+      "src": "Absolute perfection...{TAG:0e00000004000000}{TAG:0e000000030002000300}Brewster {TAG:0e00000003000200ffff}knows what he's doing.\nThe perfect cup{TAG:0e006e0000000000}even at room temp.",
+      "dst": ""
+    },
+    {
+      "label": "604_02",
+      "src": "Mmm...{TAG:0e00000004000000}It goes down nice and mellow when\nit's cooled a little bit.",
+      "dst": ""
+    },
+    {
+      "label": "604_03",
+      "src": "Oh, WOW!{TAG:0e00000004000000}The depth of flavor expands at\nthis cooler temperature.",
+      "dst": ""
+    },
+    {
+      "label": "605_01",
+      "src": "Ah, just what I needed...",
+      "dst": ""
+    },
+    {
+      "label": "605_06",
+      "src": "The bold flavor is waking me up\nafter my long journey.",
+      "dst": ""
+    },
+    {
+      "label": "605_02",
+      "src": "I get it now!",
+      "dst": ""
+    },
+    {
+      "label": "605_07",
+      "src": "I see why everyone talks about the\ncoffee on {TAG:0e006e0008000000}.",
+      "dst": ""
+    },
+    {
+      "label": "605_03",
+      "src": "Mmm, mmm, MMM!",
+      "dst": ""
+    },
+    {
+      "label": "605_08",
+      "src": "The flavor of the {TAG:0e006e0008000000}\nroast is warming my soul...",
+      "dst": ""
+    },
+    {
+      "label": "605_04",
+      "src": "Ah...the flavor of {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "605_09",
+      "src": "I can't decide which is better...the\naroma or the flavor!",
+      "dst": ""
+    },
+    {
+      "label": "605_05",
+      "src": "Dee-licious!",
+      "dst": ""
+    },
+    {
+      "label": "605_10",
+      "src": "This is the coffee that put\n{TAG:0e006e0008000000} on the map.",
+      "dst": ""
+    },
+    {
+      "label": "606",
+      "src": "Aww...it's so sweet.{TAG:0e00000004000000}This hot chocolate is warming\nmy heart...",
+      "dst": ""
+    },
+    {
+      "label": "607",
+      "src": "It's my coffee day!{TAG:0e00000004000000}That's like a cake day but with\ncoffee.{TAG:0e000a0002000000} I should get some cake too...",
+      "dst": ""
+    },
+    {
+      "label": "608",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "608_01",
+      "src": "Whew! {TAG:0e000a0001000000}That's just what I needed.{TAG:0e000a00000002002800}\nA tall glass of cold water...",
+      "dst": ""
+    },
+    {
+      "label": "608_02",
+      "src": "Ahhhhh!{TAG:0e000a00000002002800}\nNothing quenches thirst like water.",
+      "dst": ""
+    },
+    {
+      "label": "608_03",
+      "src": "Ahhh, classic water. {TAG:0e000a00000002002800}Nothing beats\nthe original!",
+      "dst": ""
+    },
+    {
+      "label": "609_01",
+      "src": "Mmm, mmm, mmm!",
+      "dst": ""
+    },
+    {
+      "label": "609_06",
+      "src": "Tastes even better when I enjoy\nit with friends!",
+      "dst": ""
+    },
+    {
+      "label": "609_02",
+      "src": "Ahhh...",
+      "dst": ""
+    },
+    {
+      "label": "609_07",
+      "src": "Aw yeah!{TAG:0e000a0002000000} Our own special blend is\nthe pride of {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "609_03",
+      "src": "Ooooh yeah!",
+      "dst": ""
+    },
+    {
+      "label": "609_08",
+      "src": "Nothing beats relaxing with a cup\nof coffee and some friends...",
+      "dst": ""
+    },
+    {
+      "label": "609_04",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0008000000}'s original blend...",
+      "dst": ""
+    },
+    {
+      "label": "609_09",
+      "src": "The aroma...{TAG:0e000a0002000000} The flavor...{TAG:0e000a0002000000}\nThere's nothing better!",
+      "dst": ""
+    },
+    {
+      "label": "609_05",
+      "src": "Deeeeelicious!",
+      "dst": ""
+    },
+    {
+      "label": "609_10",
+      "src": "Now this is living your best island life!\nNothing beats sharing a cup of\n{TAG:0e006e0008000000} with friends!",
+      "dst": ""
+    },
+    {
+      "label": "700",
+      "src": "Happy birthday to {TAG:0e000a0001000000}me!{TAG:0e000a0003000000} It's always\nnice getting to celebrate with\ngood cake and good friends.",
+      "dst": ""
+    },
+    {
+      "label": "701",
+      "src": "Supplies for getaway-package\nparticipants are likely inside.",
+      "dst": ""
+    },
+    {
+      "label": "702",
+      "src": "There are still {TAG:0e005a00010002000000} gifts left in the bag.",
+      "dst": ""
+    },
+    {
+      "label": "703_01",
+      "src": "Let's see. I still have presents for{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0073000100020000cd},{TAG:0e000a0002000000}\n{TAG:0e0073000100020001cd}, and{TAG:0e000a0002000000}\n{TAG:0e0073000100020002cd}.",
+      "dst": ""
+    },
+    {
+      "label": "703_02",
+      "src": "Let's see. I still have presents for{TAG:0e006e0000000000}{TAG:0e000a0004000000}\n{TAG:0e0073000100020000cd} and{TAG:0e000a0002000000}\n{TAG:0e0073000100020001cd}.",
+      "dst": ""
+    },
+    {
+      "label": "703_03",
+      "src": "Let's see. I still have a present for{TAG:0e006e0000000000}{TAG:0e000a0004000000}\n{TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "704",
+      "src": "The bag is completely empty!",
+      "dst": ""
+    },
+    {
+      "label": "901",
+      "src": "Should I put my tent here?",
+      "dst": ""
+    },
+    {
+      "label": "901_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "901_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "901_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "901_01",
+      "src": "Should I set up my home here?",
+      "dst": ""
+    },
+    {
+      "label": "901_01_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "901_01_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "901_01_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "902",
+      "src": "Would this be a good place\nfor {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff}'s tent?",
+      "dst": ""
+    },
+    {
+      "label": "902_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "902_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "902_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "903",
+      "src": "Should I reserve this\nspace for the {TAG:0e000000030002000100}shop{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "903_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "903_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "903_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "904",
+      "src": "Should I put {TAG:0e0073000100020000cd}'s\ntent here?",
+      "dst": ""
+    },
+    {
+      "label": "904_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "904_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "904_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "905",
+      "src": "Should I reserve this\nspace for a new home?",
+      "dst": ""
+    },
+    {
+      "label": "905_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "905_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "905_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "906",
+      "src": "Should I reserve this spot{TAG:0e000a0001000000} for\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "906_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "906_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "906_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "906_01",
+      "src": "Should I pick this spot{TAG:0e000a0001000000} for\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "906_01_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "906_01_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "906_01_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "907",
+      "src": "Should I reserve this spot{TAG:0e000a0001000000} for\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "907_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "907_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "907_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "907_01",
+      "src": "Should I pick this spot{TAG:0e000a0001000000} for\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "907_01_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "907_01_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "907_01_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "908",
+      "src": "Should I reserve this space\nfor the {TAG:0e000000030002000100}tailor shop{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "908_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "908_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "908_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "909",
+      "src": "Should I set this area\naside as {TAG:0e000000030002000100}plot one{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "909_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "909_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "909_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "909_01",
+      "src": "Should I set this area\naside as {TAG:0e000000030002000100}plot two{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "909_01_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "909_01_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "909_01_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "909_02",
+      "src": "Should I set this area\naside as {TAG:0e000000030002000100}plot three{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "909_02_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "909_02_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "909_02_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "909_03",
+      "src": "Is this a good spot for the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "909_03_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "909_03_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "909_03_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "909_04",
+      "src": "This seems like a good spot.\nShould I move the {TAG:0e000000030002000100}campsite {TAG:0e00000003000200ffff}here?",
+      "dst": ""
+    },
+    {
+      "label": "909_04_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "909_04_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "909_04_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "910",
+      "src": "There isn't enough space here.",
+      "dst": ""
+    },
+    {
+      "label": "911",
+      "src": "I'm too close to the water.\nI need more room.",
+      "dst": ""
+    },
+    {
+      "label": "911_01",
+      "src": "The ground isn't stable near these\nrocks, so I shouldn't try to build\nanything here.",
+      "dst": ""
+    },
+    {
+      "label": "912",
+      "src": "I'm too close to the water.\nI need more room.",
+      "dst": ""
+    },
+    {
+      "label": "913",
+      "src": "I'm too close to a cliff.\nI need more room.",
+      "dst": ""
+    },
+    {
+      "label": "914",
+      "src": "I'm too close to the ledge.\nI need more room.",
+      "dst": ""
+    },
+    {
+      "label": "914_01",
+      "src": "Everyone gathers in this plaza, so\nyou should choose a different place.",
+      "dst": ""
+    },
+    {
+      "label": "915",
+      "src": "If I place structures too close to each\nother, it'll block the flow of traffic.\nBetter choose another place!",
+      "dst": ""
+    },
+    {
+      "label": "916",
+      "src": "If it's too close to a bridge like this,\nit'll block the flow of traffic. Better\nchoose another place!",
+      "dst": ""
+    },
+    {
+      "label": "917",
+      "src": "If it's too close to an incline like\nthis, it'll block the flow of traffic.\nBetter choose another place!",
+      "dst": ""
+    },
+    {
+      "label": "918",
+      "src": "This is too close to the plaza. I don't\nwant anything to get in the way here.\nBetter choose another place!",
+      "dst": ""
+    },
+    {
+      "label": "919",
+      "src": "This is fairly close to someone's\nmailbox, so this isn't a good spot.\nBetter choose another place!",
+      "dst": ""
+    },
+    {
+      "label": "919_01",
+      "src": "I'll need to move the {TAG:0e000000030002000100}mailbox{TAG:0e00000003000200ffff} first.",
+      "dst": ""
+    },
+    {
+      "label": "920",
+      "src": "It'll block the flow of traffic if it's too\nclose to the pier like this. Better\nchoose another place!",
+      "dst": ""
+    },
+    {
+      "label": "920_01",
+      "src": "You can't move a house when\nsomeone's inside it!",
+      "dst": ""
+    },
+    {
+      "label": "920_02",
+      "src": "You can't use kits when others are\nnearby, so first have everyone {TAG:0e000000030002000100}move\naway {TAG:0e00000003000200ffff}from where you'll be building.",
+      "dst": ""
+    },
+    {
+      "label": "920_04",
+      "src": "You can't build a house on the pier.\nPlease pick somewhere else!",
+      "dst": ""
+    },
+    {
+      "label": "921",
+      "src": "There's no river near here that I can\nplace a bridge over!",
+      "dst": ""
+    },
+    {
+      "label": "926",
+      "src": "To place a bridge, you need the river\nto be just the right width. And the\nland on either side should be even.",
+      "dst": ""
+    },
+    {
+      "label": "926_01",
+      "src": "It'd be hard to use a bridge here with\nthe other river so close.",
+      "dst": ""
+    },
+    {
+      "label": "926_02",
+      "src": "It'd be hard to use a bridge\nhere with the cliff so close.",
+      "dst": ""
+    },
+    {
+      "label": "926_03",
+      "src": "I don't think it'd be a good idea to\nbuild a bridge on the sand here.",
+      "dst": ""
+    },
+    {
+      "label": "927",
+      "src": "I don't see an even stretch of cliffs\nhere where an incline could go.",
+      "dst": ""
+    },
+    {
+      "label": "928",
+      "src": "If I put an incline here, the end of it\nwill bump up against a cliff.",
+      "dst": ""
+    },
+    {
+      "label": "928_01",
+      "src": "This is a little too high. I don't think\nI'll build an incline up here.",
+      "dst": ""
+    },
+    {
+      "label": "931",
+      "src": "{TAG:0e000a000c000000}We'll have to do a little landscaping,\nbut we can make this work.\nShould we go ahead?",
+      "dst": ""
+    },
+    {
+      "label": "931_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "931_b",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "932",
+      "src": "{TAG:0e000a000c000000}Is this a good spot?",
+      "dst": ""
+    },
+    {
+      "label": "932_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "932_b",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "933",
+      "src": "On second thought, I'll wait on this.\nIt's too dangerous, since someone\nis too close to the site right now.",
+      "dst": ""
+    },
+    {
+      "label": "941",
+      "src": "Should I move here?",
+      "dst": ""
+    },
+    {
+      "label": "941_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "941_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "941_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "941_01",
+      "src": "Should I move the house here?",
+      "dst": ""
+    },
+    {
+      "label": "941_01_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "941_01_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "941_01_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "942",
+      "src": "Should {TAG:0e0073000100020000cd}\nmove here?",
+      "dst": ""
+    },
+    {
+      "label": "942_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "942_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "942_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "943",
+      "src": "Should the {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff} move here?",
+      "dst": ""
+    },
+    {
+      "label": "943_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "943_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "943_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "944",
+      "src": "Should the {TAG:0e000000030002000100}shop{TAG:0e00000003000200ffff} move here?",
+      "dst": ""
+    },
+    {
+      "label": "944_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "944_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "944_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "945",
+      "src": "Should the {TAG:0e000000030002000100}tailor shop{TAG:0e00000003000200ffff} move here?",
+      "dst": ""
+    },
+    {
+      "label": "945_a",
+      "src": "Let me imagine it...",
+      "dst": ""
+    },
+    {
+      "label": "945_b",
+      "src": "This is the spot!",
+      "dst": ""
+    },
+    {
+      "label": "945_c",
+      "src": "I need to rethink it.",
+      "dst": ""
+    },
+    {
+      "label": "951",
+      "src": "I set up my tent!{TAG:0e000a0003000000}\nThat's a big first step!",
+      "dst": ""
+    },
+    {
+      "label": "951_01",
+      "src": "I set up my tent!{TAG:0e000a00000002001e00} Now I have a home\nbase for my new island life!",
+      "dst": ""
+    },
+    {
+      "label": "952",
+      "src": "{TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} can set up his place now!",
+      "dst": ""
+    },
+    {
+      "label": "953",
+      "src": "This is where the {TAG:0e000000030002000100}shop{TAG:0e00000003000200ffff} will go!{TAG:0e000a0003000000}\nI bet this island is about to\nbecome a whole lot livelier!",
+      "dst": ""
+    },
+    {
+      "label": "953_01",
+      "src": "This is where the {TAG:0e000000030002000100}tailor shop{TAG:0e00000003000200ffff} will go!{TAG:0e000a0003000000}\nA wave of fashion will wash over us!",
+      "dst": ""
+    },
+    {
+      "label": "954",
+      "src": "{TAG:0e000a000c000000}{TAG:0e00320003000000}{TAG:0e0073000100020000cd}'s got a place\nfor {TAG:0e0032000700100006006800690073000600680065007200} tent now!",
+      "dst": ""
+    },
+    {
+      "label": "954_01",
+      "src": "Looks like everyone has a spot\npicked out for their tents now.\nI need to get back to the plaza.",
+      "dst": ""
+    },
+    {
+      "label": "955",
+      "src": "I picked a spot for a home to be built\nin the future.{TAG:0e000a0003000000} A new island neighbor\nis potentially a new island friend!",
+      "dst": ""
+    },
+    {
+      "label": "955_01",
+      "src": "I picked a spot for a future home to\nbe built. I hope it works!",
+      "dst": ""
+    },
+    {
+      "label": "956",
+      "src": "I picked a spot for {TAG:0e000000030002000100}plot 1{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "956_01",
+      "src": "I picked a spot for {TAG:0e000000030002000100}plot 2{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "956_02",
+      "src": "I picked a spot for {TAG:0e000000030002000100}plot 3{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "957",
+      "src": "I picked a spot for the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nI hope lots of folks come by to visit.",
+      "dst": ""
+    },
+    {
+      "label": "958",
+      "src": "I picked a spot for a {TAG:0e000000030002000100}bridge{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nLet the land connect!",
+      "dst": ""
+    },
+    {
+      "label": "959",
+      "src": "I picked a spot for an {TAG:0e000000030002000100}incline{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\nThat's a step-up for this island!",
+      "dst": ""
+    },
+    {
+      "label": "960",
+      "src": "I've picked a spot for my home!\nStarting tomorrow, I'll be getting\na fresh start in a new location.",
+      "dst": ""
+    },
+    {
+      "label": "960_01",
+      "src": "I've picked a new place for\n{TAG:0e0073000100020000cd}'s home! I sure\nhope {TAG:0e00320007000e000400680065000600730068006500} likes it.",
+      "dst": ""
+    },
+    {
+      "label": "960_02",
+      "src": "I've picked a new location\nfor the {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "960_03",
+      "src": "I've picked a new location\nfor the {TAG:0e000000030002000100}shop{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "960_04",
+      "src": "I've picked a new location\nfor the {TAG:0e000000030002000100}tailor shop{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "960_05",
+      "src": "I picked a new location for\nthe {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}! I hope we get\neven more visitors now!",
+      "dst": ""
+    },
+    {
+      "label": "961",
+      "src": "I picked a spot for my house!{TAG:0e000a00000002001e00}\nNow I have a home base for my\nisland adventures!",
+      "dst": ""
+    },
+    {
+      "label": "962",
+      "src": "The house is in its new location!{TAG:0e000a00000002001e00}\nIt's so cool that I can move\neven in my dreams!",
+      "dst": ""
+    },
+    {
+      "label": "963",
+      "src": "I set up a new {TAG:0e000000030002000100}bridge{TAG:0e00000003000200ffff}!{TAG:0e000a00000002001e00} Let the land\nconnect, even in my dreams!",
+      "dst": ""
+    },
+    {
+      "label": "964",
+      "src": "I set up a new {TAG:0e000000030002000100}incline{TAG:0e00000003000200ffff}!{TAG:0e000a00000002001e00} That's a\nstep-up, even in my dreams!",
+      "dst": ""
+    },
+    {
+      "label": "990",
+      "src": "I'm searching for treasure right now,{TAG:0e000a0002000000}\nso I'll look for a good place for this\nsome other time.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "Oops! There goes my phone again.",
+      "dst": ""
+    },
+    {
+      "label": "1105",
+      "src": "{TAG:0e008c001600020000cd}",
+      "dst": ""
+    },
+    {
+      "label": "1106",
+      "src": "Welcome!",
+      "dst": ""
+    },
+    {
+      "label": "1110_01",
+      "src": "{TAG:0e0028000d00040000cd0000}{TAG:0e000a0006000000}Wow, I've sure been in a lot of\nstretching sessions{TAG:0e006e0000000000}{TAG:0f000a000600}{TAG:0e000a00000002003c00}{TAG:0e0028001e00040000cd0000}{TAG:0e000a00080004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "1110_02",
+      "src": "{TAG:0e0028000000040000cd0000}I could probably use these moves\nwhenever I want{TAG:0e006e0000000000}{TAG:0e000a00000002002800} Yeah, I learned\nstretching {TAG:0e000000030002000100}Reactions{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "1303_01",
+      "src": "{TAG:0e0028003100040000cd0000}It's so wonderful to be surrounded\nby the sounds of nature...",
+      "dst": ""
+    },
+    {
+      "label": "1303_02",
+      "src": "{TAG:0e0028003100040000cd0000}Sometimes it's great to be where\nyou can hear excitement happening\nall around you...",
+      "dst": ""
+    },
+    {
+      "label": "1303_03",
+      "src": "{TAG:0e0028003100040000cd0000}There is so much to hear in the\nworld...so many different sounds...",
+      "dst": ""
+    },
+    {
+      "label": "1304_01",
+      "src": "I could fill someone's home with\nthese sounds!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}In Decorating Mode,\nI'd just have to press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "1304_02",
+      "src": "These {TAG:0e000000030002000100}soundscapes {TAG:0e00000003000200ffff}could really liven\nup a home!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}In Decorating Mode, I'd\njust have to press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "1304_03",
+      "src": "Any {TAG:0e000000030002000100}soundscape{TAG:0e00000003000200ffff} can be great in the\nright home!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}In Decorating Mode, I'd\njust have to press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "1305_01",
+      "src": "Now I can use {TAG:0e000000030002000100}DIY-crafted items{TAG:0e00000003000200ffff} too!{TAG:0e000a0002000000}\nThe \"handmade\" touch is really going\nto make a lot of clients happy!",
+      "dst": ""
+    },
+    {
+      "label": "1305_02",
+      "src": "Now I can suggest {TAG:0e000000030002000100}two-story homes{TAG:0e00000003000200ffff}\nto my clients!{TAG:0e000a0002000000} Things are looking up,\nand so are my clients.",
+      "dst": ""
+    },
+    {
+      "label": "1306",
+      "src": "I'm still on the clock. I shouldn't\nleave without saying something.",
+      "dst": ""
+    },
+    {
+      "label": "1306_01",
+      "src": "I shouldn't leave without notice.",
+      "dst": ""
+    },
+    {
+      "label": "1307",
+      "src": "Looks like I can't shop while I'm\ntouring the place...",
+      "dst": ""
+    },
+    {
+      "label": "1308",
+      "src": "It's a brand-new day.{TAG:0e000a0002000000} I'm gonna\nmake it another great one!",
+      "dst": ""
+    },
+    {
+      "label": "1309_01",
+      "src": "{TAG:0e0028003100040000cd0000}I can use {TAG:0e000000030002000100}bugs {TAG:0e00000003000200ffff}now!{TAG:0e000a00000002002800} Bugs I catch can\nbe set free to roam my clients' yards.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1310_01",
+      "src": "{TAG:0e0028003100040000cd0000}I can use {TAG:0e000000030002000100}hybrid flowers {TAG:0e00000003000200ffff}now!{TAG:0e000a00000002002800} Using\nlots of plants could bring some\ncolor to my clients' yards...{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1313",
+      "src": "Alright! We reached\nour donation goal!",
+      "dst": ""
+    },
+    {
+      "label": "1314",
+      "src": "I learned recipes for a {TAG:0e000000030002000100}pillar{TAG:0e00000003000200ffff} and two\nkinds of {TAG:0e000000030002000100}island counter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028003100040000cd0000} I wonder how\nI should use them.",
+      "dst": ""
+    },
+    {
+      "label": "1315",
+      "src": "Now I can use {TAG:0e000000030002000100}Nook Shopping items{TAG:0e00000003000200ffff}\nas well!{TAG:0e000a0002000000} That broadens my range\nof design possibilities.",
+      "dst": ""
+    },
+    {
+      "label": "1316",
+      "src": "Now I can {TAG:0e000000030002000100}redesign the homes of\nother residents{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I should stop by\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} later.",
+      "dst": ""
+    },
+    {
+      "label": "1317_01",
+      "src": "Awesome!{TAG:0e000a0002000000} I'm a {TAG:0e000000030002000100}Promising Designer{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\nNext up:{TAG:0e000a0001000000} designing some smiles!",
+      "dst": ""
+    },
+    {
+      "label": "1317_02",
+      "src": "Whoa!{TAG:0e000a0002000000} I'm a {TAG:0e000000030002000100}Breakout Designer{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} Time\nto show the world what I can do!",
+      "dst": ""
+    },
+    {
+      "label": "1317_03",
+      "src": "Sweet!{TAG:0e000a0002000000} I'm a {TAG:0e000000030002000100}Famous Designer{TAG:0e00000003000200ffff} now!{TAG:0e000a00000002002800}\nI'm somebody!{TAG:0e000a0001000000} I'm really somebody!",
+      "dst": ""
+    },
+    {
+      "label": "1317_04",
+      "src": "Oh yeah!{TAG:0e000a0002000000} I'm a {TAG:0e000000030002000100}Superstar Designer{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\nI have truly ARRIVED!",
+      "dst": ""
+    },
+    {
+      "label": "1317_05",
+      "src": "Yes!{TAG:0e000a0002000000} I'm a {TAG:0e000000030002000100}Legendary Designer{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\nIt was only a matter of time.",
+      "dst": ""
+    },
+    {
+      "label": "1317_06",
+      "src": "At last,{TAG:0e000a0002000000} I'm a {TAG:0e000000030002000100}GOAT Designer{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} Who's\nthe greatest of all time?{TAG:0e000a0002000000} Yep!{TAG:0e000a0001000000} Me!",
+      "dst": ""
+    },
+    {
+      "label": "1318",
+      "src": "With the {TAG:0e000000030002000100}Room Sketch {TAG:0e00000003000200ffff}app,{TAG:0e000a0002000000} I can\npractice my interior decorating {TAG:0e000a0002000000}and\ntake my designs to the next level!",
+      "dst": ""
+    },
+    {
+      "label": "1320",
+      "src": "I learned a few dance {TAG:0e000000030002000100}Reactions{TAG:0e00000003000200ffff}!{TAG:0e000a0003000000}\n{TAG:0e0028004b00040001cd0000}I can't wait to bust out these moves!",
+      "dst": ""
+    },
+    {
+      "label": "1321",
+      "src": "Alright!{TAG:0e000a0002000000} I've put all the materials that\n{TAG:0e000000030002000300}Niko {TAG:0e00000003000200ffff}needs into the box!",
+      "dst": ""
+    },
+    {
+      "label": "1322",
+      "src": "Maybe it's time to wrap up this party\nand return to the office.",
+      "dst": ""
+    },
+    {
+      "label": "1322_a",
+      "src": "Go back to the office.",
+      "dst": ""
+    },
+    {
+      "label": "1322_b",
+      "src": "Nah, stay here.",
+      "dst": ""
+    },
+    {
+      "label": "1323",
+      "src": "Alright! We reached\nour donation goal!",
+      "dst": ""
+    },
+    {
+      "label": "1403_b",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "1501",
+      "src": "{TAG:0e00640008000000}Hey, everyone!{TAG:0e000a00000002001e00} ♪ {TAG:0e000000030002000300}DJ KK{TAG:0e00000003000200ffff} is on the\nturntables!{TAG:0e000a00000002001e00} Time to bust moves\nuntil you run out of moves! ♪{TAG:0f0064000800}{TAG:0e000a0007000400b4000000}",
+      "dst": ""
+    },
+    {
+      "label": "1601",
+      "src": "I need to finish decorating first, then\nI can report back to {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}...",
+      "dst": ""
+    },
+    {
+      "label": "1701",
+      "src": "I wonder what this mannequin is for{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1702",
+      "src": "It doesn't look like I can borrow\nan outfit{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1801",
+      "src": "I wonder what this is{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1901",
+      "src": "What should I do?",
+      "dst": ""
+    },
+    {
+      "label": "1901_a",
+      "src": "Change outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1901_b",
+      "src": "Return outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1901_c",
+      "src": "Read info.",
+      "dst": ""
+    },
+    {
+      "label": "1901_d",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "1902",
+      "src": "What should I do?",
+      "dst": ""
+    },
+    {
+      "label": "1902_a",
+      "src": "Change outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1902_b",
+      "src": "Borrow outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1902_c",
+      "src": "Read info.",
+      "dst": ""
+    },
+    {
+      "label": "1902_d",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "1902_01",
+      "src": "I guess I can't borrow an outfit while\nI'm transformed{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1902_02",
+      "src": "I guess I can't borrow an outfit while\nI'm wearing a wet suit{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1903",
+      "src": "I think I need to return the hotel\noutfit before I can change what's\non the mannequin{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1903_a",
+      "src": "Return outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1903_b",
+      "src": "Stay this way.",
+      "dst": ""
+    },
+    {
+      "label": "1904",
+      "src": "What should I do?",
+      "dst": ""
+    },
+    {
+      "label": "1904_a",
+      "src": "Return outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1904_b",
+      "src": "Read info.",
+      "dst": ""
+    },
+    {
+      "label": "1904_c",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "1905",
+      "src": "What should I do?",
+      "dst": ""
+    },
+    {
+      "label": "1905_a",
+      "src": "Borrow outfit.",
+      "dst": ""
+    },
+    {
+      "label": "1905_b",
+      "src": "Read info.",
+      "dst": ""
+    },
+    {
+      "label": "1905_c",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "No reply{TAG:0e006e0000000000} Maybe they\naren't nearby?",
+      "dst": ""
+    },
+    {
+      "label": "2002",
+      "src": "No response{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2003",
+      "src": "Seems like the megaphone\nis getting feedback{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2004",
+      "src": "Seems I can't use the megaphone\nwhen I'm playing with others{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2005",
+      "src": "Seems I can't use the megaphone\nwhen I'm connected with others{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2006",
+      "src": "I'll hold off on using the megaphone,\nbecause company might come over{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2007",
+      "src": "I guess there aren't any snowfolk\naround this time of year{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2009",
+      "src": "Maybe snowfolk can't answer{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2100",
+      "src": "Should I contact {TAG:0e000000030002000300}Resetti {TAG:0e00000003000200ffff}to reset\nthis area?",
+      "dst": ""
+    },
+    {
+      "label": "2100_a",
+      "src": "Contact him.",
+      "dst": ""
+    },
+    {
+      "label": "2100_b",
+      "src": "Nah, not now.",
+      "dst": ""
+    },
+    {
+      "label": "2101",
+      "src": "I've got company, so I'll ask him to\ndo a reset later.",
+      "dst": ""
+    },
+    {
+      "label": "2102",
+      "src": "I don't know when someone might\nvisit,{TAG:0e000a0002000000} so I'll have him do a reset later!",
+      "dst": ""
+    },
+    {
+      "label": "2103",
+      "src": "There's no space around here\nfor {TAG:0e000000030002000300}Resetti{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "2104",
+      "src": "You can't call {TAG:0e000000030002000300}Resetti {TAG:0e00000003000200ffff}now!",
+      "dst": ""
+    },
+    {
+      "label": "2105",
+      "src": "You can't call {TAG:0e000000030002000300}Resetti {TAG:0e00000003000200ffff}here!",
+      "dst": ""
+    },
+    {
+      "label": "2200",
+      "src": "I should talk with {TAG:0e000000030002000300}Leilani {TAG:0e00000003000200ffff}first{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2200_01",
+      "src": "I shouldn't enter without permission.",
+      "dst": ""
+    },
+    {
+      "label": "2201",
+      "src": "I have company right now, so I can\nvisit guest rooms later.",
+      "dst": ""
+    },
+    {
+      "label": "2202",
+      "src": "I might have company coming over,\nso I can visit guest rooms later.",
+      "dst": ""
+    },
+    {
+      "label": "2203",
+      "src": "I should be socializing, so I think I'll\nspend my time elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "2300",
+      "src": "Where should I go?",
+      "dst": ""
+    },
+    {
+      "label": "2300_a",
+      "src": "Back to the lobby.",
+      "dst": ""
+    },
+    {
+      "label": "2300_b",
+      "src": "Visit another room.",
+      "dst": ""
+    },
+    {
+      "label": "2300_c",
+      "src": "Stay here.",
+      "dst": ""
+    }
+  ]
+}

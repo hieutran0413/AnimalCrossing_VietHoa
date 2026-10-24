@@ -1,0 +1,546 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_PhoneApp2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "dummy",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "                      {TAG:0e000a000c000000}{TAG:0e00640002000000}{TAG:0e00640005000000}See ya!{TAG:0f0064000500}{TAG:0f0064000200}{TAG:0e000a000700040014000000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e000a000c000000}                     {TAG:0e00640005000000}{TAG:0e000000020002009600}Hiya!{TAG:0e000000020002006400}{TAG:0e000a00070004002d000000}{TAG:0e00000004000000}Thanks for callin'.{TAG:0e000a00000002001e00} This is the\n{TAG:0e000a0001000000}{TAG:0e000000030002000100}Rescue Service {TAG:0e00000003000200ffff}hotline.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e00640005000000}One sec,{TAG:0e000a0002000000} you are{TAG:0e006e0000000000}{TAG:0f0064000500}{TAG:0e000a00070004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "{TAG:0e00640005000000}Your current location is{TAG:0e006e0000000000}{TAG:0f0064000500}{TAG:0e000a00070004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e00640005000000}Ah, for cryin' out loud! {TAG:0e000a00000002001e00}I can't make\nheads or tails of this signal. {TAG:0e000a0002000000}Looks\nlike my kid brother's handwriting{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e00640005000000}Listen, pal{TAG:0e006e0000000000}{TAG:0e000a0002000000}you got a visitor?{TAG:0e000a0002000000}\nSomebody pop over to shoot the\nbreeze? Pick fruit or whatnot?{TAG:0e00000004000000}Let me spell it out. {TAG:0e000a0002000000}Too many signals,\nand the system don't work right.{TAG:0e000a0002000000}\nLike Sonny after too much java{TAG:0e006e0000000000}{TAG:0e00000004000000}If ya got yourself an emergency,{TAG:0e000a00000002001e00}\nopen the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}menu and pick\n{TAG:0e000000030002000100}End Session{TAG:0e00000003000200ffff}, will ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "{TAG:0e00640005000000}Oh, I think I see what's wrong.{TAG:0e000a0002000000}\nYou doin' some sightseein'? {TAG:0e000a0002000000}Visiting\nsomebody else's island, maybe?\nLemme tell you about me. {TAG:0e000a0002000000}I like it\nsimple. {TAG:0e000a0002000000}Too many signals zippin'\naround makes things{TAG:0e006e0000000000}less simple.{TAG:0e00000004000000}If you really need help, {TAG:0e000a00000002001e00}you gotta\ngo choose {TAG:0e000000030002000100}Return to my island {TAG:0e00000003000200ffff}on\nthe {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}menu, capisce?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e00640005000000}Stop. {TAG:0e000a0002000000}You ain't even outside,{TAG:0e000a0002000000} are ya?{TAG:0e00000004000000}Here's the deal, pal. {TAG:0e000a0002000000}This service\ndon't work if you're indoors.{TAG:0e00000004000000}It ain't rocket science. {TAG:0e000a0002000000}I can't come\ngrab you if I got rafters and beams\nin the way. {TAG:0e000a0002000000}I ain't a miracle worker!{TAG:0e00000004000000}So, {TAG:0e000a0002000000}ya want my help,{TAG:0e000a0002000000} I'm gonna need\nya to {TAG:0e000a0002000000}step outside, OK?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e00640005000000}Here we go! {TAG:0e000a0002000000}This is\n{TAG:0e006e0001000000} from\n{TAG:0e006e0021000000}, right?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e00640005000000}Let's see{TAG:0e006e0000000000} Ah!{TAG:0e000a0002000000} {TAG:0e00320003000000}{TAG:0e006e0001000000}\non {TAG:0e006e0021000000}, right?\n{TAG:0e0028002500040001cd0000}{TAG:0e000a00000002001e00}Nice to hear from ya.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_03",
+      "src": "{TAG:0e00640005000000}Hang on{TAG:0e006e0000000000}{TAG:0e000a0002000000} Oh, {TAG:0e006e0001000000}.{TAG:0e000a0002000000}\nYou in hot water AGAIN?{TAG:0e0028002500040001cd0000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_04",
+      "src": "{TAG:0e00640005000000}Here we go! {TAG:0e000a0002000000}This is\n{TAG:0e006e0001000000} from\n{TAG:0e006e0022000000}, right?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "021_05",
+      "src": "{TAG:0e00640005000000}Let's see{TAG:0e006e0000000000} Ah!{TAG:0e000a0002000000} {TAG:0e00320003000000}{TAG:0e006e0001000000}\non {TAG:0e006e0022000000}, right?\n{TAG:0e0028002500040001cd0000}{TAG:0e000a00000002001e00}Nice to hear from ya.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e00640005000000}Hey, pal.{TAG:0e000a0002000000} First-time user, eh?{TAG:0e000a0002000000} Let's\ngetcha caught up on all the whys\nand wherefores and whatnots.{TAG:0e00000004000000}Let's say you've got yourself stuck\nsomewhere.{TAG:0e000a0002000000} No judgment. Stuff just\nhappens.{TAG:0e000a0002000000} And we're here to help.{TAG:0e00000004000000}Give us a call, and we'll be on-site\nfaster than you can say \"earthworm\nsmoothie.\"{TAG:0e000a0002000000} Getcha someplace safe.{TAG:0e00000004000000}Don't ask me how it all works.{TAG:0e000a0002000000} Trade\nsecrets and such.{TAG:0e000a0002000000} Just know that\nwe're here for ya.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_01",
+      "src": "{TAG:0e00640005000000}Pretty basic system here—rescues\ngo for {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles.{TAG:0e000a0002000000} You in?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_01_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes! Help!",
+      "dst": ""
+    },
+    {
+      "label": "023_01_b",
+      "src": "{TAG:0e0028002700040001cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "023_02",
+      "src": "{TAG:0e00640005000000}It's {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles per rescue.{TAG:0e000a0002000000}\nWhaddaya say?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_02_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes! Help!",
+      "dst": ""
+    },
+    {
+      "label": "023_02_b",
+      "src": "{TAG:0e0028002700040001cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "023_03",
+      "src": "{TAG:0e00640005000000}You know, {TAG:0e006e0001000000}.{TAG:0e000a00000002002800} You\nwere short on miles last time you\ncalled.{TAG:0e000a0002000000} Hope you got that sorted{TAG:0e006e0000000000}{TAG:0e00000004000000}Fee's {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles.{TAG:0e000a0002000000} You in?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "023_03_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes! Help!",
+      "dst": ""
+    },
+    {
+      "label": "023_03_b",
+      "src": "{TAG:0e0028002700040001cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "{TAG:0e00640005000000}What, seriously?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "031_02",
+      "src": "{TAG:0e00640005000000}Huh? {TAG:0e000a0002000000}No deal?{TAG:0e000a00000002002800} Hey, listen{TAG:0e006e0000000000}{TAG:0e000a0002000000} No one\ncares if you were short on miles\nbefore.{TAG:0e000a0002000000} Not an issue—capisce?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "032_01",
+      "src": "{TAG:0e00640005000000}If you're in a jam,{TAG:0e000a0002000000} just say the word!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "032_02",
+      "src": "{TAG:0e00640005000000}You really need help? {TAG:0e000a0002000000}Let's be\nclear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I don't care if you got\nNook Miles or not.{TAG:0e00000004000000}If you're in a tough spot,{TAG:0e000a0002000000} I'm your\nmole.{TAG:0e000a00000002002800} Got it?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "041_01",
+      "src": "{TAG:0e00640005000000}Nice! {TAG:0e000a0004000000}OK, let's make it official.\n{TAG:0e000a0002000000}Show me the {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "041_02",
+      "src": "{TAG:0e00640005000000}There ya go. {TAG:0e000a0004000000}And since you're all\nset with your {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles this time,{TAG:0e000a0001000000}\nI'll just take 'em up front!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "042_01",
+      "src": "{TAG:0e00640005000000}Smart kid!{TAG:0e000a0003000000} It's {TAG:0e000000030002000100}100 {TAG:0e00000003000200ffff}miles, {TAG:0e000a0002000000}so let's\nget that squared away{TAG:0e006e0000000000}{TAG:0f0064000500}{TAG:0e000a00070004004b000000}",
+      "dst": ""
+    },
+    {
+      "label": "042_02",
+      "src": "{TAG:0e000a000a000000}{TAG:0e000a000c000000}{TAG:0e0028001c00040001cd0000}{TAG:0e00640005000000}　　　{TAG:0e000000020002009600}WAIT A MINUTE!{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e00000004000000}{TAG:0e0028000000040001cd0000}What're you tryin' to pull here?{TAG:0e000a00000002002800}\nYou're a little short on miles, there.{TAG:0e00000004000000}Hmph. {TAG:0e000a0002000000}Guess I just leave you there{TAG:0e006e0000000000}{TAG:0e000a0004000000}\nEh, just kiddin'! What kinda mole'd\ndo that? {TAG:0e000a0002000000}This one's on the house!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "042_03",
+      "src": "{TAG:0e000a000a000000}{TAG:0e000a000c000000}{TAG:0e0028001c00040001cd0000}　　　　　　{TAG:0e00640005000000}{TAG:0e000000020002009600}WAHHH!{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e00000004000000}{TAG:0e0028000000040001cd0000}You gotta be kiddin' me! {TAG:0e000a00000002002800}You're short\non miles again, bright eyes?{TAG:0e00000004000000}Poached earthworms! {TAG:0e000a0002000000}What a day{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nEh, don't worry none.{TAG:0e000a00000002002800} I ain't gonna\nleave ya hanging. {TAG:0e000a0002000000}This one's on me.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "042_04",
+      "src": "{TAG:0e00640005000000}But since I'm doin' you a favor,{TAG:0e000a0002000000}\nI choose where to drop ya.{TAG:0e000a0002000000}\nNo negotiatin'.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e00640005000000}One more thing.{TAG:0e000a0002000000} Since you're not\ntraveling alone,{TAG:0e000a00000002001e00} I gotta send ya\nto the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}. Regs, you know?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_01",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI take ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_01_a",
+      "src": "Home.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_c",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_d",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "044_02",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI take ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_02_a",
+      "src": "My tent.",
+      "dst": ""
+    },
+    {
+      "label": "044_02_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "044_02_c",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "044_02_d",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "044_03",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI take ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "044_03_a",
+      "src": "Home.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_c",
+      "src": "The shop.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_d",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "044_03_e",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e00640005000000}OK, pal. {TAG:0e000a0002000000}Here's the deal. {TAG:0e000a0002000000}You haven't\nsettled on a place to live yet{TAG:0e006e0000000000}{TAG:0e00000004000000}So that means I don't know where\nto drop ya. {TAG:0e000a0002000000}Wanna give me a hint?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "045_a",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "045_b",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "045_c",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e00640005000000}OK, pal. {TAG:0e000a0002000000}Here's the deal. {TAG:0e000a0002000000}You haven't\nsettled on a place to live yet{TAG:0e006e0000000000}{TAG:0e00000004000000}So that means I don't know where\nto drop ya. {TAG:0e000a0002000000}Wanna give me a hint?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "046_a",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "046_b",
+      "src": "The shop.",
+      "dst": ""
+    },
+    {
+      "label": "046_c",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "046_d",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "{TAG:0e00640005000000}Now that that's settled,{TAG:0e000a0002000000} where can\nI send ya?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "047_a",
+      "src": "My tent.",
+      "dst": ""
+    },
+    {
+      "label": "047_b",
+      "src": "The plaza.",
+      "dst": ""
+    },
+    {
+      "label": "047_c",
+      "src": "The shop.",
+      "dst": ""
+    },
+    {
+      "label": "047_d",
+      "src": "The airport.",
+      "dst": ""
+    },
+    {
+      "label": "047_e",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "048",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Huh? {TAG:0e000a0003000000}You there, champ? {TAG:0e000a0001000000}I see\nyou been doin' some sightseeing,\nright?{TAG:0e00000004000000}Problem is, I can't get map data for\nthat island. {TAG:0e000a0002000000}So I'm gonna have to\ndrop you {TAG:0e000000030002000100}where the planes land{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nThat work for you?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "048_a",
+      "src": "Guess it'll have to!",
+      "dst": ""
+    },
+    {
+      "label": "048_b",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "048_01",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Huh? {TAG:0e000a0003000000}You there, champ? {TAG:0e000a0001000000}You're\ndoin' some sightseeing, right?{TAG:0e00000004000000}Thing is, there's no map data where\nyou are.{TAG:0e000a0002000000} Is it OK if I drop you {TAG:0e000000030002000100}where\nthe boat's docked on that island{TAG:0e00000003000200ffff}?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "048_01_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "048_01_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "049",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Huh? Hey there, champ. Looks like\nyou're on one of them {TAG:0e000000030002000100}May Day Tours\n{TAG:0e00000003000200ffff}{TAG:0e000000030002000300}Tom Nook {TAG:0e00000003000200ffff}set up.{TAG:0e00000004000000}And ya got yourself a Mayday-type\nsituation!{TAG:0e000a0002000000} Regs say I gotta reset and\ndrop ya {TAG:0e000000030002000100}where the planes land{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} OK?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "049_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "049_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "049_01",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Huh? Hey there, champ. Looks like\nyou're on one of them {TAG:0e000000030002000100}May Day Tours\n{TAG:0e00000003000200ffff}{TAG:0e000000030002000300}Tom Nook {TAG:0e00000003000200ffff}set up.{TAG:0e00000004000000}Regs say I gotta reset and drop ya\n{TAG:0e000000030002000100}where the planes land{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} So buckle up!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "049_02",
+      "src": "{TAG:0e00640005000000}This is weird. {TAG:0e000a0002000000}'Scuse me, champ.{TAG:0e000a0002000000}\nYou're a bit off the grid, ain't ya?{TAG:0e000a00000002002800}\nHard to pinpoint your location{TAG:0e006e0000000000}\nHuh. {TAG:0e000a0002000000}Looks like I'll have to drop ya\nat the {TAG:0e000000030002000100}nearest plaza {TAG:0e00000003000200ffff}to be safe.{TAG:0e000a0002000000}\nYou OK with that?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "049_02_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "049_02_b",
+      "src": "{TAG:0e0028002700040001cd0000}Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "049_03",
+      "src": "{TAG:0e00640005000000}Thanks for the confirmation. {TAG:0e000a0002000000}I'll go\nahead and drop ya off at the plaza\non the {TAG:0e006e0020000000} you're on.{TAG:0e00000004000000}And since regs are dictating your\ndestination, there's no charge.{TAG:0e000a0002000000}\nSave those miles for a rainy day!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_01",
+      "src": "{TAG:0e00640005000000}Your tent? {TAG:0e000a0002000000}Sure thing.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_02",
+      "src": "{TAG:0e00640005000000}Home sweet home? {TAG:0e000a0002000000}You got it, boss.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_03",
+      "src": "{TAG:0e00640005000000}The plaza? {TAG:0e000a0002000000}No prob.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_04",
+      "src": "{TAG:0e00640005000000}The island shop? {TAG:0e000a0002000000}Piece of mud pie.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_05",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "050_06",
+      "src": "{TAG:0e00640005000000}You got it!{TAG:0e000a00000002001e00} Ready, set, {TAG:0e000a0002000000}goooooooooo!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "050_07",
+      "src": "{TAG:0e00640005000000}The airport, huh? {TAG:0e000a0002000000}You got it, pal.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "051_01",
+      "src": "{TAG:0e00640005000000}What am I workin' with here{TAG:0e006e0000000000}?\n{TAG:0e000000020002004b00}Guess I press this doohickey{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "051_02",
+      "src": "{TAG:0e00640005000000}Easy does it, {TAG:0e000000030002000300}Don{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}\n{TAG:0e000000020002004b00}Pick a button. {TAG:0e000a0002000000}What's the worst that happens?{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "051_03",
+      "src": "{TAG:0e00640005000000}I'm a {TAG:0e000000030002000300}Resetti{TAG:0e00000003000200ffff}. I got this{TAG:0e006e0000000000}\n{TAG:0e000000020002004b00}Can I make the font bigger?{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e00640005000000}Sure. {TAG:0e000a0002000000}Let's roll the dice.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e000a000c000000}　　 {TAG:0e00640002000000}{TAG:0e00640005000000}{TAG:0e000000020002009600}Here goes nothin'!{TAG:0e000000020002006400}{TAG:0f0064000500}{TAG:0f0064000200}{TAG:0e000a00080004001e000000}",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e00640005000000}Open your eyes, kid! {TAG:0e000a0002000000}Trip's over!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e00640005000000}Oh yeah. {TAG:0e000a0001000000}One last thing{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "063",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "063_01",
+      "src": "{TAG:0e00640005000000}So I'm a big fan of, {TAG:0e000a0001000000}you know,{TAG:0e000a0001000000}\nlanguage. {TAG:0e000a0002000000}Think about it a lot.{TAG:0e000a0002000000} Even\nwrote some alphabet fanfiction.\nSpoiler—the letter \"I\" MIGHT be\nbased on a certain ruggedly\nhandsome mole.{TAG:0e000a00000002002800} Wink, wink.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "063_02",
+      "src": "{TAG:0e00640005000000}Ya know how people say {TAG:0e000a0002000000}\"I could care\nless\" when what they really mean\n{TAG:0e000a0001000000}is that they COULDN'T care less?{TAG:0e00000004000000}You know, {TAG:0e000a0001000000}'cause their care tank's\nempty? {TAG:0e000a0002000000}That bugs me.{TAG:0e000a0002000000} But I'm doin'\nyoga 'n stuff.{TAG:0e000a00000002002800} Tryin' to get centered.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "063_03",
+      "src": "{TAG:0e00640005000000}This cousin of mine {TAG:0e000a0001000000}always says\n{TAG:0e000a0002000000}\"it takes two to tangle\" {TAG:0e000a0001000000}instead of\n\"two to tango.\"{TAG:0e00000004000000}I've tried correctin' him, {TAG:0e000a0001000000}but it's no\ngood. {TAG:0e000a00000002002800}Doesn't know a thing about\ndancin' OR math.\nHe also says {TAG:0e000a0001000000}\"hit the snail on the\nhead,\" {TAG:0e000a0002000000}but I think that's on purpose.{TAG:0e000a00000002002800}\nKid loves a game of Smack the Snail.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "064",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "064_01",
+      "src": "{TAG:0e00640005000000}So I'm a big fan of, {TAG:0e000a0001000000}you know,{TAG:0e000a0001000000}\nlanguage. {TAG:0e000a0002000000}Think about it a lot.{TAG:0e000a0002000000} Even\nwrote some alphabet fanfiction.\nSpoiler—the letter \"I\" MIGHT be\nbased on a certain ruggedly\nhandsome mole.{TAG:0e000a00000002002800} Wink, wink.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "064_02",
+      "src": "{TAG:0e00640005000000}Ya know how people say {TAG:0e000a0002000000}\"I could care\nless\" when what they really mean\n{TAG:0e000a0001000000}is that they COULDN'T care less?{TAG:0e00000004000000}You know, {TAG:0e000a0001000000}'cause their care tank's\nempty? {TAG:0e000a0002000000}That bugs me.{TAG:0e000a0002000000} But I'm doin'\nyoga 'n stuff.{TAG:0e000a00000002002800} Tryin' to get centered.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "064_03",
+      "src": "{TAG:0e00640005000000}You're using the {TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff} in\nResident Services every day to earn\nmiles, right?{TAG:0e000a00000002002800} That's, like, the basics.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "065",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "065_01",
+      "src": "{TAG:0e00640005000000}Usin' the Rescue Service for free\nleft and right{TAG:0e006e0000000000} Who d'ya think\nyou are, pal?!{TAG:0e00000004000000}Bah.{TAG:0e000a0002000000} It's a free lunch, but ya get\nwhat ya pay for!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "{TAG:0e00640005000000}Heh. Somethin' seem different?{TAG:0e000a00000002001e00}\nI figured you'd notice.{TAG:0e00000004000000}Yeah, {TAG:0e000a0002000000}you're one sharp\ncookie, {TAG:0e006e0001000000}.{TAG:0e00000004000000}Here's the skinny. {TAG:0e000000030002000300}Rese{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}the, uh,\nservice operator{TAG:0e000a0002000000} is sorta on a break\nright now.{TAG:0e00000004000000}I'm stepping in for him. {TAG:0e000a0002000000}Think of me\nas a substitute teacher, if ya like.{TAG:0e00000004000000}I ain't what you'd call {TAG:0e000a0001000000}a high-society\nmole, so sorry if I'm a bit, uh,{TAG:0e000a00000002002800} rough\naround the edges.\nNow then, {TAG:0e000a0001000000}ahem{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "2002",
+      "src": "{TAG:0e00640005000000}Heh. Somethin' seem different?{TAG:0e000a00000002001e00}\nI figured you'd notice.{TAG:0e00000004000000}Yeah, {TAG:0e000a0002000000}you're one sharp\ncookie, {TAG:0e006e0001000000}.{TAG:0e00000004000000}Here's the skinny.{TAG:0e000a0002000000} {TAG:0e000000030002000300}Rese{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} The, uh,\nservice operator is away on some\nother business for the time bein'.{TAG:0e00000004000000}I'm stepping in for him. {TAG:0e000a0002000000}Think of me\nas a substitute teacher, if ya like.{TAG:0e00000004000000}I ain't what you'd call a high-society\nmole, so sorry if I'm a bit, uh,{TAG:0e000a00000002002800} rough\naround the edges.{TAG:0e00000004000000}Now then, {TAG:0e000a0001000000}ahem{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    }
+  ]
+}

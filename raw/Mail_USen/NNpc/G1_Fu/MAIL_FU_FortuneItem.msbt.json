@@ -1,0 +1,56 @@
+{
+  "archive": "Mail_EUen",
+  "file": "NNpc/G1_Fu/MAIL_FU_FortuneItem.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "To {TAG:0e006e0003000000},",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Dear {TAG:0e006e0003000000},",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "Just a little note to let you know\nthat this is the gift I wanted to\ngive you the other day. It's nothing\nmuch, but I hope you like it!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "Remember when I ran into you the\nother day, and there was that gift\nI couldn't give you? Well, here it is!\nI hope you enjoy it!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "So sorry about the other day!\nI know it can be stressful when\nsomeone suddenly tries to give you\nsomething you weren't expecting.\nHopefully this is a little easier.\nEnjoy!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "–{TAG:0e006e000a000000}",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "From {TAG:0e006e000a000000}",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "Your friend, {TAG:0e006e000a000000}",
+      "dst": ""
+    }
+  ]
+}

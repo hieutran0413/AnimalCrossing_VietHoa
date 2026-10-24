@@ -1,0 +1,156 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_Common_AmiiboError.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "You can't use amiibo when Airplane\nMode is set to ON.{TAG:0e00000004000000}Please go to Quick Settings ({TAG:0e000000030002000100}hold {TAG:0e00000003000200ffff})\nand change it to OFF, then use your\namiibo again.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "The controller you are using can't\nread amiibo.{TAG:0e00000004000000}Please use a different controller.{TAG:0e00000004000000}{TAG:0e000000030002000100}Please note that the Pro Controller\ncan't read amiibo while connected to\nthe system via wired connection.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "100_01",
+      "src": "It looks like you're trying to connect\nwith the {TAG:0e000000030002000300}Villager{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}I'm afraid you can't\ninvite them to the Roost.",
+      "dst": ""
+    },
+    {
+      "label": "100_02",
+      "src": "It looks like you're trying to connect\nwith the {TAG:0e000000030002000300}Villager{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}I'm afraid you can't\ninvite them to the campsite.",
+      "dst": ""
+    },
+    {
+      "label": "100_03",
+      "src": "It looks like you're trying to connect\nwith the {TAG:0e000000030002000300}Villager{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}I'm afraid I can't\nhelp you with that...",
+      "dst": ""
+    },
+    {
+      "label": "100_04",
+      "src": "It looks like you're trying to connect\nwith the {TAG:0e000000030002000300}Villager{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}I'm afraid you can't\ninvite them to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "This amiibo is not supported.\nPlease use an {TAG:0e000000030002000100}Animal Crossing\ncharacter's amiibo{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "That's{TAG:0e006e0000000000}not an amiibo.{TAG:0e000a00000002002800} Please use an\n{TAG:0e000000030002000100}Animal Crossing character's amiibo{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "Failed to read amiibo.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "This is the {TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} for\n{TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "It looks like you're trying to use the\n{TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} for {TAG:0e0073000100020000cd},{TAG:0e000a0002000000} but\n{TAG:0e00320007000e000400680065000600730068006500} can't be invited to the campsite.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "This is the {TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} for\n{TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "It looks like you're trying to use the\n{TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} for {TAG:0e0073000100020000cd},{TAG:0e000a0002000000} but\n{TAG:0e00320007000e000400680065000600730068006500} can't be invited to the campsite.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "This is the {TAG:0e000000030002000100}amiibo {TAG:0e00000003000200ffff}for\n{TAG:0e000000030002000300}Timmy {TAG:0e00000003000200ffff}and{TAG:0e000000030002000300} Tommy{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "It looks like you're trying to use the\n{TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff} for {TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff} and {TAG:0e000000030002000300}Tommy{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} but\nthey can't be invited to the campsite.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "Do you want to connect with {TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff}\nor {TAG:0e000000030002000300}Tommy {TAG:0e00000003000200ffff}right now?",
+      "dst": ""
+    },
+    {
+      "label": "204_a",
+      "src": "{TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "204_b",
+      "src": "{TAG:0e000000030002000300}Tommy{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "Canceled reading amiibo.{TAG:0e000a00000002002800} Do you\nwish to stop using this service?",
+      "dst": ""
+    },
+    {
+      "label": "301_a",
+      "src": "Read again.",
+      "dst": ""
+    },
+    {
+      "label": "301_b",
+      "src": "Stop.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "Would you like to try again with a\ndifferent amiibo?",
+      "dst": ""
+    },
+    {
+      "label": "302_a",
+      "src": "Yes.",
+      "dst": ""
+    },
+    {
+      "label": "302_b",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "Would you like to try again?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "Read again.",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "Stop.",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e0073000100020000cd} can be invited\nwith this {TAG:0e000000030002000100}amiibo{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "This {TAG:0e000000030002000100}amiibo {TAG:0e00000003000200ffff}can be used to invite\neither {TAG:0e000000030002000300}Cece {TAG:0e00000003000200ffff}or{TAG:0e000000030002000300} Viché{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    }
+  ]
+}

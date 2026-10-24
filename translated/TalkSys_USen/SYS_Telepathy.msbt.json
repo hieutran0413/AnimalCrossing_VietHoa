@@ -105,7 +105,7 @@
     {
       "label": "019",
       "src": "",
-      "dst": "Bạn không thể treo đồ trang trí trần\nmà không có trần! {TAG:0e000a0001000000} Hãy thử lại khi\nbạn ở trong nhà. "
+      "dst": "Bạn không thể treo đồ trang trí trần\nmà không có trần! {TAG:0e000a0001000000}Hãy thử lại khi\nbạn ở trong nhà. "
     },
     {
       "label": "020",
@@ -190,7 +190,7 @@
     {
       "label": "037",
       "src": "",
-      "dst": "Cậu đang có khách nên hãy treo dây leo {TAG:0e00320000000400000103cd} này sau."
+      "dst": "Cậu đang có khách nên hãy treo dây leo {TAG:0e00320000000400000103cd}này sau."
     },
     {
       "label": "038",
@@ -235,7 +235,7 @@
     {
       "label": "061",
       "src": "",
-      "dst": "Để mặc thiết kế tùy chỉnh trong Photopia, hãy nhấn  để thay đổi bộ, sau đó  để thay đổi trang phục!"
+      "dst": "Để mặc thiết kế tùy chỉnh trong Photopia, hãy nhấn  để thay đổi bộ, sau đó  để thay đổi trang phục!"
     },
     {
       "label": "062",
@@ -245,7 +245,7 @@
     {
       "label": "063",
       "src": "",
-      "dst": "Để mặc một họa tiết trong Photopia, nhấn\n{TAG:0e000000030002000100}  {TAG:0e00000003000200ffff} để chọn một bộ, sau đó chọn  để\nthay đổi trang phục. "
+      "dst": "Để mặc một họa tiết trong Photopia, nhấn\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}để chọn một bộ, sau đó chọn  để\nthay đổi trang phục. "
     },
     {
       "label": "064",
@@ -383,6 +383,11 @@
       "dst": "Bạn chưa đăng ký trang phục nào. "
     },
     {
+      "label": "153",
+      "src": "You can't transform while wearing a\nborrowed hotel outfit!",
+      "dst": "Bạn không thể biến hình khi đang mặc\nmượn đồ khách sạn!"
+    },
+    {
       "label": "161",
       "src": "",
       "dst": ""
@@ -455,7 +460,7 @@
     {
       "label": "410",
       "src": "",
-      "dst": "Đây có phải là công thức {TAG:0e000000030002000100} DIY {TAG:0e00000003000200ffff} không? Ta tự hỏi\nlàm sao ta có thể ghi nhớ nó... "
+      "dst": "Đây có phải là công thức {TAG:0e000000030002000100}DIY {TAG:0e00000003000200ffff}không? Ta tự hỏi\nlàm sao ta có thể ghi nhớ nó... "
     },
     {
       "label": "411",
@@ -540,7 +545,7 @@
     {
       "label": "426",
       "src": "",
-      "dst": "Đây có phải là công thức {TAG:0e000000030002000100} {TAG:0e00000003000200ffff} không? Ta tự hỏi làm sao ta có thể\nghi nhớ nó... "
+      "dst": "Đây có phải là công thức {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}không? Ta tự hỏi làm sao ta có thể\nghi nhớ nó... "
     },
     {
       "label": "427",
@@ -551,6 +556,11 @@
       "label": "428",
       "src": "",
       "dst": "Bạn không thể sử dụng cùng một hình nền như\nbức tường điểm nhấn! "
+    },
+    {
+      "label": "429",
+      "src": "You can't get changed while wearing\na borrowed hotel outfit!",
+      "dst": "Bạn không thể thay đồ khi đang mặc\nmột bộ trang phục khách sạn mượn!"
     },
     {
       "label": "430",
@@ -570,7 +580,7 @@
     {
       "label": "440",
       "src": "",
-      "dst": "Bạn đang cố gắng đặt thứ gì đó vào kho \n...mà không thể đặt vào kho! "
+      "dst": "Bạn đang cố gắng đặt thứ gì đó vào kho...mà không thể đặt vào kho! "
     },
     {
       "label": "441",
@@ -673,6 +683,26 @@
       "dst": "Bạn không thể sử dụng thiết kế tùy chỉnh để trang trí nhà của hàng xóm!"
     },
     {
+      "label": "481",
+      "src": "Someone else is editing that\ncustom design right now!",
+      "dst": "Có người khác đang chỉnh sửa nó\nthiết kế tùy chỉnh ngay bây giờ!"
+    },
+    {
+      "label": "482",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "483",
+      "src": "Just a moment. Someone is trying on\nthat custom design right now.",
+      "dst": "Chỉ một lát thôi. Có người đang cố gắng\nthiết kế tùy chỉnh đó ngay bây giờ."
+    },
+    {
+      "label": "484",
+      "src": "Another player has changed this\ndesign. You'll need to start over!",
+      "dst": "Một người chơi khác đã thay đổi điều này\nthiết kế. Bạn sẽ cần phải bắt đầu lại!"
+    },
+    {
       "label": "500",
       "src": "",
       "dst": "Túi của bạn đã đầy, vì vậy bạn không thể mang thêm gì nữa!"
@@ -765,17 +795,117 @@
     {
       "label": "805",
       "src": "",
-      "dst": "Cậu không thể gọi cho {TAG:0e0073000100020000cd} bây giờ. {TAG:0e00320007001600080048006500270073000a0053006800650027007300} đang bận chăm sóc mọi thứ ở nhà."
+      "dst": "Cậu không thể gọi cho {TAG:0e0073000100020000cd}bây giờ. {TAG:0e00320007001600080048006500270073000a0053006800650027007300}đang bận chăm sóc mọi thứ ở nhà."
     },
     {
       "label": "806",
       "src": "",
-      "dst": "Cậu không thể gọi cho {TAG:0e0073000100020000cd} bây giờ. {TAG:0e00320007001600080048006500270073000a0053006800650027007300} đang tổ chức tiệc sinh nhật tại nhà {TAG:0e0032000700100006006800690073000600680065007200}!"
+      "dst": "Cậu không thể gọi cho {TAG:0e0073000100020000cd}bây giờ. {TAG:0e00320007001600080048006500270073000a0053006800650027007300}đang tổ chức tiệc sinh nhật tại nhà {TAG:0e0032000700100006006800690073000600680065007200}!"
     },
     {
       "label": "807",
       "src": "",
-      "dst": "Cậu không thể gọi cho {TAG:0e0073000100020000cd} bây giờ. {TAG:0e00320007001600080048006500270073000a0053006800650027007300} không khỏe lúc này."
+      "dst": "Cậu không thể gọi cho {TAG:0e0073000100020000cd}bây giờ. {TAG:0e00320007001600080048006500270073000a0053006800650027007300}không khỏe lúc này."
+    },
+    {
+      "label": "900",
+      "src": "You don't have this item.",
+      "dst": "Bạn không có mặt hàng này."
+    },
+    {
+      "label": "901",
+      "src": "It looks like you {TAG:0e000000030002000100}don't have enough\n{TAG:0e00000003000200ffff}items to submit.",
+      "dst": "Có vẻ như em {TAG:0e000000030002000100}chưa đủ\n {TAG:0e00000003000200ffff}mục cần gửi."
+    },
+    {
+      "label": "902",
+      "src": "You can't submit a {TAG:0e000000030002000100}favorited{TAG:0e00000003000200ffff} item\nthat you're using...",
+      "dst": "Bạn không thể gửi mục {TAG:0e000000030002000100}yêu thích {TAG:0e00000003000200ffff}mà bạn đang sử dụng..."
+    },
+    {
+      "label": "903",
+      "src": "You can't submit an item\nthat you're using...",
+      "dst": "Bạn không thể gửi một mục\nmà bạn đang sử dụng..."
+    },
+    {
+      "label": "904",
+      "src": "You can't submit a {TAG:0e000000030002000100}favorited{TAG:0e00000003000200ffff} item...",
+      "dst": "Bạn không thể gửi mục {TAG:0e000000030002000100}yêu thích {TAG:0e00000003000200ffff}..."
+    },
+    {
+      "label": "1001",
+      "src": "You can't use your wallet while\non a Slumber Island!",
+      "dst": "Bạn không thể sử dụng ví của mình trong khi\ntrên Đảo Ngủ!"
+    },
+    {
+      "label": "1002",
+      "src": "You'll need to use a wardrobe or\ncloset to change clothes while\non a Slumber Island!",
+      "dst": "Bạn sẽ cần sử dụng tủ quần áo hoặc\ntủ quần áo để thay quần áo trong khi\ntrên Đảo Ngủ!"
+    },
+    {
+      "label": "1101",
+      "src": "They can't get to you if you\ncall them from here!",
+      "dst": "Họ không thể tiếp cận bạn nếu bạn\ngọi họ từ đây!"
+    },
+    {
+      "label": "1102",
+      "src": "Another player has called\n{TAG:0e000000030002000300}{TAG:0e0073000100020000cd}{TAG:0e00000003000200ffff}!",
+      "dst": "Một người chơi khác đã gọi\n {TAG:0e000000030002000300}{TAG:0e0073000100020000cd}{TAG:0e00000003000200ffff}!"
+    },
+    {
+      "label": "1102_01",
+      "src": "That's enough calling for now.",
+      "dst": "Bây giờ gọi thế là đủ rồi."
+    },
+    {
+      "label": "1102_02",
+      "src": "You can't ask them to leave now!",
+      "dst": "Bạn không thể yêu cầu họ rời đi bây giờ!"
+    },
+    {
+      "label": "1103",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to hang things on the walls!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để treo đồ lên tường!"
+    },
+    {
+      "label": "1104",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to hang things from the ceiling!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để treo đồ lên trần nhà!"
+    },
+    {
+      "label": "1105",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to lay out rugs!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để trải thảm!"
+    },
+    {
+      "label": "1106",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to change the wallpaper!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để thay đổi hình nền!"
+    },
+    {
+      "label": "1107",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to change the flooring!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để thay sàn nhà!"
+    },
+    {
+      "label": "1108",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to remove things from the walls!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để loại bỏ đồ vật khỏi tường!"
+    },
+    {
+      "label": "1109",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to remove things from the ceiling!",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để tháo đồ trên trần nhà!"
+    },
+    {
+      "label": "1110",
+      "src": "You'll need to be {TAG:0e000000030002000100}alone in the room\n{TAG:0e00000003000200ffff}to remove rugs.",
+      "dst": "Bạn sẽ cần ở {TAG:0e000000030002000100}một mình trong phòng\n {TAG:0e00000003000200ffff}để loại bỏ thảm."
+    },
+    {
+      "label": "1111",
+      "src": "You can't use Decorating Mode while\nyou have company on the island!\nUse {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}or{TAG:0e000000030002000100} {TAG:0e00000003000200ffff} to redecorate instead.",
+      "dst": "Bạn không thể sử dụng Chế độ trang trí khi đang\nbạn có bạn đồng hành trên đảo!\nThay vào đó, hãy sử dụng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}hoặc {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}để trang trí lại."
     }
   ]
 }

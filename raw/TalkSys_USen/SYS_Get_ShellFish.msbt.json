@@ -1,0 +1,26 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_Get_ShellFish.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "ShellFish_02567",
+      "src": "{TAG:0e000a000c000000}I got a {TAG:0e00320000000400000103cd}manila clam!{TAG:0e000a0002000000}\nManila is my favorite flavor of clam!",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "I found a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}communicator part{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e000a000c000000}I got a {TAG:0e00320000000400000103cd}manila clam!{TAG:0e000a0002000000}\n...But I'm still dreaming.",
+      "dst": ""
+    }
+  ]
+}

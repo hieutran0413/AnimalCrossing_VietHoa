@@ -1,0 +1,706 @@
+{
+  "archive": "Tutorials_EUen",
+  "file": "Tutorials_Prologue1_AreaSelect.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "So, tell me, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e0028002600040002cd0000}{TAG:0e000a0002000000}\nWhere do you live now?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000}{TAG:0e000000020002004b00} ...live now?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Japan.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002000040002cd0000}{TAG:0e0028002000040003cd0000}Oh! {TAG:0e000a0002000000}Ha ha! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Seems like a lot of folks\nlive \"elsewhere.\"{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000040003cd0000}{TAG:0e0028000d00040002cd0000}Let's see if we can narrow it down.{TAG:0e0028000d00040003cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Asia.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "North America.",
+      "dst": ""
+    },
+    {
+      "label": "002_c",
+      "src": "Europe.",
+      "dst": ""
+    },
+    {
+      "label": "002_d",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00040003cd0000}Wow! {TAG:0e000a0002000000}Still elsewhere, huh?{TAG:0e000a00000002002800}\n{TAG:0e0028002500040002cd0000}Well, let's keep trying{TAG:0e0028002500040003cd0000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "South America.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Oceania.",
+      "dst": ""
+    },
+    {
+      "label": "003_c",
+      "src": "Africa.",
+      "dst": ""
+    },
+    {
+      "label": "003_d",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000700040002cd0000}{TAG:0e0028000700040003cd0000}Great! {TAG:0e000a0004000000}{TAG:0e0028002600040002cd0000}{TAG:0e0028002600040003cd0000}So you live in one of these\nlocations, right?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Japan/Asia.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "North America.",
+      "dst": ""
+    },
+    {
+      "label": "004_c",
+      "src": "Europe.",
+      "dst": ""
+    },
+    {
+      "label": "004_d",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "So, tell me, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e0028002600040002cd0000}{TAG:0e000a0002000000}\nWhere do you live now?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000}{TAG:0e000000020002004b00} ...live now?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "011_a",
+      "src": "North America.",
+      "dst": ""
+    },
+    {
+      "label": "011_b",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002000040002cd0000}{TAG:0e0028002000040003cd0000}Oh! {TAG:0e000a0002000000}Ha ha! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Seems like a lot of folks\nlive \"elsewhere.\"{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000040003cd0000}{TAG:0e0028000d00040002cd0000}Let's see if we can narrow it down.{TAG:0e0028000d00040003cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "012_a",
+      "src": "Asia.",
+      "dst": ""
+    },
+    {
+      "label": "012_b",
+      "src": "Europe.",
+      "dst": ""
+    },
+    {
+      "label": "012_c",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00040003cd0000}Wow! {TAG:0e000a0002000000}Still elsewhere, huh?{TAG:0e000a00000002002800}\n{TAG:0e0028002500040002cd0000}Well, let's keep trying{TAG:0e0028002500040003cd0000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "South America.",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "Oceania.",
+      "dst": ""
+    },
+    {
+      "label": "013_c",
+      "src": "Africa.",
+      "dst": ""
+    },
+    {
+      "label": "013_d",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000700040002cd0000}{TAG:0e0028000700040003cd0000}Great! {TAG:0e000a0004000000}{TAG:0e0028002600040002cd0000}{TAG:0e0028002600040003cd0000}So you live in one of these\nlocations, right?",
+      "dst": ""
+    },
+    {
+      "label": "014_a",
+      "src": "North America.",
+      "dst": ""
+    },
+    {
+      "label": "014_b",
+      "src": "Japan/Asia.",
+      "dst": ""
+    },
+    {
+      "label": "014_c",
+      "src": "Europe.",
+      "dst": ""
+    },
+    {
+      "label": "014_d",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "So, tell me, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e0028002600040002cd0000}{TAG:0e000a0002000000}\nWhere do you live now?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000}{TAG:0e000000020002004b00} ...live now?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "021_a",
+      "src": "Europe.",
+      "dst": ""
+    },
+    {
+      "label": "021_b",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028002000040002cd0000}{TAG:0e0028002000040003cd0000}Oh! {TAG:0e000a0002000000}Ha ha! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Seems like a lot of folks\nlive \"elsewhere.\"{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000040003cd0000}{TAG:0e0028000d00040002cd0000}Let's see if we can narrow it down.{TAG:0e0028000d00040003cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "Asia.",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "North America.",
+      "dst": ""
+    },
+    {
+      "label": "022_c",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00040003cd0000}Wow! {TAG:0e000a0002000000}Still elsewhere, huh?{TAG:0e000a00000002002800}\n{TAG:0e0028002500040002cd0000}Well, let's keep trying{TAG:0e0028002500040003cd0000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "South America.",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "Oceania.",
+      "dst": ""
+    },
+    {
+      "label": "023_c",
+      "src": "Africa.",
+      "dst": ""
+    },
+    {
+      "label": "023_d",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000700040002cd0000}{TAG:0e0028000700040003cd0000}Great! {TAG:0e000a0004000000}{TAG:0e0028002600040002cd0000}{TAG:0e0028002600040003cd0000}So you live in one of these\nlocations, right?",
+      "dst": ""
+    },
+    {
+      "label": "024_a",
+      "src": "Europe.",
+      "dst": ""
+    },
+    {
+      "label": "024_b",
+      "src": "Japan/Asia.",
+      "dst": ""
+    },
+    {
+      "label": "024_c",
+      "src": "North America.",
+      "dst": ""
+    },
+    {
+      "label": "024_d",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "So, tell me, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e0028002600040002cd0000}{TAG:0e000a0002000000}\nWhere do you live now?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000}{TAG:0e000000020002004b00} ...live now?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "031_a",
+      "src": "Oceania.",
+      "dst": ""
+    },
+    {
+      "label": "031_b",
+      "src": "Elsewhere.",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "101_04",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "101_05",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "101_06",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "101_07",
+      "src": "{TAG:0e0028002500040002cd0000}Ah,{TAG:0e0028002500040003cd0000} excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002500040000cd0000}Ah, excellent! {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}That information really\nhelps us focus on just the right\nisland for you.",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028002900040000cd0000}So, naturally{TAG:0e006e0000000000}we'd recommend that\nyou relocate to an island in the\n{TAG:0e000000030002000100}northern hemisphere{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}There are a few more decisions to\nmake, {TAG:0e000a0002000000}{TAG:0e0028002600040002cd0000}but does that sound OK\nto you so far?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000} {TAG:0e000000020002004b00}...so far?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "111_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "111_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "111_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028002900040000cd0000}So, naturally{TAG:0e006e0000000000}we'd recommend that\nyou relocate to an island in the\n{TAG:0e000000030002000100}northern hemisphere{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}There are a few more decisions to\nmake, {TAG:0e000a0002000000}{TAG:0e0028002600040002cd0000}but does that sound OK\nto you so far?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000} {TAG:0e000000020002004b00}...so far?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "112_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "112_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "112_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028002900040000cd0000}So, naturally{TAG:0e006e0000000000}we'd recommend that\nyou relocate to an island in the\n{TAG:0e000000030002000100}northern hemisphere{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}There are a few more decisions to\nmake, {TAG:0e000a0002000000}{TAG:0e0028002600040002cd0000}but does that sound OK\nto you so far?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000} {TAG:0e000000020002004b00}...so far?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "113_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "113_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "113_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028002900040000cd0000}So, naturally{TAG:0e006e0000000000}we'd recommend that\nyou relocate to an island in the\n{TAG:0e000000030002000100}northern hemisphere{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}There are a few more decisions to\nmake, {TAG:0e000a0002000000}{TAG:0e0028002600040002cd0000}but does that sound OK\nto you so far?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000} {TAG:0e000000020002004b00}...so far?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "114_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "114_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "114_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028000d00040002cd0000}{TAG:0e000a0002000000}{TAG:0e0028000d00040003cd0000}Yes, yes{TAG:0e006e0000000000} South America is a large\nand wonderful place.{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000} I believe it has\nsome parts in both hemispheres!\n{TAG:0e0028002900040000cd0000}Ah, but since most of the continent\nis in the {TAG:0e000000030002000100}southern hemisphere{TAG:0e00000003000200ffff}, I bet\nyou'd prefer an island there.\n{TAG:0e0028002600040002cd0000}Does that sound OK?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000} {TAG:0e000000020002004b00}...sound OK?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "115_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "115_b",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "115_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "116",
+      "src": "{TAG:0e0028002900040000cd0000}So, naturally{TAG:0e006e0000000000}we'd recommend that\nyou relocate to an island in the\n{TAG:0e000000030002000100}southern hemisphere{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}There are a few more decisions to\nmake, {TAG:0e000a0002000000}{TAG:0e0028002600040002cd0000}but does that sound OK\nto you so far?{TAG:0e0028002600040003cd0000}{TAG:0e00640004000000}{TAG:0e000a0001000000} {TAG:0e000000020002004b00}...so far?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "116_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "116_b",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "116_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "117",
+      "src": "{TAG:0e0028000d00040002cd0000}{TAG:0e0028000d00040003cd0000}Yes, yes{TAG:0e006e0000000000} Africa is a large and\nwonderful place.{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000} I believe it has\nsome parts in both hemispheres!\n{TAG:0e0028002500040000cd0000}So, if your home is in the north,\nwe'd suggest you choose an island\nin the northern hemisphere.\n{TAG:0e0028002900040000cd0000}On the other hand, if you're in the\nsouth, an island in the southern\nhemisphere may suit you.\n{TAG:0e0028002600040002cd0000}So, which will it be?{TAG:0e0028002600040003cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "117_a",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "117_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "117_c",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002200040000cd0000}Very good! {TAG:0e000a0004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}We have a number of\nlovely uninhabited islands in the\nnorthern hemisphere to choose from.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028002200040000cd0000}Very good! {TAG:0e000a0004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}We have a number of\nlovely uninhabited islands in the\nsouthern hemisphere to choose from.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00040003cd0000}Oh! {TAG:0e000a0002000000}You want to mix things up?{TAG:0e000a0004000000}\n{TAG:0e0028003600040000cd0000}Well, that can be fun!{TAG:0e00000004000000}{TAG:0e0028002500040002cd0000}We'll go ahead and find the perfect\nuninhabited island{TAG:0e0028002500040003cd0000} in the northern\nhemisphere for you.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00040003cd0000}Oh! {TAG:0e000a0002000000}You want to mix things up?{TAG:0e000a0004000000}\n{TAG:0e0028003600040000cd0000}Well, that can be fun!{TAG:0e00000004000000}{TAG:0e0028002500040002cd0000}We'll go ahead and find the perfect\nuninhabited island{TAG:0e0028002500040003cd0000} in the southern\nhemisphere for you.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "Maybe this \"hemisphere\" business\nneeds some explanation. There are\ntwo of them, northern and southern.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028002900040000cd0000}In the north, you get winter in\nDecember, spring in March, summer\nin June, and fall in September{TAG:0e006e0000000000}\n{TAG:0e0028002500040000cd0000}Islands in the southern hemisphere\nexperience the opposite.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}So, it'll be summer in December,\nfall in March, winter in June,\nand spring in September.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028002900040000cd0000}In the south, you get summer in\nDecember, fall in March, winter in\nJune, and spring in September.\n{TAG:0e0028002500040000cd0000}Islands in the northern hemisphere\nexperience the opposite.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}So, it'll be winter in December,\nspring in March, summer in June,\nand fall in September.",
+      "dst": ""
+    },
+    {
+      "label": "304_01",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nspring in the northern hemisphere\nand fall in the southern.",
+      "dst": ""
+    },
+    {
+      "label": "304_02",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nsummer in the northern hemisphere\nand winter in the southern.",
+      "dst": ""
+    },
+    {
+      "label": "304_03",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's fall\nin the northern hemisphere and\nspring in the southern.",
+      "dst": ""
+    },
+    {
+      "label": "304_04",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nwinter in the northern hemisphere\nand summer in the southern.",
+      "dst": ""
+    },
+    {
+      "label": "304_05",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nspring in the southern hemisphere\nand fall in the northern.",
+      "dst": ""
+    },
+    {
+      "label": "304_06",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nsummer in the southern hemisphere\nand winter in the northern.",
+      "dst": ""
+    },
+    {
+      "label": "304_07",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nfall in the southern hemisphere\nand spring in the northern.",
+      "dst": ""
+    },
+    {
+      "label": "304_08",
+      "src": "{TAG:0e0028002500040000cd0000}It's currently {TAG:0e005a001c000000}, so it's\nwinter in the southern hemisphere\nand summer in the northern.",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e0028000500040000cd0000}In other words, the weather in the\nhemispheres is exactly opposite!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}But no matter where you live, you\ncan experience all the seasons and\nthe wonders they bring.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's now spring?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's fall?{TAG:0e00640004000000}{TAG:0e000a0001000000}{TAG:0e000000020002004b00} ...fall?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "311_a",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "311_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "311_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "312",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's now summer?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's winter?{TAG:0e00640004000000}{TAG:0e000a0001000000}\n{TAG:0e000000020002004b00}...winter?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "312_a",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "312_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "312_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "313",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's now fall?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's spring?{TAG:0e00640004000000}{TAG:0e000a0001000000}\n{TAG:0e000000020002004b00}...spring?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "313_a",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "313_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "313_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "314",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's now winter?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's summer?{TAG:0e00640004000000}{TAG:0e000a0001000000}\n{TAG:0e000000020002004b00}...summer?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "314_a",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "314_b",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "314_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "315",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's now spring?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's fall?{TAG:0e00640004000000}{TAG:0e000a0001000000}{TAG:0e000000020002004b00} ...fall?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "315_a",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "315_b",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "315_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "316",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's now summer?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's winter?{TAG:0e00640004000000}{TAG:0e000a0001000000}\n{TAG:0e000000020002004b00}...winter?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "316_a",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "316_b",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "316_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "317",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's now fall?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's spring?{TAG:0e00640004000000}{TAG:0e000a0001000000}\n{TAG:0e000000020002004b00}...spring?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "317_a",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "317_b",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "317_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    },
+    {
+      "label": "318",
+      "src": "{TAG:0e0028000d00040000cd0000}So let me ask again{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002400040000cd0000}Would you like\nto move to an island in the {TAG:0e000000030002000100}southern\nhemisphere{TAG:0e00000003000200ffff}, where it's now winter?\n{TAG:0e0028002600040000cd0000}Or would you prefer the {TAG:0e000000030002000100}northern\nhemisphere{TAG:0e00000003000200ffff}, where it's summer?{TAG:0e00640004000000}{TAG:0e000a0001000000}\n{TAG:0e000000020002004b00}...summer?{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "dst": ""
+    },
+    {
+      "label": "318_a",
+      "src": "Southern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "318_b",
+      "src": "Northern hemisphere!",
+      "dst": ""
+    },
+    {
+      "label": "318_c",
+      "src": "Explain that all again!",
+      "dst": ""
+    }
+  ]
+}

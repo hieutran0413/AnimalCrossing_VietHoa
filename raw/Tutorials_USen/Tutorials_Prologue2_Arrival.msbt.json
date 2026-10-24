@@ -1,0 +1,31 @@
+{
+  "archive": "Tutorials_EUen",
+  "file": "Tutorials_Prologue2_Arrival.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0014000000180016004e0032003e004e0030002c004e0033003e004e003000}{TAG:0e0028000200040000cd0000}{TAG:0e0028000200080004cd04004e003100}We're here!{TAG:0e0028000100080004cd04004e003100}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Now, I know you must be incredibly\nexcited to explore your new island\nhome, but I have one small request{TAG:0e006e0000000000}\n{TAG:0e0028000200040000cd0000}Would you please join us for a\nshort orientation session in the\nnearby {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Our fearless leader himself will be\ngiving a presentation, so I'd hate\nfor you to miss it.\n{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000}We're heading there right now if\nyou'd like to move {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} {TAG:0e0028002200080004cd04004e003100}to follow us!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e0028000200080004cd04004e003100}Welcome to {TAG:0e006e0008000000}!{TAG:0e000a0004000000}\nI hope you enjoyed your flight.{TAG:0e0028000100080004cd04004e003100}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}Would you please join us for a\nshort orientation session?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Our fearless leader himself will be\ngiving a presentation,{TAG:0e0028000200040000cd0000} so I'd hate\nfor you to miss it.",
+      "dst": ""
+    }
+  ]
+}

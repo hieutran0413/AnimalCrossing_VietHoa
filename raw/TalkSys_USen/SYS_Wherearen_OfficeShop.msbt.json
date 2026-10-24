@@ -1,0 +1,71 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_Wherearen_OfficeShop.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "It says it costs {TAG:0e005a002c0002000000} for\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "I'll buy it!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Actually, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Maybe some other time{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e006e0000000000}Uh-oh!{TAG:0e000a0002000000} I don't have enough on me.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e006e0000000000}Hang on.{TAG:0e000a0002000000} My pockets are full, so\nI can't carry anything else right now.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "A box of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}souvenir chocolates {TAG:0e00000003000200ffff}costs\n{TAG:0e005a002c0002000000}{TAG:0e006e0000000000}{TAG:0e000a0001000000}but I can get a\ndiscount if I buy several at once.",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "I'll buy 1. ({TAG:0e000000030002000100}{TAG:0e005a000c0002000000}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "I'll buy 3. ({TAG:0e000000030002000100}{TAG:0e005a000d0002000100}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "005_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e000000030002000300}Lottie {TAG:0e00000003000200ffff}is waiting for me.{TAG:0e000a0002000000} I'll shop\nsome other time.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "I don't see {TAG:0e000000030002000300}Wardell{TAG:0e00000003000200ffff} around.{TAG:0e000a0002000000} I'll shop\nsome other time.",
+      "dst": ""
+    }
+  ]
+}

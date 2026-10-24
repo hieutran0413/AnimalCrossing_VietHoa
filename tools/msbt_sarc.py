@@ -113,8 +113,11 @@ def assemble_msbt_text(text_with_tags):
         if text_with_tags.startswith('{TAG:', pos):
             end_pos = text_with_tags.find('}', pos)
             if end_pos != -1:
-                hex_str = text_with_tags[pos+5 : end_pos]
-                out.extend(bytes.fromhex(hex_str))
+                hex_str = text_with_tags[pos+5 : end_pos].replace(' ', '').replace('\n', '').replace('\t', '')
+                try:
+                    out.extend(bytes.fromhex(hex_str))
+                except Exception as e:
+                    print(f"Warning: Invalid tag hex {hex_str}: {e}")
                 pos = end_pos + 1
                 continue
         # regular char

@@ -1,0 +1,71 @@
+{
+  "archive": "TalkSys_EUen",
+  "file": "SYS_Get_Fish_BeyDailyQ.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Your streak counter starts now!{TAG:0e000a0002000000}\nJust gotta get {TAG:0e005a00000002000400} in a row!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "That's {TAG:0e000000030002000100}{TAG:0e005a00000002000100}{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} Keep it up\nand get {TAG:0e000000030002000100}{TAG:0e005a00000002000400} in a row{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Nice, {TAG:0e000000030002000100}{TAG:0e005a00000002000100} in a row{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} Which means...\nyou just completed the\nchallenge!{TAG:0e000a0002000000} Go tell {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "But this...isn't a fish. {TAG:0e000a0002000000}So much for\nthe challenge. Nothing to do but\nstart again!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "That's {TAG:0e000000030002000100}{TAG:0e005a00000002000100} {TAG:0e000000030002000100}big-time fish{TAG:0e000000030002000100}{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}\nKeep it up and go for {TAG:0e000000030002000100}{TAG:0e005a00000002000000} in a row{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "That's {TAG:0e000000030002000100}{TAG:0e005a00000002000100} {TAG:0e000000030002000100}big-time fish{TAG:0e000000030002000100}{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}\nWhich means...you just completed\nthe challenge! Go tell {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "That's {TAG:0e000000030002000100}number {TAG:0e005a00000002000100}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000} on your\n{TAG:0e000000030002000100}big-time fish{TAG:0e00000003000200ffff} catching streak!{TAG:0e000a0002000000}\nKeep it up and go for {TAG:0e000000030002000100}{TAG:0e005a00000002000000} in a row{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "This isn't a {TAG:0e000000030002000100}big-time fish{TAG:0e00000003000200ffff}, though...\nJust reel it in and try again!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "That's {TAG:0e000000030002000100}small fry{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}number {TAG:0e005a00000002000100}{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}\nKeep it up and go for {TAG:0e000000030002000100}{TAG:0e005a00000002000000} in a row{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "That's {TAG:0e000000030002000100}small fry{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}number {TAG:0e005a00000002000100}{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}\nWhich means...you just completed\nthe challenge! Go tell {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "That's {TAG:0e000000030002000100}number {TAG:0e005a00000002000100}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000} on your {TAG:0e000000030002000100}small fry{TAG:0e00000003000200ffff}\ncatching streak!{TAG:0e000a0002000000} Keep it up and go\nfor {TAG:0e000000030002000100}{TAG:0e005a00000002000000} in a row{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "This isn't a {TAG:0e000000030002000100}small fry{TAG:0e00000003000200ffff}, though...{TAG:0e000a0002000000}\nJust reel it in and try again!",
+      "dst": ""
+    }
+  ]
+}

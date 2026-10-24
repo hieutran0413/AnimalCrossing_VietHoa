@@ -1,0 +1,61 @@
+{
+  "archive": "Mail_EUen",
+  "file": "Rnd/z_HeaderFooter/z_MAIL_RND_HeaderFooter_FU.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Dear {TAG:0e006e0003000000},",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "To {TAG:0e006e0003000000},",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Hello, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "Hi, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "From {TAG:0e006e000a000000}",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "–{TAG:0e006e000a000000}",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "Sincerely, {TAG:0e006e000a000000}",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "All my heart, {TAG:0e006e000a000000}",
+      "dst": ""
+    },
+    {
+      "label": "405",
+      "src": "That's all for now. –{TAG:0e006e000a000000}",
+      "dst": ""
+    }
+  ]
+}

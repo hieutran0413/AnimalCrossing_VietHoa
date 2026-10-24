@@ -1,0 +1,41 @@
+{
+  "archive": "Mail_EUen",
+  "file": "Sp/MAIL_SP_ATM.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Dear {TAG:0e006e0001000000},",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Dear {TAG:0e006e0001000000},",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "Thank you for maintaining your\nBank of Nook account. We do\nappreciate your business. Your\nearned interest of {TAG:0e005a00160002000000}\nhas been added to your account.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "We are writing to inform you that\nwe have reduced the interest rate\noffered to all savings accounts. As\nan apology for any inconvenience,\nplease enjoy the attached gift.\nWe appreciate your business!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "Bank of Nook, {TAG:0e00320004000000}{TAG:0e006e0009000000}",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "Bank of Nook",
+      "dst": ""
+    }
+  ]
+}
