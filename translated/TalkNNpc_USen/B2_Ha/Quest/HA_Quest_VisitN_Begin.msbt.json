@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000700040000cd0000}Hey, {TAG:0e006e0003000000}, wanna come\nover and check out my place?{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}I mean, you're interested in seeing\nwhere I work out every day,\nright, {TAG:0e006e0005000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Này, {TAG:0e006e0003000000}, muốn đến không\nqua và kiểm tra chỗ của tôi? {TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Ý tôi là, bạn muốn xem\nnơi tôi tập thể dục hàng ngày,\nphải không, {TAG:0e006e0005000000}?"
     },
     {
       "label": "001_a",
@@ -20,187 +20,187 @@
     {
       "label": "001_b",
       "src": "Sorry, not now.",
-      "dst": ""
+      "dst": "Xin lỗi, không phải bây giờ."
     },
     {
       "label": "002",
       "src": "{TAG:0e0028001500040000cd0000}Heeey, {TAG:0e006e0003000000}!{TAG:0e000a0002000000} You\nshould drop by my place!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}I think it'd be fun to hang out and\nchat like best buddies sometime.{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}Sounds good, right, {TAG:0e006e0005000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028001500040000cd0000}Này, {TAG:0e006e0003000000}! {TAG:0e000a0002000000}Bạn\nnên ghé qua chỗ của tôi! {TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Tôi nghĩ sẽ rất vui nếu được đi chơi và\nthỉnh thoảng trò chuyện như những người bạn thân nhất. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Nghe hay đấy nhỉ {TAG:0e006e0005000000}?"
     },
     {
       "label": "002_a",
       "src": "Sure! Sounds good.",
-      "dst": ""
+      "dst": "Chắc chắn! Nghe có vẻ hay đấy."
     },
     {
       "label": "002_b",
       "src": "Sounds impossible.",
-      "dst": ""
+      "dst": "Nghe có vẻ không thể."
     },
     {
       "label": "003",
       "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Oooh! {TAG:0e000a0002000000}Idea!{TAG:0e000a00000002003200}{TAG:0e0028000600040000cd0000} That's what I say when\nI have an idea, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}You should stop by my place.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} I can't\npromise world-class hospitality, but\nI did do some cleaning yesterday!",
-      "dst": ""
+      "dst": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Ôi!  {TAG:0e000a0002000000}​​Ý tưởng! {TAG:0e000a00000002003200}{TAG:0e0028000600040000cd0000}Đó là điều tôi nói khi\nMình có ý này đây {TAG:0e006e0005000000}. {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Cậu nên ghé qua chỗ tôi nhé. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Tôi không thể\nhứa hẹn sự hiếu khách đẳng cấp thế giới, nhưng\nHôm qua tôi đã dọn dẹp rồi!"
     },
     {
       "label": "003_a",
       "src": "I'm there!",
-      "dst": ""
+      "dst": "Tôi ở đó!"
     },
     {
       "label": "003_b",
       "src": "Sorry. Can't do it.",
-      "dst": ""
+      "dst": "Lấy làm tiếc. Không thể làm được."
     },
     {
       "label": "004",
       "src": "{TAG:0e0028002000040000cd0000}Oh! OK, got it.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} Maybe some other\ntime then, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Ôi! Được rồi, hiểu rồi. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Có lẽ một số khác\nlúc đó, {TAG:0e006e0005000000}."
     },
     {
       "label": "005",
       "src": "{TAG:0e0028000b00040000cd0000}I see{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Well, maybe next time.",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Tôi hiểu rồi {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Thôi, có lẽ để lần sau vậy."
     },
     {
       "label": "006",
       "src": "{TAG:0e0028002600040000cd0000}No go?{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} That's cool, but{TAG:0e006e0000000000}we should\ntry to make it happen sometime.",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Không đi à? {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Hay đấy, nhưng {TAG:0e006e0000000000}chúng ta nên\ncố gắng làm cho nó xảy ra vào một lúc nào đó."
     },
     {
       "label": "007",
       "src": "{TAG:0e0028000700040000cd0000}Sweet!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} When?",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Ngọt ngào quá! {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Khi nào?"
     },
     {
       "label": "007_a",
       "src": "Now.",
-      "dst": ""
+      "dst": "Hiện nay."
     },
     {
       "label": "007_b",
       "src": "Tomorrow.",
-      "dst": ""
+      "dst": "Ngày mai."
     },
     {
       "label": "008",
       "src": "{TAG:0e0028001500040000cd0000}Nice!{TAG:0e000a0002000000} OK then. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}When works for you?",
-      "dst": ""
+      "dst": "{TAG:0e0028001500040000cd0000}Hay quá! {TAG:0e000a0002000000}Được rồi.  {TAG:0e000a0002000000}​​{TAG:0e0028002600040000cd0000}Khi nào phù hợp với bạn?"
     },
     {
       "label": "008_a",
       "src": "Let's go now.",
-      "dst": ""
+      "dst": "Đi thôi."
     },
     {
       "label": "008_b",
       "src": "Tomorrow's good.",
-      "dst": ""
+      "dst": "Ngày mai tốt."
     },
     {
       "label": "009",
       "src": "{TAG:0e0028001400040000cd0000}Yes! {TAG:0e000a0002000000}Awesome!{TAG:0e000a0002000000} When should we\ndo this, {TAG:0e006e0005000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}Vâng!  {TAG:0e000a0002000000}Tuyệt vời! {TAG:0e000a0002000000}Khi nào chúng ta nên\nlàm điều này, {TAG:0e006e0005000000}?"
     },
     {
       "label": "009_a",
       "src": "Let's go now!",
-      "dst": ""
+      "dst": "Đi thôi!"
     },
     {
       "label": "009_b",
       "src": "Let's try tomorrow.",
-      "dst": ""
+      "dst": "Hãy thử vào ngày mai."
     },
     {
       "label": "101",
       "src": "{TAG:0e0028002200040000cd0000}Yeah! {TAG:0e000a0002000000}What are we waiting for?",
-      "dst": ""
+      "dst": "{TAG:0e0028002200040000cd0000}Vâng!  {TAG:0e000a0002000000}Chúng ta đang chờ đợi điều gì?"
     },
     {
       "label": "102",
       "src": "{TAG:0e0028002500040000cd0000}Alright! {TAG:0e000a0002000000}Let's go!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Được rồi!  {TAG:0e000a0002000000}Đi thôi!"
     },
     {
       "label": "103",
       "src": "{TAG:0e0028000200040000cd0000}No time like the present.{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Race you!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Không có thời điểm nào như hiện tại. {TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000}Đua đi bạn!"
     },
     {
       "label": "104",
       "src": "{TAG:0e0028002600040000cd0000}This is the first time I've invited you\nto my place, right?{TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000} I hope you're not\nTOO shocked by its awesomeness.",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Đây là lần đầu tiên anh mời em\nto my place, right? {TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000}Tôi hy vọng bạn không\nQUÁ sốc vì sự tuyệt vời của nó."
     },
     {
       "label": "105",
       "src": "{TAG:0e0028002000040000cd0000}Hey! {TAG:0e000a0002000000}This is the first time I've invited\nyou over to my place, right?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Whoa. {TAG:0e000a0002000000}I'm nervous all of a sudden.{TAG:0e000a0002000000}\nI hope my home lives up to your\nexpectations, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Này!  {TAG:0e000a0002000000}Đây là lần đầu tiên tôi mời\ncậu qua chỗ tôi phải không? {TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Whoa.  {TAG:0e000a0002000000}Đột nhiên tôi cảm thấy lo lắng. {TAG:0e000a0002000000}Tôi hy vọng ngôi nhà của tôi đáp ứng được yêu cầu của bạn\nexpectations,  {TAG:0e006e0005000000}."
     },
     {
       "label": "106",
       "src": "{TAG:0e0028001a00040000cd0000}Oh! Wow{TAG:0e006e0000000000} It's way later than\nI thought. Let's do it another\ntime, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}It's been a big day and I need to\nlet the old 'ceps recover. {TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000}That's\ntri- and bi-, for your information.",
-      "dst": ""
+      "dst": "{TAG:0e0028001a00040000cd0000}Ôi! Wow {TAG:0e006e0000000000}Đã muộn hơn rồi\nTôi nghĩ. Let's do it another\nthời gian, {TAG:0e006e0005000000}. {TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Hôm nay là một ngày trọng đại và tôi cần phải\nhãy để cơ thể cũ hồi phục.  {TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000}That's\ntri- và bi-, để biết thông tin của bạn."
     },
     {
       "label": "201",
       "src": "{TAG:0e0028002500040000cd0000}OK, tomorrow it is.{TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000} Feel free to stop\nby anytime, {TAG:0e006e0005000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Được rồi, ngày mai thôi. {TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000}Hãy dừng lại đi\nvào bất cứ lúc nào, {TAG:0e006e0005000000}!"
     },
     {
       "label": "202",
       "src": "{TAG:0e0028002200040000cd0000}Great! See you tomorrow.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} I'll be\nwaiting, so don't forget about me.",
-      "dst": ""
+      "dst": "{TAG:0e0028002200040000cd0000}Tuyệt vời! Hẹn gặp lại vào ngày mai. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Tôi sẽ\nđang chờ đợi, vậy nên đừng quên tôi nhé."
     },
     {
       "label": "203",
       "src": "{TAG:0e0028002500040000cd0000}Tomorrow it is!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} Looking forward\nto it, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Ngày mai rồi! {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Mong chờ\nvới nó, {TAG:0e006e0005000000}."
     },
     {
       "label": "204",
       "src": "{TAG:0e0028002200040000cd0000}Tomorrow at my place!{TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000} And knock\nloud, 'cause I might be napping\nwhen you stop by, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028002200040000cd0000}Ngày mai ở chỗ em! {TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000}And knock\nồn ào, vì có thể tôi đang ngủ trưa\nkhi bạn ghé qua, {TAG:0e006e0005000000}."
     },
     {
       "label": "205",
       "src": "{TAG:0e0028000700040000cd0000}Cool. {TAG:0e000a0002000000}Workout—I mean, hangout—\nconfirmed.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I'm pretty pumped\nalready.{TAG:0e000a0002000000} Hope you are too!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Tuyệt vời.  {TAG:0e000a0002000000}Tập luyện—ý tôi là, đi chơi—\nđã được xác nhận. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Tôi khá phấn khích\nrồi. {TAG:0e000a0002000000}Hy vọng bạn cũng vậy!"
     },
     {
       "label": "206",
       "src": "{TAG:0e0028000600040000cd0000}You remember where my place is,\nright?{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Don't get lost, {TAG:0e006e0005000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Anh có nhớ chỗ của em không\nphải không? {TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000}Đừng lạc lối, {TAG:0e006e0005000000}!"
     },
     {
       "label": "207",
       "src": "{TAG:0e0028000d00040000cd0000}Come to think of it, this is the\nfirst time I've invited you over\nto my place, yeah?{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}This is gonna be fun, {TAG:0e006e0005000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000d00040000cd0000}Nghĩ mà xem, đây chính là\nlần đầu tiên tôi mời bạn đến\nđến chỗ tôi, được không? {TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Sẽ vui lắm đây, {TAG:0e006e0005000000}!"
     },
     {
       "label": "208",
       "src": "{TAG:0e0028002000040000cd0000}This is the first time I've invited\nyou to my place, isn't it?{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Heh, I'm already getting hyped for\nthis.{TAG:0e000a00000002002800} I hope you're hyped too{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}so we can be hyped together!",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Đây là lần đầu tiên tôi mời\ncậu đến chỗ tôi phải không? {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Heh, tôi đã bắt đầu phấn khích rồi đây\ncái này. {TAG:0e000a00000002002800}Tôi hy vọng bạn cũng phấn khích {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}để chúng ta có thể cùng nhau phấn khích!"
     },
     {
       "label": "301",
       "src": "{TAG:0e0028002500040000cd0000}Feel free to stop by anytime\ntomorrow, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Come by early if you want.{TAG:0e000a0002000000} I'll just\nsleep with my eyes open!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Hãy ghé qua bất cứ lúc nào nhé\nngày mai, {TAG:0e006e0005000000}. {TAG:0e00000004000000}​​{TAG:0e0028001400040000cd0000}Hãy đến sớm nếu bạn muốn. {TAG:0e000a0002000000}Tôi sẽ chỉ\nngủ mở mắt!"
     },
     {
       "label": "302",
       "src": "{TAG:0e0028000200040000cd0000}We're meeting up at my place\ntomorrow, remember?{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} No gifts\nneeded.{TAG:0e000a0002000000} Just bring yourself.",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Chúng ta sẽ gặp nhau ở chỗ tôi\nngày mai, nhớ không? {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Không có quà\ncần thiết. {TAG:0e000a0002000000}Chỉ cần mang theo mình."
     },
     {
       "label": "303",
       "src": "{TAG:0e0028000700040000cd0000}You're stopping by my place\ntomorrow, right?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} 'Cause I'll\nbe waiting for you, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Anh đang ghé qua chỗ em\nngày mai phải không? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Vì tôi sẽ\nđang chờ đợi bạn, {TAG:0e006e0005000000}."
     },
     {
       "label": "401",
       "src": "{TAG:0e0028000200040000cd0000}Hey, I know it's out of the blue, but\nyou should come visit my place.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll show you my workout space and\nsome of my stuff.{TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000} It'll be fun!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Này, tôi biết điều này thật bất ngờ, nhưng\nbạn nên đến thăm chỗ của tôi {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tôi sẽ cho bạn xem không gian tập luyện của tôi và\nmột số thứ của tôi. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Sẽ vui lắm đây!"
     },
     {
       "label": "401_a",
@@ -210,12 +210,12 @@
     {
       "label": "401_b",
       "src": "Not right now.",
-      "dst": ""
+      "dst": "Không phải bây giờ."
     },
     {
       "label": "402",
       "src": "{TAG:0e0028000d00040000cd0000}Sometimes I just feel like hanging\nout at home and chatting with a\ngood buddy{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Whaddaya think? Want to stop\nby, {TAG:0e006e0005000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000d00040000cd0000}Đôi lúc tôi chỉ muốn treo cổ\nở nhà và trò chuyện với một\nbạn tốt {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Bạn nghĩ sao? Muốn dừng lại\nbởi, {TAG:0e006e0005000000}?"
     },
     {
       "label": "402_a",
@@ -225,17 +225,17 @@
     {
       "label": "402_b",
       "src": "I can't.",
-      "dst": ""
+      "dst": "Tôi không thể."
     },
     {
       "label": "403",
       "src": "{TAG:0e0028002000040000cd0000}Oh! OK.{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Well, maybe next time.",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Ôi! ĐƯỢC RỒI. {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Thôi, có lẽ để lần sau vậy."
     },
     {
       "label": "404",
       "src": "{TAG:0e0028002500040000cd0000}No worries!{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Sorry to spring that on\nyou out of nowhere, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Đừng lo lắng! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Xin lỗi vì đã bật nó lên\nbạn đột nhiên xuất hiện, {TAG:0e006e0005000000}."
     }
   ]
 }

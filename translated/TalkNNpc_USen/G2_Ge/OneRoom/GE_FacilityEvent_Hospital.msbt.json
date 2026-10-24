@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
     },
     {
       "label": "001_a",
@@ -30,7 +30,7 @@
     {
       "label": "001_01",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
     },
     {
       "label": "001_01_a",
@@ -45,7 +45,7 @@
     {
       "label": "002",
       "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Điều gì đưa bạn đến đây\ngặp tôi hôm nay nhé, {TAG:0e006e0006000000}?"
     },
     {
       "label": "002_a",
@@ -65,7 +65,7 @@
     {
       "label": "002_01",
       "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Điều gì đưa bạn đến đây\ngặp tôi hôm nay nhé, {TAG:0e006e0006000000}?"
     },
     {
       "label": "002_01_a",
@@ -80,7 +80,7 @@
     {
       "label": "003",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
     },
     {
       "label": "003_a",
@@ -100,7 +100,7 @@
     {
       "label": "003_01",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
     },
     {
       "label": "003_01_a",
@@ -115,22 +115,22 @@
     {
       "label": "004",
       "src": "OK!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Can you tell me how you're\nfeeling?{TAG:0e000a0002000000} But don't, you know,{TAG:0e0028001200040000cd0000}\nbe gross or anything.",
-      "dst": ""
+      "dst": "ĐƯỢC RỒI! {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Bạn có thể cho tôi biết bạn thế nào không?\ncảm giác? {TAG:0e000a0002000000}Nhưng đừng, em biết đấy, {TAG:0e0028001200040000cd0000}trở nên thô thiển hoặc bất cứ điều gì."
     },
     {
       "label": "004_a",
       "src": "My head hurts.",
-      "dst": ""
+      "dst": "Đầu tôi đau quá."
     },
     {
       "label": "004_b",
       "src": "I have a runny nose.",
-      "dst": ""
+      "dst": "Tôi bị sổ mũi."
     },
     {
       "label": "004_c",
       "src": "My knee hurts.",
-      "dst": ""
+      "dst": "Đầu gối của tôi đau."
     },
     {
       "label": "004_d",
@@ -140,47 +140,47 @@
     {
       "label": "005",
       "src": "{TAG:0e0028000b00040000cd0000}Ohmigosh!{TAG:0e000a0002000000} Oh. {TAG:0e000a0002000000}Wow. {TAG:0e000a0002000000}That sounds\nawful{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}We'll get you taken care of!",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Ôi trời! {TAG:0e000a0002000000}Ồ.  {TAG:0e000a0002000000}​​Ôi.  {TAG:0e000a0002000000}Nghe có vẻ đó\ntệ quá {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Chúng tôi sẽ chăm sóc bạn!"
     },
     {
       "label": "005_01",
       "src": "It'll be your turn super soon. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Just\nhang in there, and don't forget\nto breathe!",
-      "dst": ""
+      "dst": "Sẽ đến lượt bạn sớm thôi.  {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Chỉ\ncố gắng ở đó và đừng quên\nđể thở!"
     },
     {
       "label": "006",
       "src": "{TAG:0e00320003000000}{TAG:0e00960006000000}! {TAG:0e000a0002000000}You're up!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}You can head into the examination\nroom now, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e00320003000000}{TAG:0e00960006000000}!  {TAG:0e000a0002000000}​​Bạn dậy rồi! {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Các em vào phòng thi được rồi\nvào phòng thôi, {TAG:0e006e0006000000}!"
     },
     {
       "label": "006_01",
       "src": "{TAG:0e0028000600040000cd0000}Sorry about the wait!{TAG:0e000a0003000000}{TAG:0e0028002900040000cd0000} Your name will\nbe called when it's your turn to\nstop waiting.{TAG:0e00000004000000}Until then, please feel free to keep\nwaiting in the waiting area. {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}That's\nwhat it's for!",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Xin lỗi vì đã để bạn chờ đợi! {TAG:0e000a0003000000}{TAG:0e0028002900040000cd0000}Tên của bạn sẽ\nđược gọi khi đến lượt bạn\nngừng chờ đợi. {TAG:0e00000004000000}Cho đến lúc đó xin hãy cứ yên tâm nhé\nđang chờ ở khu vực chờ.  {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Thế đấy\nnó dùng để làm gì!"
     },
     {
       "label": "007",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "007_01",
       "src": "{TAG:0e0028000b00040000cd0000}I'm totes sorry to make you wait\nwhen you're feeling less than glam.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Let's hurry up and get you taken\ncare of, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Tôi xin lỗi vì đã để bạn phải đợi\nkhi bạn cảm thấy kém quyến rũ. {TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Nhanh lên để em bắt đi\nquan tâm, {TAG:0e006e0006000000}!"
     },
     {
       "label": "007_02",
       "src": "{TAG:0e0028002000040000cd0000}You know where the examination\nroom is, right?{TAG:0e000a0003000000} Well, get in there.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}The doctor's waiting!",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Bạn biết khám ở đâu rồi\nphòng ở đây phải không? {TAG:0e000a0003000000}Thôi, vào trong đi. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Bác sĩ đang đợi!"
     },
     {
       "label": "007_03",
       "src": "{TAG:0e0028000600040000cd0000}Once you see the doctor, you'll totes\nfeel better in no time!",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Một khi bạn gặp bác sĩ, bạn sẽ nhận được\ncảm thấy tốt hơn trong thời gian không!"
     },
     {
       "label": "008",
       "src": "Oh, hey!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}You need something?",
-      "dst": ""
+      "dst": "Ồ, này! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Bạn cần gì đó?"
     },
     {
       "label": "008_a",
@@ -195,12 +195,12 @@
     {
       "label": "009",
       "src": "Ohmigosh, {TAG:0e0028000700040000cd0000}{TAG:0e00960006000000}!{TAG:0e000a00000002002800} What\na treat to see you here!{TAG:0e00000004000000}As you can see,{TAG:0e000a0001000000} {TAG:0e0028003500040000cd0000}I've landed the\nstarring role here at le front desk.{TAG:0e00000004000000}So,{TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000} did you come for an {TAG:0e000000030002000100}exam{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028001800040000cd0000}Our\nsuper doctors will hook you up with\nthe BEST treatment!{TAG:0e00000004000000}Here's the deal.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}Check in with moi,{TAG:0e000a0001000000} or\nwhoever is at reception,{TAG:0e000a0001000000} and wait for\nyour name to be called.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}That's your cue to head to the\n{TAG:0e000000030002000100}exam room{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Ta-da!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}Oh, oh!{TAG:0e000a0002000000} Before I forget,{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}we're also\ncollecting {TAG:0e000000030002000100}donations{TAG:0e00000003000200ffff} so we can build\na FAB new {TAG:0e000000030002000100}patient ward{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Helping out is totes in this season,{TAG:0e000a0002000000}\nso I hope that you'll consider\nchipping in,{TAG:0e000a0001000000} {TAG:0e006e0006000000}.",
-      "dst": ""
+      "dst": "Ôi trời, {TAG:0e0028000700040000cd0000}{TAG:0e00960006000000}! {TAG:0e000a00000002002800}Cái gì\nthật vui khi được gặp bạn ở đây! {TAG:0e00000004000000}Như các bạn thấy đấy, {TAG:0e000a0001000000}{TAG:0e0028003500040000cd0000}Tôi đã hạ cánh rồi\nđóng vai chính ở đây tại quầy lễ tân. {TAG:0e00000004000000}Thế {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}cậu đến thi {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}à? {TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}Của chúng ta\nsiêu bác sĩ sẽ kết nối bạn với\nđiều trị TỐT NHẤT! {TAG:0e00000004000000}Đây là thỏa thuận. {TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000}Đăng ký bằng moi, {TAG:0e000a0001000000}hoặc\nai đang ở lễ tân thì {TAG:0e000a0001000000}và đợi\ntên của bạn sẽ được gọi. {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Đó là tín hiệu để bạn tiến tới\n {TAG:0e000000030002000100}phòng thi {TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Ta-da! {TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}Ôi ôi! {TAG:0e000a0002000000}Trước khi em quên mất, {TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000}chúng ta cũng vậy\nthu thập {TAG:0e000000030002000100}quyên góp {TAG:0e00000003000200ffff}để chúng tôi có thể xây dựng\nmột khu bệnh nhân {TAG:0e000000030002000100}mới của FAB {TAG:0e00000003000200ffff}. {TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Giúp đỡ là việc cần làm trong mùa này, {TAG:0e000a0002000000}vì vậy tôi hy vọng rằng bạn sẽ xem xét\nsứt mẻ, {TAG:0e000a0001000000}{TAG:0e006e0006000000}."
     },
     {
       "label": "011",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
     },
     {
       "label": "011_a",
@@ -225,7 +225,7 @@
     {
       "label": "011_01",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
     },
     {
       "label": "011_01_a",
@@ -245,7 +245,7 @@
     {
       "label": "012",
       "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Điều gì đưa bạn đến đây\ngặp tôi hôm nay nhé, {TAG:0e006e0006000000}?"
     },
     {
       "label": "012_a",
@@ -270,7 +270,7 @@
     {
       "label": "012_01",
       "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Điều gì đưa bạn đến đây\ngặp tôi hôm nay nhé, {TAG:0e006e0006000000}?"
     },
     {
       "label": "012_01_a",
@@ -290,7 +290,7 @@
     {
       "label": "013",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
     },
     {
       "label": "013_a",
@@ -315,7 +315,7 @@
     {
       "label": "013_01",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
     },
     {
       "label": "013_01_a",
@@ -335,7 +335,7 @@
     {
       "label": "014",
       "src": "Hi there!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Do you need something?",
-      "dst": ""
+      "dst": "Chào bạn! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Bạn có cần gì không?"
     },
     {
       "label": "014_a",
@@ -355,7 +355,7 @@
     {
       "label": "014_01",
       "src": "Hi there!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Do you need something?",
-      "dst": ""
+      "dst": "Chào bạn! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}Bạn có cần gì không?"
     },
     {
       "label": "014_01_a",
@@ -370,17 +370,17 @@
     {
       "label": "016",
       "src": "{TAG:0e0028000700040000cd0000}You'll make a donation?!{TAG:0e000a0001000000} Ohmigosh!{TAG:0e000a0003000000}\nThat's super generous!{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}How much\ncan I put you down for?",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Bạn sẽ quyên góp à?! {TAG:0e000a0001000000}Ôi trời! {TAG:0e000a0003000000}Thật là hào phóng! {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}Bao nhiêu\ntôi có thể đặt bạn xuống được không?"
     },
     {
       "label": "018",
       "src": "You're donating {TAG:0e005a002c0002000400}?\n{TAG:0e0028000600040000cd0000}Have I got that right?",
-      "dst": ""
+      "dst": "Bạn đang quyên góp {TAG:0e005a002c0002000400}?\n {TAG:0e0028000600040000cd0000}Tôi hiểu đúng không?"
     },
     {
       "label": "018_a",
       "src": "Yeah!",
-      "dst": ""
+      "dst": "Vâng!"
     },
     {
       "label": "018_b",
@@ -390,12 +390,12 @@
     {
       "label": "018_01",
       "src": "{TAG:0e0028001a00040000cd0000}Huh?!{TAG:0e000a0002000000} {TAG:0e005a002c0002000400}?!\nAre you sure?!",
-      "dst": ""
+      "dst": "{TAG:0e0028001a00040000cd0000}Hả?! {TAG:0e000a0002000000}{TAG:0e005a002c0002000400}?!\nBạn có chắc không?!"
     },
     {
       "label": "018_01_a",
       "src": "Yeah!",
-      "dst": ""
+      "dst": "Vâng!"
     },
     {
       "label": "018_01_b",
@@ -405,12 +405,12 @@
     {
       "label": "018_02",
       "src": "{TAG:0e0028001c00040000cd0000}Wha?!{TAG:0e000a0002000000} {TAG:0e005a002c0002000400}?!{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Are you sure?{TAG:0e000a0002000000} Seriously sure?",
-      "dst": ""
+      "dst": "{TAG:0e0028001c00040000cd0000}Cái gì?! {TAG:0e000a0002000000}{TAG:0e005a002c0002000400}?! {TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Bạn có chắc không? {TAG:0e000a0002000000}Nghiêm túc đấy?"
     },
     {
       "label": "018_02_a",
       "src": "Yeah!",
-      "dst": ""
+      "dst": "Vâng!"
     },
     {
       "label": "018_02_b",
@@ -420,47 +420,47 @@
     {
       "label": "019",
       "src": "{TAG:0e0028003700040000cd0000}Uhhh{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}You know what? It's cool.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you ever feel up to donating,{TAG:0e000a0001000000}\n{TAG:0e0028002500040000cd0000}we'll be ready to accept it!",
-      "dst": ""
+      "dst": "{TAG:0e0028003700040000cd0000}Uhhh {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Bạn biết gì không? Thật tuyệt. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu bạn cảm thấy muốn quyên góp, {TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000}chúng tôi sẽ sẵn sàng chấp nhận nó!"
     },
     {
       "label": "020",
       "src": "{TAG:0e0028002500040000cd0000}Oh, OK.{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}If you ever need anything,\n{TAG:0e0028002400040000cd0000}just let me know, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Ồ, được rồi. {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Nếu em cần bất cứ điều gì,\n {TAG:0e0028002400040000cd0000}hãy cho tôi biết nhé, {TAG:0e006e0006000000}!"
     },
     {
       "label": "021",
       "src": "{TAG:0e0028001b00040000cd0000}Ohmigosh!{TAG:0e000a0001000000} This is totes amaaazing!{TAG:0e000a0003000000}\n{TAG:0e0028000000040000cd0000}With your donation, we've met our\n{TAG:0e0028001600040000cd0000}goal of {TAG:0e005a002c0002000500}!{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}We're going to build the most trendy\n{TAG:0e000000030002000100}patient ward {TAG:0e00000003000200ffff}with this!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'll let {TAG:0e000000030002000300}Lottie {TAG:0e00000003000200ffff}know. {TAG:0e0028002200040000cd0000}You'll probs hear\nmore about it from her tomorrow!\nThanks again, {TAG:0e006e0006000000}!{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}",
-      "dst": ""
+      "dst": "{TAG:0e0028001b00040000cd0000}Ôi trời! {TAG:0e000a0001000000}Cái túi này thật tuyệt vời! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Với sự đóng góp của bạn, chúng tôi đã gặp được\n {TAG:0e0028001600040000cd0000}bàn thắng của {TAG:0e005a002c0002000500}! {TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}Chúng ta sẽ xây dựng những thứ thời thượng nhất\n {TAG:0e000000030002000100}Phường bệnh nhân {TAG:0e00000003000200ffff}với cái này! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi sẽ cho {TAG:0e000000030002000300}Lottie {TAG:0e00000003000200ffff}biết.  {TAG:0e0028002200040000cd0000}Chắc chắn bạn sẽ nghe thấy\nthêm về nó từ cô ấy vào ngày mai!\nCảm ơn một lần nữa, {TAG:0e006e0006000000}! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}"
     },
     {
       "label": "023",
       "src": "{TAG:0e0028000700040000cd0000}We totes appreciate your help!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Your\ndonation {TAG:0e0028002500040000cd0000}gets us one step closer to\nour goal,{TAG:0e000a0001000000} {TAG:0e00960006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đánh giá cao sự giúp đỡ của bạn! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Của bạn\nquyên góp {TAG:0e0028002500040000cd0000}giúp chúng tôi tiến một bước gần hơn đến\nmục tiêu của chúng ta, {TAG:0e000a0001000000}{TAG:0e00960006000000}!"
     },
     {
       "label": "024",
       "src": "{TAG:0e0028000700040000cd0000}We appreciate your financial help so\nmuch! {TAG:0e0028000000040000cd0000}Your generous donations to\nle hospital{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}will totes help everyone.",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đánh giá cao sự giúp đỡ tài chính của bạn vì vậy\nnhiều!  {TAG:0e0028000000040000cd0000}Những đóng góp hào phóng của bạn cho\nle bệnh viện {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}sẽ giúp đỡ mọi người."
     },
     {
       "label": "030",
       "src": "{TAG:0e0028000600040000cd0000}Ohmigosh,{TAG:0e000a0001000000} I can't examine you while\n{TAG:0e0028000000040000cd0000}you're over there!{TAG:0e000a0003000000} Move {TAG:0e0028002200040000cd0000}in front\nwhere you belong, {TAG:0e006e0006000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Ohmigosh, {TAG:0e000a0001000000}Tôi không thể khám cho bạn trong khi\n {TAG:0e0028000000040000cd0000}bạn ở đằng kia! {TAG:0e000a0003000000}Di chuyển {TAG:0e0028002200040000cd0000}về phía trước\nnơi em thuộc về, {TAG:0e006e0006000000}."
     },
     {
       "label": "031",
       "src": "{TAG:0e0028003900040000cd0000}I hear your brain is hurting. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Can you\ntell me what kind of headache it is?",
-      "dst": ""
+      "dst": "{TAG:0e0028003900040000cd0000}Tôi nghe nói não bạn đang đau.  {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Bạn có thể\ncho tôi biết đó là loại đau đầu gì?"
     },
     {
       "label": "031_a",
       "src": "I feel dizzy.",
-      "dst": ""
+      "dst": "Tôi cảm thấy chóng mặt."
     },
     {
       "label": "031_b",
       "src": "My head is pounding.",
-      "dst": ""
+      "dst": "Đầu tôi đang đập thình thịch."
     },
     {
       "label": "031_c",
@@ -470,17 +470,17 @@
     {
       "label": "032",
       "src": "{TAG:0e0028003900040000cd0000}I've been {TAG:0e0028000000040000cd0000}told you have a runny nose.{TAG:0e000a0002000000}\nWithout grossing me out, {TAG:0e0028002600040000cd0000}could you\ntell me how runny it is?",
-      "dst": ""
+      "dst": "{TAG:0e0028003900040000cd0000}Tôi đã được {TAG:0e0028000000040000cd0000}bảo là bạn bị sổ mũi. {TAG:0e000a0002000000}Không làm tôi bực mình, {TAG:0e0028002600040000cd0000}bạn có thể\nnói cho tôi biết nó chảy nước như thế nào?"
     },
     {
       "label": "032_a",
       "src": "My nose is dripping.",
-      "dst": ""
+      "dst": "Mũi tôi đang nhỏ giọt."
     },
     {
       "label": "032_b",
       "src": "My nose is running.",
-      "dst": ""
+      "dst": "Mũi tôi đang chảy nước."
     },
     {
       "label": "032_c",
@@ -490,17 +490,17 @@
     {
       "label": "034",
       "src": "{TAG:0e0028003900040000cd0000}I've heard that your knee is being a\njerk and causing you pain. {TAG:0e0028002600040000cd0000}Can you\ntell me how it's hurting?",
-      "dst": ""
+      "dst": "{TAG:0e0028003900040000cd0000}Tôi nghe nói đầu gối của bạn đang bị sưng\ngiật và khiến bạn đau đớn.  {TAG:0e0028002600040000cd0000}Bạn có thể\nnói cho tôi biết nó đau thế nào?"
     },
     {
       "label": "034_a",
       "src": "It's a stinging pain.",
-      "dst": ""
+      "dst": "Đó là một nỗi đau nhức nhối."
     },
     {
       "label": "034_b",
       "src": "It's a dull pain.",
-      "dst": ""
+      "dst": "Đó là một nỗi đau âm ỉ."
     },
     {
       "label": "034_c",
@@ -510,147 +510,147 @@
     {
       "label": "041_01",
       "src": "{TAG:0e0028002600040000cd0000}You're feeling dizzy{TAG:0e006e0000000000}{TAG:0e000a0002000000} That must be\nsuper freaky{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Yeah, we need to get\nthat sorted out.",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn đang cảm thấy chóng mặt {TAG:0e006e0000000000}{TAG:0e000a0002000000}Chắc là thế rồi\nsiêu kỳ dị {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Vâng, chúng ta cần phải có được\nđiều đó đã được giải quyết."
     },
     {
       "label": "041_02",
       "src": "Ohhh{TAG:0e006e0000000000}a throbbing pain?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}That\nsounds totally rough.{TAG:0e000a0002000000} Let's see\nwhat I can do for you{TAG:0e006e0000000000}",
-      "dst": ""
+      "dst": "Ôi {TAG:0e006e0000000000}đau nhói à? {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Cái đó\nnghe có vẻ hoàn toàn thô bạo. {TAG:0e000a0002000000}Cùng xem nào\ntôi có thể làm gì cho bạn {TAG:0e006e0000000000}"
     },
     {
       "label": "042_01",
       "src": "Ah, {TAG:0e000a0002000000}so you've got a drippy nose{TAG:0e006e0000000000}{TAG:0e000a0003000000}\n{TAG:0e0028002500040000cd0000}That's a two-for-one deal. It'll bug\nyou and gross everyone else out.",
-      "dst": ""
+      "dst": "À, {TAG:0e000a0002000000}vậy là bạn bị chảy nước mũi {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Đó là thỏa thuận hai trong một. Nó sẽ có lỗi\nbạn và khiến mọi người khác bị loại."
     },
     {
       "label": "042_02",
       "src": "{TAG:0e0028002500040000cd0000}Hmmm{TAG:0e006e0000000000} You can't get your nose to\nstop running{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Say, how far does it\nusually run before it gets tired?{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}That's doctor humor! Get it?",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Hmmm {TAG:0e006e0000000000}Bạn không thể đưa mũi lên được\nngừng chạy {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Nói xem, chạy được bao xa\nthường chạy trước khi mệt? {TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Đúng là bác sĩ hài hước! Hiểu chưa?"
     },
     {
       "label": "044_01",
       "src": "{TAG:0e0028000b00040000cd0000}Stinging pain?{TAG:0e000a0003000000} Sting like wasps?\n{TAG:0e000a0002000000}Knee wasps? {TAG:0e000a0002000000}Is that a thing? {TAG:0e000a0002000000}Ugh.{TAG:0e0028000e00040000cd0000}\nI should've gone to med school.\n{TAG:0e0028000d00040000cd0000}Alright, let me think for a minute{TAG:0e006e0000000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Đau nhức? {TAG:0e000a0003000000}Đốt như ong bắp cày?\n {TAG:0e000a0002000000}​​Ong đầu gối?  {TAG:0e000a0002000000}Có chuyện đó à?  {TAG:0e000a0002000000}Ờ. {TAG:0e0028000e00040000cd0000}Lẽ ra tôi nên học trường y.\n {TAG:0e0028000d00040000cd0000}Được rồi, để tôi suy nghĩ một chút {TAG:0e006e0000000000}"
     },
     {
       "label": "044_02",
       "src": "{TAG:0e0028000b00040000cd0000}A dull pain in the knee is super\nannoying!{TAG:0e000a0002000000} You can't dance with\nthat going on.{TAG:0e000a0002000000} {TAG:0e0028000d00040000cd0000}Hmm, alright{TAG:0e006e0000000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Đầu gối đau âm ỉ là tuyệt vời\nkhó chịu! {TAG:0e000a0002000000}Bạn không thể nhảy cùng\nđiều đó đang diễn ra. {TAG:0e000a0002000000}​​{TAG:0e0028000d00040000cd0000}Ừm, được rồi {TAG:0e006e0000000000}"
     },
     {
       "label": "045",
       "src": "{TAG:0e0028001c00040000cd0000}Huh?!{TAG:0e000a0002000000} Seriously?!{TAG:0e00000004000000}Well, as long as {TAG:0e0028002500040000cd0000}you're alright{TAG:0e006e0000000000}\n{TAG:0e0028002200040000cd0000}Come on by if you need anything\nat all, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028001c00040000cd0000}Hả?! {TAG:0e000a0002000000}Nghiêm túc chứ?! {TAG:0e00000004000000}Thôi, miễn là {TAG:0e0028002500040000cd0000}thì bạn vẫn ổn {TAG:0e006e0000000000}{TAG:0e0028002200040000cd0000}Hãy ghé qua nếu bạn cần gì\nkhông sao cả, {TAG:0e006e0006000000}!"
     },
     {
       "label": "046",
       "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}{TAG:0e0028002200040000cd0000}Let's get your treatment started.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Hold up a minute{TAG:0e006e0000000000}{TAG:0e000a0002000000} I've got a new\ndiagnosis! {TAG:0e000a0001000000}Your pockets are full!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I need to give you something for\nyour treatment, so can you free\nup some space, please?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028002200040000cd0000}Hãy bắt đầu điều trị nào. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Đợi một chút {TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi có một cái mới\nchẩn đoán!  {TAG:0e000a0001000000}Túi của bạn đã đầy rồi! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi cần đưa cho bạn thứ gì đó\nviệc điều trị của bạn, vậy bạn có thể tự do được không\nlàm ơn nhường chỗ một chút được không?"
     },
     {
       "label": "047",
       "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028002200040000cd0000} Let's get your treatment started!{TAG:0e000a0003000000}\n{TAG:0e0028000800040000cd0000}Alright, now don't move!",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028002200040000cd0000}Hãy bắt đầu điều trị nào! {TAG:0e000a0003000000}{TAG:0e0028000800040000cd0000}Được rồi, bây giờ đừng cử động!"
     },
     {
       "label": "048_02",
       "src": "{TAG:0e0028000d00040000cd0000}I don't want to make you carry too\nmuch stuff{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Oh, I know! {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}I've got just the thing!",
-      "dst": ""
+      "dst": "{TAG:0e0028000d00040000cd0000}Anh cũng không muốn bắt em phải cõng\nnhiều thứ lắm {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Ồ, tôi biết rồi!  {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Tôi có thứ này rồi!"
     },
     {
       "label": "048_03",
       "src": "{TAG:0e0028003900040000cd0000}I def think the problem is coming{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}from inside your nose!{TAG:0e000a0003000000} {TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}Behold my\nmedical genius!",
-      "dst": ""
+      "dst": "{TAG:0e0028003900040000cd0000}Tôi chắc chắn rằng vấn đề đang đến {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}từ bên trong mũi của bạn! {TAG:0e000a0003000000}{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}Nhìn kìa\nthiên tài y học!"
     },
     {
       "label": "049_02",
       "src": "{TAG:0e0028000700040000cd0000}Alright then!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} I've slipped some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}knee bandages {TAG:0e00000003000200ffff}in your pocket!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Let's see how you do with those\nfor now, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Tôi trượt chân rồi\n {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}Băng đầu gối {TAG:0e00000003000200ffff}trong túi của bạn! {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Hãy xem bạn làm thế nào với những thứ đó nhé\nhiện tại, {TAG:0e006e0006000000}!"
     },
     {
       "label": "049_03",
       "src": "{TAG:0e0028000200040000cd0000}I've put a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cast {TAG:0e00000003000200ffff}in your pockets!{TAG:0e000a0003000000} That\nshould take care things!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Once you\nput it on, I mean.{TAG:0e0028000600040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You'll figure it out.{TAG:0e000a0002000000} It's not hard.{TAG:0e000a0002000000}\nI just have other patients to see.",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Tôi đã bỏ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}niệm {TAG:0e00000003000200ffff}vào túi của bạn! {TAG:0e000a0003000000}Cái đó\nnên chăm sóc mọi thứ! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Một khi em\ný tôi là mặc nó vào. {TAG:0e0028000600040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Bạn sẽ tìm ra thôi. {TAG:0e000a0002000000}Không khó đâu. {TAG:0e000a0002000000}Tôi chỉ còn những bệnh nhân khác cần khám thôi."
     },
     {
       "label": "049_04",
       "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}I've put a{TAG:0e000000030002000100} {TAG:0e00320000000400000103cd}nose tissue {TAG:0e00000003000200ffff}in your\npocket! {TAG:0e0028000600040000cd0000}That should sort the nose-\ngunk situation totes quick!",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000100}{TAG:0e00000003000200ffff}Tôi đã đặt một chiếc khăn giấy mũi {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}{TAG:0e00000003000200ffff}vào trong cơ thể bạn\nbỏ túi!  {TAG:0e0028000600040000cd0000}Thế thì nên sắp xếp cái mũi-\ntình hình gunk totes nhanh chóng!"
     },
     {
       "label": "049_05",
       "src": "{TAG:0e0028002400040000cd0000}This should do it!{TAG:0e000a0003000000} I've put some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}double nose tissues {TAG:0e00000003000200ffff}in your pockets!{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Let's give those a try, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028002400040000cd0000}Cái này nên làm được! {TAG:0e000a0003000000}Tôi đã bỏ một ít\n {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}Khăn giấy đôi mũi {TAG:0e00000003000200ffff}trong túi của bạn! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Hãy thử xem nào, {TAG:0e006e0006000000}!"
     },
     {
       "label": "051_01",
       "src": "{TAG:0e0028000700040000cd0000}OK.{TAG:0e000a0002000000} You're a good patient, and I'm a\ngreat doctor. {TAG:0e000a0002000000}We're all good here.{TAG:0e00000004000000}I put some glam {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}eye gauze {TAG:0e00000003000200ffff}in your\npocket.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Wear it as much as you\ncan. {TAG:0e000a0002000000}Look good, and feel better!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Được rồi. {TAG:0e000a0002000000}Bạn là một bệnh nhân tốt, còn tôi là một\nbác sĩ tuyệt vời.  {TAG:0e000a0002000000}​​Ở đây chúng tôi đều ổn. {TAG:0e00000004000000}Tôi đặt một ít miếng gạc mắt {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}vào mắt bạn {TAG:0e00000003000200ffff}túi. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Hãy mặc bao nhiêu cũng được\ncó thể.  {TAG:0e000a0002000000}Nhìn ổn và cảm thấy dễ chịu hơn!"
     },
     {
       "label": "051_02",
       "src": "{TAG:0e0028000700040000cd0000}You've done really well with all this\ndoctoring!{TAG:0e000a0002000000} Seriously!{TAG:0e00000004000000}I put a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}post-op patch{TAG:0e00000003000200ffff} in your\npockets.{TAG:0e000a0002000000} Make sure to put it on\nlater, OK?{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Let's see how you do for now!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Bạn đã làm rất tốt tất cả những việc này\nkhám bệnh! {TAG:0e000a0002000000}Nghiêm túc đấy! {TAG:0e00000004000000}Tôi đặt một bản vá hậu phẫu {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}{TAG:0e00000003000200ffff}vào của bạn\ntúi. {TAG:0e000a0002000000}Nhớ đeo nó vào nhé\nsau, được chứ? {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Hãy xem bây giờ bạn thế nào nhé!"
     },
     {
       "label": "052_01",
       "src": "{TAG:0e0028002500040000cd0000}You're doing good. And that's not\njust my medical opinion—{TAG:0e0028000700040000cd0000}it's a\nstraight-up fact.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I put a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bandage{TAG:0e00000003000200ffff} in your pockets.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Make sure you put it on!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Bạn đang làm tốt. Và đó không phải\nchỉ là ý kiến y tế của tôi— {TAG:0e0028000700040000cd0000}đó là một\nsự thật thẳng thắn. {TAG:0e00000004000000}​​{TAG:0e0028000000040000cd0000}Tôi để băng {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}{TAG:0e00000003000200ffff}trong túi của bạn. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Hãy chắc chắn rằng bạn đã đeo nó vào nhé!"
     },
     {
       "label": "052_02",
       "src": "{TAG:0e0028002500040000cd0000}OK! You're doing good! {TAG:0e0028000000040000cd0000}I've put a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mummy mask{TAG:0e00000003000200ffff} in your pockets\nfor you.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Go rock that mummy-face look and\nstart a new fashion trend!{TAG:0e000a0004000000} {TAG:0e0028001e00040000cd0000}Le GASP!\n{TAG:0e000a0002000000}I'm a doctor AND{TAG:0e0028001800040000cd0000} a fashion designer! ",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Được rồi! Bạn đang làm tốt!  {TAG:0e0028000000040000cd0000}Tôi đã đặt một\n {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Mặt nạ xác ướp {TAG:0e00000003000200ffff}trong túi\ndành cho bạn. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Hãy bùng nổ với vẻ mặt xác ướp đó và\nbắt đầu một xu hướng thời trang mới! {TAG:0e000a0004000000}{TAG:0e0028001e00040000cd0000}Lê thở hổn hển!\n {TAG:0e000a0002000000}Tôi là bác sĩ VÀ {TAG:0e0028001800040000cd0000}nhà thiết kế thời trang!"
     },
     {
       "label": "052_03",
       "src": "{TAG:0e0028000700040000cd0000}You're all set!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}I've just put some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}head bandages {TAG:0e00000003000200ffff}in your pockets.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}They're easy enough to use. Just\nwrap them around your head!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Bạn đã sẵn sàng! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Tôi vừa đặt một ít\n {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}băng quấn đầu {TAG:0e00000003000200ffff}trong túi. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Chúng khá dễ sử dụng. chỉ\nquấn chúng quanh đầu bạn!"
     },
     {
       "label": "053_01",
       "src": "{TAG:0e0028000700040000cd0000}OK!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}You've done great so far. {TAG:0e0028000000040000cd0000}I've put\na {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}nose tissue{TAG:0e00000003000200ffff} in your pockets, just in\ncase you need it.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Feel free to use that if your nose\ngunk is still bothering you.",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Cho đến nay bạn đã làm rất tốt.  {TAG:0e0028000000040000cd0000}Tôi đã đặt\nmột {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}khăn giấy mũi {TAG:0e00000003000200ffff}trong túi của bạn, chỉ trong\ntrường hợp bạn cần nó. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Hãy thoải mái sử dụng nó nếu mũi của bạn\nchuyện rác rưởi vẫn đang làm phiền bạn."
     },
     {
       "label": "054_01",
       "src": "{TAG:0e0028000700040000cd0000}OK!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}We're all done!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've put some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}double nose tissues{TAG:0e00000003000200ffff}\nin your pockets.{TAG:0e000a0001000000} If your runny nose\nis still bothering you,{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000} try them out!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Chúng ta xong rồi! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Mình đã đặt vài chiếc khăn giấy {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}đôi mũi {TAG:0e00000003000200ffff}trong túi của bạn. {TAG:0e000a0001000000}Nếu bạn bị sổ mũi\nvẫn còn làm phiền bạn, {TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}hãy thử xem!"
     },
     {
       "label": "056_02",
       "src": "{TAG:0e0028000700040000cd0000}You're all set! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}I've put a glam-tastic\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mummy outfit{TAG:0e00000003000200ffff} in your pockets. {TAG:0e000a0002000000}You\nshould wear as needed. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}And that's it!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Bạn đã sẵn sàng!  {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Tôi đã đặt một ly glam-tastic\n {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Bộ đồ xác ướp {TAG:0e00000003000200ffff}trong túi.  {TAG:0e000a0002000000}Bạn\nnên mặc khi cần thiết.  {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Và thế là xong!"
     },
     {
       "label": "057_01",
       "src": "{TAG:0e0028000700040000cd0000}Alright!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}You've been an\namazing patient!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've put some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}knee bandages{TAG:0e00000003000200ffff} in your{TAG:0e000a0003000000}\npockets in case you need them!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Bạn đã là một\nbệnh nhân tuyệt vời! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đã đặt một ít băng đầu gối {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}{TAG:0e00000003000200ffff}vào {TAG:0e000a0003000000}của bạn \ntúi trong trường hợp bạn cần chúng!"
     },
     {
       "label": "058_01",
       "src": "{TAG:0e0028000700040000cd0000}You've been a totally perfect patient!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I think you might need it,{TAG:0e000a0001000000} so I've put\na {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cast {TAG:0e00000003000200ffff}in your pockets.{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} And if you\ndon't need it? Free {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cast{TAG:0e00000003000200ffff}! Win-win!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Bạn quả là một bệnh nhân hoàn hảo! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi nghĩ có thể bạn sẽ cần nó, {TAG:0e000a0001000000}nên tôi đặt\na {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}đúc {TAG:0e00000003000200ffff}vào túi của bạn. {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Và nếu bạn\nkhông cần nó? Miễn phí {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}đúc {TAG:0e00000003000200ffff}! Cùng thắng!"
     },
     {
       "label": "060",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "060_01",
       "src": "{TAG:0e0028002500040000cd0000}I'm glad you got that checked out.{TAG:0e000a0003000000}\nDon't ever go through life feeling\n{TAG:0e0028002400040000cd0000}lousy when a doctor could help!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Tôi rất vui vì bạn đã kiểm tra nó. {TAG:0e000a0003000000}Đừng bao giờ trải qua cảm giác cuộc sống\n {TAG:0e0028002400040000cd0000}thật tệ khi có bác sĩ giúp đỡ!"
     },
     {
       "label": "060_02",
       "src": "{TAG:0e0028000600040000cd0000}I think you'll be just fine!{TAG:0e000a0002000000} But if you\nfeel like something is wrong, {TAG:0e0028002200040000cd0000}come\nsee us, {TAG:0e006e0006000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Tôi nghĩ bạn sẽ ổn thôi! {TAG:0e000a0002000000}Nhưng nếu bạn\ncảm thấy có gì đó không ổn, {TAG:0e0028002200040000cd0000}tới đây\nhẹn gặp lại nhé, {TAG:0e006e0006000000}!"
     },
     {
       "label": "060_03",
       "src": "{TAG:0e0028002900040000cd0000}Take it easy for the rest of the day,\nand you'll totes be feeling better {TAG:0e0028002400040000cd0000}by\ntomorrow, {TAG:0e006e0006000000}!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy thư giãn trong thời gian còn lại trong ngày,\nvà bạn sẽ cảm thấy tốt hơn {TAG:0e0028002400040000cd0000}ngày mai, {TAG:0e006e0006000000}! {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}"
     }
   ]
 }

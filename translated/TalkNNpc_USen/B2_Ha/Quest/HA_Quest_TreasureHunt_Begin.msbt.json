@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000600040000cd0000}Hey! Got a minute?{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}Wanna flex\nyour finding muscles on a little\ntreasure hunt, {TAG:0e006e0005000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Này! Có một phút? {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Muốn uốn dẻo\nbạn đang tìm thấy cơ bắp một chút\nsăn tìm kho báu, {TAG:0e006e0005000000}?"
     },
     {
       "label": "001_a",
@@ -20,32 +20,32 @@
     {
       "label": "001_b",
       "src": "Not now...",
-      "dst": ""
+      "dst": "Không phải bây giờ..."
     },
     {
       "label": "002",
       "src": "{TAG:0e0028000600040000cd0000}Let me run something by you—\n{TAG:0e0028000000040000cd0000}treasure hunt.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} As in, want to play\na treasure hunt game with me?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Hãy để tôi chạy thứ gì đó cho bạn—\n {TAG:0e0028000000040000cd0000}săn tìm kho báu. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Như trong, muốn chơi\nmột trò chơi săn tìm kho báu với tôi?"
     },
     {
       "label": "002_a",
       "src": "Yeah!",
-      "dst": ""
+      "dst": "Vâng!"
     },
     {
       "label": "002_b",
       "src": "Not now...",
-      "dst": ""
+      "dst": "Không phải bây giờ..."
     },
     {
       "label": "003",
       "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Ooh, {TAG:0e000a0002000000}my brain muscle just flexed all\non its own!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} I think we should do a\ntreasure hunt!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Wanna give it a shot?",
-      "dst": ""
+      "dst": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Ôi, {TAG:0e000a0002000000}cơ não của tôi vừa giãn ra hết rồi\ncủa riêng nó! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Tôi nghĩ chúng ta nên làm một\nsăn tìm kho báu! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Bạn có muốn thử không?"
     },
     {
       "label": "003_a",
       "src": "OK!",
-      "dst": ""
+      "dst": "ĐƯỢC RỒI!"
     },
     {
       "label": "003_b",
@@ -55,157 +55,157 @@
     {
       "label": "004",
       "src": "{TAG:0e0028002200040000cd0000}Yesss! Let's do it!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'll go hide some treasure,{TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000} so hold\non just a minute.",
-      "dst": ""
+      "dst": "{TAG:0e0028002200040000cd0000}Vâng! Hãy làm điều đó! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi sẽ đi giấu kho báu, {TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}vậy nên hãy giữ lấy nhé\nchỉ trong một phút."
     },
     {
       "label": "005",
       "src": "{TAG:0e0028000700040000cd0000}Alright, then! Let's do it!{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} OK, first\nI'm gonna go hide something,{TAG:0e000a0002000000} so\nwait here.",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Được rồi! Hãy làm điều đó! {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Được rồi, đầu tiên\nTôi sẽ đi giấu thứ gì đó, {TAG:0e000a0002000000}vậy\nđợi ở đây."
     },
     {
       "label": "006",
       "src": "{TAG:0e0028001400040000cd0000}Nice! {TAG:0e000a0002000000}Game on!{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} OK, I'm gonna go\nhide some treasure so you just wait\nright there, {TAG:0e006e0003000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}Hay quá!  {TAG:0e000a0002000000}Trò chơi bắt đầu! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Được rồi tôi đi đây\ngiấu kho báu nào đó nên bạn chỉ cần chờ đợi\nngay đó, {TAG:0e006e0003000000}."
     },
     {
       "label": "007",
       "src": "{TAG:0e0028001a00040000cd0000}Wait a sec.{TAG:0e000a0002000000} How'd it get so late?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Yeah, we'll have to save this for\nanother day.{TAG:0e000a00000002002800} {TAG:0e0028000500040000cd0000}We'll never be able to\nhunt treasure this late at night.{TAG:0e0028000000040000cd0000}",
-      "dst": ""
+      "dst": "{TAG:0e0028001a00040000cd0000}Đợi một chút. {TAG:0e000a0002000000}Sao lại muộn thế này? {TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Ừ, chúng ta sẽ phải để dành cái này cho\nmột ngày khác. {TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000}Chúng ta sẽ không bao giờ có thể\nsăn kho báu vào đêm khuya thế này. {TAG:0e0028000000040000cd0000}"
     },
     {
       "label": "008",
       "src": "{TAG:0e0028001a00040000cd0000}No dice?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Maybe some other time.",
-      "dst": ""
+      "dst": "{TAG:0e0028001a00040000cd0000}Không có xúc xắc? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Có lẽ để lúc khác vậy."
     },
     {
       "label": "009",
       "src": "{TAG:0e0028002000040000cd0000}Aw, barbells!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} OK, next time\nthen, {TAG:0e006e0005000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Ôi, tạ ơi! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Được rồi, lần sau nhé\nthì {TAG:0e006e0005000000}."
     },
     {
       "label": "010",
       "src": "{TAG:0e0028000b00040000cd0000}Aw, too bad.{TAG:0e000a0002000000} But if you're not feeling\nit, you're not feeling it.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Next time!",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Ôi, tệ quá. {TAG:0e000a0002000000}Nhưng nếu bạn không cảm thấy\nnó, bạn không cảm thấy nó. {TAG:0e000a00000002002800}​​{TAG:0e0028002200040000cd0000}Lần sau nhé!"
     },
     {
       "label": "011",
       "src": "{TAG:0e0028002500040000cd0000}OK, here's how to play{TAG:0e006e0000000000}{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I buried some treasure.{TAG:0e000a0002000000} If you find it\nwithin the time limit, you win!{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's buried somewhere outside, {TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}so\nthere's no need to muscle into\nanyone's place.{TAG:0e000a00000002002800} {TAG:0e0028001800040000cd0000}Now let's do this!{TAG:0e000a0007000400f0000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}OK, đây là cách chơi {TAG:0e006e0000000000}{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi đã chôn một số kho báu. {TAG:0e000a0002000000}Nếu bạn tìm thấy nó\ntrong thời gian giới hạn, bạn thắng! {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Nó bị chôn vùi đâu đó bên ngoài, {TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}vậy\nkhông cần phải tập trung vào\nchỗ của bất kỳ ai. {TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}Bây giờ chúng ta hãy làm điều này nhé! {TAG:0e000a0007000400f0000000}"
     },
     {
       "label": "011_01",
       "src": "{TAG:0e0028002500040000cd0000}OK, here's how to play{TAG:0e006e0000000000}{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I buried some treasure.{TAG:0e000a0002000000} If you find it\nwithin the time limit, you win!{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's buried somewhere outside,{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}so there's no need to barge into\nanyone's place.{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Oh, and this is strictly a one-on-one\ncontest.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Others can watch and cheer\nus on, though!{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}Alright, let's do this, {TAG:0e006e0005000000}!{TAG:0e000a0007000400f0000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}OK, đây là cách chơi {TAG:0e006e0000000000}{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi đã chôn một số kho báu. {TAG:0e000a0002000000}Nếu bạn tìm thấy nó\ntrong thời gian giới hạn, bạn thắng! {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Nó bị chôn vùi đâu đó bên ngoài, {TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}nên không cần phải chen vào\nchỗ của bất kỳ ai. {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Ồ, và đây hoàn toàn là cuộc đối thoại một chọi một\ncuộc thi. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Mọi người có thể xem và cổ vũ nhé\nmặc dù vậy chúng tôi vẫn tiếp tục! {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}Được rồi, làm thế này thôi, {TAG:0e006e0005000000}! {TAG:0e000a0007000400f0000000}"
     },
     {
       "label": "012",
       "src": "{TAG:0e0028002500040000cd0000}OK, here's how to play.{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I buried some treasure, and if you\nfind it within the time limit, you win!{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You'll have less time than normal,\nthough,{TAG:0e000a0002000000} so it's gonna be a little\nharder.{TAG:0e000a0003000000}{TAG:0e0028001800040000cd0000} OK! Let's get going!{TAG:0e000a0007000400f0000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Được rồi, đây là cách chơi. {TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi đã chôn giấu một số kho báu, và nếu bạn\ntìm thấy nó trong thời gian giới hạn, bạn thắng! {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Bạn sẽ có ít thời gian hơn bình thường,\ncơ mà, {TAG:0e000a0002000000}nên sẽ hơi lâu một chút\nkhó hơn. {TAG:0e000a0003000000}{TAG:0e0028001800040000cd0000}Được rồi! Hãy bắt đầu đi! {TAG:0e000a0007000400f0000000}"
     },
     {
       "label": "012_01",
       "src": "{TAG:0e0028002500040000cd0000}OK, here's how to play.{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I buried some treasure, and if you\nfind it within the time limit, you win!{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Oh, and this is strictly a one-on-one\ncontest.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Others can watch and cheer\nus on, though!{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You'll have less time than normal,\nthough,{TAG:0e000a0002000000} so it's gonna be a little\nharder.{TAG:0e000a0003000000}{TAG:0e0028001800040000cd0000} OK! Let's get going!{TAG:0e000a0007000400f0000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Được rồi, đây là cách chơi. {TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi đã chôn giấu một số kho báu, và nếu bạn\ntìm thấy nó trong thời gian giới hạn, bạn thắng! {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Ồ, và đây hoàn toàn là cuộc đối đầu một chọi một\ncuộc thi. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Mọi người có thể xem và cổ vũ nhé\nmặc dù vậy chúng tôi vẫn tiếp tục! {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Bạn sẽ có ít thời gian hơn bình thường,\ntuy nhiên, {TAG:0e000a0002000000}nên sẽ hơi lâu một chút\nkhó hơn. {TAG:0e000a0003000000}{TAG:0e0028001800040000cd0000}Được rồi! Hãy bắt đầu đi! {TAG:0e000a0007000400f0000000}"
     },
     {
       "label": "013",
       "src": "{TAG:0e0028000600040000cd0000}First off{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Do you want to hear the\nrules, {TAG:0e006e0006000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Trước hết {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Bạn có muốn nghe không?\nquy tắc, {TAG:0e006e0006000000}?"
     },
     {
       "label": "013_a",
       "src": "Sure.",
-      "dst": ""
+      "dst": "Chắc chắn."
     },
     {
       "label": "013_b",
       "src": "Nah.",
-      "dst": ""
+      "dst": "Không."
     },
     {
       "label": "014",
       "src": "{TAG:0e0028000600040000cd0000}Let's get started, then!{TAG:0e000a00070004003c000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Vậy hãy bắt đầu thôi! {TAG:0e000a00070004003c000000}"
     },
     {
       "label": "014_01",
       "src": "{TAG:0e0028000200040000cd0000}Alright! {TAG:0e000a0002000000}Oh yeah, one quick thing.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}This is a one-on-one contest, so only\nyou can dig up treasure.{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}OK! {TAG:0e000a0002000000}Let's get started, {TAG:0e006e0005000000}!{TAG:0e000a000700040078000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Được rồi!  {TAG:0e000a0002000000}Ồ vâng, một điều nhanh chóng. {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Đây là cuộc thi một chọi một nên chỉ\nbạn có thể đào kho báu. {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Được rồi!  {TAG:0e000a0002000000}Bắt đầu nào, {TAG:0e006e0005000000}! {TAG:0e000a000700040078000000}"
     },
     {
       "label": "015",
       "src": "{TAG:0e0028000500040000cd0000}Heh, there's a time limit, so this\nmight be tough.{TAG:0e000a0002000000} Good luck!{TAG:0e000a000700040078000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028000500040000cd0000}Heh, có giới hạn thời gian nên thế này\ncó thể là khó khăn. {TAG:0e000a0002000000}Chúc may mắn! {TAG:0e000a000700040078000000}"
     },
     {
       "label": "015_01",
       "src": "{TAG:0e0028003600040000cd0000}There's a real short time limit, so this\nis gonna be tough!{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Oh yeah, one quick thing.{TAG:0e000a0002000000} This is a\none-on-one contest, so only you\ncan dig up treasure.{TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}OK! {TAG:0e000a0002000000}Let's get started, {TAG:0e006e0005000000}!{TAG:0e000a000700040078000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028003600040000cd0000}Có một giới hạn thời gian rất ngắn nên điều này\nsẽ khó khăn đây! {TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Ồ vâng, một điều nhanh chóng. {TAG:0e000a0002000000}Đây là một\ncuộc thi một chọi một, nên chỉ có bạn\ncó thể đào được kho báu. {TAG:0e000a0007000400b4000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Được rồi!  {TAG:0e000a0002000000}Bắt đầu thôi, {TAG:0e006e0005000000}! {TAG:0e000a000700040078000000}"
     },
     {
       "label": "101",
       "src": "{TAG:0e0028000600040000cd0000}Hey, if you've got time{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}do you\nwanna do a treasure hunt with\nme, {TAG:0e006e0005000000}?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Này, nếu bạn có thời gian {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}thì bạn nhé\nmuốn thực hiện một cuộc săn tìm kho báu với\ntôi, {TAG:0e006e0005000000}?"
     },
     {
       "label": "101_a",
       "src": "Oh, it's on!",
-      "dst": ""
+      "dst": "Ồ, nó bật rồi!"
     },
     {
       "label": "101_b",
       "src": "Sorry.",
-      "dst": ""
+      "dst": "Lấy làm tiếc."
     },
     {
       "label": "102",
       "src": "{TAG:0e0028002000040000cd0000}Check this out, {TAG:0e006e0003000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I was trying to think of a fun way for\nan amateur like you to build some\nmuscle, then it hit me{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Treasure hunt!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} You should totally\nplay a treasure-hunt game with me.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Running around the island, digging\nholes for treasure{TAG:0e006e0000000000}{TAG:0e000a00000002003c00}{TAG:0e0028000700040000cd0000} What a great\nway to train, {TAG:0e006e0005000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Xem này, {TAG:0e006e0003000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Tôi đang cố nghĩ ra một cách thú vị cho\nmột người nghiệp dư như bạn để xây dựng một số\ncơ bắp rồi nó đánh tôi {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Truy tìm kho báu! {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Bạn hoàn toàn nên\nchơi trò truy tìm kho báu với tôi. {TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Chạy vòng quanh đảo, đào bới\nlỗ kho báu {TAG:0e006e0000000000}{TAG:0e000a00000002003c00}{TAG:0e0028000700040000cd0000}Hay quá\ncách luyện tập, {TAG:0e006e0005000000}!"
     },
     {
       "label": "102_a",
       "src": "I'm up for that!",
-      "dst": ""
+      "dst": "Tôi ủng hộ điều đó!"
     },
     {
       "label": "102_b",
       "src": "Not feelin' it.",
-      "dst": ""
+      "dst": "Không cảm thấy nó."
     },
     {
       "label": "103",
       "src": "{TAG:0e0028001a00040000cd0000}Whoa! How'd it get so late?{TAG:0e000a0002000000} It's too\ndark to see anything, let alone\ntreasure.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Let's try some other time.",
-      "dst": ""
+      "dst": "{TAG:0e0028001a00040000cd0000}Ôi! Làm sao có thể muộn như vậy? {TAG:0e000a0002000000}Cũng vậy\ntối để nhìn thấy bất cứ điều gì, chứ đừng nói đến\nkho báu. {TAG:0e000a00000002002800}​​{TAG:0e0028000600040000cd0000}Hãy thử vào lúc khác nhé."
     },
     {
       "label": "104",
       "src": "{TAG:0e0028001500040000cd0000}Sweet! I'm gonna go hide some\ntreasure.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Wait here, {TAG:0e006e0005000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028001500040000cd0000}Ngọt ngào quá! Tôi sẽ đi giấu một ít\nkho báu. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Đợi đã, {TAG:0e006e0005000000}!"
     },
     {
       "label": "105",
       "src": "{TAG:0e0028000b00040000cd0000}No? Not gonna happen?{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Well, maybe\nsomeday you'll change your mind.",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Không? Sẽ không xảy ra à? {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Ừm, có lẽ vậy\nmột ngày nào đó bạn sẽ thay đổi ý định."
     },
     {
       "label": "106",
       "src": "{TAG:0e0028001a00040000cd0000}Wait. What?!{TAG:0e000a0002000000} I just realized how late\nit is!{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000} You can't look for treasure in\nthe dark!{TAG:0e000a0002000000} That's not fair to you.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}We'll try again some other time.",
-      "dst": ""
+      "dst": "{TAG:0e0028001a00040000cd0000}Đợi đã. Cái gì?! {TAG:0e000a0002000000}Tôi mới nhận ra muộn thế nào\nnó đấy! {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Bạn không thể tìm kiếm kho báu trong\nbóng tối! {TAG:0e000a0002000000}Điều đó không công bằng với bạn. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Chúng ta sẽ thử lại vào lúc khác."
     },
     {
       "label": "107",
       "src": "{TAG:0e0028001500040000cd0000}Alright! I'll go hide some treasure,{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}\nso just hang out here.",
-      "dst": ""
+      "dst": "{TAG:0e0028001500040000cd0000}Được rồi! Tôi sẽ đi giấu kho báu nào đó, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên chỉ đi chơi ở đây thôi."
     },
     {
       "label": "108",
       "src": "{TAG:0e0028001100040000cd0000}No? But{TAG:0e006e0000000000}{TAG:0e000a00000002003c00}{TAG:0e0028000500040000cd0000} Huh, I thought it was\nsuch a good idea, {TAG:0e006e0005000000}.{TAG:0e0028000000040000cd0000}",
-      "dst": ""
+      "dst": "{TAG:0e0028001100040000cd0000}Không? Nhưng {TAG:0e006e0000000000}{TAG:0e000a00000002003c00}{TAG:0e0028000500040000cd0000}Huh, tôi tưởng là thế cơ mà\ný tưởng hay đấy {TAG:0e006e0005000000}. {TAG:0e0028000000040000cd0000}"
     },
     {
       "label": "200",
       "src": "{TAG:0e0028000b00040000cd0000}I couldn't find a good spot to hide\nmy treasure.{TAG:0e000a0002000000} I looked everywhere!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Oh well. Some other time, I guess.\n{TAG:0e00320003000000}{TAG:0e006e0006000000}.",
-      "dst": ""
+      "dst": "{TAG:0e0028000b00040000cd0000}Tôi không tìm được chỗ nào tốt để trốn\nkho báu của tôi. {TAG:0e000a0002000000}Tôi đã tìm khắp nơi rồi! {TAG:0e00000004000000}​​{TAG:0e0028000000040000cd0000}Ờ. Tôi đoán là để lúc khác.\n {TAG:0e00320003000000}{TAG:0e006e0006000000}."
     }
   ]
 }
