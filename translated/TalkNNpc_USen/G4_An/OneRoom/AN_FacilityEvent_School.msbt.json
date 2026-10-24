@@ -1,0 +1,121 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/OneRoom/AN_FacilityEvent_School.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "101",
+      "src": "{TAG:0e0014000200020006cd}Hey!{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} Did you know this area has a\nbunch of {TAG:0e000000030002000100}plumeria{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}They have the\ncoolest flowers,{TAG:0e000a0001000000} {TAG:0e00960006000000}!\n{TAG:0e0028002500040000cd0000}They only blossom when they're\nin season though,{TAG:0e000a0002000000} so it's really rad\nwhen you help one bloom.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}You want a start so you can try\ngrowin' your own?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "{TAG:0e0028000000040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "{TAG:0e0028000000040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028000000040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002200040000cd0000}How's it goin',{TAG:0e000a0001000000} {TAG:0e00960006000000}?{TAG:0e00000004000000}Hey{TAG:0e006e0000000000} {TAG:0e0028002600040000cd0000}Have you ever wanted to try\ngrowin' some {TAG:0e000000030002000100}plumeria{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I have some\nextra starts if you wanna give it a go.\n{TAG:0e0028002900040000cd0000}You might have seen 'em around\nhere,{TAG:0e000a0002000000} but there's nothin' like growing\nyour own.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Whaddaya say?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "{TAG:0e0028000000040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "{TAG:0e0028000000040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028000000040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002400040000cd0000}Hey, {TAG:0e00960006000000}! Check this.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I've got some {TAG:0e000000030002000100}plumeria{TAG:0e00000003000200ffff} starts that I'm\ngonna use in class.{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} Cool,{TAG:0e000a0001000000} huh?{TAG:0e00000004000000}I've got some extra.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} They're super\nchill!{TAG:0e000a0002000000} Wanna take one home?",
+      "dst": ""
+    },
+    {
+      "label": "103_a",
+      "src": "{TAG:0e0028000000040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "103_b",
+      "src": "{TAG:0e0028000000040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028000000040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "106_01",
+      "src": "{TAG:0e0028000700040000cd0000}Sweet!{TAG:0e000a0002000000} Here ya go,{TAG:0e000a0001000000} {TAG:0e006e0006000000}.{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}It's a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}white-plumeria start{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "106_02",
+      "src": "{TAG:0e0028000700040000cd0000}Right on!{TAG:0e000a0002000000} Here ya go,{TAG:0e000a0001000000} {TAG:0e006e0006000000}.{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}It's a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pink-plumeria start{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "107_01",
+      "src": "You take good care of her,{TAG:0e000a0001000000} now!{TAG:0e000a00000002002800}\n{TAG:0e0028003700040000cd0000}Plants are living things,{TAG:0e000a0001000000} so they\nneed lots of love.",
+      "dst": ""
+    },
+    {
+      "label": "107_02",
+      "src": "{TAG:0e0028003700040000cd0000}It's kinda the best to watch how\nplants grow and change every day.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Have fun taking care of her!",
+      "dst": ""
+    },
+    {
+      "label": "107_03",
+      "src": "Try planting it on your island!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I'll\nsend good bloom vibes your way.",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "108_01",
+      "src": "{TAG:0e0028002500040000cd0000}OK.{TAG:0e000a0002000000} Come on back some other day if\nya change your mind!",
+      "dst": ""
+    },
+    {
+      "label": "108_02",
+      "src": "{TAG:0e0028002000040000cd0000}Ya sure?{TAG:0e000a00000002002800} Well,{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000} feel free to come back\non another day if you change your\nmind, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "108_03",
+      "src": "Alright.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} Lemme know if you change\nyour mind.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I'll be here tomorrow!{TAG:0e000a0002000000} Or,\ny'know,{TAG:0e000a0002000000} the other days too.",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028002000040000cd0000}Looks like it can't go home with you\nuntil you free up some pocket space.{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}Lemme know when you have room!",
+      "dst": ""
+    },
+    {
+      "label": "115_01",
+      "src": "{TAG:0e0028002200040000cd0000}Hey!{TAG:0e000a0002000000} Here's that {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}white-plumeria start\n{TAG:0e00000003000200ffff}I couldn't give you earlier.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I hope ya\nlike it,{TAG:0e000a0001000000} {TAG:0e00960006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "115_02",
+      "src": "{TAG:0e0028002400040000cd0000}Hey,{TAG:0e000a0001000000} you're back!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I hope you have\nroom for that {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pink-plumeria start{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    }
+  ]
+}

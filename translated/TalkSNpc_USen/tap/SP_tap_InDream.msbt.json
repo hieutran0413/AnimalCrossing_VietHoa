@@ -1,0 +1,141 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tap/SP_tap_InDream.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Now,{TAG:0e000a0002000000} open your eyes{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000000040000cd0000}You are now in a deep slumber{TAG:0e006e0000000000}{TAG:0e000a0001000000}\n{TAG:0e0028002500040000cd0000}dreaming peacefully of an island\nnamed {TAG:0e006e0008000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000000040000cd0000}When you wish to awaken from this\ndream, you need only lie down in this\nbed.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}I will take care of the rest.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002900040000cd0000}Also, should you have any questions\nor need advice about dreams, {TAG:0e000a0001000000}please\ndo not hesitate to ask.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000000040000cd0000}And with that,{TAG:0e000a0001000000} {TAG:0e0028002400040000cd0000}may your dream of\n{TAG:0e006e0008000000} be a sweet one.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000000040000cd0000}Is it time to wake,{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}or shall I press\nthe snooze bar and let you stay?",
+      "dst": ""
+    },
+    {
+      "label": "1001_a",
+      "src": "I want to wake up!",
+      "dst": ""
+    },
+    {
+      "label": "1001_b",
+      "src": "I'd like to stay.",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028000000040000cd0000}Splendid!{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Please close your eyes{TAG:0e006e0000000000}\nand relax{TAG:0e006e0000000000}{TAG:0e000a0001000000} Now, {TAG:0e000a0001000000}imagine the shrill\ntones of an old alarm clock{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}{TAG:0e000a00080004004b000000}",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "When you open your eyes, you will\nbe in your bed, and I will be gone.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Until next time, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e000a00080004004b000000}",
+      "dst": ""
+    },
+    {
+      "label": "1004",
+      "src": "{TAG:0e0028000000040000cd0000}A few more minutes?{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}As you wish.",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "{TAG:0e0028002600040000cd0000}Do you require guidance?",
+      "dst": ""
+    },
+    {
+      "label": "2001_a",
+      "src": "How do I wake up?",
+      "dst": ""
+    },
+    {
+      "label": "2001_b",
+      "src": "What differs from reality?",
+      "dst": ""
+    },
+    {
+      "label": "2001_c",
+      "src": "How do I report dreams?",
+      "dst": ""
+    },
+    {
+      "label": "2001_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "2002",
+      "src": "{TAG:0e0028002600040000cd0000}Is there any other information\nyou require?",
+      "dst": ""
+    },
+    {
+      "label": "2002_a",
+      "src": "How do I wake up?",
+      "dst": ""
+    },
+    {
+      "label": "2002_b",
+      "src": "What differs from reality?",
+      "dst": ""
+    },
+    {
+      "label": "2002_c",
+      "src": "How do I report dreams?",
+      "dst": ""
+    },
+    {
+      "label": "2002_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "2011",
+      "src": "{TAG:0e0028002900040000cd0000}To leave the dream, simply lie down\nin this {TAG:0e000000030002000100}bed{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Also, when you wake, I\nshall return your belongings to you.",
+      "dst": ""
+    },
+    {
+      "label": "2012",
+      "src": "{TAG:0e0028002900040000cd0000}To leave the dream, you may simply\nlie down in this {TAG:0e000000030002000100}bed{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} or you can press\nthe {TAG:0e000000030002000100} Button{TAG:0e00000003000200ffff} anywhere in the dream.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}When you wake,{TAG:0e000a0001000000} your belongings\nshall be returned to you.",
+      "dst": ""
+    },
+    {
+      "label": "2021",
+      "src": "{TAG:0e0028002900040000cd0000}Dream islands are unchanging.{TAG:0e000a0002000000}\nNothing you do can affect the real\nisland, so you may do as you wish.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You must also enter each dream\nempty-handed, but fret not.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}I will\nreturn your things when you wake.",
+      "dst": ""
+    },
+    {
+      "label": "2031",
+      "src": "{TAG:0e0028000b00040000cd0000}It is possible that you may come\nacross inappropriate content while\nin a dream.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Should this occur, {TAG:0e000a0001000000}please press the\n{TAG:0e000000030002000100} Button{TAG:0e00000003000200ffff} to report that dream.{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}Once your report is filed, {TAG:0e000a0001000000}I shall\nimmediately arrange to wake you.",
+      "dst": ""
+    },
+    {
+      "label": "2041",
+      "src": "{TAG:0e0028000000040000cd0000}Understood.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Have a pleasant dream.",
+      "dst": ""
+    }
+  ]
+}

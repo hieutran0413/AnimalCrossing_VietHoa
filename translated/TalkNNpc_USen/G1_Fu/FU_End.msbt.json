@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/FU_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}See you around,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}This was nice.{TAG:0e000a0003000000} Let's talk\nagain soon,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}OK.{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}See you around,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    }
+  ]
+}

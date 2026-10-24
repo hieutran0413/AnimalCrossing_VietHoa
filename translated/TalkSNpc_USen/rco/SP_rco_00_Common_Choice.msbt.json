@@ -1,0 +1,1446 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_00_Common_Choice.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000_01",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "000_02",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "000_03",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "101_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "101_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "101_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "102_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "102_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "102_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "103_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "103_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "103_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "104_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "104_c",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "104_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "104_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "105_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "105_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "105_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "105_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "105_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "106_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "106_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "106_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "106_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "106_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "107_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "107_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "107_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "107_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "108_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "108_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "108_c",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "108_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "108_e",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "108_f",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "201_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "201_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "201_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "202_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "202_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "202_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "203_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "203_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "203_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "204_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "204_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "204_c",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "204_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "204_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "205_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "205_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "205_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "205_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "205_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "206_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "206_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "206_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "206_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "206_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "207_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "207_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "207_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "207_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
+      "dst": ""
+    },
+    {
+      "label": "208_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "208_b",
+      "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
+      "dst": ""
+    },
+    {
+      "label": "208_c",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "208_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "208_e",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "208_f",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "501_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "501_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "501_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "501_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "501_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "502_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "502_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "502_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "502_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "503",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "503_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "503_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "503_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "503_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "503_e",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "503_f",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "504",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "504_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "504_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "504_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "504_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "504_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "511",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "511_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "511_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "511_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "511_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "512",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "512_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "512_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "512_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "513",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "513_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "513_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "513_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "513_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "513_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "514",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "514_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "514_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "514_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "514_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "601",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "601_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "601_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "601_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "601_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "601_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "601_01",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "601_01_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "601_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "601_01_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "601_01_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "601_02",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "601_02_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "601_02_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "601_02_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "601_02_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "602",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "602_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "602_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "602_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "602_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "602_01",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "602_01_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "602_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "602_01_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "602_02",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "602_02_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "602_02_b",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "602_02_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "603",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "603_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "603_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "603_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "603_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "603_e",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "603_f",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "603_01",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "603_01_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "603_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "603_01_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "603_01_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "603_01_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "603_02",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "603_02_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "603_02_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "603_02_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "603_02_d",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "603_02_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "604",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "604_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "604_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "604_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "604_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "604_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "604_01",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "604_01_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "604_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "604_01_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my home...",
+      "dst": "{TAG:0e0028002900040000cd0000}Về ngôi nhà của tôi..."
+    },
+    {
+      "label": "604_01_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "604_02",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "604_02_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "604_02_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "604_02_c",
+      "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
+      "dst": ""
+    },
+    {
+      "label": "604_02_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1001_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1001_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1001_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1001_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1001_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1002_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1002_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1002_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1002_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1003_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1003_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1003_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1003_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1003_e",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1003_f",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1004",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1004_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1004_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1004_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1004_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1004_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1011",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1011_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1011_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1011_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1011_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1012",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1012_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1012_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1012_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1013",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1013_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1013_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1013_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1013_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1013_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1014",
+      "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1014_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1014_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1014_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1014_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1101",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1101_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1101_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1101_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1101_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1101_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1102",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1102_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1102_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1102_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1102_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1103",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1103_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1103_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1103_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1103_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1103_e",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1103_f",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1104",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1104_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1104_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1104_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1104_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
+      "dst": ""
+    },
+    {
+      "label": "1104_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1111",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1111_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1111_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1111_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1111_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1112",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1112_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1112_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1112_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1113",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1113_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1113_b",
+      "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
+      "dst": ""
+    },
+    {
+      "label": "1113_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1113_d",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1113_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    },
+    {
+      "label": "1114",
+      "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1114_a",
+      "src": "{TAG:0e0028002900040000cd0000}What should I do?",
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi nên làm gì tiếp theo?"
+    },
+    {
+      "label": "1114_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
+      "dst": ""
+    },
+    {
+      "label": "1114_c",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk homes.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bàn về nhà cửa nào."
+    },
+    {
+      "label": "1114_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good.",
+      "dst": "{TAG:0e0028002700040000cd0000}Tôi ổn rồi."
+    }
+  ]
+}

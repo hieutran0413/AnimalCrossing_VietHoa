@@ -1,0 +1,31 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_10_ForVisitor.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000200040000cd0000}Welcome to {TAG:0e006e0008000000}!{TAG:0e000a00000002002800}\nPlease enjoy a relaxing stay.",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028000200040000cd0000}You are in the {TAG:0e006e0008000000}\nResident Services facility.{TAG:0e000a00000002002800} Feel free\nto rest here as long as you like.",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "Thank you for traveling all the way\nhere from another island!",
+      "dst": ""
+    }
+  ]
+}

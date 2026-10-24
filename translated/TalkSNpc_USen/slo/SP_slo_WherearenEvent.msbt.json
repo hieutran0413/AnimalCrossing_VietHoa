@@ -1,0 +1,111 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "slo/SP_slo_WherearenEvent.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Do you have a moment?{TAG:0e000a0002000000} I'm hoping\nyou can help me with something.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'm supposed to give a talk about\nflowers at the school here.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Only problem is,{TAG:0e000a0001000000} I can't find it.{TAG:0e000a0002000000} I hope\nthis isn't too much to ask, but could\nyou guide me to the school?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Sure thing!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Not right now.",
+      "dst": "Bây giờ chưa tiện."
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000700040000cd0000}I really appreciate it!{TAG:0e000a0002000000} Thank you!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}I see.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Well, we all have things to do.\n{TAG:0e000a0002000000}I'll keep looking.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002400040000cd0000}Hello again, friend!{TAG:0e000a0002000000} I'm still having\ntrouble finding the school.{TAG:0e000a0002000000} I don't\nsuppose you could guide me there{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Sure thing!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Not right now.",
+      "dst": "Bây giờ chưa tiện."
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0014000200020001cd}{TAG:0e0028002500040000cd0000}I hope that everyone's excited to\nlearn about flowers,{TAG:0e000a0002000000} especially you,\n{TAG:0e006e0001000000}.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Let's get started.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002900040000cd0000}Today I'd like to talk about flower\nhybridization.{TAG:0e000a0002000000} It's the most special\nthing.{TAG:0e000a0002000000} And the best part?{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}It's easy!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Let's say I have a yellow flower and\nI plant it by a red one.{TAG:0e000a0002000000} In no time at\nall,{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}I'd have myself an orange flower!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Simple as rain, isn't it?{TAG:0e000a0002000000} Now, I'd like\nto ask you a question.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If you plant a white tulip next to a\nred tulip, what color tulip would you\nget?{TAG:0e000a0004000000} {TAG:0e0028003900040000cd0000}Let's see{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} {TAG:0e00320003000000}{TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "{TAG:0e0028002500040001cd0000}Red tulips.",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "{TAG:0e0028002500040001cd0000}White tulips.",
+      "dst": ""
+    },
+    {
+      "label": "201_c",
+      "src": "{TAG:0e0028002500040001cd0000}Pink tulips.",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028001600040000cd0000}That's right.{TAG:0e000a0002000000} I knew you could do it!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}And you know what else?{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}You could\nget white or pink tulips as well!",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0028001600040000cd0000}{TAG:0e000a0002000000}Correct!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}But guess what else?{TAG:0e000a0002000000} You\ncan also get red and pink tulips that\nway too.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Isn't that something?",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0028001600040000cd0000}You got it!{TAG:0e000a0002000000} I'm so proud!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}By the way,\nyou can also get red or white tulips\nthat way too.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Isn't that nice?",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000300040000cd0000}Flowers really are amazing!{TAG:0e000a0002000000} There's\nso much joy in each and every one.{TAG:0e000a0002000000}\nJoy I hope you'll spread to others!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Everyone here will now be able to\ndecorate with hybrid flowers in any\nyard they want.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Isn't that special?",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028003100040000cd0000}You could build a beautiful bed of\nhappy flowers{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "203_02",
+      "src": "Or even fill a yard end to end with\nlots of rare, hybrid flowers.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}There\nare plenty of ways you can do it!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028002900040000cd0000}If hybrid flowers are placed next to\neach other,{TAG:0e000a00000002001e00}{TAG:0e0028000200040000cd0000} you can grow even rarer\nflowers. {TAG:0e000a0002000000}It's a worthy challenge!\n{TAG:0e0028002200040000cd0000}Alrighty, that's it!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} That concludes\nour lesson on flowers.{TAG:0e00000004000000}{TAG:0e006e0000000000}{TAG:0e0028002000040000cd0000}Oh, one more thing.{TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000} You can use\nfruit trees or veggies you've grown\nin your decorating.{TAG:0e000a0002000000} Try them all!\n{TAG:0e0028000200040000cd0000}And now today's lesson is over.{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}\nFor real this time!",
+      "dst": ""
+    }
+  ]
+}

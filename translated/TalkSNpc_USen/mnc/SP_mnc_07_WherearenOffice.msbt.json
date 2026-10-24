@@ -1,0 +1,31 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "mnc/SP_mnc_07_WherearenOffice.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Hurry up! Go get changed! You want\nto head up to the second floor!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}Wow, that uniform is perfect for you.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}You are looking good, my friend!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002000040000cd0000}Uh, hello?{TAG:0e000a0001000000} Where are you going?{TAG:0e000a00000002002800}\n{TAG:0e0028002900040000cd0000}Your uniform's in the locker on the\nsecond floor.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001a00040000cd0000}Hey! Hold on a sec!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} You can't leave\nwithout showing {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}{TAG:0e0028000600040000cd0000} how great\nyou look in your uniform!",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Greet/AN_Greet_House_G.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Didn't think I'd see you here at\n{TAG:0e0073000100020000cd}'s place.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002200040000cd0000}Yo, {TAG:0e006e0005000000}!{TAG:0e000a0002000000} Looks like I beat\nyou here!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}Well, well.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}{TAG:0e0073000100020000cd} and I\nwere JUST talking about you,{TAG:0e000a0002000000} and\nnow here you are!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

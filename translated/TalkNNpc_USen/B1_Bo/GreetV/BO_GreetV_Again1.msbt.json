@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/GreetV/BO_GreetV_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Hey, {TAG:0e006e0005000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Do ya need something?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000300040000cd0000}Hi there, {TAG:0e000a0002000000}{TAG:0e006e0002000000}!{TAG:0e000a00000002002800}\nWhat's up, {TAG:0e006e0005000000}?{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}It's {TAG:0e006e0002000000}!{TAG:0e000a00000002002800}\nWhaaaaaat's up? What's up?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}Hey, {TAG:0e000a0002000000}{TAG:0e006e0002000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Whaddaya need?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "Oh, hey, {TAG:0e000a0002000000}{TAG:0e006e0002000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}What's going on, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

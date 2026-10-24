@@ -1,0 +1,71 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/OneRoom/OT_Facility_Sleeping.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "Zzz{TAG:0e006e0000000000} Znrk!{TAG:0e000a00000002002800} Zzz{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "Phweeee{TAG:0e006e0000000000}{TAG:0e000a0002000000} Phweeee{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "Mm{TAG:0e006e0000000000} Mmmph{TAG:0e006e0000000000}{TAG:0e000a00000002002800} Zzz{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Znrk!{TAG:0e000a00000002002800} Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "Phweeee{TAG:0e006e0000000000}{TAG:0e000a0002000000} Phweee{TAG:0e006e0000000000}{TAG:0e000a0002000000} Yes{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}\nI feel{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} The same way{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} No, please{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Stay a bit\nlonger{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa! {TAG:0e000a00000002002800}{TAG:0e0028004900040000cd0000}{TAG:0e0014000200020006cd}What is going on?{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh my. {TAG:0e000a0002000000}Was I asleep?!{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Thank you\nfor waking me, {TAG:0e006e0006000000}.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002000040000cd0000}Goodness, I'm so sorry!{TAG:0e000a00000002002800} {TAG:0e0028003200040000cd0000}I must have\nnodded off for a moment.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028001b00040000cd0000}Oh dear!{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Did you wake me up?{TAG:0e0028000000040000cd0000}{TAG:0e000a00000002002800}\n{TAG:0e0028000b00040000cd0000}{TAG:0e000000030002000400}I hope I wasn't drooling{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    }
+  ]
+}

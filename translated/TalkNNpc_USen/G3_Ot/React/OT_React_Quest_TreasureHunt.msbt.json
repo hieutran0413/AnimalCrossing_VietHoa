@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/React/OT_React_Quest_TreasureHunt.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Oh my! {TAG:0e000a00000002001e00}The game ended, but you\nstill went to find the treasure?!{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Well then,{TAG:0e000a0001000000} I'll take it back now.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000400040000cd0000}Thank you so very much for saving\nme the trouble of digging it up!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Unfortunately you ran out of time, so\nthere's no reward. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}But perhaps you'll\ndo better next time, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e000a0001000000}{TAG:0e0028000700040000cd0000}Why, you're alright! {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}I was ever so\nworried about you.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}When you didn't return from our\nlittle treasure hunt and then it all\nwent dark{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}I feared the worst.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I'm not certain what happened to\ninterrupt us, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}but let's table the\ntreasure hunt for now, shall we?",
+      "dst": ""
+    }
+  ]
+}

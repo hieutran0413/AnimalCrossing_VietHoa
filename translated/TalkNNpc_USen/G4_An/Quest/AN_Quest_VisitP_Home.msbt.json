@@ -1,0 +1,176 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Quest/AN_Quest_VisitP_Home.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001400040000cd0000}Hey, {TAG:0e006e0005000000}! {TAG:0e000a0002000000}I'm here!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001800040000cd0000}{TAG:0e000a0001000000}Coming in, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003500040000cd0000}{TAG:0e000a0001000000}Here I come, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Hey, {TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\nIt's me! {TAG:0e006e000a000000}!{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}! You there?{TAG:0e000a00000002002800}\nIt's {TAG:0e006e000a000000}!{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e000a00000002002800} I'm here!\nIt's {TAG:0e006e000a000000}!{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\nC'mon, let me in, {TAG:0e006e0005000000}!{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\nAnybody home, {TAG:0e006e0005000000}?{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e006e0000000000}Where'd {TAG:0e006e0003000000} go?{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "Guess nobody's home{TAG:0e006e0000000000}{TAG:0e000a0002000000} Oh well.{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000700040000cd0000}Morning! {TAG:0e000a0002000000}Yeah, I know it's early,{TAG:0e000a0001000000} but\nI couldn't sleep.{TAG:0e000a0002000000} {TAG:0e0028002e00040000cd0000}Any chance you got\nsome coffee going, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002200040000cd0000}Here as promised, {TAG:0e006e0005000000}!\n{TAG:0e000a0002000000}How's it going, {TAG:0e006e0003000000}?",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028002200040000cd0000}Hey, {TAG:0e006e0003000000}! {TAG:0e000a0002000000}I made it!{TAG:0e000a0002000000}\n{TAG:0e0028003400040000cd0000}Um{TAG:0e006e0000000000}{TAG:0e000a0002000000}I'm not too late, am I?",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028002900040000cd0000}I know what you're thinking. {TAG:0e000a0002000000}\"Does\nshe have ANY idea what time it is?!\"{TAG:0e000a0004000000}\n{TAG:0e0028003500040000cd0000}Yes.{TAG:0e000a00000002002800} Yes I do, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028002200040000cd0000}Yo, I'm here!{TAG:0e000a0002000000} Bwa ha h—{TAG:0e0028001c00040000cd0000} AAAAAAH!{TAG:0e000a0001000000}\nC-cockroach!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Nope, nope, nope!{TAG:0e000a0002000000} I may not be the\ntidiest {TAG:0e006e000f00020000cd} around, but I am\nNOT{TAG:0e000a0001000000} cool with cockroaches.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}You can either party with them or\nwith me—but not both, {TAG:0e006e0005000000}.{TAG:0e000a00000002002800}\nI{TAG:0e000a0002000000} am{TAG:0e000a0002000000} out.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Oh yeah! {TAG:0e000a0002000000}I brought you a little\nsomething.{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Here!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028003200040000cd0000}So it's nothing huge, but I got you\nthis. {TAG:0e000a0002000000}I hope you like it!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "Oh! {TAG:0e000a0002000000}Better give this to you before\nI forget{TAG:0e006e0000000000}{TAG:0e000a0002000000} It's just a little gift.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000600040000cd0000}So yeah, I brought you {TAG:0e00320002000000}\n{TAG:0e007d00040002000000}.{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Like I said, {TAG:0e000a0001000000}nothing super huge.{TAG:0e000a0002000000}\nEnjoy, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000200040000cd0000}Thought you could use\n{TAG:0e00320002000000}{TAG:0e007d00040002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000600040000cd0000}Ta-da! {TAG:0e000a0002000000}I got you {TAG:0e00320002000000}\n{TAG:0e007d00040002000000}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Seemed like something you'd like!",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Hey!{TAG:0e000a0002000000} Since we're here, wanna\nplay a game, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "200_a",
+      "src": "Sure!",
+      "dst": "Chắc chắn rồi!"
+    },
+    {
+      "label": "200_b",
+      "src": "No, thanks.",
+      "dst": "Thôi, cảm ơn."
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003300040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000} I know a pretty fun game we\ncan play. {TAG:0e000a0002000000}Think you can beat me?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Oh, I'll win! Let's do this!",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "Oh, I'll lose. No, thanks!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028003400040000cd0000}So how's your luck these days?{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Any\nchance you feel up to playing a\ngame, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "My luck's great! Let's play!",
+      "dst": ""
+    },
+    {
+      "label": "202_b",
+      "src": "My luck's trash! I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000500040000cd0000}I get it.{TAG:0e000a0002000000} I can be pretty scary\nsometimes.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}I'll just snoop around\nyour place, then, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028002500040000cd0000}Gotcha. {TAG:0e000a0002000000}No harm, no foul. {TAG:0e000a0002000000}I'm just\ngonna have a look around, then, if\nthat's cool, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000600040000cd0000}Alright. Your loss.{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}I'll just wander\naround being nosy, then.",
+      "dst": ""
+    }
+  ]
+}

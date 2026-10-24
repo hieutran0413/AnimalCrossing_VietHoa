@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/KO_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040002cd0000}Well, OK then. {TAG:0e000a0001000000}See you later!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040002cd0000}Bah! Whatever.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Suit yourself. {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}See you 'round!",
+      "dst": ""
+    }
+  ]
+}

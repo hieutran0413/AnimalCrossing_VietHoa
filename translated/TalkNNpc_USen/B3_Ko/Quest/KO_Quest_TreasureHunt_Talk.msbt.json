@@ -1,0 +1,41 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Quest/KO_Quest_TreasureHunt_Talk.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "100",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa, whoa, whoa!{TAG:0e000a0002000000} I'm in the middle\nof a real intense treasure hunt with\n{TAG:0e006e0010000000} right now.\n{TAG:0e0028003700040000cd0000}Let's talk later, OK?",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002700040000cd0000}Can't talk—in the middle of a\ntreasure hunt.{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}No, I'm not the one huntin', but\nI gotta concentrate!{TAG:0e000a0002000000} Check back\nwith me later, OK?",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000900040000cd0000}Can't you see I'm smack-dab in\nthe middle of a treasure hunt?!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Sorry 'bout that. It's just gettin'\na little intense.{TAG:0e000a0002000000} Come back and\ntalk to me later, OK?",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028003300040000cd0000}I can't say much, but I can tell you\nI DEFINITELY buried it on the island.{TAG:0e000a0003000000}\n{TAG:0e0028003600040000cd0000}You better keep on searchin'!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003a00040000cd0000}The only thing I can say for sure\nis that I buried some treasure.{TAG:0e000a0002000000}\nThe rest is up to you! {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028003500040000cd0000}That buried treasure is callin' out\nto you, {TAG:0e006e0003000000}! {TAG:0e000a0002000000}You just\ngotta open your ears{TAG:0e006e0000000000}",
+      "dst": ""
+    }
+  ]
+}

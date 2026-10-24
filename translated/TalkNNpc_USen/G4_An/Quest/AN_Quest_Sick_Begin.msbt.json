@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Quest/AN_Quest_Sick_Begin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001200040000cd0000}You hear about {TAG:0e0073000100020000cd}\nbein' too sick to climb outta bed?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}{TAG:0e00320007000e000400480065000600530068006500} oughta be fine with a little\n{TAG:0e000000030002000100}medicine{TAG:0e00000003000200ffff} and some rest, but I dunno.{TAG:0e000a00000002003c00}\n{TAG:0e0028001300040000cd0000}I can't shake this worry, y'know?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001200040000cd0000}Yikes{TAG:0e006e0000000000}{TAG:0e000a0002000000} I hear {TAG:0e0073000100020000cd}\nain't feelin' so hot.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Y'know what always cheers me up\nwhen I'm sick? {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Seein' a friendly face.{TAG:0e000a0002000000}\nWhaddaya say, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001200040000cd0000}You been to see {TAG:0e0073000100020000cd}\nlately?{TAG:0e000a0002000000} I hear {TAG:0e00320007000e000400680065000600730068006500}'s had better days.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Some {TAG:0e000000030002000100}medicine{TAG:0e00000003000200ffff} and bed rest oughta\nfix {TAG:0e003200070010000600680069006d000600680065007200} right up{TAG:0e006e0000000000}{TAG:0e0028000d00040000cd0000}but I know firsthand\nit's rough bein' sick alone.",
+      "dst": ""
+    }
+  ]
+}

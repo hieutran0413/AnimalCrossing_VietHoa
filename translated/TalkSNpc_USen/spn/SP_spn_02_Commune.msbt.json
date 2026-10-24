@@ -1,0 +1,406 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "spn/SP_spn_02_Commune.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001_01_01",
+      "src": "{TAG:0e0028002200040000cd0000}Hey there, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nGood to see you again so soon.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I mean, I was on the same flight as\nyou over here, so it's good to see\nyou so soon again after seeing you{TAG:0e006e0000000000}\n{TAG:0e0028001300040000cd0000}Wait{TAG:0e006e0000000000}{TAG:0e000a0002000000}that WAS today that we talked,\nright? {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}I didn't just sleep the whole\ntime since then?",
+      "dst": ""
+    },
+    {
+      "label": "001_01_02",
+      "src": "{TAG:0e0028002400040000cd0000}Hey, it's{TAG:0e006e0000000000}{TAG:0e000a00000002002800}you! {TAG:0e000a0002000000}You made it out to\nmy island! Thanks for coming{TAG:0e006e0000000000}{TAG:0e000a00000002002800}um{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001b00040000cd0000}\n{TAG:0e006e0001000000}!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} {TAG:0e000000020002006400}{TAG:0e000000030002000400}Whew.{TAG:0e00000003000200ffff}\n{TAG:0e000000020002006400}{TAG:0e0028000200040000cd0000}It sure is good to see you again,\n{TAG:0e006e0001000000}.{TAG:0e000a0002000000} Yes, sirree{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nGood ol' {TAG:0e006e0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028001700040000cd0000}Anyway, welcome to {TAG:0e000000030002000100}Harv's Island{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e000a0004000000}\n{TAG:0e0028000600040000cd0000}Don't remember if I mentioned it\nbefore, but I run a {TAG:0e000000030002000100}photo studio{TAG:0e00000003000200ffff} here.\n{TAG:0e0028000300040000cd0000}It's called {TAG:0e000000030002000100}Photopia{TAG:0e00000003000200ffff}, 'cause it's, {TAG:0e000a0002000000}like,{TAG:0e000a0002000000}\nparadise for picture taking, {TAG:0e000a0002000000}and it's\nfree to all, {TAG:0e000a0002000000}so come use it anytime!",
+      "dst": ""
+    },
+    {
+      "label": "001_03_01",
+      "src": "{TAG:0e0028002400040000cd0000}Oh, hey, it's{TAG:0e006e0000000000}{TAG:0e000a0002000000}ah{TAG:0e006e0000000000}{TAG:0e000a0002000000}you! {TAG:0e000a0002000000}That person\nI met just today! Whose name\nis{TAG:0e006e0000000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}{TAG:0e006e0001000000}!\n{TAG:0e0028000600040000cd0000}Glad you came by for a visit!{TAG:0e000a0002000000} To my\nstudio! {TAG:0e000a0002000000}Where I also live!{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} {TAG:0e000000030002000400}How did I\nmiss someone just walking in?{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "001_03_02",
+      "src": "{TAG:0e0028002000040000cd0000}Hey, is that {TAG:0e0087000700020000cd} I\nsmell?{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} {TAG:0e00320003000000}{TAG:0e006e0001000000} must\nbe here!\nI'm sure glad you came to visit{TAG:0e006e0000000000}{TAG:0e000a0002000000}but I\nWAS a bit surprised. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}{TAG:0e000000030002000400}Maybe I should\nput a bell on the door...?{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "001_04",
+      "src": "{TAG:0e0028000300040000cd0000}Eh, it's all good. {TAG:0e000a0002000000}Welcome to my\nhome AND my photo studio! {TAG:0e000a0002000000}I call it\n{TAG:0e000000030002000100}Photopia{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} 'cause it's like paradise.\n{TAG:0e0028000400040000cd0000}It's also totally free for anyone to\nuse, anytime. {TAG:0e000a0002000000}Mi casaba es su\ncasaba!{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} {TAG:0e000000030002000400}Is that how that goes?{TAG:0e00000003000200ffff}\n{TAG:0e0028002600040000cd0000}Say, while we're both here, you\nwanna get a picture?{TAG:0e000a0002000000} Immortalize\nthe moment a little?\n{TAG:0e0028000200040000cd0000}Oh, and if you got questions about\nhow to use the studio,{TAG:0e000a0002000000} I'm always\nhappy to answer!",
+      "dst": ""
+    },
+    {
+      "label": "001_04_a",
+      "src": "Tell me more, bud!",
+      "dst": ""
+    },
+    {
+      "label": "001_04_b",
+      "src": "Maybe later, man.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}What are you waiting for?{TAG:0e000a0002000000} Head on\ninto the studio!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Inside, I'll tell you everything I can\nremember about studio photography.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028002400040000cd0000}Hey, it's {TAG:0e000a00000002002800}{TAG:0e006e0001000000}!{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Nice to\nsee you again.{TAG:0e000a0002000000} {TAG:0e000000020002006400}{TAG:0e000000030002000400}You, uh, still haven't\nbeen inside the studio, though{TAG:0e006e0000000000}\n{TAG:0e00000003000200ffff}{TAG:0e000000020002006400}Since you already came all this way,{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}you wanna maybe take a tour of the\nstudio this time?",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, there!{TAG:0e000a0002000000} Welcome back to {TAG:0e000000030002000100}Harv's\nIsland{TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000}Or is it technically an\narchipelago? {TAG:0e000a00000002002800}A Harvipelago?",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028002500040000cd0000}The studio's open now, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}so feel free\nto get in there and take some\npictures anytime you like, bud.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, {TAG:0e000a00000002005000}you. {TAG:0e000a0002000000}What's happening?{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Any questions about the studio\nmixed into your mind goulash?",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "Tell me about sets!",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "There are models?",
+      "dst": ""
+    },
+    {
+      "label": "023_c",
+      "src": "Wardrobe?",
+      "dst": ""
+    },
+    {
+      "label": "023_d",
+      "src": "How do I take pictures?",
+      "dst": ""
+    },
+    {
+      "label": "023_e",
+      "src": "I'm good!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000600040000cd0000}So, you digging the Photopia vibe?{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}Pretty groovy, right?{TAG:0e000a0002000000} It's like my\nhome away from home, you know.\n{TAG:0e0028003100040000cd0000}{TAG:0e000000030002000400}Well{TAG:0e006e0000000000}{TAG:0e000a00000002002800}more like my home that IS\nmy home, really{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}{TAG:0e00000003000200ffff}But hey, since you're here, let's\ncapture the moment on film, huh?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}And if you've got any questions\nabout the studio, I'm all ears.{TAG:0e000a00000002002800}\n{TAG:0e0028000d00040000cd0000}{TAG:0e000000030002000400}Well, mostly ears. {TAG:0e000a00000002002800}Some nose too{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "Tell me more, bud!",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "Maybe later, man.",
+      "dst": ""
+    },
+    {
+      "label": "102_01_01",
+      "src": "I hear ya. {TAG:0e000a0002000000}No need to rush into\nanything—{TAG:0e0028001400040000cd0000}my mistakes are here to be\nlearned from! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Use my pad whenever.",
+      "dst": ""
+    },
+    {
+      "label": "102_01_02",
+      "src": "{TAG:0e0028000700040000cd0000}You sure are, and don't let anybody\ntell you different!{TAG:0e000a0004000000} {TAG:0e0028000300040000cd0000}Welp, feel free to\nuse the studio anytime, bud.",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0028000600040000cd0000}If you're all set, I'm gonna go\nfreshen up my air. {TAG:0e000a00000002002800}Come grab me\noutside if you need anything.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028001b00040000cd0000}Really? {TAG:0e000a0002000000}That's great!{TAG:0e000a0002000000} {TAG:0e0028001800040000cd0000}OK, you've\ncome to the right dog. Yes, sirree!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Alright, there's basically three things\nto worry about with pictures{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nthe {TAG:0e000000030002000100}set{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}{TAG:0e000000030002000100}models{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} and {TAG:0e000000030002000100}wardrobe{TAG:0e00000003000200ffff}.\n{TAG:0e0028002500040000cd0000}In other words,{TAG:0e000a0002000000} arrange your space,{TAG:0e000a0002000000}\ngather up the folks you want in the\npicture,{TAG:0e000a0002000000} and give 'em costumes.\n{TAG:0e0028000300040000cd0000}Once you've mastered those three,{TAG:0e000a0002000000}\ntakin' the actual pictures is easy,{TAG:0e000a00000002002800}\nat least here in {TAG:0e000000030002000100}Photopia{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028002900040000cd0000}You wanna hear more details about\n{TAG:0e000000030002000100}sets{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}models{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}wardrobe{TAG:0e00000003000200ffff}{TAG:0e000a0002000000} or, you\nknow,{TAG:0e0028002600040000cd0000} actually {TAG:0e000000030002000100}taking pictures{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "Tell me about sets!",
+      "dst": ""
+    },
+    {
+      "label": "104_b",
+      "src": "There are models?",
+      "dst": ""
+    },
+    {
+      "label": "104_c",
+      "src": "Wardrobe?",
+      "dst": ""
+    },
+    {
+      "label": "104_d",
+      "src": "How do I take pictures?",
+      "dst": ""
+    },
+    {
+      "label": "104_e",
+      "src": "I'm good!",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002600040000cd0000}How'd I do? {TAG:0e000a00000002002800}You need me to explain\nanything else?",
+      "dst": ""
+    },
+    {
+      "label": "105_a",
+      "src": "Tell me about sets!",
+      "dst": ""
+    },
+    {
+      "label": "105_b",
+      "src": "There are models?",
+      "dst": ""
+    },
+    {
+      "label": "105_c",
+      "src": "Wardrobe?",
+      "dst": ""
+    },
+    {
+      "label": "105_d",
+      "src": "How do I take pictures?",
+      "dst": ""
+    },
+    {
+      "label": "105_e",
+      "src": "I'm good!",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028002900040000cd0000}OK, there's six different rooms here,\nand you can set each of 'em up\nhowever you like.\n{TAG:0e0028002500040000cd0000}You can press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to change the decor\nin a studio,{TAG:0e000a0002000000} just like you do at home.{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Oh, and speaking of set decorations,\nI've got a special deal with {TAG:0e000000030002000100}Nook\nShopping{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}\n{TAG:0e0028000200040000cd0000}So if it's in your catalog,{TAG:0e000a0002000000} you can just\nborrow one on the spot to use in\nyour set! {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}Sweet like granola, right?",
+      "dst": ""
+    },
+    {
+      "label": "112_01",
+      "src": "{TAG:0e0028000600040000cd0000}And if the furniture you want is\n{TAG:0e000000030002000100}customizable{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}you can borrow it\nin any color!",
+      "dst": ""
+    },
+    {
+      "label": "112_02",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh yeah! {TAG:0e000a0002000000}That jogs a fun-run of\na memory!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I guess if you've gone and done\n{TAG:0e000000030002000300}Nook Inc.{TAG:0e00000003000200ffff}'s {TAG:0e000000030002000100}customization workshop{TAG:0e00000003000200ffff},\nyou can borrow stuff in other colors!\n{TAG:0e0028002500040000cd0000}Grapevine says all good things\nabout that workshop,{TAG:0e000a0002000000} by the way.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}You might wanna check it out.",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028000d00040000cd0000}Hm{TAG:0e006e0000000000} {TAG:0e000a00000002005000}{TAG:0e0028000700040000cd0000}Yep! {TAG:0e000a0002000000}That's everything I know\nabout {TAG:0e000000030002000100}sets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "121",
+      "src": "{TAG:0e0028001400040000cd0000}Now, nothin' wrong with being your\nown model if you're feelin' selfie-ish,{TAG:0e000a0002000000}{TAG:0e0028001b00040000cd0000}\nbut you can also invite {TAG:0e000000030002000100}models{TAG:0e00000003000200ffff}!\n{TAG:0e0028002500040000cd0000}In fact, you can invite up to\n{TAG:0e000000030002000100}10 models{TAG:0e00000003000200ffff} if you want to take\na group photo!\n{TAG:0e0028002900040000cd0000}Now, these aren't professional\nmodels, mind you. More like{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028003200040000cd0000}\nneighbors that live on your island.\n{TAG:0e0028002400040000cd0000}But if you got an {TAG:0e000000030002000100}Animal Crossing\ncharacter's amiibo{TAG:0e00000003000200ffff}, you can use\nthose to invite other folks!\n{TAG:0e0028000d00040000cd0000}{TAG:0e000000030002000400}They might not actually be able to\ncome, though. {TAG:0e000a00000002002800}None of them ever\nshow up when I invite them{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}\n{TAG:0e0028000600040000cd0000}Anyway, you can call others by\npressing {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} and tapping the {TAG:0e000000030002000100}amiibo\n{TAG:0e00000003000200ffff}to the {TAG:0e000000030002000100}NFC touchpoint{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "122",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, one more thing! {TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000}You can ask\na model in the studio to strike a\ncertain pose if you like.\n{TAG:0e0028002500040000cd0000}'Course, {TAG:0e000a0002000000}you have to be able to show\nthem what you want—like, {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}you gotta\nmodel the pose for your model!\n{TAG:0e0028000600040000cd0000}You can ask 'em to do any pose you\ncan do as a {TAG:0e000000030002000100}Reaction{TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}So choose a\nmodel and do a pose from {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} {TAG:0e000000030002000300}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e0028000d00040000cd0000}Hm{TAG:0e006e0000000000} {TAG:0e000a00000002005000}{TAG:0e0028000700040000cd0000}Yep! {TAG:0e000a0002000000}That's everything I know\nabout {TAG:0e000000030002000100}models{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "131",
+      "src": "{TAG:0e0028002600040000cd0000}You'll want your models wearing\ncostumes that match the set, right?{TAG:0e000a00000002002800}{TAG:0e0028000300040000cd0000}\nThat's where the {TAG:0e000000030002000100}wardrobe {TAG:0e00000003000200ffff}comes in!\n{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}'ll lend you clothes\njust like it does furniture,{TAG:0e000a0002000000} so you can\nborrow anything in your {TAG:0e000000030002000100}catalog{TAG:0e00000003000200ffff}.\n{TAG:0e0028002500040000cd0000}Even better, your models can wear\nyour costumes too, {TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000}and wardrobe\nchanges are a snap!\n{TAG:0e0028003700040000cd0000}Just know that,{TAG:0e000a0002000000} since everybody\nlikes different stuff, {TAG:0e000a0002000000}some residents\nwon't wear certain things.\n{TAG:0e0028002900040000cd0000}Anyway, when you're changing sets\nwith {TAG:0e000000030002000100}{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} just select a character and\npress {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to switch up their outfit.",
+      "dst": ""
+    },
+    {
+      "label": "132",
+      "src": "{TAG:0e0028000d00040000cd0000}Hm{TAG:0e006e0000000000} {TAG:0e000a00000002005000}{TAG:0e0028000700040000cd0000}Yep! {TAG:0e000a0002000000}That's everything I know\nabout {TAG:0e000000030002000100}wardrobe{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "141",
+      "src": "{TAG:0e0028002900040000cd0000}You can take pictures with {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} on your\n{TAG:0e000000030002000100}controller{TAG:0e00000003000200ffff} or with your NookPhone's\n{TAG:0e000000030002000100}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}Camera {TAG:0e00000003000200ffff}app.\n{TAG:0e0028001b00040000cd0000}Oh, but you can't use your\nNookPhone when you're changing\nstudio settings with {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}Drag.\n{TAG:0e0028001200040000cd0000}All that means is that you have to\nfinish up your settings before you\nuse the {TAG:0e000000030002000100} Camera{TAG:0e00000003000200ffff}, though.\n{TAG:0e0028000600040000cd0000}Whether you use {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}or {TAG:0e000000030002000100}{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} you'll\nfind the picture in {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}on the\n{TAG:0e000000030002000100} HOME Menu{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "142",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh, and if you're using the {TAG:0e000000030002000100} Camera{TAG:0e00000003000200ffff}\napp, {TAG:0e000a0002000000}you can press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff} to signal\nyour models that it's time to {TAG:0e000000030002000100}pose{TAG:0e00000003000200ffff}.\n{TAG:0e0028000700040000cd0000}If you don't know how to request a\ncertain pose, {TAG:0e000a0002000000}ask me about {TAG:0e000000030002000100}models{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "143",
+      "src": "{TAG:0e0028000d00040000cd0000}Hm{TAG:0e006e0000000000} {TAG:0e000a00000002005000}{TAG:0e0028000700040000cd0000}Yep! {TAG:0e000a0002000000}That's everything I know\nabout {TAG:0e000000030002000100}taking pictures{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000700040000cd0000}Hey there, {TAG:0e000a0001000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Glad to see you here!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} Take some time\nto look around and relax.",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028002900040000cd0000}If you're feeling the love—financially,\nI mean—talk to a {TAG:0e000000030002000300}Lloid{TAG:0e00000003000200ffff}, and you can\ndonate to help build more shops.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1011",
+      "src": "{TAG:0e0028000700040000cd0000}Evening there, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}It sure is pleasant out here, isn't it?{TAG:0e000a0002000000}\nWhat a nice way to wind down after\na long day{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Well, I don't have much to offer you\nright now{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001e00040000cd0000}other than a humble bit\nof advice.{TAG:0e000a0004000000} {TAG:0e0028000200040000cd0000}Relax and be kind!",
+      "dst": ""
+    },
+    {
+      "label": "1021",
+      "src": "Heya! {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Got a question bouncin'\naround in that noggin?",
+      "dst": ""
+    },
+    {
+      "label": "1021_a",
+      "src": "Yes, about Photopia.",
+      "dst": ""
+    },
+    {
+      "label": "1021_b",
+      "src": "Yes, about the shops.",
+      "dst": ""
+    },
+    {
+      "label": "1021_c",
+      "src": "Yes. What's up?",
+      "dst": ""
+    },
+    {
+      "label": "1021_d",
+      "src": "Nah, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1022",
+      "src": "Heya! {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Got a question bouncin'\naround in that noggin?",
+      "dst": ""
+    },
+    {
+      "label": "1022_a",
+      "src": "Yes, about Photopia.",
+      "dst": ""
+    },
+    {
+      "label": "1022_b",
+      "src": "Yes, about the shops.",
+      "dst": ""
+    },
+    {
+      "label": "1022_c",
+      "src": "Nah, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1031",
+      "src": "{TAG:0e0028000500040000cd0000}Well, I hope it's not, \"Where are\nall the shops, {TAG:0e000000030002000300}Harv{TAG:0e00000003000200ffff}?!\" {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Har har!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Trust me, we're working on it.{TAG:0e000a0002000000}\nI hope we can have a bustling\ncooperative here in no time.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Now, I hope I don't sound like a\nbanker or anything, but any little\ndonation you make would really help.",
+      "dst": ""
+    },
+    {
+      "label": "1032",
+      "src": "{TAG:0e0028003200040000cd0000}Aww, I'm so proud of our little co-op.{TAG:0e000a00000002002800}\n{TAG:0e0028001b00040000cd0000}And we're still growing!",
+      "dst": ""
+    },
+    {
+      "label": "1033",
+      "src": "{TAG:0e0028000200040000cd0000}We're still accepting donations, of\ncourse.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} So if the mood strikes, I'd\nsure appreciate your generosity.",
+      "dst": ""
+    },
+    {
+      "label": "1033_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Actually{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001a00040000cd0000}we're just about DONE\ngrowing, come to think of it.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}The\nlast shop should be ready soon.{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}I know I'm excited! {TAG:0e000a0002000000}Sure hope you\nare too!",
+      "dst": ""
+    },
+    {
+      "label": "1034",
+      "src": "{TAG:0e0028000600040000cd0000}Isn't our little co-op beautiful?{TAG:0e000a0002000000}\nIt's hard to believe it's all done.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}My dream actually came true!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}I'm just pleased as punch that\nwe've got such a vibrant market.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I hope you get a chance to do some\nshopping while you're here.{TAG:0e000a0002000000} It all\ngoes right back into the community.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}No worries if \"consuming\" isn't your\nthing either. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Just relax and have fun\nwhile you're here.",
+      "dst": ""
+    },
+    {
+      "label": "1035",
+      "src": "{TAG:0e0028002900040000cd0000}Just strike up a little conversation\nwith any of the {TAG:0e000000030002000300}Lloids {TAG:0e00000003000200ffff}to see which\nshop he's raising funds for.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}And then put your wallet where your\nheart is. {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}Har har!",
+      "dst": ""
+    },
+    {
+      "label": "1041",
+      "src": "{TAG:0e0028000200040000cd0000}Okey doke!{TAG:0e000a0002000000} I hope you can relax\nand enjoy your time here.",
+      "dst": ""
+    },
+    {
+      "label": "1051",
+      "src": "{TAG:0e0028000700040000cd0000}Well, hey there, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e000000030002000300}{TAG:0e0028002500040000cd0000}Lloid {TAG:0e00000003000200ffff}tells me you're one of today's\nbig donors.{TAG:0e000a00000002002800} {TAG:0e0028001500040000cd0000}That's fantastic!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Gosh, I wish I had a tote or maybe\na cap or somethin' for you,{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} but you'll\nhave to make do with my gratitude.",
+      "dst": ""
+    },
+    {
+      "label": "1052",
+      "src": "{TAG:0e0028000700040000cd0000}Hey, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I heard you pushed us over the top\nwith a generous donation today.{TAG:0e000a00000002002800}\n{TAG:0e0028001500040000cd0000}That's just so groovy of you!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}I'm not a big paperwork guy, but I\ndid go ahead and file the papers\nfor the new shop.{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}It'll be open tomorrow! {TAG:0e000a0002000000}Hope to\nsee you there!",
+      "dst": ""
+    },
+    {
+      "label": "1061",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, hey, I put an ABD off toward the\nright side of the studio. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Did you see\nit there?",
+      "dst": ""
+    },
+    {
+      "label": "1061_01",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, hey, I put an ABD in on the right\nside of the photo studio. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Did you see\nit there?",
+      "dst": ""
+    },
+    {
+      "label": "1062",
+      "src": "{TAG:0e0028002500040000cd0000}I'm hopin' to get a bunch more shops\naround, {TAG:0e000a0001000000}so I installed it in case you\nneed to do a capitalism.\n{TAG:0e0028002400040000cd0000}Try it out—it's pretty fun punching\nthe buttons.",
+      "dst": ""
+    },
+    {
+      "label": "1101",
+      "src": "{TAG:0e0028001a00040000cd0000}What's up?{TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000} Gee, I don't get asked\nthat a lot. {TAG:0e000a0002000000}Hmm, let me think{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1102",
+      "src": "{TAG:0e0028003100040000cd0000}I guess I'm just thinking about\n{TAG:0e000000030002000300}Hattie{TAG:0e00000003000200ffff}, {TAG:0e0014000200020007cd}{TAG:0e0028002000040003cd0000}now that you ask.{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} You probably know her as\n{TAG:0e000000030002000300}Harriet{TAG:0e00000003000200ffff}, right? {TAG:0e000a0002000000}{TAG:0e0014000200020008cd}{TAG:0e0028002500040003cd0000}{TAG:0e000000030002000300}Hattie{TAG:0e00000003000200ffff}'s just my\nli'l name for her.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I guess you could say we've got\na bit of history. {TAG:0e000a00000002002800}{TAG:0e0028001200040000cd0000}{TAG:0e0014000200020007cd}We go wa{TAG:0e000a0001000000}a{TAG:0e000a0001000000}a{TAG:0e000a0001000000}y\nback, me and {TAG:0e000000030002000300}Hattie{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}'Course we didn't always see\neye to eye on everything. {TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000}{TAG:0e0014000200020008cd}Didn't\nsee each other for a few years!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e0028000600040003cd0000}Then one day, we reconnected.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}We both realized we'd done\nsome growin'.{TAG:0e00000004000000}{TAG:0e0014000000180016004e0030003e004e0031002c004e0031003e004e003000}{TAG:0e0028003600040000cd0000}And now she's here!{TAG:0e000a0002000000} Funny old\nthing, life. {TAG:0e0014000200020000cd}{TAG:0e000a0002000000}{TAG:0e0028003100040000cd0000}You never know what\nthe next chapter holds.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}{TAG:0e0028000200040003cd0000}And that's what makes it more\nfun than a drum circle!",
+      "dst": ""
+    },
+    {
+      "label": "1103",
+      "src": "{TAG:0e0028002900040002cd0000}I've always been a fan of the great\noutdoors. {TAG:0e000a00000002002800}{TAG:0e0014000200020007cd}{TAG:0e0028002600040002cd0000}Did you know I used to\nhost a drive-in campground?{TAG:0e00000004000000}{TAG:0e0028003100040002cd0000}Ahh{TAG:0e006e0000000000}those were the days.{TAG:0e000a0002000000}{TAG:0e0028002500040003cd0000} I'd meet\nall kinds of neat folks who just rolled\nup in their vans.{TAG:0e00000004000000}{TAG:0e0028002500040002cd0000}That's how I got the idea for this\nplace, y'know? {TAG:0e000a0002000000}And now my dream\nis a reality{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000b00040002cd0000}It hasn't been easy to build up\nfrom scratch, {TAG:0e0014000200020008cd}{TAG:0e000a0002000000}{TAG:0e0028000300040002cd0000}{TAG:0e0028000600040003cd0000}but I'm so happy\nto see it all come together.",
+      "dst": ""
+    },
+    {
+      "label": "1104",
+      "src": "{TAG:0e0028002600040000cd0000}You know {TAG:0e000000030002000300}Hattie{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}{TAG:0e0028002000040003cd0000}{TAG:0e0014000200020007cd}right? {TAG:0e000a0004000000}{TAG:0e0028001200040000cd0000}Oh, sorry{TAG:0e006e0000000000}\nthat's just what I call {TAG:0e000000030002000300}Harriet{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nAnyway, she's a stylist, you see{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm told she's one of the best\naround at helping folks change\nthe way they look.{TAG:0e0028000600040003cd0000}{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}I never really understood the appeal.{TAG:0e0028001a00040003cd0000}{TAG:0e000a0002000000}\n\"Just be yourself\" is kinda one of\nmy mottos.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Aw, but I get it now.{TAG:0e000a0002000000} Sometimes bein'\nyourself means bein' someone else.{TAG:0e000a0002000000}{TAG:0e0028000200040003cd0000}\n{TAG:0e0028001400040000cd0000}Or somethin'.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}Whatever floats your goat!",
+      "dst": ""
+    },
+    {
+      "label": "1105",
+      "src": "{TAG:0e0028003300040000cd0000}Actually, let me flip the script\nback to you for a second. {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}How are\nthings going on {TAG:0e006e0009000000}{TAG:0e0028000600040003cd0000}?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Before you answer, let this old\ndog teach you a new trick—{TAG:0e0028002500040003cd0000}try to\ntake things at your own pace, OK?{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}{TAG:0e0014000200020007cd}Sometimes it feels like there's so\nmuch going on that you need to get\neverything done all at once.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}But lemme tell you{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0014000200020008cd}it's best to take\nyour ti{TAG:0e000a0001000000}i{TAG:0e000a0001000000}i{TAG:0e000a0001000000}me and just have fun with\nit all!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}It's about the journey, not the\ndestination.{TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000} {TAG:0e0028000600040003cd0000}Unless you're headed\nto lunch or something!{TAG:0e000a0002000000} Har har!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Well, that turned right into a lecture\nmore than a conversation.{TAG:0e000a0002000000} Sorry\nabout that! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}You're doin' great, pal.",
+      "dst": ""
+    },
+    {
+      "label": "1106",
+      "src": "{TAG:0e0028002000040000cd0000}What's up?{TAG:0e000a00000002002800} Well{TAG:0e006e0000000000}{TAG:0e0028003600040000cd0000}those little\nyellow birdies, for starters!{TAG:0e0014000200020007cd}{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}They sure do seem to like hanging\naround with me.{TAG:0e0014000200020008cd} {TAG:0e0028000600040003cd0000}{TAG:0e000a0002000000}I like to think I\nradiate calmness and holistic peace{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}But maybe it's just that they think\nI'm a statue that they can poop on{TAG:0e006e0000000000}",
+      "dst": ""
+    }
+  ]
+}

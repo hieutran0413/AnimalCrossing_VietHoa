@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/Greet/OT_Greet_House3.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002200040000cd0000}My! You certainly seem to have a lot\nto say today, {TAG:0e006e0006000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028003600040000cd0000}It seems like you've taken quite a\nshine to my home, {TAG:0e006e0006000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}Oh dear,{TAG:0e000a00000002000d00} what is it now?{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} You've, eh,{TAG:0e000a00000002000d00}\nchatted with me quite a few times\ntoday, {TAG:0e006e0006000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "hgh/SP_hgh_20_FittingRoom.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Do you need the fitting room?{TAG:0e000a0001000000}\nGo right ahead!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, is that a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}tailors ticket{TAG:0e00000003000200ffff} you've\ngot there? {TAG:0e000a0002000000}Lucky you!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You can exchange that for one item\nin the store up to {TAG:0e005a00150002000100},{TAG:0e000a0002000000} free of\ncharge.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Be sure to use it sometime!",
+      "dst": ""
+    },
+    {
+      "label": "002_pl",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, are those some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}tailors tickets{TAG:0e00000003000200ffff}\nyou've got there? {TAG:0e000a0002000000}Lucky you!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You can exchange them for one item\nin the store up to {TAG:0e005a00150002000100},{TAG:0e000a0002000000} free\nof charge.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Be sure to use 'em!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}That's our {TAG:0e000000030002000100}fitting room{TAG:0e00000003000200ffff}! Go in there\nto try stuff on, and if you like it,\nyou can buy it right then and there.\n{TAG:0e0028002900040000cd0000}It's a great way to see how things\nactually look on you, and you can\ntry multiple things at once too.\n{TAG:0e0028000300040000cd0000}It's super convenient, so please feel\nfree to use it anytime!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "010_01",
+      "src": "{TAG:0e0028000200040000cd0000}Looking sharp!{TAG:0e000a0002000000} Thanks so much!",
+      "dst": ""
+    },
+    {
+      "label": "010_02",
+      "src": "{TAG:0e0028000200040000cd0000}Wow, that's a great look on you!{TAG:0e000a0002000000}\nThanks for coming by!",
+      "dst": ""
+    },
+    {
+      "label": "010_03",
+      "src": "{TAG:0e0028000200040000cd0000}Wow, you look great!{TAG:0e000a0002000000} Thanks for\nyour business!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "I'll just go ahead and slip what you\nwere wearing before into your\ninventory.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "I'll go ahead and ship what you were\nwearing before directly to your\nstorage at home.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000200040000cd0000}I'll go ahead and put what you were\nwearing before in your home storage.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}And I'll send anything that doesn't fit\ndirectly to your pockets!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks a bunch!{TAG:0e000a0002000000} I'll go ahead and\nslip your purchase into your\ninventory for you.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks a bunch!{TAG:0e000a0002000000} I'll go ahead and\nship your purchase directly to your\nstorage at home for you.",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks a bunch!{TAG:0e000a0002000000} I'll go ahead and\nsend your purchases directly to your\nstorage at home.{TAG:0e00000004000000}Whatever doesn't fit will go into your\npockets.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, I'm sorry, but{TAG:0e000a0002000000} you can't use the\nfitting room while under the effect\nof a transformation wand.\n{TAG:0e0028000200040000cd0000}Please give it another shot once\nyou're yourself again.",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028000000040000cd0000}But you can't use it while under the\neffect of a transformation wand.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}One change at a time, you know?",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, I'm sorry, but{TAG:0e000a0002000000} you can't use the\nfitting room with a wet suit on.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Please give it another shot once\nyou've taken that off.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028003700040000cd0000}Though,{TAG:0e000a0001000000} eh, {TAG:0e000a0001000000}you can't use the fitting\nroom with a wet suit on.{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} Just head\nin after you've taken it off.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, I'm sorry, but{TAG:0e000a0002000000} you can't use\nthe fitting room while wearing a\nborrowed hotel outfit.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Please give it another shot once\nyou've taken that off.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028003700040000cd0000}Though,{TAG:0e000a0001000000} eh, {TAG:0e000a0001000000}you can't use the fitting\nroom with a borrowed hotel outfit on.{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}\nJust head in after you've taken it off.",
+      "dst": ""
+    }
+  ]
+}

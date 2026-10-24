@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tuk/SP_tuk_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}I'm one lucky bird.{TAG:0e000a0002000000} I can't wait\nto see what you'll cook up!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}I can't decide on such an important\ningredient on my own!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Say, could our\ndesigner{TAG:0e0028000600040000cd0000} give me a recommendation?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": "Nhà một tầng."
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": "Nhà hai tầng rộng rãi."
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}One floor!{TAG:0e000a0003000000} If that's what you say,\nit must be right. {TAG:0e000a0003000000}Right?",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}Two floors!{TAG:0e000a0003000000} If that's what you say,{TAG:0e0028000600040000cd0000}\nit must be right. {TAG:0e000a0003000000}Right?",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028002200040000cd0000}Sorry to keep you waiting!{TAG:0e000a0003000000}\nLet's get started.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah, {TAG:0e000a0002000000}this looks like a good spot.{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}It really feels like this is all coming\ntogether like a good stew.",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "Looks like I need the help of my\nfavorite constructional sous-chef.\n{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}That's you, by the way.",
+      "dst": ""
+    }
+  ]
+}

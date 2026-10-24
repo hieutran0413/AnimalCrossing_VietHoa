@@ -1,0 +1,36 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tap/SP_tap_Amiibo.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000000040000cd0000}Hello, this is {TAG:0e000000030002000300}Luna{TAG:0e00000003000200ffff}.{TAG:0e000a0001000000} {TAG:0e0028002000040000cd0000}Ah!{TAG:0e000a0002000000} It is you,\n{TAG:0e006e0001000000}.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}How may I help\nyou?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000000040000cd0000}A {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}, you say?{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}To decompress\nand dream beneath a canopy of stars\nsounds wonderful{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}but no, I cannot.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}There are many sweet dreams to\ncompile and many travelers in need\nof a guide.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Another time, perhaps.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000000040000cd0000}Hello, this is {TAG:0e000000030002000300}{TAG:0e006e000a000000}{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\n{TAG:0e0028002400040000cd0000}How may I help you?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You wish to offer me a vacation\nhome?{TAG:0e000a00000002002800} {TAG:0e0028000d00040000cd0000}I admit it would be pleasant\nto dream from somewhere else{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh, and you say I may leave the\ndetails to you?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Yes, that would be\nsplendid.{TAG:0e000a0002000000} I accept.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "I apologize for any delay—I was\ndozing.{TAG:0e000a00000002002800} This is {TAG:0e000000030002000300}Luna{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}How may\nI assist you?{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}A hotel?{TAG:0e000a0002000000} And I will be given my own\nVIP room?{TAG:0e000a00000002002800} {TAG:0e0028003700040000cd0000}I suppose I could take my\nnext nap on a little tour.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I eagerly accept.{TAG:0e000a0002000000} I will be there as\nsoon as I am able.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "",
+      "dst": ""
+    }
+  ]
+}

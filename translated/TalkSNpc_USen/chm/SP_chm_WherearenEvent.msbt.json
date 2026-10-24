@@ -1,0 +1,121 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "chm/SP_chm_WherearenEvent.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Hello there!{TAG:0e000a0001000000} By any chance are you\nfrom {TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}My name is\n{TAG:0e000000030002000300}Nat{TAG:0e00000003000200ffff}, and I'm in a bit of a pickle.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You see, I came here to give a brief\nlecture on bugs at the school.{TAG:0e000a00000002002800} The\ntrouble is{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028001200040000cd0000}I can't seem to find it.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I don't mean to be a bother,{TAG:0e000a0001000000} {TAG:0e0028002400040000cd0000}but\nwould you be willing to guide me\nto the school?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Yes, of course!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "I'm sorry, no.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Fantastic!{TAG:0e000a0002000000} Well then, let's be off!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000b00040000cd0000}Ah, I see{TAG:0e006e0000000000}{TAG:0e000a0001000000} Well, I'm sure you must\nhave your reasons.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002000040000cd0000}Ah, it's you again!{TAG:0e000a0002000000} I'm still trying to\nfind my way to the school.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Could you\nspare a moment to help me?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Yes, of course!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "I'm sorry, no.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002200040000cd0000}Please settle down, everyone.{TAG:0e000a0002000000}{TAG:0e0014000200020001cd}{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}It's\ntime to begin my lecture on bugs!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002900040000cd0000}Today, I'd like to provide you a brief\nlesson on the scrumptious nature of\nmy friends and yours—bugs.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Actually, would someone be so kind\nas to tell me their favorite kind of\nbug?{TAG:0e000a00000002002800} Let's see{TAG:0e006e0000000000}{TAG:0e000a0001000000} {TAG:0e0028003b00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "{TAG:0e0028002500040001cd0000}Fireflies.",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "{TAG:0e0028002500040001cd0000}Horned dynastids.",
+      "dst": ""
+    },
+    {
+      "label": "201_c",
+      "src": "{TAG:0e0028002500040001cd0000}Butterflies.",
+      "dst": ""
+    },
+    {
+      "label": "201_d",
+      "src": "{TAG:0e0028002700040001cd0000}I don't like bugs.",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e000a000c000000}{TAG:0e000a000a000000}{TAG:0e0028000400040000cd0000}{TAG:0e000a0002000000}{TAG:0e00000002000200c800}Stupendous!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028001500040000cd0000}Seeing fireflies dance about in the\ndark, their fleeting lamps all aglow{TAG:0e006e0000000000}{TAG:0e000a0001000000}\nIt's like a dream, isn't it?",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e000a000c000000}{TAG:0e000a000a000000}{TAG:0e0028000400040000cd0000}{TAG:0e000a0002000000}{TAG:0e00000002000200c800}Outstanding!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028002500040000cd0000}Few bugs are as unquestionably cool\nas the horned dynastid.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Its character\nis beyond reproach!",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e000a000c000000}{TAG:0e000a000a000000}{TAG:0e0028000400040000cd0000}{TAG:0e000a0002000000}{TAG:0e00000002000200c800}Marvelous!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028002500040000cd0000}The way they float to and fro,{TAG:0e000a0001000000} their\ncolors catching the light{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Butterflies\nare positively enchanting!",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e0028002000040000cd0000}Ah yes, I understand.{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}There are\nindeed some to whom bugs are\nrepulsive.{TAG:0e000a0002000000} Repugnant, even!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}But I would urge those individuals\nto get to know a few before judging\nthem too harshly.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And just so we are clear,{TAG:0e000a0002000000} by \"get to\nknow them,\"{TAG:0e000a0002000000} {TAG:0e0028003200040000cd0000}I do NOT mean one\nshould eat them.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028003900040000cd0000}This leads me to the subject of the\nideal way to care for bugs.{TAG:0e000a00000002002800} In short,{TAG:0e000a0001000000} {TAG:0e0028001800040000cd0000}I\nfeel it best they not be kept in cages.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}That's right—I am of the opinion that\nbugs will always be at their happiest\nwhen allowed to roam free.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}On that note, I would like to request\nsomething of everyone who came to\nmy class today{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'd like everyone to select a {TAG:0e000000030002000100}bug{TAG:0e00000003000200ffff} from\ntheir pockets and set it free into a\nvacation home's yard.{TAG:0e000a00000002002800} Any {TAG:0e000000030002000100}bug{TAG:0e00000003000200ffff} at all.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028003100040000cd0000}Because if you'd like your yard to be\nas delectably serene as this{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "203_02",
+      "src": "Or this{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}then I think releasing a few\n{TAG:0e000000030002000100}bugs{TAG:0e00000003000200ffff} here and there is by far the\nbest way to go about it!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028002200040000cd0000}Well then!{TAG:0e000a0002000000} That concludes my lecture\non bugs.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I hope you enjoyed it!",
+      "dst": ""
+    }
+  ]
+}

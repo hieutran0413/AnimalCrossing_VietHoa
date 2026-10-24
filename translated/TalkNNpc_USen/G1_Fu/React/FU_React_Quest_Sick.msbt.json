@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/React/FU_React_Quest_Sick.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Did you hear the news?{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}Poor\n{TAG:0e0073000100020000cd} isn't feeling\nwell at all.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}If you have time, {TAG:0e006e0003000000},{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}could you go see how\n{TAG:0e00320007000e000400680065000600730068006500}'s doing?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000b00040000cd0000}I heard that {TAG:0e0073000100020000cd}\nis sick and can't leave\n{TAG:0e0032000700100006006800690073000600680065007200} home.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}I wonder if you'd mind stopping by{TAG:0e000a0002000000}\nto ask if there's anything {TAG:0e00320007000e000400680065000600730068006500} needs?",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000b00040000cd0000}I heard that {TAG:0e0073000100020000cd} isn't\nfeeling great{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}If you could spare the time to check\nin on {TAG:0e003200070010000600680069006d000600680065007200},{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}it'd set my mind at ease.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    }
+  ]
+}

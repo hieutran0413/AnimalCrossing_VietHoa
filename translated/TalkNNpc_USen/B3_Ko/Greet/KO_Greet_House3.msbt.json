@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Greet/KO_Greet_House3.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Now what?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}You forget somethin'?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002600040000cd0000}Eh, {TAG:0e000a0001000000}what's the matter now,\n{TAG:0e006e0005000000}?{TAG:0e000a0002000000} You need to talk\nor somethin'?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000600040000cd0000}Thanks for chattin' with me so much.{TAG:0e000a0002000000}\nMakes me feel important.{TAG:0e000a0001000000}{TAG:0e0028001400040000cd0000} Gahaha!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

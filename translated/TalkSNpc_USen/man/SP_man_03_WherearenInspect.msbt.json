@@ -1,0 +1,211 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "man/SP_man_03_WherearenInspect.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000",
+      "src": "{TAG:0e0028000600040000cd0000}Let me know when you're\nheaded home{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}What is it?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "I want to leave.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Follow.",
+      "dst": ""
+    },
+    {
+      "label": "001_c",
+      "src": "Custom Design Portal.",
+      "dst": ""
+    },
+    {
+      "label": "001_d",
+      "src": "Can I report content?",
+      "dst": ""
+    },
+    {
+      "label": "001_e",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028002000040000cd0000}What is it?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01_a",
+      "src": "I want to leave.",
+      "dst": ""
+    },
+    {
+      "label": "001_01_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028002000040000cd0000}What is it?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "001_02_a",
+      "src": "I want to leave.",
+      "dst": ""
+    },
+    {
+      "label": "001_02_b",
+      "src": "Follow.",
+      "dst": ""
+    },
+    {
+      "label": "001_02_c",
+      "src": "Can I report content?",
+      "dst": ""
+    },
+    {
+      "label": "001_02_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}OK.",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "You're leaving?",
+      "dst": ""
+    },
+    {
+      "label": "010_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes.",
+      "dst": ""
+    },
+    {
+      "label": "010_b",
+      "src": "{TAG:0e0028002700040001cd0000}I changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000600040000cd0000}OK{TAG:0e00960005000000}{TAG:0e000a0002000000} Let's leave this place.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002500040000cd0000}Mrrm{TAG:0e00960005000000}{TAG:0e000a0002000000} OK.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "Press the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}to report\nuploaded content that makes\nyou uncomfortable.",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "Mrrm{TAG:0e00960005000000} {TAG:0e0028002500040000cd0000}I believe you're already\nfollowing {TAG:0e0073000000020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "Follow {TAG:0e0028000600040000cd0000}{TAG:0e0073000000020000cd}?",
+      "dst": ""
+    },
+    {
+      "label": "031_a",
+      "src": "Yes.",
+      "dst": ""
+    },
+    {
+      "label": "031_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028002500040000cd0000}OK.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028000600040000cd0000}The list of folks you follow now\nincludes {TAG:0e0073000000020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028002700040000cd0000}Your follow list is{TAG:0e00960005000000}very full.{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}Organize your list first,{TAG:0e000a0002000000} OK?",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "Failed to follow. Should this error\npersist, please restart {TAG:0e000000030002000100}Happy Home\nNetwork{TAG:0e00000003000200ffff} and try again.",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "{TAG:0e000a0002000000}Touring is an important part{TAG:0e00960005000000}{TAG:0e000a0002000000}of the\njob{TAG:0e0028000200040000cd0000}{TAG:0e00960005000000}{TAG:0e000a0002000000}I've seen you working hard.",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028002500040000cd0000}You're passionate{TAG:0e00960005000000}{TAG:0e000a0002000000}about touring.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}You're a very hard worker.",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028002500040000cd0000}You have done{TAG:0e00960005000000}{TAG:0e000a0002000000}many, many tours{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}{TAG:0e00960005000000}\nYou're quite dedicated, my friend.",
+      "dst": ""
+    },
+    {
+      "label": "044",
+      "src": "You can take home custom designs\n{TAG:0e0028002500040000cd0000}you discover on your tours. {TAG:0e000a00000002002800}Aren't\n{TAG:0e0073000000020000cd}'s designs nice?",
+      "dst": ""
+    },
+    {
+      "label": "044_a",
+      "src": "Yes, please!",
+      "dst": "Vâng, làm ơn!"
+    },
+    {
+      "label": "044_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e0028002600040000cd0000}Do you wish to see the custom\ndesigns of {TAG:0e0073000000020000cd}?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}They're also{TAG:0e00960005000000}{TAG:0e000a00000002002800}the creator of this\nproperty.",
+      "dst": ""
+    },
+    {
+      "label": "045_a",
+      "src": "Yes, please!",
+      "dst": "Vâng, làm ơn!"
+    },
+    {
+      "label": "045_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "046",
+      "src": "Please{TAG:0e00960005000000}wait.",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Greet/ZK_Greet_House_G.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Oh! I didn't know you were\nfriends with {TAG:0e0073000100020000cd} too.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Well, make yourself at home!{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}Haha, {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0005000000}, can you feel the\n{TAG:0e000000030002000300}{TAG:0e0073000100020000cd} style {TAG:0e00000003000200ffff}just\nflowing through this place?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000800040000cd0000}Hey, how'd you get in here?{TAG:0e000a0002000000}\nAre you on the guest list?{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Just kidding!{TAG:0e000a0002000000} I know you and\n{TAG:0e0073000100020000cd} are tight.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/GreetV/BO_GreetV_Again2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Hi again, {TAG:0e006e0002000000}.{TAG:0e000a0002000000}\n{TAG:0e0028002400040000cd0000}You REALLY like talking\nto me, huh?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}I keep seeing you today!{TAG:0e000a0004000000} {TAG:0e0028001a00040000cd0000}It is{TAG:0e006e0000000000}YOU,\nisn't it, {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}There's not more than one of you\nis there?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002400040000cd0000}The bugs say {TAG:0e0028000000040000cd0000}you've been real busy!{TAG:0e000a0004000000}\n{TAG:0e0028001400040000cd0000}Busy talking to me all day!{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

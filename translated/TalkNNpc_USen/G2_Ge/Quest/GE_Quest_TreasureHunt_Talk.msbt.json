@@ -1,0 +1,41 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/Quest/GE_Quest_TreasureHunt_Talk.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "100",
+      "src": "I'm totally in the middle of\ndoing a treasure hunt with\n{TAG:0e006e0010000000}.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Catch me later, though, 'K?",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "Hi. I'm in the middle of a treasure\nhunt with {TAG:0e000a0002000000}{TAG:0e006e0010000000}.\n{TAG:0e0028000600040000cd0000}Maybe we can chat later?",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "I'm in the middle of a treasure hunt\nwith {TAG:0e000a0002000000}{TAG:0e006e0010000000} right now!{TAG:0e000a0004000000}\n{TAG:0e0028002400040000cd0000}When we're done, let's hang out.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002600040000cd0000}Huh?! I totally buried the treasure!\n{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}For reals!{TAG:0e000a00000002003c00}{TAG:0e0028002900040000cd0000} Look{TAG:0e006e0000000000} You have to keep\non searching, 'K? You'll find it!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000600040000cd0000}I hid that treasure in a really good\nspot. {TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}And I'm pretty sure you're\nnever going to find it!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028002500040000cd0000}It's def buried out there{TAG:0e006e0000000000}\nsomewhere! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}You have to\nlook reeeeally carefully!",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Greet/KO_Greet_House_H.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000700040000cd0000}Good to see ya!{TAG:0e000a00000002002800} Turns out\n{TAG:0e0028000200040000cd0000}{TAG:0e0073000100020000cd} just stopped\nby too.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}This is turnin' into a regular party!{TAG:0e000a00000002002800}\n{TAG:0e0073000100020000cd} just showed up\ntoo, {TAG:0e006e0005000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}Thanks for stoppin' by.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}I've got someone else over,{TAG:0e000a0002000000}\nbut make yourself at home.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

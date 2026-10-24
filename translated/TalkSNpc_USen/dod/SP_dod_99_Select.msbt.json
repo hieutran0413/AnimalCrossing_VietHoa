@@ -1,0 +1,336 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "dod/SP_dod_99_Select.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001_a",
+      "src": "Via local play.",
+      "dst": "Chơi qua mạng cục bộ."
+    },
+    {
+      "label": "001_b",
+      "src": "Via online play.",
+      "dst": "Chơi qua Internet."
+    },
+    {
+      "label": "001_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "002_a",
+      "src": "Via local play.",
+      "dst": "Chơi qua mạng cục bộ."
+    },
+    {
+      "label": "002_b",
+      "src": "Via online play.",
+      "dst": "Chơi qua Internet."
+    },
+    {
+      "label": "002_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "003_a",
+      "src": "Fling 'em open!",
+      "dst": "Mở cổng luôn đi!"
+    },
+    {
+      "label": "003_b",
+      "src": "Let's set a code.",
+      "dst": "Thiết lập mã Dodo."
+    },
+    {
+      "label": "003_c",
+      "src": "Eh, never mind.",
+      "dst": "Thôi, bỏ qua đi."
+    },
+    {
+      "label": "004_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "004_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "004_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all good right now.",
+      "dst": ""
+    },
+    {
+      "label": "004_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "004_e",
+      "src": "I want to go to work.",
+      "dst": ""
+    },
+    {
+      "label": "004_f",
+      "src": "{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "Use {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "005_c",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "005_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "006_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "006_b",
+      "src": "Can you tell me more?",
+      "dst": ""
+    },
+    {
+      "label": "006_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "007_a",
+      "src": "Try searching again.",
+      "dst": ""
+    },
+    {
+      "label": "007_b",
+      "src": "I'll try another time.",
+      "dst": ""
+    },
+    {
+      "label": "007_c",
+      "src": "Let's fly!",
+      "dst": ""
+    },
+    {
+      "label": "007_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "007_e",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "007_f",
+      "src": "What do you mean?",
+      "dst": ""
+    },
+    {
+      "label": "007_g",
+      "src": "Let's try another time.",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "Let me try again.",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "Eh, never mind.",
+      "dst": "Thôi, bỏ qua đi."
+    },
+    {
+      "label": "009_a",
+      "src": "Roger!",
+      "dst": ""
+    },
+    {
+      "label": "009_b",
+      "src": "Actually, never mind.",
+      "dst": "Thôi, để sau đi."
+    },
+    {
+      "label": "010_a",
+      "src": "Yep, that's right.",
+      "dst": ""
+    },
+    {
+      "label": "010_b",
+      "src": "Eh, never mind.",
+      "dst": "Thôi, bỏ qua đi."
+    },
+    {
+      "label": "013_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "013_c",
+      "src": "I forgot my Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "013_d",
+      "src": "I forgot the Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "013_e",
+      "src": "End communications.",
+      "dst": ""
+    },
+    {
+      "label": "013_f",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "013_g",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all set for now.",
+      "dst": ""
+    },
+    {
+      "label": "014_a",
+      "src": "All my friends!",
+      "dst": ""
+    },
+    {
+      "label": "014_b",
+      "src": "Only my Best Friends!",
+      "dst": ""
+    },
+    {
+      "label": "014_c",
+      "src": "Invite via Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "014_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "015_a",
+      "src": "Only my friends.",
+      "dst": ""
+    },
+    {
+      "label": "015_b",
+      "src": "Only my Best Friends.",
+      "dst": ""
+    },
+    {
+      "label": "015_c",
+      "src": "The more the merrier!",
+      "dst": ""
+    },
+    {
+      "label": "016_a",
+      "src": "Yeah, invite anyone.",
+      "dst": ""
+    },
+    {
+      "label": "016_b",
+      "src": "Make it friends only.",
+      "dst": ""
+    },
+    {
+      "label": "016_c",
+      "src": "Actually, never mind.",
+      "dst": "Thôi, để sau đi."
+    },
+    {
+      "label": "017_a",
+      "src": "I want to go home.",
+      "dst": ""
+    },
+    {
+      "label": "017_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "500_a",
+      "src": "Search for a friend.",
+      "dst": "Tìm bạn bè."
+    },
+    {
+      "label": "500_b",
+      "src": "Search via Dodo Code™.",
+      "dst": "Tìm bằng mã Dodo Code™."
+    },
+    {
+      "label": "500_c",
+      "src": "Actually, never mind.",
+      "dst": "Thôi, để sau đi."
+    },
+    {
+      "label": "101_a",
+      "src": "A resident here.",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "My future self.",
+      "dst": ""
+    },
+    {
+      "label": "101_c",
+      "src": "A friend.",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "Send one!",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "Some other time.",
+      "dst": "Để dịp khác nhé."
+    },
+    {
+      "label": "103_a",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "103_b",
+      "src": "Throw it away.",
+      "dst": ""
+    },
+    {
+      "label": "103_c",
+      "src": "",
+      "dst": ""
+    }
+  ]
+}

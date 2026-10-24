@@ -1,0 +1,46 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "doc/SP_doc_30_Flight_Announce.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "110",
+      "src": "{TAG:0e00640006000000}{TAG:0e0064000300020001cd}This is your captain. We're almost\nto {TAG:0e006e0021000000}, so please\nprepare for landing.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040050000000}\n{TAG:0e00640006000000}{TAG:0e0064000300020001cd}Return your seat to the upright\nposition and make sure your\nseatbelt is securely fastened.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040002000000}",
+      "dst": ""
+    },
+    {
+      "label": "140",
+      "src": "{TAG:0e003c0008000e008d008e008f008f00900090008d00}",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "{TAG:0e00640006000000}{TAG:0e0064000300020001cd}We'll be making a water landing,\nbut that's OK because this is a\nseaplane.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040002000000}",
+      "dst": ""
+    },
+    {
+      "label": "141",
+      "src": "{TAG:0e00640006000000}{TAG:0e0064000300020001cd}Local time is {TAG:0e005a001e000000}:{TAG:0e005a001f000000} {TAG:0e006e0013000000}.{TAG:0e000a0002000000}\nWe've got clear skies{TAG:0e000a0002000000} and the\ntemperature is{TAG:0e006e0000000000}{TAG:0e000a0002000000}comfortable.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040002000000}",
+      "dst": ""
+    },
+    {
+      "label": "142",
+      "src": "{TAG:0e00640006000000}{TAG:0e0064000300020001cd}Local time is {TAG:0e005a001e000000}:{TAG:0e005a001f000000} {TAG:0e006e0013000000}.{TAG:0e000a0002000000}\nWe've got cloudy skies{TAG:0e000a0002000000} and the\ntemperature is{TAG:0e006e0000000000}{TAG:0e000a0002000000}comfortable.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040002000000}",
+      "dst": ""
+    },
+    {
+      "label": "143",
+      "src": "{TAG:0e00640006000000}{TAG:0e0064000300020001cd}Local time is {TAG:0e005a001e000000}:{TAG:0e005a001f000000} {TAG:0e006e0013000000}.{TAG:0e000a0002000000}\nIt's a bit rainy down there{TAG:0e000a0002000000} and\nthe temperature is{TAG:0e006e0000000000}{TAG:0e000a0002000000}comfortable.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040002000000}",
+      "dst": ""
+    },
+    {
+      "label": "144",
+      "src": "{TAG:0e00640006000000}{TAG:0e0064000300020001cd}Local time is {TAG:0e005a001e000000}:{TAG:0e005a001f000000} {TAG:0e006e0013000000}.{TAG:0e000a0002000000}\nThere's snow on the ground{TAG:0e000a0002000000} and\nthe temperature is{TAG:0e006e0000000000}{TAG:0e000a0002000000}pretty cold.{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0f0064000600}{TAG:0e000a000800040002000000}",
+      "dst": ""
+    }
+  ]
+}

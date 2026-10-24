@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/Greet/BO_Greet_Fine2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002200040000cd0000}Hey, ya.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Nice weather for a\nwalk, huh?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Oh{TAG:0e006e0000000000}we meet again, {TAG:0e006e0006000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002400040000cd0000}Hey again.{TAG:0e000a00000002002800}{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}You keep checking up on\nme today, huh?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002000040000cd0000}Oh{TAG:0e006e0000000000} {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Kinda weird how we keep\nbumping into each other today.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002200040000cd0000}Hey{TAG:0e006e0000000000} I feel like I've seen you a lot\ntoday.{TAG:0e000a0002000000} Am I seeing you a lot?{TAG:0e000a0002000000} Or do I\njust feel that way?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

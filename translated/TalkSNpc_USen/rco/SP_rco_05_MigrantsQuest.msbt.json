@@ -1,0 +1,471 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_05_MigrantsQuest.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000_01",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}. Good to\nsee you!",
+      "dst": ""
+    },
+    {
+      "label": "000_02",
+      "src": "Hello, you've reached Nook Inc.{TAG:0e000a0003000000}\n{TAG:0e0028001a00040000cd0000}Oh! You saw our ad{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I see{TAG:0e006e0000000000} Hm{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, of course!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Don't worry about a thing.{TAG:0e000a0003000000} We can\nset up your getaway package to\ninclude a lovely furnished {TAG:0e000000030002000100}home{TAG:0e00000003000200ffff}.\n{TAG:0e000000020002004b00}Mmm-hmm{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0e000a00000002002800} {TAG:0e0028001a00040000cd0000}Oh, not at all!{TAG:0e000a00000002002800}{TAG:0e0028000f00040000cd0000} We'll set up\nyour move-in date at a later time{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}No, no.{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} No trouble at all.{TAG:0e000a0001000000} I just need\nto draw up the proper contracts{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}{TAG:0e000a0001000000}Understood!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} We will get back to you\nvery soon! Thank you!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e000a00000002002800}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Sorry to keep you waiting.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}suppose you overheard that call I\njust got{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}For some time now I've been\nadvertising the {TAG:0e006e0008000000}\ngetaway package{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}{TAG:0e000a0001000000}And wouldn't you know,{TAG:0e000a0003000000} out of the\nblue{TAG:0e0028000300040000cd0000} we have {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} interested parties!",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "That's great!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Glad to hear it!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001400040000cd0000}Yes, yes, it's quite wonderful!{TAG:0e000a0001000000}\nThank you, thank you!{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Er{TAG:0e006e0000000000} Wonderful, except for{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000} one minor\nlittle detail{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000b00040000cd0000}None of our applicants{TAG:0e000a0002000000}{TAG:0e0028001300040000cd0000} are too fond\nof the notion of sleeping in tents,\nyou see.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I'm afraid I got caught up in the\nexcitement of persuading them\nto move here, and I may have{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}promised them fully\nfurnished homes!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Three homes, setting aside the land,\npreparing all the furnishings{TAG:0e006e0000000000}{TAG:0e0028000b00040000cd0000}\nit's just too much for one raccoon.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e000a0001000000}But, {TAG:0e000a0002000000}{TAG:0e0028003800040000cd0000}{TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e000a0004000000} Here you\nare, {TAG:0e0028003700040000cd0000}in my hour of need{TAG:0e006e0000000000} It most\ncertainly must be fate.{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Would you help me get these homes\nprepared? All three of them?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Of course, I will have to give you a\ngood and proper thank-you for your\nassistance!{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "Of course!",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "I guess.",
+      "dst": ""
+    },
+    {
+      "label": "005_c",
+      "src": "As if I have a choice...",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000300040000cd0000}Thank you! Thank you so much!{TAG:0e000a0003000000}\nI'll never forget this!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Oh!{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} You're going to need some\ntop secret instructions{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}When you're ready, come talk to me.{TAG:0e0028000000040000cd0000}\nUse the phrase \"{TAG:0e000000030002000100}What should I do?{TAG:0e00000003000200ffff}\"{TAG:0e000a0002000000}\n{TAG:0e0028003900040000cd0000}Agent {TAG:0e000000030002000300}Nook{TAG:0e00000003000200ffff} out{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Oh, this is fun!",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Oh!{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}So you're already ready {TAG:0e000a0002000000}to help\nme prepare!",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Oh!{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}So you're ready {TAG:0e000a0002000000}to help\nme prepare!",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Here's what I'm thinking{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} We really\nshould start by building a {TAG:0e000000030002000100}bridge\n{TAG:0e00000003000200ffff}across a river somewhere{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}With three homes to build,{TAG:0e0028000500040000cd0000} I worry\nthat we'll run out of space on land\nthat is easily accessible.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}A bridge will open things up a bit and\nmake it easier to get to housing plots\nduring construction, hm?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}that's why I'd like you to start\nby crafting the parts for a bridge\nbase.{TAG:0e0028000200040000cd0000} Get your {TAG:0e000000030002000100}DIY {TAG:0e00000003000200ffff}skills ready!\nAnd then you'll want to decide on a\nprime location for the bridge too.",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "{TAG:0e0028000700040000cd0000}And done! I've just sent you a recipe\nfor a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge construction kit{TAG:0e00000003000200ffff}. You can\nfind it on your NookPhone.",
+      "dst": ""
+    },
+    {
+      "label": "012_03",
+      "src": "{TAG:0e0028002900040000cd0000}Once you've assembled your {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge construction kit{TAG:0e00000003000200ffff}, find a good spot for\na bridge and then check in with me.\n{TAG:0e0028000200040000cd0000}It can be a little tricky to place a\nbridge, but we can talk if you have\ntrouble or need some advice.\n{TAG:0e0028002200040000cd0000}Good luck, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000200040000cd0000}I'm so glad to have your help in\nbuilding a bridge for our island!",
+      "dst": ""
+    },
+    {
+      "label": "015_01",
+      "src": "{TAG:0e0028002900040000cd0000}For your first step, you should use\nthe DIY recipe I sent you to assemble\na {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge construction kit{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e0028000000040000cd0000}\nOnce that's done, {TAG:0e0028002500040000cd0000}take the kit to the\nspot where you'll place the bridge,\nand{TAG:0e006e0000000000}{TAG:0e0028000200040000cd0000}well{TAG:0e006e0000000000}place the bridge, hm?\nNow, placing bridges can be tricky\nbusiness, so do come see me if you\nhave trouble or need advice.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Good luck, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "015_02",
+      "src": "{TAG:0e0028000200040000cd0000}With your {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge construction kit{TAG:0e00000003000200ffff} on\nhand, go to the spot where you'll set\nthe bridge, and then{TAG:0e006e0000000000}{TAG:0e000a00000002002800}set the bridge!{TAG:0e00000004000000}Since you're here, would you{TAG:0e0028002600040000cd0000} like\nsome advice on setting up bridges?",
+      "dst": ""
+    },
+    {
+      "label": "015_02_a",
+      "src": "Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "015_02_b",
+      "src": "I'm fine.",
+      "dst": "Tôi ổn rồi."
+    },
+    {
+      "label": "015_03",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes, as I would expect.{TAG:0e000a0004000000}{TAG:0e0028002200040000cd0000} We're all\ncounting on you!",
+      "dst": ""
+    },
+    {
+      "label": "015_04_01",
+      "src": "{TAG:0e0028000200040000cd0000}Of course!{TAG:0e000a0004000000}{TAG:0e0028002900040000cd0000} Allow me to begin with\nthe basics of bridge placement{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "015_04_02",
+      "src": "{TAG:0e0028000000040000cd0000}Now, your {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge construction kit {TAG:0e00000003000200ffff}will\n{TAG:0e0028000200040000cd0000}require the same amount of space it\ntakes to set up a tent.",
+      "dst": ""
+    },
+    {
+      "label": "015_04_03",
+      "src": "However, {TAG:0e0028002900040000cd0000}we're spanning water here,\nso pick a spot on a river{TAG:0e0028000200040000cd0000}—some ideal\nplace for a crossing.\n{TAG:0e0028000000040000cd0000}Now, {TAG:0e0028000d00040000cd0000}if the river is too wide or too\nnarrow or has an odd angle, we can't\ndo construction in those conditions.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Don't despair, though. {TAG:0e000a0001000000}{TAG:0e0028002900040000cd0000}Soon we'll be\nputting up bridges, replacing them,\nmoving them{TAG:0e006e0000000000}{TAG:0e0028000200040000cd0000} Whatever, whenever.\n{TAG:0e0028000700040000cd0000}For now, just pick a spot that seems\n{TAG:0e0028001400040000cd0000}relatively convenient for everyone!{TAG:0e0028000200040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I know you'll find the right place.",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028002600040000cd0000}Soooo{TAG:0e006e0000000000}did you find a good place to\ndeploy your {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge construction kit{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "017_a",
+      "src": "I set it up!",
+      "dst": ""
+    },
+    {
+      "label": "017_b",
+      "src": "It's ready to go!",
+      "dst": ""
+    },
+    {
+      "label": "017_01",
+      "src": "{TAG:0e0028001500040000cd0000}Splendid! Excellent work! Thank you!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Then tomorrow we'll have a new\nbridge up and it'll be even easier\nto get around the island.{TAG:0e0028000200040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Now that that's out of the way{TAG:0e006e0000000000}\nit's time to start on some homes.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}We can wait for bridge construction\nto finish if you want. Or just ask me\n\"{TAG:0e000000030002000100}What should I do?{TAG:0e00000003000200ffff}\" whenever, hm?",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028000300040000cd0000}Thanks to you, {TAG:0e006e0008000000}\nhas its very own bridge! Our little\nisland has come so far! Yes, yes!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}This should make it easier to prepare\nhomes for the new getaway-package\nparticipants, hm?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}There are, of course, more tasks I'll\nneed your help with{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}When you have a moment, ask me\n\"{TAG:0e000000030002000100}What should I do?{TAG:0e00000003000200ffff}\" and I'll fill you\nin on the details.",
+      "dst": ""
+    },
+    {
+      "label": "018_01",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! One more thing{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028001500040000cd0000} I'd like to hold\na ceremony to commemorate our new\nbridge today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Let me know if you want to take part.",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0001000000}, the bridge won't\nbe ready until tomorrow,{TAG:0e000a0003000000}{TAG:0e0028002600040000cd0000} but you\nwant to start on the homes now?",
+      "dst": ""
+    },
+    {
+      "label": "031_02",
+      "src": "Well, then{TAG:0e006e0000000000}{TAG:0e0028000200040000cd0000} Our bridge is up, so let's\nget to work on building some homes!",
+      "dst": ""
+    },
+    {
+      "label": "032_01",
+      "src": "{TAG:0e0028002900040000cd0000}Now, I need to hand you some things\nfor this next part, so{TAG:0e0028000200040000cd0000} come back when\nyou can carry {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} items.",
+      "dst": ""
+    },
+    {
+      "label": "032_02",
+      "src": "{TAG:0e0028002900040000cd0000}I need to hand you some things for\nthe next part, so{TAG:0e0028000200040000cd0000} please come back\nwhen you can carry {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} items.",
+      "dst": ""
+    },
+    {
+      "label": "032_03",
+      "src": "{TAG:0e0028000200040000cd0000}You're ready, {TAG:0e006e0001000000}!\nIt looks like you have room to carry\nwhat you'll need for your next task.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "Please take these {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}housing kits{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028002900040000cd0000}With the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}housing kits {TAG:0e00000003000200ffff}I just gave you,\nyou'll pick out plots for {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} homes{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Then, of course, these homes will\nneed {TAG:0e000000030002000100}furniture{TAG:0e00000003000200ffff} and such.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Each {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}housing kit{TAG:0e00000003000200ffff} comes with a list of\nthe furniture required for its house,\nso be sure to read those lists!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}You can build everything DIY style,\nso let me just send you the recipes\nyou'll need.",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "{TAG:0e0028002200040000cd0000}I think that's all from me. Thanks for\nall your help!",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028000200040000cd0000}Please don't forget: I'm waiting on\nyou to find plots for {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} homes using\nthe {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}housing kits{TAG:0e00000003000200ffff} I gave you.",
+      "dst": ""
+    },
+    {
+      "label": "042_01",
+      "src": "{TAG:0e0028002900040000cd0000}After you set up a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}housing kit {TAG:0e00000003000200ffff}for a\nplot, be sure to check the list of\nfurniture needed for that plot too.{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "042_02",
+      "src": "{TAG:0e0028002900040000cd0000}Check the {TAG:0e000000030002000100}box{TAG:0e00000003000200ffff} next to each plot\nmarker to find out what furniture\nwe'll need for each home.",
+      "dst": ""
+    },
+    {
+      "label": "042_03",
+      "src": "Oh, one more thing.{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} You'll find the\nrecipes I gave you on the {TAG:0e000000030002000100}Requests\n{TAG:0e00000003000200ffff}page{TAG:0e0028002500040000cd0000} in the recipe app.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}That should make it easy to check\nwhich {TAG:0e000000030002000100}furniture hasn't been readied\nyet{TAG:0e00000003000200ffff}, {TAG:0e0028002400040000cd0000}so use it to your advantage!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002600040000cd0000}So, how goes it? Progressing nicely\nwith the plots and the homes and the\nfurnishings and whatnot?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "It's all going smoothly!",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "I'm working hard.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000200040000cd0000}How have things been going since\nwe last spoke? Are you {TAG:0e0028002600040000cd0000}close to\nfinishing the plots and furniture?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "Everything's finished.",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "{TAG:0e0028002500040000cd0000}Wonderful!{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} That's what I like to hear!",
+      "dst": ""
+    },
+    {
+      "label": "103_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Goodness! Really?!{TAG:0e000a00000002002800}{TAG:0e0028001600040000cd0000} Thank you so\nmuch for all your hard work!",
+      "dst": ""
+    },
+    {
+      "label": "104_01",
+      "src": "{TAG:0e0028000200040000cd0000}As you finish your part, I'll get\nstarted on home construction and\nwelcoming our new residents!",
+      "dst": ""
+    },
+    {
+      "label": "104_02",
+      "src": "{TAG:0e0028000700040000cd0000}That means the rest is up to me!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll get started on home construction\nright away so we can welcome our\nnew island residents.{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_03",
+      "src": "{TAG:0e0028001500040000cd0000}Now I can get to work on home\nconstruction and welcoming\nnew residents!",
+      "dst": ""
+    },
+    {
+      "label": "104_04",
+      "src": "{TAG:0e0028001500040000cd0000}Because of you, I'm in construction\nmode AND welcome-to-the-island\nmode!",
+      "dst": ""
+    },
+    {
+      "label": "105_01",
+      "src": "{TAG:0e0028000800040000cd0000}I vow to get this done quickly and\nget it done right!",
+      "dst": ""
+    },
+    {
+      "label": "105_02",
+      "src": "{TAG:0e0028000800040000cd0000}I vow to get this done quickly and\nto get it done right!{TAG:0e00000004000000}Why, {TAG:0e0028000500040000cd0000}if all goes well, we could\nhave someone in a new home\nas soon as tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000000040000cd0000}By the way, I plan on letting the\nisland know about folks moving in\nor out during my island broadcasts.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}However, once I know who will move\ninto a certain home, I'll post the info\non the sign for that plot.\n{TAG:0e0028000200040000cd0000}If you're curious, check the signs!",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028000700040000cd0000}And that's that, my friend! You have\nfinished everything I asked of you.",
+      "dst": ""
+    },
+    {
+      "label": "108_01",
+      "src": "{TAG:0e0028000d00040000cd0000}As promised, I will give you a token\nof my appreciation. However{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}It looks like you don't have any room\nto hold it, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'll have to mail it to you instead,\nso keep an eye on your mailbox\nin the days to come.",
+      "dst": ""
+    },
+    {
+      "label": "108_02",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Ah!{TAG:0e000a0003000000} Let me give you a token of my\nappreciation as promised.{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "108_04",
+      "src": "{TAG:0e0028002200040000cd0000}Yes, yes! This is for you!",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028000200040000cd0000}Well, I couldn't have done this\nwithout you, {TAG:0e006e0001000000}.\nThat's for certain.",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028000200040000cd0000}Anyhoo, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}keep up the good work!",
+      "dst": ""
+    },
+    {
+      "label": "111_01",
+      "src": "{TAG:0e0028002900040000cd0000}Now to hurry with the rest of the\nconstruction {TAG:0e000a0002000000}and welcome any of\nthe residents who have homes!{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "111_02",
+      "src": "{TAG:0e0028002900040000cd0000}Now to hurry with the rest of the\nconstruction {TAG:0e000a0002000000}and welcome residents\nto their homes!{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "{TAG:0e0028003700040000cd0000}We've done everything to get the\nhomes ready for new residents, so{TAG:0e000a0002000000}\nnothing springs to mind right now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "152_01",
+      "src": "{TAG:0e0028000200040000cd0000}I promise to do my part to welcome\nnew residents as soon as possible.",
+      "dst": ""
+    },
+    {
+      "label": "152_02",
+      "src": "{TAG:0e0028000000040000cd0000}By the way, I plan on letting the\nisland know about folks moving in\nor out during my island broadcasts.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}However, once I know who will move\ninto a certain home, I'll post the info\non the sign for that plot.\n{TAG:0e0028000200040000cd0000}If you're curious, check the signs!",
+      "dst": ""
+    },
+    {
+      "label": "153_01",
+      "src": "{TAG:0e0028002500040000cd0000}If you're out of things to do, you\ncould try using the fencing I gave\nyou. Set it up around your home!{TAG:0e0028000200040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If you place fencing pieces next to\neach other, they'll automatically\nconnect, even at corners.\n{TAG:0e0028000200040000cd0000}It's the perfect way to enclose a\nhouse or garden.",
+      "dst": ""
+    },
+    {
+      "label": "153_02",
+      "src": "{TAG:0e0028000200040000cd0000}I'll send my thank-you gift by mail,\nand I do think you'll like it!{TAG:0e00000004000000}It might show up in your mailbox as\nsoon as tomorrow, so keep an eye\nout for it!",
+      "dst": ""
+    },
+    {
+      "label": "154_01",
+      "src": "{TAG:0e0028000200040000cd0000}If you have the time, I'd be\nhonored if you'd join our\ncelebration {TAG:0e000000030002000100}ceremony{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "154_02",
+      "src": "{TAG:0e0028002500040000cd0000}I'm sure you've gotten used to living\nhere by now, so I want you to {TAG:0e0028000200040000cd0000}enjoy\nyour time doing what you like.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002200040000cd0000}Hello, hello, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e0028003700040000cd0000}Sorry to bother you so early in the\nmorning, hm?{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} I came to thank you\nfor your help with the prep work!",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "{TAG:0e0028003700040000cd0000}Sorry to bother you out of the blue,\nhm?{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} I came to thank you for your\nhelp with the recent prep work!",
+      "dst": ""
+    },
+    {
+      "label": "201_03",
+      "src": "{TAG:0e0028003700040000cd0000}Sorry to bother you like this in the\nevening, hm?{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} I came to thank you for\nyour help with the recent prep work!",
+      "dst": ""
+    },
+    {
+      "label": "201_04",
+      "src": "{TAG:0e0028003700040000cd0000}Sorry to bother you so late at night,\nhm?{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} I came to thank you for your\nhelp with the recent prep work!",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028000300040000cd0000}Thanks to you, the plots are ready\nand we can move on to construction\nand welcoming new residents!",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0028000300040000cd0000}Thanks to you, the plots are ready{TAG:0e000a0002000000}\nand we can start welcoming the folks\nwho want to move here!",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0028000300040000cd0000}Thanks to you, the homes are ready\nand all the new residents are moved\nin, safe and sound!",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028000000040000cd0000}So, I came by to give you a token of\nmy appreciation, but{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}it seems my timing is off, because by\nthe looks of things, you can't hold\nanything more right now.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'll just send it by mail instead. Make\nsure you check your mailbox in the\nnear future, hm?",
+      "dst": ""
+    },
+    {
+      "label": "203_02",
+      "src": "{TAG:0e0028000200040000cd0000}I've stopped by to deliver a token of\nmy appreciation, as promised.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028000200040000cd0000}It's some{TAG:0e000000030002000100} fencing{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You could surround your home to\ncreate a yard {TAG:0e000a0002000000}or surround some\nflowers to make a garden{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}{TAG:0e000000030002000100}Fencing{TAG:0e00000003000200ffff} should make it easier for you\nto create yards or parks or other\noutdoor areas.\nI'm positive this will lead to some\ninteresting new landscaping scenes\nhere on {TAG:0e006e0008000000}.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000000040000cd0000}I'm thinking 50 pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}simple wooden fencing {TAG:0e00000003000200ffff}should give you an\nexcellent start.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}In the future, I'll offer DIY fencing\nrecipes you can get by{TAG:0e000000030002000100} redeeming\nNook Miles{TAG:0e00000003000200ffff}!{TAG:0e0028000200040000cd0000}{TAG:0e00000004000000}The selection will change daily and\nwe'll offer a variety of designs.\nCheck the {TAG:0e000000030002000100}Nook Stop {TAG:0e00000003000200ffff}sometime, hm?",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "Well, that's all I needed to say, so if\nyou'll excuse{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000} OHH!{TAG:0e000a0002000000} That's right!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I mentioned it in today's broadcast,\nbut I'm starting a new {TAG:0e000000030002000100}customization\n{TAG:0e00000003000200ffff}workshop for island residents.{TAG:0e0028000200040000cd0000}\n{TAG:0e0028000000040000cd0000}Mastering customization{TAG:0e0028000200040000cd0000} will make\nDIY more interesting, yes, yes.\nYou must participate sometime!",
+      "dst": ""
+    },
+    {
+      "label": "901",
+      "src": "{TAG:0e0028001b00040000cd0000}But hold on{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e00320003000000}{TAG:0e0028000000040000cd0000}{TAG:0e006e0001000000},\nyou've yet to take part{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000} in my\n{TAG:0e000000030002000100}DIY workshop{TAG:0e00000003000200ffff}, correct?\n{TAG:0e0028002900040000cd0000}I absolutely, without a doubt, require\na {TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff} master for the tasks at hand!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}If you say, \"{TAG:0e000000030002000100}About that workshop...{TAG:0e00000003000200ffff}\"{TAG:0e000a0001000000}\nyou can take part in the workshop\nfor free.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} Please do that first!",
+      "dst": ""
+    },
+    {
+      "label": "902",
+      "src": "{TAG:0e0028002900040000cd0000}I absolutely, without a doubt, require\na {TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff} master for the tasks at hand!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}If you say, \"{TAG:0e000000030002000100}About that workshop...{TAG:0e00000003000200ffff}\"{TAG:0e000a0001000000}\nyou can take part in the workshop\nfor free.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} Please do that first!",
+      "dst": ""
+    },
+    {
+      "label": "903",
+      "src": "{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}You've learned how to {TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff}, so{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} now I\ncan get your help{TAG:0e0028000200040000cd0000} with that task I\nmentioned before.",
+      "dst": ""
+    }
+  ]
+}

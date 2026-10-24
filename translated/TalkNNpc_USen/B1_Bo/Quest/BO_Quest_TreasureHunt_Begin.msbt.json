@@ -1,0 +1,211 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/Quest/BO_Quest_TreasureHunt_Begin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, you got a minute?{TAG:0e000a0002000000} Wanna go\non a {TAG:0e0028002200040000cd0000}treasure hunt with me?{TAG:0e000a0003000000} To hunt\nfor treasure?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Sure!",
+      "dst": "Chắc chắn rồi!"
+    },
+    {
+      "label": "001_b",
+      "src": "Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000d00040000cd0000}You bored? I looked at ALL of the\npictures in BOTH of my books,\nTWICE. {TAG:0e000a0003000000}So I'm pretty bored.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Ya wanna go on a treasure hunt\nwith me?{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "I'm in!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "I can't right now.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001e00040000cd0000}I just had a great idea!{TAG:0e000a00000002003c00} {TAG:0e0028000200040000cd0000}Wanna go\nhunt for some{TAG:0e000a0002000000} treasure with me?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Sounds good!",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Maybe not right now.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000300040000cd0000}Cool!{TAG:0e000a00000002002800} I'm gonna go bury some\ntreasure{TAG:0e000a0001000000} somewhere on this island,{TAG:0e000a0001000000}\nso hold tight!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000600040000cd0000}Cool!{TAG:0e000a00000002002800} Hang out here{TAG:0e000a0001000000} for a second,\n{TAG:0e000a00000002002800}and I'll go bury my treasure!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000300040000cd0000}Yay! {TAG:0e000a0001000000}I'm gonna go bury a treasure\nbox somewhere on the island!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0002000000} Maaaan, it's already dark!{TAG:0e000a0004000000}\nI guess it's too{TAG:0e000a0001000000} dark to be\nburying things now.{TAG:0e000a0002000000} \nAlso, it's way past my snack time.{TAG:0e000a0003000000}\n{TAG:0e0028000700040000cd0000}No worries. We'll hunt for treasure\nsome other time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "OK!{TAG:0e000a00000002002800} Some other time,\nmaybe, {TAG:0e0028000600040000cd0000}{TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028002500040000cd0000}That's fine!{TAG:0e000a00000002002800} I'll ask again sometime\nwhen you're not busy, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "No worries. {TAG:0e000a0002000000}I'm gonna go talk to\nsome bugs now, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000700040000cd0000}OK, so, the rules are real simple!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If you can find the treasure I buried\nbefore time runs out,{TAG:0e000a0002000000} then{TAG:0e006e0000000000}{TAG:0e0028001600040000cd0000}you win!{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The treasure's buried in dirt,{TAG:0e000a0002000000} so don't\ngo indoors! Folks get mad when{TAG:0e0028002700040000cd0000} you\ntry to dig in their floors.{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}OK!\nReady to hunt?{TAG:0e000a0007000400f0000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e0028000700040000cd0000}The rules are real simple. I know,\n'cause I made 'em.{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a00070004003c000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You gotta find the treasure I buried\nbefore time's up. {TAG:0e0028001600040000cd0000}If ya can do that,\nthen ya win!{TAG:0e000a0002000000}{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The treasure's buried in dirt, and not\nindoors. Most folks don't keep dirt\nindoors.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Most folks don't like good ideas.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Also! {TAG:0e000a0001000000}This is you and me's serious\ntreasure game, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}so other folks can't\nhelp. They can only watch!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}Ready.{TAG:0e000a0002000000} Set? {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}Gooooooooooo!{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000700040000cd0000}The rules are real easy!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a00070004003c000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If you find the treasure I buried{TAG:0e000a0002000000}\nbefore the clock runs out,{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}you win!{TAG:0e000a00070004005a000000}\n{TAG:0e0028002500040000cd0000}The treasure is buried in the dirt,{TAG:0e000a0002000000}\nso no need to look indoors!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Nobody'd let me bury it in their\nhouse. And I asked EVERYONE!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}Ya don't have as long to search\nthis time, so good luck!{TAG:0e000a00000002002800}\nAlright, {TAG:0e000a0001000000}ready?{TAG:0e000a00070004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e0028000700040000cd0000}The rules, man, they're so simple!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a00070004003c000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If you find the treaure I buried{TAG:0e000a0002000000} before\nthe clock runs out,{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}you win! That's it!\nThat's all the rules!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh. And the rule that the treasure\nis buried in dirt,{TAG:0e000a0002000000} so don't look in\nbuildings.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Also! The rule that this is our game,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}\nso there's no one around to help!\nYou're on your own!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}There ain't as much time to search\nthis go, OK? So be quick, and good\nluck!{TAG:0e000a00000002002800} Alright, {TAG:0e000a0001000000}here we goooo!{TAG:0e000a000700040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "Ummm,{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}do you already know the\ntreasure-hunting rules?",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "Nope, tell me!",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "{TAG:0e0028000000040000cd0000}Yup.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000200040000cd0000}A huh huh,{TAG:0e000a0002000000} well, good luck!{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}Alright, {TAG:0e000a0001000000}get ready!{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "014_01",
+      "src": "{TAG:0e0028000200040000cd0000}A huh huh,{TAG:0e000a0002000000} good luck!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Oh yeah, {TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000}and\nyou're the only person who can dig\nup the treasure!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Alright,{TAG:0e000a0001000000} get ready, {TAG:0e006e0006000000}!{TAG:0e000a00070004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000200040000cd0000}You don't have as much time{TAG:0e000a0002000000}\nto search, so it might be hard!{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}Ready? {TAG:0e000a0001000000}Good luck!{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "015_01",
+      "src": "{TAG:0e0028000200040000cd0000}You don't have as much time{TAG:0e000a0002000000}\nto search, so it might be hard!{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Oh yeah, {TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000}and you're the only person\nwho can dig up the treasure!{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Anyone else has to just watch, OK?{TAG:0e000a00070004005a000000}\n{TAG:0e0028001800040000cd0000}OK,{TAG:0e000a0001000000} good luck, {TAG:0e006e0006000000}!{TAG:0e000a00070004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000300040000cd0000}Oh, it's {TAG:0e006e0003000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000200040000cd0000}I'm real glad to run into you!{TAG:0e000a00000002002800}\nI've been sooo bored!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Are you, like, free right now?{TAG:0e000a0002000000}\nWe oughta play a game!{TAG:0e000a00000002003c00}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Ya wanna do a treasure hunt?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "Sure!",
+      "dst": "Chắc chắn rồi!"
+    },
+    {
+      "label": "101_b",
+      "src": "Sorry, not now.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000d00040000cd0000}I was{TAG:0e000a0001000000} just trying to decide what{TAG:0e000a0002000000} to\nplay next{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Hey, {TAG:0e000a0001000000}{TAG:0e006e0004000000}?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}You wanna play a\ntreasure-hunting game?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "Sounds fun!",
+      "dst": "Nghe vui đấy!"
+    },
+    {
+      "label": "102_b",
+      "src": "I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028001a00040000cd0000}Hang on! {TAG:0e000a00000002002800}It's already dark!{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}We can't\nplay if you can't see.{TAG:0e000a0002000000} We'll have to\ntry some other time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000700040000cd0000}Cool! I was hoping you'd say yes!{TAG:0e0028000600040000cd0000}{TAG:0e000a00000002002800}\nOK, {TAG:0e000a0001000000}hold on a second.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm gonna go bury my favorite{TAG:0e000a0002000000}\ntreasure somewhere on the island!{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}Stay here{TAG:0e006e0000000000} And no peeking!",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000600040000cd0000}OK, {TAG:0e000a0002000000}no worries!{TAG:0e000a00000002002800} Some other\ntime, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028001c00040000cd0000}Oh man!{TAG:0e000a0001000000} It's kinda dark now, huh?{TAG:0e000a00000002002800}\n{TAG:0e0028000b00040000cd0000}Guess you can't really see out here.{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}We'll try it during the day sometime.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028000300040000cd0000}YAY!{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}I'm gonna bury the treasure\nsomewhere on the island.",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "OK!{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}We'll play some other time!",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028000c00040000cd0000}I looked all over the island, but I\ncouldn't find anywhere cool to\nbury the treasure!{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Welp, if ya can't bury treasure,\nya can't have a treasure hunt!",
+      "dst": ""
+    }
+  ]
+}

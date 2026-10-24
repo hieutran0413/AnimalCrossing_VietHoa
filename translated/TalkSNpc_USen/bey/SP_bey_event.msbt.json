@@ -1,0 +1,1191 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "bey/SP_bey_event.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000",
+      "src": "{TAG:0e0028003600040000cd0000}Who's ready for some seasports?{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}You, that's who! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'm here in front of{TAG:0e006e0000000000}{TAG:0e000a0002000000}one, uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}\nprobably caffeinated fish fan for\nthe apex of seasports action.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Yo, I'm {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} and I'm here to anchor a\nonce-in-a-season fishing deluge.{TAG:0e000a0002000000}\nIt's{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000}the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}It all starts at {TAG:0e000000030002000100}{TAG:0e005a002500020000cd} {TAG:0e006e001500020000cd}{TAG:0e00000003000200ffff}, so shine those\nhooks and get your reels READY!{TAG:0e000a00000002002800}\n{TAG:0e000000020002004b00}{TAG:0e0028000c00040000cd0000}Whew. {TAG:0e000a0002000000}It's WAY too early for that much hype{TAG:0e006e0000000000}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002400040000cd0000}Glad I caught ya, flyfisher! {TAG:0e000a0002000000}You look\nhyped. {TAG:0e000a0002000000}You look ready. {TAG:0e000a0002000000}You look{TAG:0e006e0000000000}{TAG:0e000a0002000000}\ncaffeinated.{TAG:0e000a0002000000} {TAG:0e0028002e00040000cd0000}I gotta get on that.{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Anywave, {TAG:0e000a0002000000}the big {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}shoves off at {TAG:0e000000030002000100}{TAG:0e005a002500020000cd} {TAG:0e006e001500020000cd}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Can't wait to\nsee you there. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}To me, the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}'s about\nshowin' off the sport from all angles.{TAG:0e000a0002000000}\nFolks catching fish is just the bait.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Everyone's got a hook. {TAG:0e000a0002000000}Fishing's got\ndrama, adventure{TAG:0e006e0000000000}{TAG:0e000a0002000000}SMELLS! {TAG:0e000a0002000000}There's\njust so much to nibble. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003600040000cd0000}The {TAG:0e000000030002000100}Fishing Tourney {TAG:0e00000003000200ffff}starts at {TAG:0e000000030002000100}{TAG:0e005a002500020000cd} {TAG:0e006e001500020000cd}{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}Get HYPE! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002400040000cd0000}Yo, flyfisher? {TAG:0e000a0002000000}You know you're still\nswimmin' in points from the last\ntourney, right? {TAG:0e000a0002000000}Let's see{TAG:0e006e0000000000}\n{TAG:0e0028000200040000cd0000}Yep! {TAG:0e000a0002000000}You've got {TAG:0e000000030002000100}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}\n{TAG:0e00000003000200ffff}floatin' in your tackle box. {TAG:0e0028002600040000cd0000}Wanna net\nyourself some swag for {TAG:0e000000030002000100}{TAG:0e005a00010002000000}{TAG:0e00000003000200ffff} of 'em?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002400040000cd0000}Hey, flyfisher! {TAG:0e000a0002000000}You know you still got\nsome points bobbin' around from the\nlast tourney, right?{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}It ain't the deepest pool, but there's\nstill {TAG:0e000000030002000100}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300} {TAG:0e00000003000200ffff}in the tank.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}You want some fish swag?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "Let's do it!",
+      "dst": "Làm luôn nào!"
+    },
+    {
+      "label": "005_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002400040000cd0000}What up, flyfisher?",
+      "dst": ""
+    },
+    {
+      "label": "006_a",
+      "src": "Let's do it!",
+      "dst": "Làm luôn nào!"
+    },
+    {
+      "label": "006_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm just hangin' out.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028002400040000cd0000}Yo! {TAG:0e000a0002000000}What up, seasports fan! {TAG:0e000a0002000000}I'm {TAG:0e000000030002000300}C.J.\n{TAG:0e00000003000200ffff}coming at you live{TAG:0e006e0000000000} {TAG:0e0028001200040000cd0000}You know what?{TAG:0e000a0002000000}\nIt's too early for that. {TAG:0e000a0002000000}I'll save it.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}So you know I'll be anchorin' the big\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}, right? {TAG:0e000a0002000000}It sets sail at\n{TAG:0e000000030002000100}{TAG:0e005a002500020000cd} {TAG:0e006e001500020000cd}{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I'm gonna bring the hype!{TAG:0e00000004000000}{TAG:0e0028002e00040000cd0000}Uh{TAG:0e006e0000000000}{TAG:0e000a0002000000} Just as soon as I've had\nsome more coffee. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028001200040000cd0000}Oh{TAG:0e006e0000000000}{TAG:0e000a0002000000} Y'know, I'd love to, {TAG:0e000a0002000000}but your\npockets, they're kinda full. {TAG:0e000a0002000000}Go drop\nsome cargo and we'll do this, OK?",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000600040000cd0000}You got it, chum!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000700040000cd0000}THERE'S a keeper! {TAG:0e000a0002000000}Your very\nown {TAG:0e007d00040002000000}.\n{TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, hey, don't forget that the big\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} starts at {TAG:0e000000030002000100}{TAG:0e005a002500020000cd} {TAG:0e006e001500020000cd}{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\n{TAG:0e0028003600040000cd0000}It's gonna be a total lunker! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028002500040000cd0000}The {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} goes till {TAG:0e000000030002000100}{TAG:0e005a002500020001cd} {TAG:0e006e001500020001cd}{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\nThere's plenty of fish in the sea{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}and\nrivers and ponds too, so get castin'!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028002900040000cd0000}Oh, and just so you know, {TAG:0e000a0002000000}you\nstill got a bunch of points in\nyour fishbowl, but{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Well, your pockets are full. {TAG:0e000a0002000000}No big\ndeal. {TAG:0e000a0002000000}Just go drop some cargo and\nthen I can hook you up. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028002500040000cd0000}Looks like you still got a few points\non the line.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Could I lure you into\nspendin' a few more? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "016_a",
+      "src": "Sure, why not?",
+      "dst": ""
+    },
+    {
+      "label": "016_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028003700040000cd0000}No worries, I get it. {TAG:0e000a0002000000}Cruise on back\nanytime. {TAG:0e000a0002000000}The swag'll be here. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028003700040000cd0000}It's all good. {TAG:0e000a0002000000}Just FYI, I'm sailin'\noff around {TAG:0e000000030002000100}{TAG:0e005a002500020002cd} {TAG:0e006e001500020002cd}{TAG:0e00000003000200ffff} if you change\nyour mind. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028003600040000cd0000}It all comes down to this. {TAG:0e000a0002000000}Every hook,{TAG:0e000a0002000000}\nevery line, {TAG:0e000a0002000000}every sinker. {TAG:0e000a0002000000}The time has\ncome{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}for the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I'm {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}, and as always, {TAG:0e000a0002000000}I'm your\nanchor for this once-a-season event.{TAG:0e000a0002000000}\nSo get set, 'cause it's castin' time!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028002900040000cd0000}The rules of the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} are\neasy breezy. {TAG:0e000a0002000000}You just gotta catch as\nmany fish as you can in {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes{TAG:0e00000003000200ffff}.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Every fish you catch nets you points.{TAG:0e000a0002000000}\nNet enough points and you can swap\n'em for some slick fish swag.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Also, there's a {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} in the tent. {TAG:0e000a0002000000}Any\nfish you catch will automatically get\nstowed there.{TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000} Keeps the pockets dry!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}That means as long as you've got\na fishing rod, {TAG:0e000a0001000000}you have all you need\nto compete. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028002900040000cd0000}The rules of the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} are\neasy breezy. {TAG:0e000a0002000000}You just gotta catch as\nmany fish as you can in {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes{TAG:0e00000003000200ffff}.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Every fish you catch nets you points.{TAG:0e000a0002000000}\nNet enough points and you can swap\n'em for some slick fish swag.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}You could also end up reelin' in extra\npoints for fish caught by others. {TAG:0e000a0002000000}So,\nmore folks might mean more points!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Also, there's a {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} in the tent. {TAG:0e000a0002000000}Any\nfish you catch will automatically get\nstowed there.{TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000} Keeps the pockets dry!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}That means as long as you've got\na fishing rod, {TAG:0e000a0001000000}you have all you need\nto compete. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}Whaddaya say? {TAG:0e000a0002000000}Ready to get your\nfeet wet in the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}The\nentry fee is waived for the first run.",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "023_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "023_c",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "023_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028001c00040000cd0000}What? {TAG:0e000a0002000000}Really? {TAG:0e000a0002000000}Way to be the\none that got away{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Well, alright. {TAG:0e000a0002000000}The {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}\nis on till {TAG:0e000000030002000100}{TAG:0e005a002500020001cd} {TAG:0e006e001500020001cd}{TAG:0e00000003000200ffff} if the tide decides to\nturn for ya. {TAG:0e000a0002000000}Cruise by whenever.",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "Hmm{TAG:0e006e0000000000}{TAG:0e000a0002000000} You've got {TAG:0e000000030002000100}{TAG:0e005a00080002000100}\n{TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff} in your pool, so{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028002200040000cd0000}What up, flyfisher! {TAG:0e000a0002000000}Wanna dip those\ntoes in the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028003300040000cd0000}The\nentry fee is waived for the first run.",
+      "dst": ""
+    },
+    {
+      "label": "026_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "026_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "026_c",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "026_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028000600040000cd0000}Sure. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}The rules of the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} are\neasy breezy. {TAG:0e000a0002000000}You just gotta catch as\nmany fish as you can in {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes{TAG:0e00000003000200ffff}.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Every fish you catch nets you points.{TAG:0e000a0002000000}\nNet enough points and you can swap\n'em for some slick fish swag.",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028000000040000cd0000}Also, there's a {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} in the tent. {TAG:0e000a0002000000}Any\nfish you catch will automatically get\nstowed there.{TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000} Keeps the pockets dry!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}That means as long as you've got\na fishing rod, {TAG:0e000a0001000000}you have all you need\nto compete. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}Whaddaya say, flyfisher? {TAG:0e000a0002000000}Ready for\nanother lap in the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}?{TAG:0e000a0002000000}\nIt'll only cost ya {TAG:0e005a00150002000200}.",
+      "dst": ""
+    },
+    {
+      "label": "029_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "029_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}Whaddaya say? {TAG:0e000a0002000000}Ready to dip those\ntoes in the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}The\nentry fee is waived for the first run.",
+      "dst": ""
+    },
+    {
+      "label": "030_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "030_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028003100040000cd0000}Can ya feel 'em? {TAG:0e000a0002000000}The crestin' waves\nof tension and excitement?{TAG:0e000a00000002005000} {TAG:0e0028000700040000cd0000}The\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} is {TAG:0e000a0002000000}ON!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Wanna hook yourself some slick\nfish swag? {TAG:0e000a0002000000}You've got from now till\n{TAG:0e000000030002000100}{TAG:0e005a002500020001cd} {TAG:0e006e001500020001cd}{TAG:0e00000003000200ffff} to make a SPLASH!",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}OK, wanna get your feet wet in the\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}There's no entry\nfee if off-island visitors are around.",
+      "dst": ""
+    },
+    {
+      "label": "032_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "032_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "032_c",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "032_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}OK, wanna get your feet wet in the\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}There's no entry\nfee if off-island visitors are around.",
+      "dst": ""
+    },
+    {
+      "label": "033_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "033_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028003300040000cd0000}Yo! {TAG:0e000a0002000000}You wanna dip those toes in the\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}There's no entry\nfee if off-island visitors are around.",
+      "dst": ""
+    },
+    {
+      "label": "034_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "034_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "034_c",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "034_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "{TAG:0e0028002200040000cd0000}Yo, flyfisher?",
+      "dst": ""
+    },
+    {
+      "label": "036",
+      "src": "{TAG:0e0028003600040000cd0000}Who's ready for some seasports?{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}You, that's who! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'm here in front of, uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003800040000cd0000}just you\nright now{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000}for the apex of seasports\naction, the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}My name's {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} and I'm your anchor\nfor this once-in-a-season fishing\ndeluge. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}So shine those hooks and get your\nreels ready, 'cause between now\nand {TAG:0e000000030002000100}{TAG:0e005a002500020001cd} {TAG:0e006e001500020001cd}{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}it's tourney time!",
+      "dst": ""
+    },
+    {
+      "label": "037",
+      "src": "{TAG:0e0028002400040000cd0000}Yo! {TAG:0e000a0002000000}What up, seasports fan! {TAG:0e000a0002000000}I'm {TAG:0e000000030002000300}C.J.\n{TAG:0e00000003000200ffff}coming at you live{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028002700040000cd0000}Hang on, of\nCOURSE I'm live. {TAG:0e000a0002000000}I'm right here.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Anywave, {TAG:0e000a0002000000}I'm anchorin' the premiere\nevent of the {TAG:0e006e0011000000} seasports\nseason, {TAG:0e000a0002000000}the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}So shine those hooks and get your\nreels ready, 'cause between now\nand {TAG:0e000000030002000100}{TAG:0e005a002500020001cd} {TAG:0e006e001500020001cd}{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}the tourney is ON!",
+      "dst": ""
+    },
+    {
+      "label": "038",
+      "src": "{TAG:0e0028000600040000cd0000}You got it, chum. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}The rules of the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} are\neasy breezy. {TAG:0e000a0002000000}You just gotta catch as\nmany fish as you can in {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes{TAG:0e00000003000200ffff}.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Every fish you catch nets you points.{TAG:0e000a0002000000}\nNet enough points and you can swap\n'em for some slick fish swag.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}You could also end up reelin' in extra\npoints for fish caught by others.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}So,\nmore folks might mean more points!",
+      "dst": ""
+    },
+    {
+      "label": "039",
+      "src": "{TAG:0e0028002700040000cd0000}Sorry, but no. {TAG:0e000a0002000000}If you ain't got at least\n{TAG:0e000000030002000100}{TAG:0e005a00010002000000} points{TAG:0e00000003000200ffff}, then you're not gettin'\nfish swag.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}You gotta earn it. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "{TAG:0e0028002500040000cd0000}Only {TAG:0e000000030002000100}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}, huh?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Hey,\nit's all good. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e000000030002000100}{TAG:0e0028000600040000cd0000}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} {TAG:0e0028000e00040000cd0000}Oh.",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028002900040000cd0000}You can cast yourself out there as\nmany times as you wanna.{TAG:0e000a0002000000} The\ntourney's on till {TAG:0e000000030002000100}{TAG:0e005a002500020001cd} {TAG:0e006e001500020001cd}{TAG:0e00000003000200ffff}. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e0028003500040000cd0000}OK, {TAG:0e000a0001000000}the next {TAG:0e000000030002000100}Fishing Tourney {TAG:0e00000003000200ffff}comes\nashore in {TAG:0e000000030002000100}{TAG:0e005a002300020000cd} {TAG:0e00000003000200ffff}of next year.{TAG:0e000a0002000000}\nI'd better catch you there! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "044",
+      "src": "{TAG:0e0028003500040000cd0000}OK, {TAG:0e000a0001000000}I wanna see you reelin' in the\npoints at the next {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}when it makes landfall in {TAG:0e000000030002000100}{TAG:0e005a002300020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e0028000200040000cd0000}Exactly {TAG:0e000000030002000100}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Just\nenough for some fish swag.",
+      "dst": ""
+    },
+    {
+      "label": "045_a",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "045_b",
+      "src": "{TAG:0e0028002700040000cd0000}Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e000000030002000100}{TAG:0e0028000700040000cd0000}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Reel nice!{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Wanna swap {TAG:0e000000030002000100}{TAG:0e005a00010002000000} points {TAG:0e00000003000200ffff}for\nsome fresh fish swag?",
+      "dst": ""
+    },
+    {
+      "label": "046_a",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "046_b",
+      "src": "{TAG:0e0028002700040000cd0000}Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "{TAG:0e0028002500040000cd0000}I am packed to the gills with\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} knowledge.{TAG:0e000a0002000000}\nAsk me {TAG:0e000a0002000000}{TAG:0e000000020002004b00}almost{TAG:0e000000020002006400}{TAG:0e000a0002000000} anything!",
+      "dst": ""
+    },
+    {
+      "label": "047_a",
+      "src": "I wanna compete!",
+      "dst": ""
+    },
+    {
+      "label": "047_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "047_c",
+      "src": "There's something else...",
+      "dst": ""
+    },
+    {
+      "label": "047_d",
+      "src": "Nah.",
+      "dst": "Thôi."
+    },
+    {
+      "label": "048",
+      "src": "{TAG:0e0028003800040000cd0000}Oh, uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}OK, then! {TAG:0e000a0002000000}Glad I could{TAG:0e006e0000000000}{TAG:0e000a0002000000}not\nhelp.{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Well, I'm here till {TAG:0e000000030002000100}{TAG:0e005a002500020002cd} {TAG:0e006e001500020002cd}{TAG:0e00000003000200ffff} today\nif you get a brain wave! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "049",
+      "src": "{TAG:0e0028003900040000cd0000}Somethin' else like{TAG:0e006e0000000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}OH! {TAG:0e000a0002000000}Have I told\nyou about my livestream and needin'\nfresh fish to gush over? {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}If you got fish to sell, {TAG:0e000a0002000000}I wanna pay\ntoo much for 'em. {TAG:0e000a0002000000}You get paid, and\nmy followers keep followin'.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}Win-win!",
+      "dst": ""
+    },
+    {
+      "label": "049_a",
+      "src": "Let's sell some fish!",
+      "dst": ""
+    },
+    {
+      "label": "049_b",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "049_c",
+      "src": "About the tourney...",
+      "dst": ""
+    },
+    {
+      "label": "049_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e0028000200040000cd0000}Fintastic! {TAG:0e000a0002000000}What're you sellin'?",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028003600040000cd0000}Spillin' a whole school, huh? {TAG:0e000a0002000000}All\ntogether that's{TAG:0e006e0000000000}{TAG:0e005a001a0002000300}.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}How's that sound?",
+      "dst": ""
+    },
+    {
+      "label": "051_a",
+      "src": "Sold!",
+      "dst": "Đã bán!"
+    },
+    {
+      "label": "051_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028003600040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00000002000100}!{TAG:0e000a0002000000}\nReel nice!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}How 'bout{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}{TAG:0e005a001a0002000300} for\nyour {TAG:0e007d00000002000100}.{TAG:0e000a0002000000}\nSound good?",
+      "dst": ""
+    },
+    {
+      "label": "052_a",
+      "src": "Sold!",
+      "dst": "Đã bán!"
+    },
+    {
+      "label": "052_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e0028000700040000cd0000}SPLASH! {TAG:0e000a0002000000}Now you're swimmin'\nin Bells.{TAG:0e000a00000002002800} {TAG:0e0028001800040000cd0000}Paddle back if you catch\nanythin' else to sell! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "056",
+      "src": "{TAG:0e0028002000040000cd0000}Uh{TAG:0e006e0000000000}{TAG:0e000a0002000000} What fish? {TAG:0e000a0002000000}Hang on, you're\ntrawling me, right?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Ha ha ha!{TAG:0e000a0002000000}\nThat's pretty good.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Anywave, I can't buy what you don't\nhave.{TAG:0e000a00000002002800} {TAG:0e0028003700040000cd0000}No big, though. {TAG:0e000a0002000000}Just drift back\nafter you get a nibble or two. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "057",
+      "src": "{TAG:0e0028001200040000cd0000}Oh. {TAG:0e000a0002000000}Well, you're the navigator. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "060",
+      "src": "{TAG:0e0028001500040000cd0000}YES! {TAG:0e000a0002000000}Nobody can resist the siren\nsong of the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Are\nyou ready to get{TAG:0e0028003900040000cd0000}{TAG:0e000a0002000000}{TAG:0e006e0000000000} Uh, wait up.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}How're you gonna compete without a\nfishing rod? {TAG:0e000a0002000000}No rod, no entry.{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Sorry,\nbut them's the breakwaters. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028001200040000cd0000}Uh{TAG:0e006e0000000000}{TAG:0e000a0002000000} I love your passion, but it\nlooks like your Bells are runnin'\nkinda shallow! {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}That fee keeps the fish fund funded\nand all that fun fin fluff, friend.{TAG:0e000a00000002002800}\n{TAG:0e0028003200040000cd0000}{TAG:0e000000030002000400}Phew, that's hard to say!{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e0028001500040000cd0000}YES! {TAG:0e000a0002000000}Nobody can resist the siren\nsong of the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}One thing.{TAG:0e000a0002000000} {TAG:0e0028002900040000cd0000}Since you already sailed\nthe tourney seas today, I gotta have\n{TAG:0e005a00150002000200} for your entry fee. {TAG:0e000a0002000000}Cool?",
+      "dst": ""
+    },
+    {
+      "label": "062_a",
+      "src": "{TAG:0e0028002500040000cd0000}Very cool!",
+      "dst": ""
+    },
+    {
+      "label": "062_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "062_01",
+      "src": "{TAG:0e0028000700040000cd0000}Knew you'd be on board!{TAG:0e000a0002000000}\nThat'll be {TAG:0e005a00150002000200}.",
+      "dst": ""
+    },
+    {
+      "label": "063",
+      "src": "{TAG:0e0028002900040000cd0000}Alright, I'm gonna spray {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes\n{TAG:0e00000003000200ffff}on the clock for you to catch as many\nfish as you can.{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh! {TAG:0e000a0002000000}And there's also a bonus that'll\nbackstroke in if you catch {TAG:0e000000030002000100}at least\n{TAG:0e005a00010002000400} fish{TAG:0e00000003000200ffff}. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}You done nibblin' on all that?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}'Cause it's time to launch!",
+      "dst": ""
+    },
+    {
+      "label": "064",
+      "src": "{TAG:0e0028002900040000cd0000}OK, I'm gonna spray {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes\n{TAG:0e00000003000200ffff}on the clock for you to catch as\nmany fish as you can.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Everyone embarks at the same time\ntoo.{TAG:0e000a0002000000} Keeps things on an even keel.{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}And also!{TAG:0e000a0002000000} There's a bonus that'll\nbackstroke in if you manage\nto catch {TAG:0e000000030002000100}at least {TAG:0e005a00010002000400} fish{TAG:0e00000003000200ffff}. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}On board with all that?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Then let's launch!",
+      "dst": ""
+    },
+    {
+      "label": "065",
+      "src": "{TAG:0e0028002400040000cd0000}Aye aye!",
+      "dst": ""
+    },
+    {
+      "label": "066",
+      "src": "{TAG:0e0028003800040000cd0000}Cool. {TAG:0e000a0002000000}Hey, uh{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e00320003000000}{TAG:0e0073000000020000cd}'s\nstill got fish in the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nKnow the deal with that?{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}I can't ship another round till that\nthing's empty. {TAG:0e000a0002000000}Tourney rules. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If you see {TAG:0e0073000000020000cd}, {TAG:0e000a0002000000}get\n'em to empty the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}I'll\neven buy the fish, if it helps.",
+      "dst": ""
+    },
+    {
+      "label": "067",
+      "src": "{TAG:0e0028003800040000cd0000}Sweet. {TAG:0e000a0002000000}Hey, uh{TAG:0e006e0000000000}{TAG:0e000a0002000000} Someone's still got\nfish in the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Any idea what's up\nwith that?{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}I can't launch another round till that\nthing's empty. {TAG:0e000a0002000000}Tourney rules. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Mind gettin' the word out so we can\nempty that {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}Mention I'll buy\nthe fish if you fathom it'll help.",
+      "dst": ""
+    },
+    {
+      "label": "068",
+      "src": "{TAG:0e0028000600040000cd0000}I fathom there's some anglers still\nlobbin' bobbers out there. {TAG:0e000a0002000000}Swim by\nlater and I'll help you out. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "070",
+      "src": "{TAG:0e0028003500040000cd0000}Come on, flyfisher! {TAG:0e000a0002000000}You got a\ntourney to quench! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "071",
+      "src": "{TAG:0e0028001400040000cd0000}What're you babblin' at me for?{TAG:0e000a0002000000}\nGo catch somethin'! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "072",
+      "src": "{TAG:0e0028003700040000cd0000}Those fish ain't gonna catch\nthemselves! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "073",
+      "src": "{TAG:0e0028001200040000cd0000}Glad to meet a fellow fishionista, but\nright now is \"{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}\" time,{TAG:0e000a0002000000}\nnot \"spout at {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}\" time.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Good luck!",
+      "dst": ""
+    },
+    {
+      "label": "080",
+      "src": "{TAG:0e0028000700040000cd0000}And that's gonna do it for this\n{TAG:0e006e0011000000}'s {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}\nHow was it? {TAG:0e000a0002000000}Have fun?",
+      "dst": ""
+    },
+    {
+      "label": "080_a",
+      "src": "Loved it!",
+      "dst": ""
+    },
+    {
+      "label": "080_b",
+      "src": "It was OK.",
+      "dst": ""
+    },
+    {
+      "label": "080_c",
+      "src": "Not really.",
+      "dst": ""
+    },
+    {
+      "label": "081",
+      "src": "{TAG:0e0028003600040000cd0000}Reel glad to hear it, but you know\nthat gushing won't get you extra\npoints, right? {TAG:0e000a0002000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "082",
+      "src": "{TAG:0e0028000600040000cd0000}Hey, smooth sailin' is smooth sailin'.{TAG:0e000a0002000000}\nI'll take it.",
+      "dst": ""
+    },
+    {
+      "label": "083",
+      "src": "{TAG:0e0028002000040000cd0000}Feelin' sea salty?{TAG:0e000a00000002002800} {TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}Well, at least\nyou're keepin' it reel{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "084",
+      "src": "{TAG:0e0028002500040000cd0000}More importantly, your tackle box is\nsoaked with points from the tourney!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}You have {TAG:0e000000030002000100}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}, which\nis {TAG:0e000a0001000000}EXACTLY{TAG:0e000a0001000000} enough to net some\nfish swag.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Whaddaya say?",
+      "dst": ""
+    },
+    {
+      "label": "084_a",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "084_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "085",
+      "src": "{TAG:0e0028002500040000cd0000}But that's not important. {TAG:0e000a0002000000}What IS\nimportant is that you've got a cargo\nhold full of points from the tourney!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}You've got {TAG:0e000000030002000100}{TAG:0e005a00080002000100} {TAG:0e00320008002a0000010c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}, and\nyou could net some fish swag\nwith {TAG:0e000000030002000100}{TAG:0e005a00010002000000}{TAG:0e00000003000200ffff} of 'em.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Whaddaya say?",
+      "dst": ""
+    },
+    {
+      "label": "085_a",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "085_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "086",
+      "src": "{TAG:0e0028003500040000cd0000}The next {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} sets sail in\n{TAG:0e000000030002000100}{TAG:0e005a002300020000cd}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Hope I catch you then!\n{TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "087",
+      "src": "{TAG:0e0028003500040000cd0000}The next {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} embarks in\n{TAG:0e000000030002000100}{TAG:0e005a002300020000cd}{TAG:0e00000003000200ffff} of next year. {TAG:0e000a0002000000}Hope you'll\npaddle by. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "090",
+      "src": "{TAG:0e0028002400040000cd0000}What up, fishionista?{TAG:0e000a0002000000} {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} here and{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028000e00040000cd0000}WOW am I wrung out from anchorin'\ntoday's {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I gotta be honest, {TAG:0e000a0002000000}I don't remember\nif I saw you out there today. {TAG:0e000a0002000000}But my\nmind's kinda out to sea right now{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Anywave, looks like you've got a few\npoints in your pool. Wanna swap 'em\nfor some swag? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "090_a",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "090_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm just hangin' out.",
+      "dst": ""
+    },
+    {
+      "label": "090_01",
+      "src": "{TAG:0e0028002400040000cd0000}What up, fishionista?{TAG:0e000a0002000000} {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} here and{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028000e00040000cd0000}WOW am I wrung out from anchorin'\ntoday's {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I gotta be honest, {TAG:0e000a0002000000}I don't remember\nif I saw you out there today. {TAG:0e000a0002000000}But my\nmind's kinda out to sea right now{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Anywave, check the schedule if you\nwant in on the next {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}Hope it reels you in! {TAG:0e000a0001000000}Nyuk, {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "092",
+      "src": "{TAG:0e0028000600040000cd0000}Cool! {TAG:0e000a0002000000}Always happy to meet a fellow\nfishionista. {TAG:0e000a0002000000}I'll be moored here till\n{TAG:0e000000030002000100}{TAG:0e005a002500020002cd} {TAG:0e006e001500020002cd} {TAG:0e00000003000200ffff}if you need somethin'.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002400040000cd0000}Yo, flyfisher!",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "100_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm just hangin' out.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028003500040000cd0000}I'm anchorin' {TAG:0e006e0009000000}'s\nnext {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} too. {TAG:0e000a0002000000}That'll be\nin {TAG:0e000000030002000100}{TAG:0e005a002300020000cd}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Catch you then! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028003100040000cd0000}That {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} was a rush,\nwasn't it? {TAG:0e000a0002000000}Like, you could FEEL\nthe tension on the line. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm absolutely HOOKED on doin'\nstreams for the {TAG:0e000000030002000100}Fishing Tourneys{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nThe chat always goes WILD!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028003600040000cd0000}That was some serious seasports.{TAG:0e000a0002000000}\nYou could feel the tension creepin'\nin like a tide! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Well, another {TAG:0e006e0011000000}, another\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} in the creel!{TAG:0e000a0002000000}\nCan't wait for the next one!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000200040000cd0000}Well, that's gonna do it for the {TAG:0e005a001b000000}\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} season.{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}The next {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} will be in\n{TAG:0e000000030002000100}{TAG:0e005a002300020000cd}{TAG:0e00000003000200ffff} of next year. {TAG:0e000a0002000000}So until\nthen, this is {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}, sailin' off. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}actually, I'm still gonna be here\nfor a swell. {TAG:0e000a0002000000}Sorry. {TAG:0e000a0002000000}Livestream habit{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028003300040000cd0000}Next year's {TAG:0e000000030002000100}Fishing Tourneys{TAG:0e00000003000200ffff} are\ngonna need a perfect storm to\ntop this{TAG:0e006e0000000000}{TAG:0e000a0002000000} What a year! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028000200040000cd0000}What up, fishing fan! {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} here,\ncomin' at you live from, uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003800040000cd0000}\nr-right in front of you. {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You cruised in from off-island, right?{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}Welcome to {TAG:0e006e0008000000}'s\n{TAG:0e000000030002000100}{TAG:0e006e0011000000} Fishing Tourney{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Oh! {TAG:0e000a0002000000}But the latest run already set\nsail, so if you want in you'll have\nto tread water till the next one.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028000d00040000cd0000}{TAG:0e000000030002000400}Huh! I wasn't sure I had what it took,\nbut wow! This is goin' SUPER good.{TAG:0e000a0002000000}\nLike, it's just flowin'! {TAG:0e000a0001000000}Nyuk!{TAG:0e00000003000200ffff}{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh, hey! {TAG:0e000a0002000000}Guess I drifted for a sec{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}The latest run of the tourney has\nalready set sail. {TAG:0e000a0002000000}Mind treadin' water\ntill the next one? {TAG:0e000a0002000000}Won't be long.",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028002900040000cd0000}I wanna bring the fishing hype to\nEVERYBODY. {TAG:0e000a0002000000}Young, {TAG:0e000a0001000000}old, {TAG:0e000a0001000000}frogs, {TAG:0e000a0001000000}cats,\n{TAG:0e000a0001000000}horses, {TAG:0e000a0001000000}gators, {TAG:0e000a0001000000}robots{TAG:0e006e0000000000}{TAG:0e0028000700040000cd0000}everybody!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That means you too, except uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}\nlooks like it's gonna be a few\nminutes until a pier opens up.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Just tread water for a swell and\nI'll get you in, alright? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028003500040000cd0000}I see ya. {TAG:0e000a0002000000}You're hyped. {TAG:0e000a0002000000}You're ready.\n{TAG:0e000a0002000000}You've charted your course to\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} glory. {TAG:0e000a0002000000}I love it.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}But hold your seahorses. {TAG:0e000a0002000000}The latest\nrun's still goin'. {TAG:0e000a0002000000}You'll be able to\nstow away on the next one. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "120",
+      "src": "{TAG:0e0028002400040000cd0000}Yo yo yo! {TAG:0e000a0002000000}Had a look in your {TAG:0e000000030002000100}cooler\n{TAG:0e00000003000200ffff}lately?{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}If you've got fish in there to\nsell, then I wanna buy. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "120_a",
+      "src": "Sell 'em all!",
+      "dst": ""
+    },
+    {
+      "label": "120_b",
+      "src": "What {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "120_c",
+      "src": "Let me check...",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e0028002600040000cd0000}How's {TAG:0e005a001a0002000500} sound?{TAG:0e000a0002000000}\nThat hook you?",
+      "dst": ""
+    },
+    {
+      "label": "123_a",
+      "src": "Sell! Sell! Sell!",
+      "dst": ""
+    },
+    {
+      "label": "123_b",
+      "src": "Wait up.",
+      "dst": ""
+    },
+    {
+      "label": "124",
+      "src": "{TAG:0e0028000000040000cd0000}You got it!{TAG:0e000a0002000000} {TAG:0e0028002000040000cd0000}Eh, wait. {TAG:0e000a0002000000}Hang on{TAG:0e006e0000000000}{TAG:0e000a0002000000}you\nbeen lootin' galleons or something?{TAG:0e000a0002000000}\nYour hold's too full for more Bells.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}No big. {TAG:0e000a0002000000}I'll just wire it to\nyour account.",
+      "dst": ""
+    },
+    {
+      "label": "125",
+      "src": "{TAG:0e0028000700040000cd0000}What a haul! {TAG:0e000a0002000000}Thanks!",
+      "dst": ""
+    },
+    {
+      "label": "126",
+      "src": "{TAG:0e0028000000040000cd0000}You got it! {TAG:0e0028002000040000cd0000}Uh, hang on{TAG:0e006e0000000000}{TAG:0e000a0002000000}you been\nchasin' treasure maps or something?{TAG:0e000a0002000000}\nYour hold's too full for more Bells.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}No big. {TAG:0e000a0002000000}I got a few pouches here. {TAG:0e000a0002000000}I'll\njust stick the extra Bells in those.",
+      "dst": ""
+    },
+    {
+      "label": "127",
+      "src": "{TAG:0e0028003600040000cd0000}Also, I'll make sure the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}'s clear\nif you wanna surf the tourney again.{TAG:0e000a0002000000}\n{TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "128",
+      "src": "{TAG:0e0028003600040000cd0000}Anywave, the next {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}sets sail in {TAG:0e000000030002000100}{TAG:0e005a002300020000cd}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Hope I catch\nyou there! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "129",
+      "src": "{TAG:0e0028000200040000cd0000}Oh yeah! {TAG:0e000a0002000000}The next {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}embarks in {TAG:0e000000030002000100}{TAG:0e005a002300020000cd} {TAG:0e00000003000200ffff}of next year.{TAG:0e000a0002000000}\nHope I catch you there! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "130",
+      "src": "{TAG:0e0028002900040000cd0000}Oh! {TAG:0e000a0002000000}The {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} stows all the fish\nyou catch during the tourney. It's\nover in the tent if you wanna see.",
+      "dst": ""
+    },
+    {
+      "label": "131",
+      "src": "{TAG:0e0028002500040000cd0000}No prob! {TAG:0e000a0002000000}By the way, I can't ship the\nnext tourney round until the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}'s\nempty. {TAG:0e000a0002000000}Rules're rules. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "132",
+      "src": "{TAG:0e0028000200040000cd0000}Sounds good! {TAG:0e000a0002000000}I'm moored here till\n{TAG:0e000000030002000100}{TAG:0e005a002500020002cd} {TAG:0e006e001500020002cd}{TAG:0e00000003000200ffff} if you got anything in there\nyou wanna sell. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "133",
+      "src": "{TAG:0e0028002500040000cd0000}Sure. {TAG:0e000a0002000000}I'll be cleanin' out the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} at\n{TAG:0e000000030002000100}{TAG:0e005a002500020003cd} {TAG:0e006e001500020003cd}{TAG:0e00000003000200ffff} tomorrow, so fish out your\nfish before then. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "134",
+      "src": "{TAG:0e0028002500040000cd0000}Empty your {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Got it!",
+      "dst": ""
+    },
+    {
+      "label": "135",
+      "src": "{TAG:0e0028000d00040000cd0000}OK, let's see{TAG:0e006e0000000000}{TAG:0e000a0002000000} There's {TAG:0e000000030002000100}{TAG:0e005a00010002000600} fish{TAG:0e00000003000200ffff} in the\n{TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Add 'em up, carry the {TAG:0e005a00000002000001}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "140",
+      "src": "{TAG:0e0028003600040000cd0000}Who's ready for some seasports?{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}You, that's who! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}Yo, I'm {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} and I'm anchorin'{TAG:0e006e0000000000}{TAG:0e000a0002000000}the\n{TAG:0e000000030002000100}FISHING TOURNEY{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} It's the apex of\nseasports ac{TAG:0e000a0001000000}{TAG:0e0028003900040000cd0000}—hang on a sec{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Didn't I see you anglin' up a storm\nearlier? {TAG:0e000a0002000000}Yeah, I did!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}You're really\ncastin' yourself out there!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}So how was it? {TAG:0e000a0002000000}Have fun? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "141",
+      "src": "{TAG:0e0028002400040000cd0000}Hey hey! There's my favorite angler!{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}So how was it? {TAG:0e000a0002000000}Have fun? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "142",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh. {TAG:0e000a0002000000}They weren't bitin' for ya, huh{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "143",
+      "src": "{TAG:0e0028002900040000cd0000}Hey, I don't know if I mentioned, {TAG:0e000a0002000000}but\nyou get bonus points for wadin' into\nthe tourney with off-island friends.{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}'Cause friends that sail together\nprevail together!{TAG:0e000a0004000000} {TAG:0e0028003200040000cd0000}{TAG:0e000000020002004b00}OK, that needs work{TAG:0e006e0000000000}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "144",
+      "src": "{TAG:0e0028002500040000cd0000}Let's see how many points ya got.",
+      "dst": ""
+    },
+    {
+      "label": "145",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh! {TAG:0e000a0002000000}Weren't nibblin' for ya, eh?{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}OK, so it looks like the total haul for\neveryone was{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}{TAG:0e005a00010002000900} fish{TAG:0e00000003000200ffff}, with a co-op\nbonus wadin' in at {TAG:0e000000030002000100}{TAG:0e005a00010002000a00} or more fish{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "146",
+      "src": "{TAG:0e0028000600040000cd0000}The fish you caught are all partyin' in\nthe {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}You can fetch 'em later.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Or if you don't want 'em, I'll buy 'em.{TAG:0e000a0002000000}\nI need fresh fish for my livestream to\nkeep my followers followin'. {TAG:0e000a0001000000}Nyuk!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}But first things first. {TAG:0e000a0002000000}Let's check out\nwhat you caught in the tourney!",
+      "dst": ""
+    },
+    {
+      "label": "147",
+      "src": "{TAG:0e0028002500040000cd0000}Looks like you stowed {TAG:0e000000030002000100}{TAG:0e005a00010002000800} fish\n{TAG:0e00000003000200ffff}in the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "148",
+      "src": "{TAG:0e0028002500040000cd0000}Looks like you stowed {TAG:0e000000030002000100}{TAG:0e005a00010002000800} fish {TAG:0e00000003000200ffff}in\nthe {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0002000000}With a solo bonus\nwading in at {TAG:0e000000030002000100}{TAG:0e005a00010002000400} or more fish{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "149",
+      "src": "{TAG:0e0028000000040000cd0000}OK, so it looks like the total haul for\neveryone was{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}{TAG:0e005a00010002000900} fish{TAG:0e00000003000200ffff}, with a co-op\nbonus wadin' in at {TAG:0e000000030002000100}{TAG:0e005a00010002000a00} or more fish{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Also, you brought in {TAG:0e000000030002000100}{TAG:0e005a00010002000800}{TAG:0e00000003000200ffff} fish.{TAG:0e000a0002000000}\nReel nice!",
+      "dst": ""
+    },
+    {
+      "label": "150",
+      "src": "{TAG:0e0028000000040000cd0000}Alright, it looks like the total haul for\neveryone was{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}{TAG:0e005a00020002000900} fish{TAG:0e00000003000200ffff}, with a co-op\nbonus wadin' in at {TAG:0e000000030002000100}{TAG:0e005a00010002000a00} or more fish{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}And YOU caught {TAG:0e000000030002000100}{TAG:0e005a00010002000800} fish{TAG:0e00000003000200ffff} with a solo\nbonus floatin' in at {TAG:0e000000030002000100}{TAG:0e005a00010002000400} or more fish{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "{TAG:0e0028000d00040000cd0000}{TAG:0e000000030002000400}{TAG:0e006e0000000000}pour that into your points pool{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "159",
+      "src": "{TAG:0e0028003600040000cd0000}Yo! {TAG:0e000a0002000000}What up! {TAG:0e000a0002000000}I'm {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}, and I'm here\nanchorin'{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}the {TAG:0e000000030002000100}FISHING TOURNEY{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\nIt's the apex of{TAG:0e000a0001000000}{TAG:0e0028003900040000cd0000}—hang on a sec.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Didn't I see you anglin' up a storm\nearlier? {TAG:0e000a0002000000}Yeah, I did!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}You're really\ncastin' yourself out there!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}So how was it? {TAG:0e000a0002000000}Have fun? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "152",
+      "src": "{TAG:0e0028003600040000cd0000}Yo! {TAG:0e000a0002000000}What up! {TAG:0e000a0002000000}I'm {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff}, and I'm here\nanchorin'{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}the {TAG:0e000000030002000100}FISHING TOURNEY{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\nIt's the apex of{TAG:0e000a0001000000}{TAG:0e0028003900040000cd0000}—hang on a sec.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Didn't I see you anglin' up a storm\nearlier? {TAG:0e000a0002000000}Yeah, I did!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}You're really\ncastin' yourself out there!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}So how was it? {TAG:0e000a0002000000}Have fun? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "153",
+      "src": "{TAG:0e0028001800040000cd0000}SPLASH! {TAG:0e000a0002000000}That's {TAG:0e000000030002000100}{TAG:0e005a00020002000700} {TAG:0e00320008002a0000070c0070006f0069006e00740073000a0070006f0069006e0074000c0070006f0069006e0074007300}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "154",
+      "src": "I am SO hyped!",
+      "dst": ""
+    },
+    {
+      "label": "155",
+      "src": "{TAG:0e0028002900040000cd0000}Once you net {TAG:0e000000030002000100}{TAG:0e005a00010002000000} or more points{TAG:0e00000003000200ffff},\nyou can swap 'em for some slick\nfish swag.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}Give it a whirl!",
+      "dst": ""
+    },
+    {
+      "label": "156",
+      "src": "Alright. {TAG:0e000a0002000000}Looks like there were{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e000000030002000100}{TAG:0e005a00010002000800} fish {TAG:0e00000003000200ffff}bathing in the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}You\ngot a reel angle on anglin'. {TAG:0e000a0002000000}Nice!",
+      "dst": ""
+    },
+    {
+      "label": "156_01",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, hey. {TAG:0e000a0002000000}The cooler can tilt if you\nstick over 20 fish in there.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I didn't\nwant it capsizin', so I took a few out.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Don't worry. {TAG:0e000a0002000000}I shipped 'em off to a\nway-slick fish sanctuary. {TAG:0e000a0002000000}They're\ngonna love it there. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You're still gonna net points for\neverything, so I hope we're still\non an even keel.",
+      "dst": ""
+    },
+    {
+      "label": "157",
+      "src": "{TAG:0e0028000200040000cd0000}Anywave! {TAG:0e000a0002000000}On top of the standard {TAG:0e000000030002000100}{TAG:0e005a00010002000800}\npoints {TAG:0e00000003000200ffff}you earned, you'll also get a\nbonus for catchin' {TAG:0e000000030002000100}{TAG:0e005a00010002000400} or more fish{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Oh, and the total haul for everyone\nwas{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} {TAG:0e000000030002000100}{TAG:0e005a00020002000900} fish{TAG:0e00000003000200ffff}, with a co-op bonus\nwadin' in at {TAG:0e000000030002000100}{TAG:0e005a00010002000a00} or more{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "158",
+      "src": "{TAG:0e0028000200040000cd0000}Anywave! {TAG:0e000a0002000000}On top of the standard {TAG:0e000000030002000100}{TAG:0e005a00010002000800}\npoints{TAG:0e00000003000200ffff} you earned, you'll also get a\nbonus for haulin' in {TAG:0e000000030002000100}{TAG:0e005a00010002000400} or more fish{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "160",
+      "src": "{TAG:0e0028002500040000cd0000}The fish that everyone caught are all\npartyin' in the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}You can sort\nout the keepers later.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Or if nobody wants 'em, I'll buy 'em.{TAG:0e000a0002000000}\nI need fresh fish for my livestream to\nkeep my followers followin'. {TAG:0e000a0001000000}Nyuk!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}But first things first. {TAG:0e000a0002000000}Let's check out\nhow the tourney went!",
+      "dst": ""
+    },
+    {
+      "label": "161",
+      "src": "{TAG:0e0028002900040000cd0000}The {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} rules are easy\nbreezy. {TAG:0e000a0002000000}Everyone just has to catch as\nmany fish as they can in {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes{TAG:0e00000003000200ffff}.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Each fish caught nets points. {TAG:0e000a0002000000}Doesn't\nmatter who caught 'em.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}BUT! {TAG:0e000a0002000000}If you tugged in some friends,\nyou gotta pick a {TAG:0e000000030002000100}Team Leader{TAG:0e00000003000200ffff}, 'cause\nONLY the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} earns points.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}After everyone nets enough points,\nthe {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} can swap 'em for some\nsuper slick fish swag.",
+      "dst": ""
+    },
+    {
+      "label": "162",
+      "src": "{TAG:0e0028000000040000cd0000}Also, there's a {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} in the tent. {TAG:0e000a0002000000}Any\nfish you catch will automatically get\nstowed there.{TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000} Keeps the pockets dry!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}That means as long as you've got\na fishing rod, {TAG:0e000a0001000000}you have all you need\nto compete. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "163",
+      "src": "{TAG:0e0028002900040000cd0000}Alright, I'm gonna spray {TAG:0e000000030002000100}{TAG:0e005a00000002000e00} minutes\n{TAG:0e00000003000200ffff}on the clock for everyone to catch as\nmany fish as they can.{TAG:0e0028000100040000cd0000}\nNo matter who catches 'em, the\nfish'll flop into the {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff} and the\n{TAG:0e000000030002000100}Team Leader {TAG:0e00000003000200ffff}will earn points.{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh! {TAG:0e000a0002000000}And there's also a bonus that'll\nbackstroke in if {TAG:0e000000030002000100}at least {TAG:0e005a00010002000400} fish{TAG:0e00000003000200ffff} are\ncaught. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}You done nibblin' all that?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}'Cause\nit's time to launch!",
+      "dst": ""
+    },
+    {
+      "label": "164",
+      "src": "{TAG:0e0028002900040000cd0000}If you tugged in some friends, you\ngotta pick a {TAG:0e000000030002000100}Team Leader{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}'cause\nONLY the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} can earn points.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}And it doesn't matter who catches\nwhat. {TAG:0e000a0002000000}Every fish'll flop into the {TAG:0e000000030002000100}cooler\n{TAG:0e00000003000200ffff}and the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} will earn points.{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh! {TAG:0e000a0002000000}The {TAG:0e000000030002000100}cooler{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Any fish caught will\nautomatically get stowed there.{TAG:0e000a0002000000} That\nway your pockets stay dry!",
+      "dst": ""
+    },
+    {
+      "label": "165",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}So whaddaya say, {TAG:0e000000030002000100}Team Leader{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}The\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} awaits. {TAG:0e000a0002000000}Ready for\nanother run? {TAG:0e000a0002000000}Entry is {TAG:0e005a00150002000200}.",
+      "dst": ""
+    },
+    {
+      "label": "165_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "165_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "166",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}So! {TAG:0e000a0002000000}The {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Ready to\nget your feet wet? {TAG:0e000a0002000000}It's your first run\ntoday as {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}, so no entry fee.",
+      "dst": ""
+    },
+    {
+      "label": "166_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "166_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "167",
+      "src": "{TAG:0e0028002200040000cd0000}Simple, right? {TAG:0e000a0002000000}And you can enter\nas many times as you like.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}So! {TAG:0e000a0002000000}You ready to dip your toes in the\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}It's your first run\ntoday as {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}, so no entry fee.",
+      "dst": ""
+    },
+    {
+      "label": "167_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "167_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "167_c",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "167_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "168",
+      "src": "{TAG:0e0028003600040000cd0000}What is up, fishionista!{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}The\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} is ON!{TAG:0e00000004000000}{TAG:0e0028001800040000cd0000}I'm {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} and I'm your anchor for this\nonce-a-season angler onslaught.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}So shine those hooks and get your\nreels ready, 'cause it's time to\nmake a SPLASH! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "169",
+      "src": "{TAG:0e0028001800040000cd0000}{TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} here, comin' at you live from\nthe {TAG:0e006e0009000000} {TAG:0e006e0011000000}\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}All the drama, {TAG:0e000a0002000000}all the adventure, {TAG:0e000a0002000000}all\nthe SMELLS! {TAG:0e000a0002000000}It all starts here at\n{TAG:0e000000030002000100}{TAG:0e005a002500020000cd} {TAG:0e006e001500020000cd}{TAG:0e00000003000200ffff}. {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "170",
+      "src": "{TAG:0e0028002400040000cd0000}What up, fishionista?{TAG:0e000a0002000000} {TAG:0e000000030002000300}C.J.{TAG:0e00000003000200ffff} here and{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028000e00040000cd0000}WOW am I wrung out from anchorin'\ntoday's {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I gotta be honest, {TAG:0e000a0002000000}I don't remember\nif I saw you out there today. {TAG:0e000a0002000000}But my\nmind's kinda out to sea right now{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Anywave, looks like you've got a few\npoints in your pool. Wanna swap 'em\nfor some swag? {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "170_a",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "170_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm just hangin' out.",
+      "dst": ""
+    },
+    {
+      "label": "170_01",
+      "src": "{TAG:0e0028003500040000cd0000}Whew! {TAG:0e000a0002000000}Another {TAG:0e006e0011000000}, {TAG:0e000a0002000000}another\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} in the creel!{TAG:0e000a0002000000}\nCan't wait for the next one!",
+      "dst": ""
+    },
+    {
+      "label": "171",
+      "src": "{TAG:0e0028003300040000cd0000}Ready to chart a course to\n{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} glory?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Since it'll be your first run today\nas {TAG:0e000000030002000100}Team Leader{TAG:0e00000003000200ffff}, the entry fee is\nwaived. {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "171_a",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "171_b",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "171_c",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "171_d",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028003900040000cd0000}Which means{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001d00040000cd0000}WHOA! {TAG:0e000a0002000000}I don't\nbelieve it!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}You've hooked a {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}net total of over {TAG:0e000000030002000100}{TAG:0e005a00020002000b00} points{TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}You're\na castin' LEGEND!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000000030002000400}Wait'll my subscribers hear about\nthis. {TAG:0e000a0002000000}I'm gonna get, like, {TAG:0e005a00030002000001} new\nfollowers! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003900040000cd0000}Which means{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001c00040000cd0000} INCREDIBLE!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}You've hooked a {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}net total of over {TAG:0e000000030002000100}{TAG:0e005a00020002000c00} points{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}You're\nlike a tidal force out there!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000000030002000400}Am I really standing in front of the\nnext seasports superstar? {TAG:0e000a0001000000}Nyuk!{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028003900040000cd0000}Which means{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001a00040000cd0000}Whoa! {TAG:0e000a0002000000}FINTASTIC!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}You've hooked a {TAG:0e000000030002000100}Fishing Tourney\n{TAG:0e00000003000200ffff}net total of over {TAG:0e000000030002000100}{TAG:0e005a00020002000d00} points{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}You're\ntakin' the scene by storm!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000000030002000400}I can't wait to babble about this on\nmy livestream. {TAG:0e000a0002000000}Chat's gonna turn\ninto a maelstrom! {TAG:0e000a0001000000}Nyuk {TAG:0e000a0001000000}nyuk!{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028002500040000cd0000}If you've got enough points in your\npool, you can swap 'em for some\nslick fish swag.",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028000600040000cd0000}Ahem! {TAG:0e000a0002000000}Way to make waves.{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}I've got something special for surgin'\nto such a high-water mark. {TAG:0e000a0002000000}I fathom\nyou'll like it.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Keep an eye on the mail.",
+      "dst": ""
+    },
+    {
+      "label": "209",
+      "src": "{TAG:0e0028002900040000cd0000}{TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff} points don't spoil,\nso you can save some in your pool\nand use 'em in the next one! {TAG:0e000a0001000000}Nyuk!",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "302",
+      "src": "Let's do it!",
+      "dst": "Làm luôn nào!"
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028002700040000cd0000}I'm just hangin' out.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "Sure, why not?",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    },
+    {
+      "label": "306",
+      "src": "Sign me up!",
+      "dst": "Đăng ký cho tôi tham gia!"
+    },
+    {
+      "label": "307",
+      "src": "What're the rules?",
+      "dst": "Luật chơi như thế nào?"
+    },
+    {
+      "label": "308",
+      "src": "Swap my points for swag!",
+      "dst": "Đổi điểm lấy quà nào!"
+    },
+    {
+      "label": "309",
+      "src": "{TAG:0e0028002700040000cd0000}Nah. I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "310",
+      "src": "Gimme that fish swag!",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "{TAG:0e0028002700040000cd0000}Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "314",
+      "src": "There's something else...",
+      "dst": ""
+    },
+    {
+      "label": "315",
+      "src": "Let's sell some fish!",
+      "dst": ""
+    },
+    {
+      "label": "316",
+      "src": "Sold!",
+      "dst": "Đã bán!"
+    },
+    {
+      "label": "317",
+      "src": "{TAG:0e0028002700040000cd0000}Nah.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi."
+    }
+  ]
+}

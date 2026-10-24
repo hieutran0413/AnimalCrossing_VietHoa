@@ -1,0 +1,191 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/GEvent/BO_GEvent_BirthdayP.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}Hey, {TAG:0e006e0003000000}! It's your\nbirthday today!{TAG:0e00000004000000}{TAG:0e0028001600040000cd0000}Well, happy birthday, {TAG:0e006e0006000000}!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e0028000000040000cd0000}Eat this!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "{TAG:0e0028000000040000cd0000}Thanks!",
+      "dst": "{TAG:0e0028000000040000cd0000}Cảm ơn nhé!"
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, {TAG:0e006e0004000000}.\nHappy birthday!{TAG:0e000a0004000000}\n{TAG:0e0028002400040000cd0000}It is your birthday, yeah?",
+      "dst": "{TAG:0e0028000200040000cd0000}Hey, {TAG:0e006e0004000000}.\nChúc mừng sinh nhật!{TAG:0e000a0004000000}\n{TAG:0e0028002400040000cd0000}It is your birthday, yeah?"
+    },
+    {
+      "label": "002_a",
+      "src": "{TAG:0e0028000000040000cd0000}Here's some food!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "{TAG:0e0028000000040000cd0000}Thanks!",
+      "dst": "{TAG:0e0028000000040000cd0000}Cảm ơn nhé!"
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001600040000cd0000}Happy birthday, {TAG:0e006e0004000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002400040000cd0000}I've been dying to tell you that, but\nit wasn't your birthday until today.",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028000000040000cd0000}Wanna cupcake?",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "{TAG:0e0028000000040000cd0000}Thanks!",
+      "dst": "{TAG:0e0028000000040000cd0000}Cảm ơn nhé!"
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}So, uh, do you feel any older\ntoday, {TAG:0e006e0003000000}?",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002900040000cd0000}Ya know how we swing around the\nsun every 365 days, so we're right\nback where we were a year ago?{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}Well, I hope we're friends no matter\nhow many trips we take around the\nsun, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "Hey, I got an idea. {TAG:0e0028000300040000cd0000}Let's be friends\nforever. {TAG:0e000a0003000000}{TAG:0e0028002900040000cd0000}I mean, if you don't have\nanything else on your schedule?",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000d00040000cd0000}You say \"birthday\"{TAG:0e006e0000000000}and I hear{TAG:0e006e0000000000}\n\"birthday cake\"{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0004000000}. I'm not kidding.\nThis is a serious condition.{TAG:0e000a0004000000} {TAG:0e0028001400040000cd0000}Cured\nonly by eating birthday cake!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002400040000cd0000}I like cupcakes. EATING cupcakes is\npretty good too. {TAG:0e0028002600040000cd0000}I wonder if anyone\nhas a cupcake I could eat?",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028001b00040000cd0000}Say whaaaaat?{TAG:0e000a00000002002800} A {TAG:0e00320000000400000103cd}birthday cupcake!{TAG:0e000a00000002002800}\nLooks so yummy{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Thanks, {TAG:0e000a0002000000}{TAG:0e006e0003000000}!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028000000040000cd0000}Actually, I've got a present for you\ntoo. {TAG:0e000a0003000000}I hope ya like it{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001400040000cd0000}You're giving me a present?{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Don't worry!{TAG:0e000a0002000000} I've got a present for\nyou too!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "I have a present for you too, but {TAG:0e0028002700040000cd0000}it\nlooks like your pockets are full!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}No worries, though. I'll send it to\nyour house later.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Man. Those are some FULL pockets.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000d00040000cd0000}I have a present for you too,{TAG:0e000a0002000000} but\nthem pockets are FULL{TAG:0e006e0000000000} What the\nheck do you got in them?",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028002600040000cd0000}Oh?{TAG:0e000a00000002002800} You're not giving me anything?\nThat's a shame.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e0028000000040000cd0000} Glad I found\nyou. I wanted to tell ya\n{TAG:0e0028001600040000cd0000}happy birthday!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000300040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0004000000}!\nHappy birthday!{TAG:0e000a0004000000} {TAG:0e006e0000000000}It is your birthday{TAG:0e006e0000000000}{TAG:0e0028003b00040000cd0000}right?",
+      "dst": "{TAG:0e0028000300040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0004000000}!\nChúc mừng sinh nhật!{TAG:0e000a0004000000} {TAG:0e006e0000000000}It is your birthday{TAG:0e006e0000000000}{TAG:0e0028003b00040000cd0000}right?"
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028001600040000cd0000}Happy birthday!{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}I'm glad I got to tell\nyou today because, wow, I don't got\nit together enough to send a card.",
+      "dst": "{TAG:0e0028001600040000cd0000}Chúc mừng sinh nhật!{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}I'm glad I got to tell\nyou today because, wow, I don't got\nit together enough to send a card."
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028002600040000cd0000}Uh{TAG:0e006e0000000000}{TAG:0e006e0003000000}? Isn't this\none of the {TAG:0e00320000000400000103cd}birthday cupcakes we\ngave you at the birthday party?!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I see the part where I licked the\nicing—mostly on accident—and\nhoped nobody'd notice.{TAG:0e00000004000000}{TAG:0e0028001600040000cd0000}Whatever! Free cupcake, am I right?",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "Oh, {TAG:0e006e0004000000}! {TAG:0e0028002600040000cd0000}It was your\nbirthday yesterday, right?{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}I wanted to tell you yesterday, but{TAG:0e006e0000000000}\nI got lost on the way?{TAG:0e000a0003000000} Long story.{TAG:0e000a0003000000}\nAnyway, {TAG:0e0028002200040000cd0000}happy birthday!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "021_a",
+      "src": "{TAG:0e0028000000040000cd0000}Behold! A cupcake!",
+      "dst": ""
+    },
+    {
+      "label": "021_b",
+      "src": "{TAG:0e0028000000040000cd0000}Thanks!",
+      "dst": "{TAG:0e0028000000040000cd0000}Cảm ơn nhé!"
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000200040000cd0000}It was, like, your birthday yesterday.\nIs that right, {TAG:0e006e0004000000}?{TAG:0e000a0004000000}\n{TAG:0e0028002200040000cd0000}Happy day-after-your-birthday!",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "{TAG:0e0028000000040000cd0000}Day-old cupcakes!",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "{TAG:0e0028000000040000cd0000}Thanks!",
+      "dst": "{TAG:0e0028000000040000cd0000}Cảm ơn nhé!"
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000}! {TAG:0e0028001600040000cd0000}Happy birthday!{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}Sorry I'm a day late. I got lost on\nthe way to your place, {TAG:0e0028001400040000cd0000}a huh huh!",
+      "dst": "{TAG:0e00320003000000}{TAG:0e006e0003000000}! {TAG:0e0028001600040000cd0000}Chúc mừng sinh nhật!{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}Sorry I'm a day late. I got lost on\nthe way to your place, {TAG:0e0028001400040000cd0000}a huh huh!"
+    },
+    {
+      "label": "023_a",
+      "src": "{TAG:0e0028000000040000cd0000}Chomp a cupcake!",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "{TAG:0e0028000000040000cd0000}Thanks!",
+      "dst": "{TAG:0e0028000000040000cd0000}Cảm ơn nhé!"
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028000600040000cd0000}It was your birthday yesterday, and\nI missed it 'cause I fell asleep talking\nto my bug friends in the walls.{TAG:0e00000004000000}But I'm here now. And I wanna wish\nyou a {TAG:0e0028000700040000cd0000}happy birthday.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028000200040000cd0000}It was your birthday yesterday,{TAG:0e000a0002000000}\nright, {TAG:0e006e0004000000}?{TAG:0e00000004000000}I didn't get the chance yesterday, so\nI'll say it now! {TAG:0e0028001600040000cd0000}Happy birthday!!! ",
+      "dst": "{TAG:0e0028000200040000cd0000}It was your birthday yesterday,{TAG:0e000a0002000000}\nright, {TAG:0e006e0004000000}?{TAG:0e00000004000000}I didn't get the chance yesterday, so\nI'll say it now! {TAG:0e0028001600040000cd0000}Chúc mừng sinh nhật!!!"
+    },
+    {
+      "label": "027",
+      "src": "Sorry I missed out on yesterday.\nCrazy stuff going on. But, ya know,\nwhatever. Right? But yesterday!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}YESTERDAY, I missed the chance to\ntell you \"happy birthday.\" So I'll do\nit now{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Happy birthday.",
+      "dst": ""
+    }
+  ]
+}

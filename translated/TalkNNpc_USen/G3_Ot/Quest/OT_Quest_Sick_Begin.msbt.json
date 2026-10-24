@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/Quest/OT_Quest_Sick_Begin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Say, {TAG:0e000a0001000000}did you hear the rumor?{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}\nWell,{TAG:0e000a0001000000} apparently {TAG:0e0073000100020000cd}\nis sick!\n{TAG:0e0028002500040000cd0000}If you have a spare moment,{TAG:0e000a0001000000}\nyou might stop by and check on {TAG:0e003200070010000600680069006d000600680065007200}.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}\nI'm sure it would cheer {TAG:0e003200070010000600680069006d000600680065007200} right up.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000b00040000cd0000}I talked to {TAG:0e0073000100020000cd} today,{TAG:0e000a0001000000}\nbut {TAG:0e00320007000e000400680065000600730068006500} seemed a little{TAG:0e006e0000000000}off.{TAG:0e000a0002000000} {TAG:0e0028001300040000cd0000}I'm a bit\nworried {TAG:0e00320007000e000400680065000600730068006500} might have a fever.\n{TAG:0e0028000d00040000cd0000}I hate to impose{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}but could you stop\nby {TAG:0e0073000100020000cd}'s house and\nmake sure the poor dear is OK?",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}I wonder if {TAG:0e0073000100020000cd} has\ncome down with something?{TAG:0e000a0003000000} {TAG:0e0028000b00040000cd0000}{TAG:0e00320007000e000400480065000600530068006500}\nlooked so pale when I saw {TAG:0e003200070010000600680069006d000600680065007200} today.{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}I'm really quite worried about the\npoor dear. {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Say, {TAG:0e006e0003000000},{TAG:0e000a0001000000}\n{TAG:0e0028002600040000cd0000}could you go check on {TAG:0e003200070010000600680069006d000600680065007200}?\n{TAG:0e0028002200040000cd0000}You don't have to,{TAG:0e000a0001000000} but it would give\nme peace of mind and, no doubt,{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}\ncheer {TAG:0e0073000100020000cd} right up.",
+      "dst": ""
+    }
+  ]
+}

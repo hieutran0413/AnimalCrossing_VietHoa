@@ -1,0 +1,166 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Spot/ZK_Spot_Camp_Game.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028003800040000cd0000}I always get a little restless when\nI'm camping, {TAG:0e006e0005000000}.{TAG:0e000a0002000000} I just\ndon't know what to DO!\n{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0002000000}We could play a game!{TAG:0e000a0004000000}\n{TAG:0e0028002600040000cd0000}What's in it for you?{TAG:0e000a0002000000}\n{TAG:0e0028000d00040000cd0000}Let me think{TAG:0e006e0000000000}\n{TAG:0e0028003600040000cd0000}If you win, I'll give you\nmy {TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Not right now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000700040000cd0000}Yes! {TAG:0e000a0004000000}{TAG:0e0028000d00040000cd0000}Alright, should we go over\nthe rules first?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Uh, yeah!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001200040000cd0000}Not this time, huh?{TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000} Alright, keep it\nin mind for later, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028003c00040000cd0000}Alright, watch me shuffle!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028003600040000cd0000}Now, let's see who's lucky and\nwho's{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}not{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "006_01",
+      "src": "{TAG:0e0028003900040000cd0000}I'm {TAG:0e00320002000000}{TAG:0e006e000f00020000cd} of my word.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}I hope you thoroughly enjoy\nmy {TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "006_02",
+      "src": "{TAG:0e0028002500040000cd0000}Well, you earned it.{TAG:0e000a0002000000} I hope you like\nmy {TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "006_03",
+      "src": "{TAG:0e0028001500040000cd0000}Yes!{TAG:0e000a0002000000} I won! {TAG:0e000a0002000000}{TAG:0e0028001600040000cd0000}Nothing for you!{TAG:0e000a0002000000}\n{TAG:0e0028003200040000cd0000}I mean{TAG:0e006e0000000000}{TAG:0e000a0002000000} Better luck next time.",
+      "dst": ""
+    },
+    {
+      "label": "007_01",
+      "src": "{TAG:0e0028001800040000cd0000}It wasn't my day today, but watch\nout for me next time, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "007_03",
+      "src": "{TAG:0e0028003900040000cd0000}Winning is only fun if you\noccasionally lose too.{TAG:0e000a0004000000}\nSo{TAG:0e006e0000000000}{TAG:0e0028001800040000cd0000}you're welcome!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028000600040000cd0000}Now then, {TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000}let the games begin!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Cut, cut, cut!{TAG:0e000a0002000000}{TAG:0e0028001f00040000cd0000} It looks like you don't\nhave room in your pockets to hold\nanything else.\nI'll wait here while you clear out\nsome space{TAG:0e0028003100040000cd0000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001b00040000cd0000}Ahem!",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002900040000cd0000}OK, here's what we're gonna do{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I've got four cards, and each one\nis a different suit.{TAG:0e000a0002000000} The suits are\n{TAG:0e000000030002000600}♥heart{TAG:0e00000003000200ffff}, {TAG:0e000000030002000600}♦diamond{TAG:0e00000003000200ffff}, {TAG:0e000000030002000700}♠spade{TAG:0e00000003000200ffff}, {TAG:0e000000030002000700}♣club{TAG:0e00000003000200ffff}.\n{TAG:0e0028002900040000cd0000}I'll pick a card, and you'll try to\nguess which suit it is.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}If you get it right, you'll get\nmy {TAG:0e007d00000002000000}.{TAG:0e00000004000000}{TAG:0e0028003c00040000cd0000}Let's give it a shot{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028003900040000cd0000}The card is in my hand{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}What's it gonna be?{TAG:0e000a00000002002800} {TAG:0e000000030002000600}♥Heart{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000600}♦diamond{TAG:0e00000003000200ffff}, {TAG:0e000000030002000700}♠spade{TAG:0e00000003000200ffff}, or {TAG:0e000000030002000700}♣club{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "{TAG:0e000000030002000600}♥Heart{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "{TAG:0e000000030002000600}♦Diamond{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_c",
+      "src": "{TAG:0e000000030002000700}♠Spade{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_d",
+      "src": "{TAG:0e000000030002000700}♣Club{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e000000020002009600}{TAG:0e000a000c000000}{TAG:0e0028001b00040000cd0000}Whoa! It's a {TAG:0e008c000e00020000cd}!{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}You nailed it!",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e000000020002009600}{TAG:0e000a000c000000}It's a {TAG:0e0028001b00040000cd0000}{TAG:0e008c000e00020000cd}!{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000000020002006400}{TAG:0e0028000b00040000cd0000}Oh, {TAG:0e006e0005000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000} Sorry about that.{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002900040000cd0000}OK, here's what we're gonna do{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I've got four cards, and each one\nis a different suit.{TAG:0e000a0002000000} The suits are\n{TAG:0e000000030002000600}♥heart{TAG:0e00000003000200ffff}, {TAG:0e000000030002000600}♦diamond{TAG:0e00000003000200ffff}, {TAG:0e000000030002000700}♠spade{TAG:0e00000003000200ffff}, {TAG:0e000000030002000700}♣club{TAG:0e00000003000200ffff}.\n{TAG:0e0028002900040000cd0000}I'll pick a card, and you'll try to\nguess what color its suit is.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}So if you pick {TAG:0e000000030002000600}red{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}and the card is\neither {TAG:0e000000030002000600}♥heart{TAG:0e00000003000200ffff} or {TAG:0e000000030002000600}♦diamond{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}you'll\nwin my {TAG:0e007d00000002000000}!\n{TAG:0e0028003c00040000cd0000}Let's give it a shot{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003300040000cd0000}My card is ready{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}What color do you think its suit is?{TAG:0e000a0002000000}\nLe {TAG:0e000000030002000600}rouge{TAG:0e00000003000200ffff} or {TAG:0e000000030002000700}noir{TAG:0e00000003000200ffff} as night?{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Ha HA! {TAG:0e000a0002000000}I just made up those words\nto sound cool.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Which is it really?{TAG:0e000a0002000000}\n{TAG:0e000000030002000600}Red {TAG:0e00000003000200ffff}or {TAG:0e000000030002000700}black{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "{TAG:0e000000030002000600}Red{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "{TAG:0e000000030002000700}Black{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e000000020002009600}{TAG:0e000a000c000000}It's a {TAG:0e0028001b00040000cd0000}{TAG:0e008c000e00020000cd}{TAG:0e006e0000000000}{TAG:0e000a0002000000}and\nthat's {TAG:0e000000030002000600}red{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e000a0009000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Right on the money, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e000000020002009600}{TAG:0e000a000c000000}It's a {TAG:0e0028001b00040000cd0000}{TAG:0e008c000e00020000cd}{TAG:0e006e0000000000}{TAG:0e000a00000002002800}and\nthat's {TAG:0e000000030002000700}black{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000000020002006400}{TAG:0e0028000b00040000cd0000}So sorry, {TAG:0e006e0005000000}.{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e000000020002009600}{TAG:0e000a000c000000}It's a {TAG:0e0028001b00040000cd0000}{TAG:0e008c000e00020000cd}{TAG:0e006e0000000000}{TAG:0e000a00000002002800}and\nthat's {TAG:0e000000030002000700}black{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Right on the money, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e000000020002009600}{TAG:0e000a000c000000}It's a {TAG:0e0028001b00040000cd0000}{TAG:0e008c000e00020000cd}{TAG:0e006e0000000000}{TAG:0e000a00000002002800}and\nthat's {TAG:0e000000030002000600}red{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}{TAG:0e000a0009000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}So sorry, {TAG:0e000000020002006400}{TAG:0e006e0005000000}.{TAG:0e000000020002006400}",
+      "dst": ""
+    }
+  ]
+}

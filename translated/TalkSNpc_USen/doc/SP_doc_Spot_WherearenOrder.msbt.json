@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "doc/SP_doc_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}Roger that.{TAG:0e000a0002000000} I'm glad to have you as\nmy copilot on this!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmph. {TAG:0e000a0002000000}No one told me there'd be\nmath on this{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} What do you think\nI should do?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": "Nhà một tầng."
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": "Nhà hai tầng rộng rãi."
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}You recommend a cozy, single-floor\nbungalow?{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Alright, sign me up!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}You recommend a roomy, two-story\nroost? {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Alright, sign me up!",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "Glad I could reroute for this chat.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Now, let's land this bird{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028002200040000cd0000}in a new\nvacation home.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "Now that's what I call a smooth\nlanding. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I'm on board and ready\nfor takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "I'm in need of assistance again{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}but\nI already know I'll enjoy the ride.",
+      "dst": ""
+    }
+  ]
+}

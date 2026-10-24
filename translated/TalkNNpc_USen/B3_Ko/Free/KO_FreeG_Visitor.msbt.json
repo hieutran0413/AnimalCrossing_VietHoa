@@ -1,0 +1,191 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Free/KO_FreeG_Visitor.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000d00040000cd0000}Question for you, kiddo.{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Do you\nknow what kind of fruit they grow\nhere on {TAG:0e006e0008000000}?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "I do!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "{TAG:0e0028000000040000cd0000}Sorry, no.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e003c00170008000d000e000f00ffff}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e003c0016000a0013001000110014001400}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001a00040000cd0000}Is that right?{TAG:0e000a0002000000} {TAG:0e00320003000000}{TAG:0e006e000700020001cd}?{TAG:0e000a0002000000} {TAG:0e0028003600040000cd0000}Well,\nI shoulda known that you'd know.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well,{TAG:0e000a0002000000} lemme know how they taste\nif you end up trying one, OK?",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001c00040000cd0000}Whaddaya mean you don't know?{TAG:0e000a0002000000}\nWhen you're on {TAG:0e006e0008000000},\nyou gotta try a local {TAG:0e006e000700020000cd}!\n{TAG:0e0028000800040000cd0000}That was a test! {TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}Anyway, go try\none and get back to me, OK?",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "May not have a store here yet, but {TAG:0e0028000600040000cd0000}at\nleast {TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff} and {TAG:0e000000030002000300}Tommy{TAG:0e00000003000200ffff} are sellin'\nnecessities in the {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\n{TAG:0e0028002900040000cd0000}Not much merchandise to choose\nfrom for now, but still worth visitin'.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028003b00040000cd0000}Been by {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff} lately?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}They carry more stuff now,{TAG:0e000a0002000000} so it feels\nmore like a real shop,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.{TAG:0e00000004000000}It's worth {TAG:0e0028002500040000cd0000}stoppin' in{TAG:0e000a0002000000} to rummage for\nhidden gems.{TAG:0e000a00000002001e00} {TAG:0e0028000200040000cd0000}Might find a treasure!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff} is gettin' better by\nthe day!{TAG:0e000a00000002001e00} {TAG:0e0028000d00040000cd0000}Dunno that I'd call the\nprices cheap,{TAG:0e000a0002000000} {TAG:0e006e0005000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}But it's the biggest shop now,{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}with\nthe best selection on the island!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "Question, kiddo.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Got a real {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff}\nback on your island?{TAG:0e000a0004000000} {TAG:0e0028001200040000cd0000}Here we've just\ngot a windbag operatin' out of a tent.\n{TAG:0e0028000800040000cd0000}Just you watch, though!{TAG:0e000a00000002001e00} One of these\ndays{TAG:0e000a0002000000} we'll manage to build it up {TAG:0e0028002500040000cd0000}into\na proper attraction,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.\n{TAG:0e0028000200040000cd0000}I hope you'll come back and visit\nwhen we do{TAG:0e000a0001000000}{TAG:0e006e0000000000} Just to prove me\nright!{TAG:0e000a00000002001e00} {TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e003c0003000a0015001600170018001900}",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028002600040000cd0000}Hey, you heard the news?{TAG:0e000a0004000000} {TAG:0e0028002100040000cd0000}Sounds\nlike our local {TAG:0e000000030002000100}museum {TAG:0e00000003000200ffff}has a space\ndedicated to fancy art now.\n{TAG:0e0028002900040000cd0000}You know, the real highbrow stuff.{TAG:0e000a0002000000}\nEntire white canvases with one blue\ndot, stuff like that.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Gahaha!{TAG:0e000a00000002002800} I'm just kiddin'. {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}That's real\nart, and I'm not sayin' that just\nbecause I paint blue dots myself.",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e003c0004000c00150016001700180019001200}",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e003c001d000600001c001900cd}",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e003c001d000600011d001900cd}",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e003c001d000600021e001900cd}",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e003c001d000600031f001900cd}",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028003600040000cd0000}I gotta say{TAG:0e006e0000000000}the {TAG:0e000000030002000100}museum {TAG:0e00000003000200ffff}here in\n{TAG:0e006e0008000000} sure is fancy.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}I mean, I don't know one fancy thing\nfrom another, but even I can see it's\na real classy joint. {TAG:0e000a00000002002800}{TAG:0e0028003b00040000cd0000}Plain as day!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Anyhow, if you ain't been in there\nyet, you gotta go see it with your\nown two eyes, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028000500040000cd0000}I'd just as soon eat a fish as look\nat one, but the fish exhibit in our\n{TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff} ain't half bad, kiddo.\n{TAG:0e0028000d00040000cd0000}They had one of those real weird\nfish the other day. {TAG:0e000a0002000000}{TAG:0e0028001b00040000cd0000}I think it's called\n{TAG:0e00320002000000}{TAG:0e0087000d0002000000}{TAG:0e006e0000000000}\n{TAG:0e0028001200040000cd0000}OK, maybe it's not that weird.{TAG:0e000a0002000000}\nBut it was weird to me, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "{TAG:0e0028002600040000cd0000}You ever check out the bug exhibit\nover in our {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff}?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}They got a new\n{TAG:0e0087000d0002000100}, I hear.\n{TAG:0e0028001a00040000cd0000}Can you imagine one of those\nthings growin' to our size?{TAG:0e000a0002000000} {TAG:0e0028000f00040000cd0000}\nIt'd be a downright monster!",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "{TAG:0e0028003600040000cd0000}So, if you wanna see somethin' even\nolder than me, all you gotta do is\nvisit our {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}They've got some real special\nfossils there{TAG:0e006e0000000000} Reckon my favorite\nis the {TAG:0e0087000d0002000200}.{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}Yep, compared to that thing,\nI'm a real spring chicken!",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028002600040000cd0000}You know what's easy on the eyes?{TAG:0e000a0004000000}\n{TAG:0e0028000300040000cd0000}Lookin' at this {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff}'s fancy\n{TAG:0e0087000d0002000300}.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}Didn't know I was a connoisseur,\ndidja, kiddo?{TAG:0e000a00000002002800} Or that I knew the\nword connoisseur?{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e003c0000000400ca00cd00}",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "Got a question for you, kiddo.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Do you miss havin' me around\non {TAG:0e006e0009000000} at all?",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "A little bit.",
+      "dst": ""
+    },
+    {
+      "label": "202_b",
+      "src": "Not really.",
+      "dst": "Không hẳn."
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000500040000cd0000}Just a little bit, huh? {TAG:0e000a0002000000}C'mon, you\ncan tell me the whole story. I won't\ngo blabbin' to just anyone.\n{TAG:0e0028001200040000cd0000}Aw, I'm just givin' you a hard\ntime. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}You come visit me here\nanytime, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028001a00040000cd0000}Wow, not a nostalgic bone in\nyour body, eh? {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}That's downright\ncold-blooded, {TAG:0e006e0005000000}!\n{TAG:0e0028003100040000cd0000}Well, I guess that means things\nmust be goin' well back on\n{TAG:0e006e0009000000}. {TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}Good stuff!",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028001b00040000cd0000}Well, if it isn't {TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}How are things goin' for you\nback on {TAG:0e006e0009000000}?",
+      "dst": ""
+    },
+    {
+      "label": "205_a",
+      "src": "Going great!",
+      "dst": ""
+    },
+    {
+      "label": "205_b",
+      "src": "Not bad.",
+      "dst": ""
+    },
+    {
+      "label": "205_c",
+      "src": "Bahahaha!",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028000700040000cd0000}Well, glad to hear it! {TAG:0e000a0002000000}'Course, I knew\nyou'd do just fine, kiddo.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Well, don't you be a stranger to\nme here on {TAG:0e006e0008000000}. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Visit\nanytime you like, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028001a00040000cd0000}Not bad? {TAG:0e000a0002000000}Well, I hope you're just\nbein' modest. {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Anyhow, just be happy.{TAG:0e000a0002000000}\nThat's what counts, {TAG:0e006e0005000000}.\n{TAG:0e0028003500040000cd0000}Take it from me. {TAG:0e000a0002000000}I go where the\nwind blows and the {TAG:0e0087000100020000cd}\nflows like water. {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028000b00040000cd0000}Uhh{TAG:0e006e0000000000}wow. {TAG:0e000a0002000000}Did I ask somethin'\nI shouldn't have?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Maybe you oughta take a break,\nget some fresh air. {TAG:0e000a0002000000}Pick up a\nhobby{TAG:0e006e0000000000}like {TAG:0e0087000800020000cd}{TAG:0e006e0000000000}\n{TAG:0e0028001200040000cd0000}Just take a load off, {TAG:0e006e0005000000}.",
+      "dst": ""
+    }
+  ]
+}

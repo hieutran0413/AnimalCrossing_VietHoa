@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/OT_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002400040000cd0000}As you wish.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Let's chat again\nsoon, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}Ah. I see.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Well, do what you must,\n{TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000600040000cd0000}Of course, of course.{TAG:0e000a0003000000} Until next\ntime, {TAG:0e006e0006000000}.",
+      "dst": ""
+    }
+  ]
+}

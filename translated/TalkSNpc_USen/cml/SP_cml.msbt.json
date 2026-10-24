@@ -1,0 +1,581 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "cml/SP_cml.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Hello. {TAG:0e000a0002000000}You are calling me {TAG:0e000000030002000300}Saharah{TAG:0e00000003000200ffff},\nfor it is the name I have carried for\nas long as I have carried these rugs.\n{TAG:0e0028002500040000cd0000}I bring these rugs from my home,{TAG:0e000a0002000000}\nwhich is far,{TAG:0e000a0002000000} to help you decorate\nyour home,{TAG:0e000a0002000000} which is near.\n{TAG:0e0028003900040000cd0000}I have small rugs, {TAG:0e000a0001000000}large rugs, {TAG:0e000a0001000000}and\nrugs of the medium space between.{TAG:0e000a0002000000}\nThe design is seen after the buying.\n{TAG:0e0028002900040000cd0000}I have also mysterious flooring and\nwallpaper.{TAG:0e000a0002000000} Oh, how surprising you\nwill find it! {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Are you ready to buy?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "A rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "001_c",
+      "src": "Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "001_d",
+      "src": "I'm not interested.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Again hello!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Did you require rugs for\nyour naked floors?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} I have mysterious\nwallpaper and flooring as well.",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "A rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "002_c",
+      "src": "Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "002_d",
+      "src": "I'm not interested.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000600040000cd0000}Again hello!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Did you require rugs for\nyour naked floors?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} I have mysterious\nwallpaper and flooring as well.",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "003_c",
+      "src": "Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "003_d",
+      "src": "Let's make a trade!",
+      "dst": ""
+    },
+    {
+      "label": "003_e",
+      "src": "I'm not interested.",
+      "dst": ""
+    },
+    {
+      "label": "004_0",
+      "src": "{TAG:0e0028003900040000cd0000}Yes, a rug for your purchasing.{TAG:0e000a0002000000}\nWhat size shall be the rug of yours?",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Small rug is {TAG:0e005a001a0002000200}.{TAG:0e000a0001000000}\nMedium rug is {TAG:0e005a001a0002000100}.{TAG:0e000a0001000000}\nLarge rug is {TAG:0e005a001a0002000000}. Yes.",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "A small rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "A medium rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "004_c",
+      "src": "A large rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "004_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm not interested.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001300040000cd0000}I see. Your Bells do not ring for my\nwares today.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Perhaps a future time,\nyes.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, my favorite size!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Now please I\nwill accept the money-payment.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "Now please I will accept the\nmoney-payment. Yes, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "008_01",
+      "src": "{TAG:0e0028000200040000cd0000}You will like the rug. {TAG:0e000a00000002001e00}I will like the\nmoney.{TAG:0e000a00000002001e00} All will be happy and well.",
+      "dst": ""
+    },
+    {
+      "label": "008_02",
+      "src": "{TAG:0e0028000200040000cd0000}When a customer smiles, {TAG:0e000a0002000000}my heart\nand purse grow one size bigger.",
+      "dst": ""
+    },
+    {
+      "label": "008_03",
+      "src": "{TAG:0e0028000200040000cd0000}Please enjoy the rug as long as\nyou can.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028002500040000cd0000}I hope you will buy again.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}May the\ntickets tempt you{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028001d00040000cd0000}Ah, greatest of tragedies!{TAG:0e000a0002000000}\n{TAG:0e0028000b00040000cd0000}Your pockets are too full for\nnew things to be within them!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Speak to me again when your\npockets contain more emptiness.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028002000040000cd0000}Ah, most excellent. {TAG:0e000a00000002001e00}Forgive me for\ndoubting.{TAG:0e000a00000002001e00}{TAG:0e0028003700040000cd0000} I can be silly in my mind.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002500040000cd0000}Ah.{TAG:0e000a0002000000} Your intentions are clear in\nthe same way mud is not.{TAG:0e000a0002000000}\nPerhaps another time.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028002900040000cd0000}The only rug of the large{TAG:0e000a0002000000} I carry\ntoday is {TAG:0e007d00000002000000}.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Do you wish to buy same rug\nas before?{TAG:0e000a0002000000} The money is\n{TAG:0e005a001a0002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "015_a",
+      "src": "{TAG:0e0028002500040000cd0000}Deal.",
+      "dst": ""
+    },
+    {
+      "label": "015_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028002900040000cd0000}Today's rug of the large is{TAG:0e000a0001000000}\n{TAG:0e007d00000002000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}For {TAG:0e005a001a0002000000}, deal?",
+      "dst": ""
+    },
+    {
+      "label": "016_a",
+      "src": "{TAG:0e0028002500040000cd0000}Deal.",
+      "dst": ""
+    },
+    {
+      "label": "016_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028001d00040000cd0000}Ah, now I must speak the \nawk-words! {TAG:0e000a00000002001e00}{TAG:0e0028002700040000cd0000}Your Bells are\nnot enough in quantity!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It is {TAG:0e005a001a0002000000}{TAG:0e000a0002000000} I need for\na rug of happiness.{TAG:0e000a00000002001e00}{TAG:0e0028002400040000cd0000} Perhaps we\ntalk again in the future, yes?",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028002900040000cd0000}The only rug of the medium{TAG:0e000a0002000000} I carry\ntoday is {TAG:0e007d00000002000100}.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Do you wish to buy same rug\nas before?{TAG:0e000a0002000000} The money is\n{TAG:0e005a001a0002000100}.",
+      "dst": ""
+    },
+    {
+      "label": "020_a",
+      "src": "{TAG:0e0028002500040000cd0000}Deal.",
+      "dst": ""
+    },
+    {
+      "label": "020_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028002900040000cd0000}Today's rug of the medium is{TAG:0e000a0001000000}\n{TAG:0e007d00000002000100}.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}For {TAG:0e005a001a0002000100}, deal?",
+      "dst": ""
+    },
+    {
+      "label": "021_a",
+      "src": "{TAG:0e0028002500040000cd0000}Deal.",
+      "dst": ""
+    },
+    {
+      "label": "021_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028001d00040000cd0000}Ah, now I must speak the \nawk-words! {TAG:0e000a00000002001e00}{TAG:0e0028002700040000cd0000}Your Bells are\nnot enough in quantity!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It is {TAG:0e005a001a0002000100}{TAG:0e000a0002000000} I need for\na rug of happiness.{TAG:0e000a00000002001e00}{TAG:0e0028002400040000cd0000} Perhaps we\ntalk again in the future, yes?",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028002900040000cd0000}The only rug of the small{TAG:0e000a0002000000} I carry\ntoday is {TAG:0e007d00000002000200}.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Do you wish to buy same rug\nas before?{TAG:0e000a0002000000} The money is\n{TAG:0e005a001a0002000200}.",
+      "dst": ""
+    },
+    {
+      "label": "025_a",
+      "src": "{TAG:0e0028002500040000cd0000}Deal.",
+      "dst": ""
+    },
+    {
+      "label": "025_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028002900040000cd0000}Today's rug of the small is{TAG:0e000a0001000000}\n{TAG:0e007d00000002000200}.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}For {TAG:0e005a001a0002000200}, deal?",
+      "dst": ""
+    },
+    {
+      "label": "026_a",
+      "src": "{TAG:0e0028002500040000cd0000}Deal.",
+      "dst": ""
+    },
+    {
+      "label": "026_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028001d00040000cd0000}Ah, now I must speak the\nawk-words! {TAG:0e000a00000002001e00}{TAG:0e0028002700040000cd0000}Your Bells are\nnot enough in quantity!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It is {TAG:0e005a001a0002000200}{TAG:0e000a0002000000} I need for\na rug of happiness.{TAG:0e000a00000002001e00}{TAG:0e0028002400040000cd0000} Perhaps we\ntalk again in the future, yes?",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "Mysterious wallpaper is a mere\n{TAG:0e005a001a0002000300}.{TAG:0e000a0002000000} Do these Bells\nhave the ring of truth for you?",
+      "dst": ""
+    },
+    {
+      "label": "030_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": "{TAG:0e0028002500040000cd0000}Đúng vậy!"
+    },
+    {
+      "label": "030_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028001200040000cd0000}Ahhh, but I already have sold you\nmysterious wallpaper today! {TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}I sell\none per day only.\n{TAG:0e0028000600040000cd0000}Trading is allowed, however.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} For five\nof the bonus {TAG:0e000000030002000100}exchange tickets{TAG:0e00000003000200ffff} from\nrugs, I can provide one wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028001200040000cd0000}Ahhh, but I have already sold you\nmysterious wallpaper and made a\ntrade today.{TAG:0e000a0002000000} {TAG:0e0028003900040000cd0000}It is one a day for each.\n{TAG:0e0028000200040000cd0000}Please bate your breathing until our\npaths are again crossed someday.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028001d00040000cd0000}Ah, now I must speak the\nawk-words! {TAG:0e000a00000002001e00}{TAG:0e0028002700040000cd0000}Your Bells are\nnot enough in quantity!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It is {TAG:0e005a001a0002000300}{TAG:0e000a0002000000} I need for\nsuch mystery.{TAG:0e000a00000002001e00}{TAG:0e0028002400040000cd0000} Perhaps we talk\nagain in the future, yes?",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "Now please I will accept the\nmoney-payment. Yes, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "Mysterious flooring costs only\n{TAG:0e005a001a0002000300}.{TAG:0e000a0002000000} Will it become\nyours?",
+      "dst": ""
+    },
+    {
+      "label": "040_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes!",
+      "dst": "{TAG:0e0028002500040000cd0000}Đúng vậy!"
+    },
+    {
+      "label": "040_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028001200040000cd0000}Ahhh, but I already have sold you\nmysterious flooring today! {TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}I sell\none per day only.\n{TAG:0e0028000600040000cd0000}Trading is allowed, however.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} For five\nof the bonus {TAG:0e000000030002000100}exchange tickets{TAG:0e00000003000200ffff} from\nrugs, I can provide one flooring.",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028001200040000cd0000}Ahhh, but I have already sold you\nmysterious flooring and made a\ntrade today.{TAG:0e000a0002000000} {TAG:0e0028003900040000cd0000}It is one a day for each.\n{TAG:0e0028000200040000cd0000}Please bate your breathing until our\npaths are again crossed someday.",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e0028000700040000cd0000}I have {TAG:0e000000030002000100}exchange ticket{TAG:0e00000003000200ffff} as bonus\nfor good soul who buys good rugs.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}If you save up {TAG:0e005a00000002000000} tickets,{TAG:0e000a00000002001e00}\n{TAG:0e0028000400040000cd0000}you can trade for mysterious\nwallpaper {TAG:0e000a0001000000}or mysterious flooring!",
+      "dst": ""
+    },
+    {
+      "label": "050_pl",
+      "src": "{TAG:0e0028000700040000cd0000}I have {TAG:0e000000030002000100}exchange tickets{TAG:0e00000003000200ffff} as bonus\nfor good soul who buys good rugs.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}If you save up {TAG:0e005a00000002000000} tickets,{TAG:0e000a00000002001e00}\n{TAG:0e0028000400040000cd0000}you can trade for mysterious\nwallpaper {TAG:0e000a0001000000}or mysterious flooring!",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028002500040000cd0000}You bought large rug, so{TAG:0e000a0002000000} that\nmeans{TAG:0e0028002200040000cd0000} 3 tickets are yours now.",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028002500040000cd0000}You bought a medium rug, so{TAG:0e000a0002000000} that\nmeans{TAG:0e0028002200040000cd0000} 2 tickets are yours now.",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e0028002500040000cd0000}You bought a small rug, so{TAG:0e000a0002000000} that\nmeans{TAG:0e0028002200040000cd0000} 1 ticket is yours now.",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "{TAG:0e0028000700040000cd0000}Here is your {TAG:0e000a0001000000}bonus of {TAG:0e000000030002000100}exchange\ntickets{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}You bought a large rug,\nso{TAG:0e000a0002000000} that means{TAG:0e0028002200040000cd0000} 3 tickets for you.",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028000700040000cd0000}Here is your {TAG:0e000a0001000000}bonus of {TAG:0e000000030002000100}exchange\ntickets{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}You bought a medium rug,\nso{TAG:0e000a0002000000} that means{TAG:0e0028002200040000cd0000} 2 tickets for you.",
+      "dst": ""
+    },
+    {
+      "label": "056",
+      "src": "{TAG:0e0028000700040000cd0000}Here is your {TAG:0e000a0001000000}bonus of {TAG:0e000000030002000100}exchange\nticket{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}You bought a small rug,\nso{TAG:0e000a0002000000} that means{TAG:0e0028002200040000cd0000} 1 ticket for you.",
+      "dst": ""
+    },
+    {
+      "label": "057",
+      "src": "{TAG:0e0028001d00040000cd0000}Ah, greatest of tragedies!{TAG:0e000a0002000000} {TAG:0e0028000b00040000cd0000}Your\npockets are too full for bonuses!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You must have room for bonus.\n{TAG:0e0028000600040000cd0000}Speak to me again when your\npockets are one degree more empty.",
+      "dst": ""
+    },
+    {
+      "label": "060",
+      "src": "{TAG:0e0028001a00040000cd0000}Mm-ha—{TAG:0e000a0002000000}{TAG:0e005a00000002000000} {TAG:0e000000030002000100}exchange tickets{TAG:0e00000003000200ffff}\nyou have collected!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Now are you wanting your{TAG:0e000a0001000000}\nmysterious wallpaper{TAG:0e000a0002000000} or equally\nmysterious flooring?!",
+      "dst": ""
+    },
+    {
+      "label": "060_a",
+      "src": "{TAG:0e0028002500040000cd0000}I sure do!",
+      "dst": ""
+    },
+    {
+      "label": "060_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not right now.",
+      "dst": "{TAG:0e0028002700040000cd0000}Bây giờ chưa tiện."
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, it is understood, of course!{TAG:0e000a00000002001e00}\nWallpaper?{TAG:0e000a0001000000} Flooring?{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Which of\nthese whisper to you?",
+      "dst": ""
+    },
+    {
+      "label": "061_a",
+      "src": "{TAG:0e0028000000040000cd0000}Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "061_b",
+      "src": "{TAG:0e0028000000040000cd0000}Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "061_c",
+      "src": "{TAG:0e0028000000040000cd0000}Nah, neither.",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e0028000b00040000cd0000}One day, one mysterious wallpaper.{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}This you have already.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Do you want\nmysterious flooring?",
+      "dst": ""
+    },
+    {
+      "label": "062_a",
+      "src": "{TAG:0e0028002500040000cd0000}OK!",
+      "dst": ""
+    },
+    {
+      "label": "062_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "063",
+      "src": "{TAG:0e0028000b00040000cd0000}One day, one mysterious flooring.{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}This have you already.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Do you want\nmysterious wallpaper?",
+      "dst": ""
+    },
+    {
+      "label": "063_a",
+      "src": "{TAG:0e0028002500040000cd0000}OK!",
+      "dst": ""
+    },
+    {
+      "label": "063_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "064",
+      "src": "{TAG:0e0028001200040000cd0000}Oh, {TAG:0e000a0002000000}so unfortunate this is. You have\nalready{TAG:0e000a0001000000} your paper for walls and\nflooring for floor.{TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000} Only one each day.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Wait with bated breathings.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}We will meet again another day.",
+      "dst": ""
+    },
+    {
+      "label": "065",
+      "src": "{TAG:0e0028001d00040000cd0000}But why could that be?!{TAG:0e000a00000002002800} {TAG:0e0028000f00040000cd0000}Mysterious\nwallpaper {TAG:0e000a0001000000}and flooring{TAG:0e000a0002000000} are the most\nspectacular of spectacle!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You must consider the exchanging\nsometime.{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000} I work quite hard to get\nthese for you.",
+      "dst": ""
+    },
+    {
+      "label": "066",
+      "src": "{TAG:0e0028002000040000cd0000}It is understood{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}I will come again.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}I will work hard and find the rugs\nthat will tempt your rug-less heart.",
+      "dst": ""
+    },
+    {
+      "label": "067",
+      "src": "In that case, {TAG:0e000a0001000000}{TAG:0e005a00000002000000} of the {TAG:0e000000030002000100}exchange\ntickets {TAG:0e00000003000200ffff}I will take from you now.",
+      "dst": ""
+    },
+    {
+      "label": "068",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "068_01",
+      "src": "{TAG:0e0028003100040000cd0000}Surely your eyes will grow wide,\nlike mouth of yawning beluga whale.{TAG:0e000a00000002001e00}\nYour heart will race{TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000} when you see it.",
+      "dst": ""
+    },
+    {
+      "label": "068_02",
+      "src": "{TAG:0e0028003100040000cd0000}You will want more after this, yes.{TAG:0e000a00000002001e00}\nUsing one{TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000} will make you excited\nfor another one, and so on.",
+      "dst": ""
+    },
+    {
+      "label": "068_03",
+      "src": "{TAG:0e0028003100040000cd0000}You will want to see {TAG:0e000000030002000300}Saharah {TAG:0e00000003000200ffff}again,\nyes.{TAG:0e000a00000002001e00} Decorating with this{TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000} will make\nyou restless for more mystery!",
+      "dst": ""
+    },
+    {
+      "label": "070",
+      "src": "{TAG:0e0028002600040000cd0000}Is your wallet now content, or shall\nyou make additional purchases?",
+      "dst": ""
+    },
+    {
+      "label": "070_a",
+      "src": "A rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "070_b",
+      "src": "Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "070_c",
+      "src": "Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "070_d",
+      "src": "I'm not interested.",
+      "dst": ""
+    },
+    {
+      "label": "071",
+      "src": "{TAG:0e0028002600040000cd0000}Is your wallet now content, or shall\nyou make additional purchases?",
+      "dst": ""
+    },
+    {
+      "label": "071_a",
+      "src": "A rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "071_b",
+      "src": "Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "071_c",
+      "src": "Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "071_d",
+      "src": "Let's make a trade!",
+      "dst": ""
+    },
+    {
+      "label": "071_e",
+      "src": "I'm not interested.",
+      "dst": ""
+    },
+    {
+      "label": "072",
+      "src": "{TAG:0e0028000200040000cd0000}I will visit again. {TAG:0e000a0002000000}May our wallets\nfind togetherness in the future.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000600040000cd0000}Hello. {TAG:0e000a0002000000}You are calling me {TAG:0e000000030002000300}Saharah{TAG:0e00000003000200ffff},\nfor it is the name I have carried for\nas long as I have carried these rugs.\n{TAG:0e0028002500040000cd0000}I bring these rugs from my home,{TAG:0e000a0002000000}\nwhich is far,{TAG:0e000a0002000000} to help you decorate\nyour home,{TAG:0e000a0002000000} which is near.\n{TAG:0e0028003900040000cd0000}I have small rugs, {TAG:0e000a0001000000}large rugs, {TAG:0e000a0001000000}and\nrugs of the medium space between.{TAG:0e000a0002000000}\nThe design is seen after the buying.\n{TAG:0e0028002900040000cd0000}I have also mysterious flooring and\nwallpaper.{TAG:0e000a0002000000} Oh, how surprising you\nwill find it! {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Are you ready to buy?",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "A rug, please.",
+      "dst": ""
+    },
+    {
+      "label": "100_b",
+      "src": "Mysterious wallpaper.",
+      "dst": ""
+    },
+    {
+      "label": "100_c",
+      "src": "Mysterious flooring.",
+      "dst": ""
+    },
+    {
+      "label": "100_d",
+      "src": "Let's make a trade!",
+      "dst": ""
+    },
+    {
+      "label": "100_e",
+      "src": "I'm not interested.",
+      "dst": ""
+    }
+  ]
+}

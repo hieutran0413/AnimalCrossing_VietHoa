@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/React/BO_React_Quest_TreasureHunt.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}That treasure you've got is a thing\nI buried for the treasure hunt.{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}So gimme!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000e00040000cd0000}Aw man, it's a shame you lost.{TAG:0e000a00000002007800} {TAG:0e0028000000040000cd0000}I'd\ngive it to ya, but then {TAG:0e0028003b00040000cd0000}we couldn't\nplay treasure hunt next time!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028001a00040000cd0000}AAH! {TAG:0e000a0002000000}Are you OK?!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} I thought for\na second we were in for the Big\nGoodnight.{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Thing is{TAG:0e006e0000000000}even if I'm OK and you're\nOK, {TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}our treasure hunt didn't make it.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I gotta go shake off a bad case of\nthe willies, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}but we'll do this again\nsome other time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    }
+  ]
+}

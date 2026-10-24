@@ -1,0 +1,41 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Quest/ZK_Quest_TreasureHunt_Talk.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002700040000cd0000}I'm actually in the middle of a\ntreasure hunt right now, so it's\nnot a good time.\n{TAG:0e0028001200040000cd0000}Yeah, I know it looks like I'm just\nmeandering around{TAG:0e006e0000000000} {TAG:0e0028000800040000cd0000}Don't ask\nquestions!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002900040000cd0000}I'm right in the middle of a treasure\nhunt with {TAG:0e006e0010000000}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}And after you came all this way to\nsee me!{TAG:0e000a0002000000} Sorry about that.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002600040000cd0000}Did you need something right now?{TAG:0e000a0002000000}\n{TAG:0e0028001a00040000cd0000}Wait. {TAG:0e000a0001000000}Don't answer that.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'm in the middle of a crazy-intense\ntreasure hunt with the one-and-only\n{TAG:0e006e0010000000} right now!\n{TAG:0e0028002400040000cd0000}Let's chat later, 'K?",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002500040000cd0000}I promise that the treasure is buried\nsomewhere on {TAG:0e006e0008000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028003600040000cd0000}That's it!{TAG:0e000a0001000000} No more hints!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003100040000cd0000}Sometimes the best way to find\nsomething is to not look for it.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Usually not though.{TAG:0e000a0002000000} I'd recommend\nsearching as hard as you can!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000d00040000cd0000}I'd cheer you on, but that would\nbe kind of like cheering against\nmyself, wouldn't it?",
+      "dst": ""
+    }
+  ]
+}

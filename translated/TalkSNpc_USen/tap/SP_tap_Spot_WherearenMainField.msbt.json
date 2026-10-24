@@ -1,0 +1,31 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tap/SP_tap_Spot_WherearenMainField.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Your work here is superb.{TAG:0e000a0002000000} I feel quite\nrested already.{TAG:0e000a0002000000} And I am sure you are\nready for a break yourself.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I hope you will not mind,{TAG:0e000a0001000000} but I have a\nsmall token of appreciation for you.",
+      "dst": ""
+    },
+    {
+      "label": "002_001",
+      "src": "{TAG:0e0028002500040000cd0000}Thank you again.{TAG:0e000a0002000000} I hope you enjoy\nyour {TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002_002",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0001000000} It appears your pockets are\nentirely full.{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}No worries.{TAG:0e000a0001000000} I will wait\nwhilst you go make some room.",
+      "dst": ""
+    },
+    {
+      "label": "002_003",
+      "src": "{TAG:0e0028002400040000cd0000}Greetings!{TAG:0e000a0002000000} It appears you have some\npocket space now.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Please accept this\nsmall gift.",
+      "dst": ""
+    }
+  ]
+}

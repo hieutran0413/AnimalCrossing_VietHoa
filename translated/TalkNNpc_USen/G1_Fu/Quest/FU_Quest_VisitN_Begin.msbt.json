@@ -1,0 +1,241 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Quest/FU_Quest_VisitN_Begin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0001000000}Would you like to come over to my\nplace, {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I just thought it might be nice to\nrelax inside awhile, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Sounds great!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Thanks, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002900040000cd0000}I read somewhere that having guests\nover to your home helps motivate\nyou to stay tidy, {TAG:0e006e0005000000}.\n{TAG:0e0028003200040000cd0000}I've never needed a lot of help on\nthat front, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}but I'd love to have you\nover to my place, {TAG:0e006e0003000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Sure.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Sorry, can't right now.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000400040000cd0000}Being an excellent host has always\nbeen a secret aspiration of mine.{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0001000000}Oh! {TAG:0e000a0002000000}Why don't you come over for\na visit, {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}It'd be a great excuse to practice my\nhosting duties, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}plus we'd get to hang\nout some more, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Sure, I can stop by.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Can't right now, sorry.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}That's OK{TAG:0e006e0000000000}{TAG:0e000a0001000000} {TAG:0e0028000600040000cd0000}Maybe another time.{TAG:0e000a0002000000} I'd\nlove to have you over, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000c00040000cd0000}Oh, well{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}I'd still like to have you\nover at some point, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002500040000cd0000}I know you have a lot going on.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}I'll just have to invite you over\nanother time, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000700040000cd0000}Really?{TAG:0e000a0001000000} Great! {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}What time works best\nfor you to swing by?",
+      "dst": ""
+    },
+    {
+      "label": "007_a",
+      "src": "Right now is good.",
+      "dst": ""
+    },
+    {
+      "label": "007_b",
+      "src": "Sometime tomorrow?",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028000200040000cd0000}Lovely! {TAG:0e000a0002000000}What time will work best for\nyour schedule?",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "How about right now?",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "Tomorrow, maybe.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028001b00040000cd0000}You mean it?{TAG:0e000a0001000000} {TAG:0e0028000600040000cd0000}That's just what I\nwanted to hear. {TAG:0e000a0002000000}So, when can you\nstop by?",
+      "dst": ""
+    },
+    {
+      "label": "009_a",
+      "src": "Let's do it now.",
+      "dst": ""
+    },
+    {
+      "label": "009_b",
+      "src": "Why not tomorrow?",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000700040000cd0000}Then let's get going, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028001800040000cd0000}To my place we go, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028002200040000cd0000}Let the fun begin, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000d00040000cd0000}This is the first time I've invited you\nover,{TAG:0e000a0002000000} isn't it,{TAG:0e000a0002000000} {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}This is a very special moment indeed!",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002000040000cd0000}I just realized I've never invited you\nover to my place before{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}There's something so formal about\nan official invitation. {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}It makes me\nkinda nervous, actually!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}Is that the time?{TAG:0e000a0001000000} It's so late{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028000b00040000cd0000}I know I just invited you,{TAG:0e000a0001000000} but let's\ndo this another time, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000200040000cd0000}Tomorrow it is!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll be home whenever you want to\nstop by!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028002500040000cd0000}OK,{TAG:0e000a0001000000} then I'll expect you sometime\ntomorrow.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}See you then!",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028002500040000cd0000}Tomorrow it is!{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Come over whenever\nyou're free.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028003400040000cd0000}OK{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Just try not to come over too\nearly or too late, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028002400040000cd0000}Wonderful. {TAG:0e000a0001000000}I'll pencil you in for\ntomorrow, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}So try not to forget!",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028000600040000cd0000}It's a plan! {TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}I just hope I don't fall\nasleep under a book while I wait for\nyou to come over, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "You know what? {TAG:0e000a0001000000}{TAG:0e0028000300040000cd0000}I think this is the\nfirst time I've properly invited you\nover to my home.\n{TAG:0e0028002500040000cd0000}I love a good excuse to give my\nhouse a seriously deep clean.",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028000d00040000cd0000}I'm just realizing that this is the first\ntime I've invited you over for a visit{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}I need to go tidy up,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028003700040000cd0000}Don't forget our plans tomorrow!{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}I'll be waiting at home for you.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028002900040000cd0000}I'll be home all day tomorrow.{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000} Come\nover whenever's good for you,\n{TAG:0e006e0003000000}, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028000300040000cd0000}Looking forward to having you over\ntomorrow, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Any time is fine by me!",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028002400040000cd0000}Would you like to come over?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just cleaned up this morning{TAG:0e000a0001000000}{TAG:0e0028003700040000cd0000} and\nI want you to see my place while it's\nspotless, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "401_a",
+      "src": "Sounds great!",
+      "dst": ""
+    },
+    {
+      "label": "401_b",
+      "src": "Maybe another time.",
+      "dst": "Để dịp khác nhé."
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e0028002000040000cd0000}Hi there, {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}So,{TAG:0e000a0001000000} I could really use some company\nright now if you're not busy{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Would you be up for a quick visit\nover at my place, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "402_a",
+      "src": "Sure.",
+      "dst": ""
+    },
+    {
+      "label": "402_b",
+      "src": "Sorry, can't just now.",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e0028002500040000cd0000}No worries. {TAG:0e000a0001000000}I know you're busy.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}I'll just be extra careful to keep\nthings nice and clean until our\ntiming works out.",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0028000b00040000cd0000}OK{TAG:0e006e0000000000} It was just a thought.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Let's get\ntogether some other time.",
+      "dst": ""
+    }
+  ]
+}

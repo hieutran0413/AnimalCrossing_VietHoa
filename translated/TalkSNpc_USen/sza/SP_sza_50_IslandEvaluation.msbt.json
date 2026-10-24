@@ -1,0 +1,541 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "sza/SP_sza_50_IslandEvaluation.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000_01_01",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0001000000}Of course!",
+      "dst": ""
+    },
+    {
+      "label": "000_01_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Ah, {TAG:0e000a0001000000}yes!",
+      "dst": ""
+    },
+    {
+      "label": "000_02",
+      "src": "{TAG:0e0028002900040000cd0000}As {TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff} mentioned,{TAG:0e000a0001000000} I'm leading a\ntask force that compiles feedback\nrelated to {TAG:0e000000030002000100}the image of our island{TAG:0e00000003000200ffff}.\n{TAG:0e0028003200040000cd0000}{TAG:0e000a0001000000}OK, {TAG:0e000a0001000000}it's just me.{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Though I have\nalways wanted a task force of\nmy very own{TAG:0e006e0000000000}\n{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Anyway,{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000} I won't bore you with the\ndetails now, but feel free to ask me\nabout {TAG:0e000000030002000100}island evaluations{TAG:0e00000003000200ffff} anytime.",
+      "dst": ""
+    },
+    {
+      "label": "000_02_01",
+      "src": "{TAG:0e0028002900040000cd0000}At the moment,{TAG:0e000a0001000000} I'm leading a\ntask force that compiles feedback\nrelated to {TAG:0e000000030002000100}the image of our island{TAG:0e00000003000200ffff}.\n{TAG:0e0028003200040000cd0000}{TAG:0e000a0001000000}OK, {TAG:0e000a0001000000}it's just me.{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Though I have\nalways wanted a task force of\nmy very own{TAG:0e006e0000000000}\n{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Anyway,{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000} I'm hoping this will help us\nget a better sense of how the island\nis developing.\n{TAG:0e0028000200040000cd0000}I won't bore you with the details\nnow,{TAG:0e000a0002000000} but feel free to ask me about\n{TAG:0e000000030002000100}island evaluations{TAG:0e00000003000200ffff} anytime.",
+      "dst": ""
+    },
+    {
+      "label": "000_03",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "000_04",
+      "src": "{TAG:0e0028000200040000cd0000}So you're curious about the current\nimage of {TAG:0e006e0008000000}?",
+      "dst": ""
+    },
+    {
+      "label": "000_05",
+      "src": "{TAG:0e0028002500040000cd0000}And there you have it!{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Just let me know next time you'd like\nto hear the latest island feedback.",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000200040000cd0000}Folks are feeling like we still have\nsome room for improvement{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028000700040000cd0000}There's some positive buzz\nfloating around about our island.{TAG:0e000a0001000000}\n{TAG:0e0028001600040000cd0000}Folks are starting to take notice!",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0028001500040000cd0000}We've built a solid reputation\nand come up during many a\nwater-cooler chitchat!",
+      "dst": ""
+    },
+    {
+      "label": "001_04",
+      "src": "{TAG:0e0028002000040000cd0000}This is big! {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}We're a regular\non many folks' lists of top ten\nplaces they'd like to visit!",
+      "dst": ""
+    },
+    {
+      "label": "001_05",
+      "src": "{TAG:0e0028000400040000cd0000}Our island has become so popular\nthat people dream about living here!",
+      "dst": ""
+    },
+    {
+      "label": "001_06",
+      "src": "{TAG:0e006e0000000000}{TAG:0e0028000b00040000cd0000}Uh-oh.{TAG:0e000a0001000000} Our rating has fallen since\nthe last time you checked.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "As it stands, we currently have a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ {TAG:0e000000030002000400}☆ ☆ ☆ ☆ {TAG:0e000000030002000300}1 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "As it stands, we currently have a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★{TAG:0e000000030002000400} ☆ ☆ ☆{TAG:0e000000030002000300} 2 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "002_03",
+      "src": "As it stands, we currently have a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★ ★{TAG:0e000000030002000400} ☆ ☆{TAG:0e000000030002000300} 3 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "002_04",
+      "src": "As it stands, we currently have a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★ ★ ★{TAG:0e000000030002000400} ☆{TAG:0e000000030002000300} 4 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "002_05",
+      "src": "As it stands, we currently have a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★ ★ ★{TAG:0e000000030002000400} {TAG:0e000000030002000300}★{TAG:0e000000030002000400}{TAG:0e000000030002000300} 5 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "Right now, {TAG:0e006e0008000000} has a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ {TAG:0e000000030002000400}☆ ☆ ☆ ☆ {TAG:0e000000030002000300}1 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "Right now, {TAG:0e006e0008000000} has a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★{TAG:0e000000030002000400} ☆ ☆ ☆{TAG:0e000000030002000300} 2 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "Right now, {TAG:0e006e0008000000} has a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★ ★{TAG:0e000000030002000400} ☆ ☆{TAG:0e000000030002000300} 3 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "Right now, {TAG:0e006e0008000000} has a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★ ★ ★{TAG:0e000000030002000400} ☆{TAG:0e000000030002000300} 4 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "003_05",
+      "src": "Right now, {TAG:0e006e0008000000} has a{TAG:0e000a0001000000}\n{TAG:0e000000030002000300}★ ★ ★ ★{TAG:0e000000030002000400} {TAG:0e000000030002000300}★{TAG:0e000000030002000400}{TAG:0e000000030002000300} 5 star{TAG:0e00000003000200ffff} rating.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001a00040000cd0000}We got a perfect score! {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Again!{TAG:0e000a0004000000}\n{TAG:0e0028002500040000cd0000}So let's keep doing whatever it is\nthat we're doing!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000700040000cd0000}Yes! {TAG:0e000a0001000000}We finally did it!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0009000000}, once a deserted\nisland, untouched by civilization{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}earned the best possible ranking!\n{TAG:0e0028000200040000cd0000}Thank you for all your hard work,\n{TAG:0e006e0001000000}!{TAG:0e000a0001000000} You were key\nto this island's success.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028002900040000cd0000}According to recent feedback,\nthe general sentiment is that this\nisland lacks {TAG:0e000000030002000100}appealing scenery{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}Well, I think there's only one way\nto respond to this information{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}{TAG:0e000000030002000100}Decorate the entire island{TAG:0e00000003000200ffff},\nhead to toe{TAG:0e006e0000000000}{TAG:0e0028003200040000cd0000}{TAG:0e000a0002000000}or stream to sea!",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e0028000000040000cd0000}Compared with the last report,\n{TAG:0e000a0001000000}{TAG:0e0028000300040000cd0000}more folks responded {TAG:0e000000030002000000}positively\n{TAG:0e00000003000200ffff}to our {TAG:0e000000030002000100}island's scenery{TAG:0e00000003000200ffff}!\n{TAG:0e0028000200040000cd0000}Of course, there's always room for\nimprovement, isn't there?{TAG:0e00000004000000}So keep contributing however you\ncan,{TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000} and soon this {TAG:0e000000030002000100}island will be\ndecorated{TAG:0e00000003000200ffff} to perfection!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "If I'm reading these reports correctly,\n{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}people think the {TAG:0e000000030002000100}island's natural\nenvironment {TAG:0e00000003000200ffff}has a lot of potential.",
+      "dst": ""
+    },
+    {
+      "label": "022_01",
+      "src": "{TAG:0e0028000000040000cd0000}Compared to previous reports,{TAG:0e000a0001000000}\n{TAG:0e0028000300040000cd0000}the {TAG:0e000000030002000100}island's natural environment {TAG:0e00000003000200ffff}is\ngetting some {TAG:0e000000030002000000}positive {TAG:0e00000003000200ffff}feedback.\n{TAG:0e0028000000040000cd0000}But that doesn't mean our work is\ndone. {TAG:0e0028002700040000cd0000}{TAG:0e000a0002000000}Not in the slightest!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It means it's time to work all the\nharder to {TAG:0e000000030002000100}improve the island's\nnatural landscape{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000d00040000cd0000}Our latest feedback suggests that\na lot of folks would like to see some\nmore development on the island.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "If you used the resources found on\nthe island{TAG:0e000a0001000000} and{TAG:0e0028002500040000cd0000} decorated with {TAG:0e000000030002000100}items\nyou've created{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}\n{TAG:0e0028001500040000cd0000}I bet you could improve the island's\nscenery{TAG:0e000a0002000000} and folks' thoughts on our\nnatural landscape at the same time!",
+      "dst": ""
+    },
+    {
+      "label": "024_01",
+      "src": "{TAG:0e0028000200040000cd0000}I know there are {TAG:0e000000030002000100}recipes{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}items{TAG:0e00000003000200ffff} in\n{TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff} that would make a\nbig impact on the island's scenery.\n{TAG:0e0028000000040000cd0000}Saving up and redeeming your miles\nis a perfect way to add some\n{TAG:0e0028001500040000cd0000}decorative flair to this place!",
+      "dst": ""
+    },
+    {
+      "label": "024_02",
+      "src": "This island is not small,{TAG:0e000a0001000000} which means\n{TAG:0e0028002500040000cd0000}it'll take plenty of furniture and such\nto dress it up to the nines.\n{TAG:0e0028000200040000cd0000}Now, variety is preferable, but I hear\nyou can use {TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff} to buy\nsomething you've bought before.\nNo matter how you choose to\ndecorate this island,{TAG:0e000a0001000000}{TAG:0e0028001500040000cd0000} with your taste,\nI have no doubt it will look great!",
+      "dst": ""
+    },
+    {
+      "label": "024_03",
+      "src": "{TAG:0e0028000d00040000cd0000}I think you could create some pretty\nscenery and memorable vistas if you\nused some {TAG:0e000000030002000100}fencing {TAG:0e00000003000200ffff}here and there.\n{TAG:0e0028002200040000cd0000}Give it a try and see how it looks!",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028000200040000cd0000}When you're considering natural\nbeauty, what's the very first\nthing you think of?\n{TAG:0e0028000300040000cd0000}{TAG:0e000000030002000100}Flowers{TAG:0e00000003000200ffff}, of course!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Spend some time watering the\nisland's flowers,{TAG:0e0028001500040000cd0000} and soon you'll have\na blooming paradise on your hands!",
+      "dst": ""
+    },
+    {
+      "label": "025_01",
+      "src": "{TAG:0e0028000600040000cd0000}If there's one thing I believe,{TAG:0e000a0001000000}\nit's that you can never have\ntoo many {TAG:0e000000030002000100}flowers{TAG:0e00000003000200ffff}.\n{TAG:0e0028000300040000cd0000}Just imagine this island covered in\nlovely, explosive blooms and sweet\naromas being carried on the breeze{TAG:0e006e0000000000}{TAG:0e0028003100040000cd0000}{TAG:0e000a0003000000}\n{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}I'm sorry,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} what were we\ntalking about?",
+      "dst": ""
+    },
+    {
+      "label": "025_02",
+      "src": "{TAG:0e0028002500040000cd0000}Let's get more greenery on this\nisland by planting fruit and saplings.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}When it comes to tree varieties,\nwe really should branch out.{TAG:0e0028001400040000cd0000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I'm sorry, I'm sorry. {TAG:0e000a0001000000}I just can't resist\nsuch low-hanging fruit{TAG:0e006e0000000000}{TAG:0e000a0002000000} Ha!{TAG:0e0028001400040000cd0000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Alright, back to business.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028002000040000cd0000}I recently heard that {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nbeen soliciting donations to get a\n{TAG:0e000000030002000100}museum {TAG:0e00000003000200ffff}here on {TAG:0e006e0009000000}.\n{TAG:0e0028000d00040000cd0000}A place to showcase the creatures\nand artifacts found on this island\ncould be just what we need.\n{TAG:0e0028000200040000cd0000}I'm sure {TAG:0e000000030002000300}Blathers {TAG:0e00000003000200ffff}would be happy\nto have your help with his project!",
+      "dst": ""
+    },
+    {
+      "label": "026_01",
+      "src": "{TAG:0e0028002900040000cd0000}I think our island would appear more\ndeveloped to visitors if we added\nsome infrastructure to the island.\n{TAG:0e0028000200040000cd0000}For example, we could build some\n{TAG:0e000000030002000100}bridges{TAG:0e00000003000200ffff} or {TAG:0e000000030002000100}inclines{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "026_02",
+      "src": "{TAG:0e0028000600040000cd0000}You know, a lot of people will judge\nan island based on the types and\nnumber of shops it has.\n{TAG:0e0028002600040000cd0000}What screams \"development\" more\nthan a wide range of storefronts?{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Nothing! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Anyway, it's just an idea,\nand {TAG:0e0028000500040000cd0000}it's in no way related to my own\nshopping habits.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Oh yeah!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I've noticed a few flower\nbuds around our island that have\nyet to bloom.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}We'll want every flower looking its\nbest if we want our island to impress.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}All this will take is a little patience.{TAG:0e000a0002000000}\nSome extra time should be {TAG:0e0028002400040000cd0000}just what\nthose buds need to bloom!",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Oh!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}As I said before, I've seen a few\nflower buds around our island that\nhave yet to bloom.{TAG:0e00000004000000}We want every flower to look its best.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Some extra time should be just what\nthose buds need to bloom!",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "There's just one more thing\nI'd like to mention{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "{TAG:0e0028000200040000cd0000}With such a high rating, there's not\nmuch to complain about{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000} Though I\ndo have one teeny, {TAG:0e000a0001000000}tiny concern.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028000b00040000cd0000}I received some feedback that part of\nthe island has become something of\na{TAG:0e000a0002000000} {TAG:0e000000030002000100}traffic hazard{TAG:0e00000003000200ffff}.\n{TAG:0e0028002900040000cd0000}Having decorations that improve the\nscenery is very important, but{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} so is\nthe ability to move about freely.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028002900040000cd0000}I came across a number of reports\nthat mention an {TAG:0e000000030002000100}overabundance of\ntrees{TAG:0e00000003000200ffff} on our island.\n{TAG:0e0028000b00040000cd0000}Apparently, there have been a few\nincidents of folks getting lost in the\nwoods and fearing for the worst{TAG:0e006e0000000000}\n{TAG:0e0028000f00040000cd0000}Like missing their favorite\nTV program!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Now,{TAG:0e000a0001000000} I love trees as much as you do,\nbut if our residents feel the island is\nnow {TAG:0e000000030002000100}too rural{TAG:0e00000003000200ffff},{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} we need to listen.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028002000040000cd0000}Some of our feedback mentions that\nthere are {TAG:0e000000030002000100}too many items lying\naround{TAG:0e00000003000200ffff}, cluttering up the island.\n{TAG:0e0028000000040000cd0000}Let's do what we can to keep our\nisland nice and tidy!{TAG:0e0028000200040000cd0000} Plus, it just\nmakes good economic sense.\n{TAG:0e0028002900040000cd0000}The shop accepts and sometimes\nbuys any items you no longer need\nor can't store at home.{TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}How excellent!{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm so pleased that you've taken an\ninterest in the {TAG:0e000000030002000100}image of our island{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Oh, wonderful!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It seems you're as excited to hear\nabout the {TAG:0e000000030002000100}image of our island{TAG:0e00000003000200ffff} as\nI am to talk about it!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000000040000cd0000}Well, allow me to explain how the\ntask force{TAG:0e000a0001000000}—that's me—{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}collects and\nanalyzes the data for my reports.\n{TAG:0e0028002900040000cd0000}First, I conduct random polling\naround the island with residents,\nvisitors, and tourists.\n{TAG:0e0028000200040000cd0000}Their feedback is then ranked using\nthe well-known \"5-star system.\"{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}The better the balance of natural\nbeauty, development, and decor,\nthe more stars the island receives.\n{TAG:0e0028003100040000cd0000}That means we need more residents\nand buildings, proper infrastructure,{TAG:0e000a0001000000}\nand a well-decorated natural setting.\n{TAG:0e0028003600040000cd0000}Easy enough, right?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}But if we CAN achieve that perfect\nbalance and welcoming environment,{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}our ranking is bound to rise!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000200040000cd0000}Oh! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}To commemorate this very\nspecial achievement, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}I'm presenting\nresidents with a recipe for{TAG:0e006e0000000000}\n{TAG:0e0028001800040000cd0000}a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}golden watering can{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}{TAG:0e0028001600040000cd0000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}If you pull out your phone,\nI can send you the data right now!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000700040000cd0000}OK! {TAG:0e000a0001000000}You should have it now.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I can't\nwait to see that {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}golden watering can{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}\n{TAG:0e0028000300040000cd0000}and all the flowers it will water!",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0014000300020008cd}{TAG:0e0014000200020007cd}{TAG:0e0028001c00040000cd0000}Whoa, whoa{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028001a00040000cd0000} WHOA!{TAG:0e0014000200020002cd}{TAG:0e000a0003000000}\nAm I hallucinating, or was that\nfeedback signed by a \"K.S.\"?!",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028002600040000cd0000}Hm? {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Yes, there it is. {TAG:0e000a0001000000}Very clear.{TAG:0e00000004000000}\"K.S.\" {TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}And the penmanship is quite\nstriking, if I do say so myself{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "503",
+      "src": "{TAG:0e000a0003000000}{TAG:0e0028000f00040000cd0000}Could it be? {TAG:0e000a0002000000}Can it be?{TAG:0e000a0002000000} It MUST be!{TAG:0e000a0004000000}\nThat message is from the one and\nonly {TAG:0e000000030002000300}K.K. Slider{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "504",
+      "src": "{TAG:0e000a000a000000}{TAG:0e0028001d00040000cd0000}{TAG:0e000000020002009600}WHAT?!{TAG:0e000000020002006400}{TAG:0e000a0009000000}",
+      "dst": ""
+    },
+    {
+      "label": "505",
+      "src": "{TAG:0e0014000300020005cd}{TAG:0e0028001a00040000cd0000}I can't believe it!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}We've finally achieved our goal of\nbringing our island to the attention\nof THE {TAG:0e000000030002000300}K.K. Slider{TAG:0e00000003000200ffff}!\n{TAG:0e0028000200040000cd0000}Not only that, {TAG:0e000a0001000000}but he said he's\nlooking for an excuse to visit!",
+      "dst": ""
+    },
+    {
+      "label": "506",
+      "src": "{TAG:0e0028003800040000cd0000}Then what are we waiting for?{TAG:0e000a0003000000}\n{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Yes, yes!{TAG:0e000a0003000000} Let's offer him the chance\nto hold a concert on our shores!",
+      "dst": ""
+    },
+    {
+      "label": "507",
+      "src": "{TAG:0e0028003900040000cd0000}Strike while the iron is hot, they say!",
+      "dst": ""
+    },
+    {
+      "label": "508_01",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Ah, {TAG:0e000a0002000000}hello!{TAG:0e000a0003000000} {TAG:0e0028003800040000cd0000}Do I have the pleasure of\nspeaking with a {TAG:0e000000030002000300}Mr. K.K. Slider{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Yes, yes!{TAG:0e000a0001000000} I'm with {TAG:0e000000030002000100}Nook Inc.{TAG:0e00000003000200ffff}, located\non {TAG:0e006e0008000000}{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028001a00040000cd0000}{TAG:0e00000004000000}{TAG:0e000000020002004b00}Mmm-hmm{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} Yes!{TAG:0e000a0002000000} Indeed, we did!{TAG:0e000a0003000000}\nWe greatly appreciate your\nvaluable feedback!",
+      "dst": ""
+    },
+    {
+      "label": "508_02",
+      "src": "{TAG:0e0028003700040000cd0000}That's actually why I'm calling{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}If you're truly interested in visiting,{TAG:0e000a0002000000}\n{TAG:0e0028002500040002cd0000}{TAG:0e000000030002000300}Mr. Slider{TAG:0e00000003000200ffff},{TAG:0e000a0001000000} we would be happy to host\nyou and your musical stylings{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "508_03",
+      "src": "{TAG:0e0028003900040000cd0000}Yes, quite{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}{TAG:0e000a0001000000}I see{TAG:0e006e0000000000}{TAG:0e000a0003000000}",
+      "dst": ""
+    },
+    {
+      "label": "508_04",
+      "src": "{TAG:0e000a000a000000}{TAG:0e0028002000040000cd0000}{TAG:0e000000020002009600}OH MY!{TAG:0e0028001c00040002cd0000}{TAG:0e000a0002000000} You mean{TAG:0e006e0000000000}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "508_05",
+      "src": "{TAG:0e0028000300040000cd0000}Thank you so much!{TAG:0e000a0003000000}{TAG:0e00000004000000}Yes, {TAG:0e000a0001000000}I'll be sure to mail you all the\ndetails straightaway!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The entire island will be looking\nforward to it! {TAG:0e000a0003000000}Thank you again!{TAG:0e000a0003000000}\n{TAG:0e0028002500040000cd0000}Yes, yes! {TAG:0e000a0001000000}Talk to you soon!",
+      "dst": ""
+    },
+    {
+      "label": "509",
+      "src": "{TAG:0e0028003900040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000} What did he say?",
+      "dst": ""
+    },
+    {
+      "label": "510",
+      "src": "{TAG:0e0028000700040000cd0000}He'll do the concert.{TAG:0e000a0002000000} That's right!{TAG:0e000a0003000000}\n{TAG:0e0028001500040000cd0000}{TAG:0e000000030002000300}K.K. Slider{TAG:0e00000003000200ffff} is coming HERE!",
+      "dst": ""
+    },
+    {
+      "label": "511",
+      "src": "{TAG:0e0028001600040000cd0000}Amazing! {TAG:0e000a0003000000}Congratulations, sir!",
+      "dst": ""
+    },
+    {
+      "label": "512_01",
+      "src": "{TAG:0e0028000200040000cd0000}He could be here as soon as\ntomorrow,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} but he has to check\nhis schedule, of course.",
+      "dst": ""
+    },
+    {
+      "label": "512_02",
+      "src": "{TAG:0e0028000200040000cd0000}Tomorrow is the {TAG:0e000000030002000100}Fishing Tourney{TAG:0e00000003000200ffff},{TAG:0e000a0001000000}\nbut he's checking his schedule to see\nif he's available the next day!",
+      "dst": ""
+    },
+    {
+      "label": "512_03",
+      "src": "{TAG:0e0028000200040000cd0000}Tomorrow is the {TAG:0e000000030002000100}Bug-Off{TAG:0e00000003000200ffff},{TAG:0e000a0001000000} but he's\nchecking his schedule to see\nif he's available the next day!",
+      "dst": ""
+    },
+    {
+      "label": "512_04",
+      "src": "{TAG:0e0028000200040000cd0000}Tomorrow is {TAG:0e000000030002000100}New Year's Eve{TAG:0e00000003000200ffff},{TAG:0e000a0001000000}\nbut he's checking his schedule to\nsee if he's available the next day!",
+      "dst": ""
+    },
+    {
+      "label": "512_05",
+      "src": "{TAG:0e0028000200040000cd0000}Apparently tomorrow won't work,{TAG:0e000a0002000000} so\nhe'll have to check his schedule and\nvisit,{TAG:0e000a0002000000} well,{TAG:0e000a0002000000} the next day, I hope!",
+      "dst": ""
+    },
+    {
+      "label": "513_01",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e0014000300020006cd}{TAG:0e000a0004000000}\nCan you believe it? {TAG:0e000a0002000000}We've finally\nturned our goal into a reality!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}We'll spread news of the concert via\nour island broadcast system.{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}I do hope you'll be in attendance,\n{TAG:0e006e0001000000}. {TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000}You simply must\nhear {TAG:0e000000030002000300}K.K. {TAG:0e00000003000200ffff}play!{TAG:0e000a0002000000} Yes, yes, you must!",
+      "dst": ""
+    },
+    {
+      "label": "513_02",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "801",
+      "src": "Hmmm{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000} It seems like every piece\nof feedback we've received is from\nthe same pollee.\n{TAG:0e0028003400040000cd0000}And while I'm happy to hear they\nenjoyed themselves{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}We need more residents to get some\nword of mouth going about our\nisland if we want a higher rating.\n{TAG:0e0028002900040000cd0000}For now, {TAG:0e000a0001000000}I suggest we focus on\ngrowing our population and\ngathering more varied feedback!{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "801_01",
+      "src": "If we want to increase the number of\nresidents,{TAG:0e000a00000002001e00} first we need to prepare\nsome {TAG:0e000000030002000100}land to sell{TAG:0e00000003000200ffff}.\nOnce we have all that in order,{TAG:0e000a00000002001e00}\n{TAG:0e0028000200040000cd0000}we can {TAG:0e000000030002000000}recruit folks to move here{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}I suggest you visit {TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff}'s\ncounter and ask him about\nisland {TAG:0e000000030002000000}infrastructure{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'm sure he'd be happy to help you\n{TAG:0e000000030002000100}set aside land to sell{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "802",
+      "src": "{TAG:0e0028000d00040000cd0000}If we want feedback from anyone\nelse, {TAG:0e000a0001000000}{TAG:0e000000030002000100}increasing the population\n{TAG:0e00000003000200ffff}needs to become a top priority.",
+      "dst": ""
+    },
+    {
+      "label": "803",
+      "src": "{TAG:0e0028000000040000cd0000}But let me know if you have any\ntime after that,{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000} because the {TAG:0e000000030002000100}island's\nscenery {TAG:0e00000003000200ffff}needs some work as well.",
+      "dst": ""
+    },
+    {
+      "label": "803_01",
+      "src": "{TAG:0e0028000000040000cd0000}Of course, we can't forget about our\n{TAG:0e000000030002000100}natural environment{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} I'd love your\nhelp in creating something beautiful.",
+      "dst": ""
+    },
+    {
+      "label": "804",
+      "src": "{TAG:0e0028000d00040000cd0000}Now if we want feedback from\nanyone else, {TAG:0e000a0001000000}{TAG:0e000000030002000100}increasing the\npopulation{TAG:0e00000003000200ffff} must be our main focus.",
+      "dst": ""
+    },
+    {
+      "label": "805_01",
+      "src": "Here's some feedback from me!{TAG:0e000a0001000000}\n{TAG:0e0028001500040000cd0000}I believe we've truly {TAG:0e000000030002000000}improved\n{TAG:0e00000003000200ffff}our {TAG:0e000000030002000100}island's scenery{TAG:0e00000003000200ffff}.{TAG:0e000000030002000100}\n{TAG:0e00000003000200ffff}{TAG:0e0028000400040000cd0000}I continue to marvel at your skill\nin decoration and landscape design.{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}We're lucky to have you!",
+      "dst": ""
+    },
+    {
+      "label": "805_02",
+      "src": "Care to hear my opinion?{TAG:0e000a0004000000}\n{TAG:0e0028001500040000cd0000}We've made {TAG:0e000000030002000000}great improvements {TAG:0e00000003000200ffff}to\nour {TAG:0e000000030002000100}island's natural environment{TAG:0e00000003000200ffff}!\n{TAG:0e0028002500040000cd0000}When it comes to planting flowers,\ntrees, or any type of greenery{TAG:0e006e0000000000}{TAG:0e000a0001000000}\n{TAG:0e0028000200040000cd0000}you're a natural!",
+      "dst": ""
+    },
+    {
+      "label": "900_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Allow me to read an excerpt from\nthe feedback that I gathered{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "900_02",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}Well, there you have it.",
+      "dst": ""
+    },
+    {
+      "label": "901",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "901_01",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020000cd}{TAG:0e000000030002000100}\"I like how there aren't any ghosts\naround. It's a place where free spirits\nlike me can just be free!\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "901_02",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020000cd}{TAG:0e000000030002000100}\"It's great that there isn't too much\ngoing on.{TAG:0e000a0002000000} I hope it'll stay nice and\nunassuming, like me.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "901_03",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020000cd}{TAG:0e000000030002000100}\"It's a place I've been quietly\nwatching.{TAG:0e000a0002000000} It's a secret to everybody.{TAG:0e000a0002000000}\nI don't want it to be famous.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "902",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "902_01",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e006400090002000ecd}{TAG:0e000000030002000100}\"I keep hearin' all things should be in\nmoderation,{TAG:0e000a0002000000} but an island's image is\nworth workin' hard for, ain't it?\nWell,{TAG:0e000a0002000000} me an' my bro'll be backin' you\nup from behind the scenes, so you\nbetter just do your best, capisce?\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "902_02",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e006400090002000ccd}{TAG:0e000000030002000100}\"I've been shipwrecked there a\nfew times, so I consider myself\nan authority—and I've got ideas!{TAG:0e00000004000000}Here's one. I feel like a fella's rescue\nparty might arrive a BIT sooner if\nthat place had more stuff going on.{TAG:0e00000004000000}Add some hustle! Add some bustle!\nMake your island a port of call that'll\nturn heads and drop anchors.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "902_03",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020012cd}{TAG:0e000000030002000100}\"It's like when a snowperson is built\njuuuust right. Sure, it's a good thing\nto be well made and to feel the love.{TAG:0e00000004000000}But I don't know that a snowperson\nwould get the proper attention here.\nThat's my take, anyway.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "903",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "903_01",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020001cd}{TAG:0e000000030002000100}\"Talkin' as one of two birds who've\nseen EVERYONE come and go from\nhere, {TAG:0e000a0002000000}this place is goin' places!\nKeep up the good work! {TAG:0e000a0002000000}We'd love\nto need a second plane someday.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "903_02",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020003cd}{TAG:0e000000030002000100}\"It's been growing real nice,{TAG:0e000a0002000000} like a\nbig tree that's getting plenty of\nlove and care.\nI'll be visiting a lot,{TAG:0e000a0002000000} tryin' to copy\nits secret sauce for success for\nmy artists' collective!\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "903_03",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e006400090002000bcd}{TAG:0e000000030002000100}\"I look forward to my Sunday visits.\n{TAG:0e000a0002000000}When Gram-Gram's knees get better,\n{TAG:0e000a0001000000}it'd be swell to bring her with me!\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "904",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "904_01",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020004cd}{TAG:0e000000030002000100}\"Back in my day, the key to a good\nlife was a low reset rate. Ya feel\nwhat I'm gettin' at?{TAG:0e00000004000000}What I'm sayin' is, this here\n{TAG:0e006e0009000000} ya got goin' on?\nThis is one sharp locale! Got that?\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "904_02",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020005cd}{TAG:0e000000030002000100}\"This is a good island,{TAG:0e000a0002000000} filled with\ngood feet that know the value of a\ngood rug. {TAG:0e000a00000002002800}Visitations are pleasant.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "904_03",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e006400090002000dcd}{TAG:0e000000030002000100}\"I started visiting the island because\nmy brother moved here,{TAG:0e000a0002000000} but I\ninstantly fell in love with the place!\nMany communities build themselves\nso big and bright that you can hardly\nmake out a star in the night sky{TAG:0e006e0000000000}\nNot on {TAG:0e006e0009000000}! I shall be\na regular visitor to its shores—\nand skies!—for some time.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "905",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "905_01",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020006cd}{TAG:0e000000030002000100}\"This roiled throne of bugs, this\nsceptered isle, this hive of majesty{TAG:0e006e0000000000}{TAG:0e00000004000000}This infested plot, this earth, this\nterrarium, this {TAG:0e006e0009000000}.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "905_02",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020007cd}{TAG:0e000000030002000100}\"I've got reel strong feelings for that\nisland. {TAG:0e000a0002000000}It's SUCH a catch. {TAG:0e000a0002000000}As soon as\nI made landfall, I knew I was hooked.{TAG:0e00000004000000}Even the scale of the place schools\nthe rest. {TAG:0e000a0002000000}Plus, everyone there's, like,{TAG:0e000a0002000000}\nmy chum. {TAG:0e000a0002000000}Yeah, it's fintastic! {TAG:0e000a0001000000}Nyuk!\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "906_01",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020012cd}{TAG:0e000000030002000100}\"Number one on the list of islands\nthat snowpeople want to be born on\nat least once: {TAG:0e000a0004000000}{TAG:0e00320003000000}{TAG:0e006e0009000000}!\nI can't wait for one of your island\nresidents to roll me up and give me\nlife in this beautiful place!\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "906_02",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020012cd}{TAG:0e000000030002000100}\"Number one on the list of islands\nthat snowpeople want to be born on\nat least once: {TAG:0e000a0004000000}{TAG:0e006e0009000000}!\nNext winter, I want someone who\nlives on this island to roll me up and\ngive me life!\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    },
+    {
+      "label": "909",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e0064000900020008cd}{TAG:0e000000030002000100}\"{TAG:0e00320003000000}{TAG:0e006e0009000000}, man{TAG:0e006e0000000000}{TAG:0e000a0003000000}\nHearing about how chill it is{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nI'd go if I had the chance. –K.S.\"{TAG:0e00000003000200ffff}{TAG:0f0064000900}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Greet/HA_Greet_Again2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, it's you again!{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}What's up?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000500040000cd0000}You don't need to check up on me\nso much, {TAG:0e006e0005000000}.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} I'm all\ngood here.{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there, buddy.{TAG:0e000a0002000000} Whaddaya need\nthis time, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Well, hello.{TAG:0e000a00000002002800} Again.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}What's going\non now, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/OneRoom/OT_Facility_Cafe.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0014000200020006cd}I always say{TAG:0e006e0000000000}{TAG:0e0028003500040000cd0000}if one must wear a\nuniform, why not make it fabulous?",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000200040000cd0000}Welcome! {TAG:0e000a0002000000}I hope you find the\nambience of our little café\nsoothing today, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}Do I need to clock out if I just want\nto hide in the bathroom and do some\nonline shopping on my phone?",
+      "dst": ""
+    },
+    {
+      "label": "001_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003600040000cd0000}Would you say that the attentive and\nproficient waitstaff is the top draw\nof this café? {TAG:0e000a0004000000}{TAG:0e0028000800040000cd0000}Well, go ahead. {TAG:0e000a0002000000}Say it!",
+      "dst": ""
+    },
+    {
+      "label": "001_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002600040000cd0000}Does {TAG:0e0073000100020000cd} seem like a\nskilled server to you? {TAG:0e000a00000002002800}{TAG:0e0028001200040000cd0000}Or am I going\nto have to cover for {TAG:0e003200070010000600680069006d000600680065007200}?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Folks love our takeout menu.{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}\nWe get a lot of repeat patrons\nat {TAG:0e0096000300020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003100040000cd0000}Perhaps I'll sit down and enjoy a\ncup myself when my shift ends{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002600040000cd0000}How is everyone on water?{TAG:0e000a0002000000} Good?{TAG:0e000a0004000000}\n{TAG:0e0028002500040000cd0000}Good. {TAG:0e000a0002000000}{TAG:0e0014000200020006cd}I hope you're having a\npleasant visit, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "011_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003400040000cd0000}I suppose it's good that we're\nstaying quite busy, but on the\nother hand, I do enjoy a long break{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002600040000cd0000}Is our café always this popular?{TAG:0e000a00000002002800}\n{TAG:0e0028000500040000cd0000}Or just when I'm scheduled to\ncome in, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "011_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003900040000cd0000}Yes, technically {TAG:0e0073000100020000cd} is\na coworker. {TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}But I like to think of\n{TAG:0e003200070010000600680069006d000600680065007200} as more of an intern{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0014000200020006cd}Coffee and tea are taken so seriously\nat {TAG:0e0096000300020000cd}.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Why, they even measure up to my\nrigorous standards, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e0028002600040000cd0000}Oh, do you have a takeout order?{TAG:0e000a00000002002800}",
+      "dst": ""
+    },
+    {
+      "label": "021_01_a",
+      "src": "Can I see the menu?",
+      "dst": "Cho tôi xem thực đơn được không?"
+    },
+    {
+      "label": "021_01_b",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e0028002000040000cd0000}Hm? {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}Getting something to go,\nare we?",
+      "dst": ""
+    },
+    {
+      "label": "021_02_a",
+      "src": "Can I see the menu?",
+      "dst": "Cho tôi xem thực đơn được không?"
+    },
+    {
+      "label": "021_02_b",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "021_03",
+      "src": "{TAG:0e0028002000040000cd0000}Are you putting in an order for\ntakeout, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "021_03_a",
+      "src": "Can I see the menu?",
+      "dst": "Cho tôi xem thực đơn được không?"
+    },
+    {
+      "label": "021_03_b",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "022_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, changed your mind? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Well, just\nlet me know if you need anything.",
+      "dst": ""
+    },
+    {
+      "label": "022_02",
+      "src": "{TAG:0e0028001c00040000cd0000}Nothing at all?! {TAG:0e000a0004000000}{TAG:0e0028001400040000cd0000}Well, I hope it wasn't\nsomething I said, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "022_03",
+      "src": "{TAG:0e0028000d00040000cd0000}No order at all, hm?{TAG:0e000a0002000000} Well, did you\ncome in here just to talk to me?{TAG:0e000a0002000000}\n{TAG:0e0028003600040000cd0000}I wouldn't blame you, darling!",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "023_01",
+      "src": "{TAG:0e0028000200040000cd0000}Splendid! {TAG:0e000a0002000000}Take care on your way\nhome with that!",
+      "dst": ""
+    },
+    {
+      "label": "023_02",
+      "src": "{TAG:0e0028002500040000cd0000}Wonderful choice. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}You can look\nforward to a vibrant and lively\ndining table!",
+      "dst": ""
+    },
+    {
+      "label": "023_03",
+      "src": "{TAG:0e0028001500040000cd0000}Thanks for dining with us!",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "024_01",
+      "src": "{TAG:0e0028002400040000cd0000}Nothing caught your eye?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Well, I'll\njust relieve you of that menu{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "024_02",
+      "src": "{TAG:0e0028000600040000cd0000}No problem. {TAG:0e000a0002000000}Let me know if you\nchange your mind, and I'll bring\nyou the menu again.",
+      "dst": ""
+    },
+    {
+      "label": "024_03",
+      "src": "{TAG:0e0028002500040000cd0000}Very well!{TAG:0e000a0002000000} Just sit back and enjoy\nthe ambience, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00320003000000}{TAG:0e007d00000002000000}'ll be{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}{TAG:0e005a002c0002000000}.{TAG:0e000a0002000000} Still interested?",
+      "dst": ""
+    },
+    {
+      "label": "025_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "025_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you!{TAG:0e000a0002000000} {TAG:0e006e0000000000}Is what I would like to\nsay,{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000} but you don't have enough {TAG:0e000000030002000100}Poki{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I do apologize, darling, but we can't\naccept an order for takeout if you\ncan't pay for it, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028000200040000cd0000}I would love to let you take this\nhome,{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000} but you hardly have the\npocket space for it, darling.\n{TAG:0e0028000b00040000cd0000}If you want to order, you'll need to\norganize your things to make space.",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028002400040000cd0000}Anything else you'd like to order?",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, I see.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}In that case, anything else\nyou'd like to order?",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "{TAG:0e0028000700040000cd0000}The menu is right here.{TAG:0e000a00000002003c00}{TAG:0e0028000600040000cd0000} This is what\nwe have available today.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "{TAG:0e0028002600040000cd0000}Oh, do you have a takeout order?{TAG:0e000a00000002002800}",
+      "dst": ""
+    },
+    {
+      "label": "031_01_a",
+      "src": "Can I see the menu?",
+      "dst": "Cho tôi xem thực đơn được không?"
+    },
+    {
+      "label": "031_01_b",
+      "src": "Let's go dancing!",
+      "dst": "Cùng nhảy múa nào!"
+    },
+    {
+      "label": "031_01_c",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "031_02",
+      "src": "{TAG:0e0028002000040000cd0000}Hm? {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}Getting something to go,\nare we?",
+      "dst": ""
+    },
+    {
+      "label": "031_02_a",
+      "src": "Can I see the menu?",
+      "dst": "Cho tôi xem thực đơn được không?"
+    },
+    {
+      "label": "031_02_b",
+      "src": "Let's go dancing!",
+      "dst": "Cùng nhảy múa nào!"
+    },
+    {
+      "label": "031_02_c",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "031_03",
+      "src": "{TAG:0e0028002000040000cd0000}Are you putting in an order for\ntakeout, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "031_03_a",
+      "src": "Can I see the menu?",
+      "dst": "Cho tôi xem thực đơn được không?"
+    },
+    {
+      "label": "031_03_b",
+      "src": "Let's go dancing!",
+      "dst": "Cùng nhảy múa nào!"
+    },
+    {
+      "label": "031_03_c",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "091",
+      "src": "{TAG:0e0028000700040000cd0000}Hello!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Welcome to\n{TAG:0e0096000300020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "092",
+      "src": "{TAG:0e0028000200040000cd0000}Welcome, welcome! {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}I'm so pleased\nto see you, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "093",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks for stopping by! {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}See you\nnext time, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000600040000cd0000}Isn't this café just marvelous?{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}It's\nthe perfect place to come on my\ncoffee break, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e001400020002000ecd}Can this place{TAG:0e006e0000000000}{TAG:0e0028003900040000cd0000}satisfy MY refined\ntastes?{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000} Let's see if they're up for\nthe challenge, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000700040000cd0000}The staff is so very pleasant here.{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}This café is a winner, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101_04",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000400040000cd0000}The decor here is fabulous, no?{TAG:0e000a00000002002800} It's\nenough to turn me into a regular.",
+      "dst": ""
+    },
+    {
+      "label": "101_05",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000600040000cd0000}Life is hard.{TAG:0e000a0002000000} It's important to take\na few moments for oneself when\none can.\n{TAG:0e0028003700040000cd0000}But it's so comfortable here, I lose\ntrack of time and wind up taking\nmore than a FEW moments{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0028003100040000cd0000}These coffee beans are of excellent\nquality.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} Can anyone here besides me\neven tell, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0028000200040000cd0000}I'm really glad I came here.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} The\ncoffee is superb, so it's always\nworth the trip, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102_03",
+      "src": "{TAG:0e0028000400040000cd0000}Steaming-hot coffee always makes\nme yearn for a spa day{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}or perhaps\nan extended spa stay, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102_04",
+      "src": "{TAG:0e0028003900040000cd0000}A single cup of coffee contains a\nperson's entire life within its depths.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Ha, pish posh, I'm just repeating\nsome philosophical hokum I heard\nonce.{TAG:0e000a00000002002800} It's just coffee, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102_05",
+      "src": "{TAG:0e0028003100040000cd0000}That first sip of a deep, rich coffee\nalways makes me think{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}who needs\nsleep anyhow?",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "{TAG:0e0028003100040000cd0000}Is it possible for one's face to\nbecome so relaxed that they\ncan no longer even smile?",
+      "dst": ""
+    },
+    {
+      "label": "103_02",
+      "src": "{TAG:0e0028003600040000cd0000}If you enjoy the fancier things in life\nsuch as I do, a delicious tea is simply\na must, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "103_03",
+      "src": "{TAG:0e0028000400040000cd0000}Don't you agree that this fragrant\ntea would make for an amazingly\npopular perfume, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "103_04",
+      "src": "{TAG:0e0028003100040000cd0000}Why is tea so much more delicious\nwhen someone else makes it for you?",
+      "dst": ""
+    },
+    {
+      "label": "103_05",
+      "src": "{TAG:0e0028002500040000cd0000}This tea was made with loose leaves,\nnot a tea bag.{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000} Trust me—I can tell.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003100040000cd0000}Ahhh.{TAG:0e000a0002000000} My heart is enriched each\nand every time I set foot inside\nof {TAG:0e0096000300020000cd}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It's my favorite café, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028001400040000cd0000}What a lovely little gallery!{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}I wonder\nwhose tastes are on display{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000400040000cd0000}I absolutely adore spaces like this.\n{TAG:0e000a0002000000}I can really FEEL the art.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} I can\nappreciate it on a whole new level!",
+      "dst": ""
+    },
+    {
+      "label": "201_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003100040000cd0000}I'd like to spend a little while here{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_04",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028002400040000cd0000}And here I thought I was the only\none with refined-enough tastes to\nenjoy things like this, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201_05",
+      "src": "{TAG:0e0014000300020006cd}You can get coffee and visit a gallery\nall in one stop here.{TAG:0e000a00000002001e00} {TAG:0e0028001400040000cd0000}It's really quite\nconvenient, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028000700040000cd0000}What a treat to be able to get so up\nclose and personal with an exhibit of\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0028000d00040000cd0000}I don't know who decided to exhibit\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}But they're good.{TAG:0e000a0002000000} They really know\na thing or two, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028000d00040000cd0000}Is the centerpiece of the exhibit\n{TAG:0e00320001000000}{TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}I'd better take a good, long look\njust in case, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e0028002000040000cd0000}Seeing it on display, I get the appeal\nof {TAG:0e00320002000000}{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_05",
+      "src": "{TAG:0e0028000400040000cd0000}The level of detail is simply amazing.\n{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}I definitely see why someone would\nwant to exhibit something like this.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000700040000cd0000}I must see the second floor whenever\nI'm at {TAG:0e0096000300020000cd}.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I could get used to sights like these.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028002400040000cd0000}It was a very interesting decision\nthat this exhibit's theme be called\n{TAG:0e0096000400020000cd}, yes?",
+      "dst": ""
+    }
+  ]
+}

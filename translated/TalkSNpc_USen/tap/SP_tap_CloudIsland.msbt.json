@@ -1,0 +1,1476 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tap/SP_tap_CloudIsland.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Welcome, welcome!{TAG:0e000a0002000000} I trust that you\nfeel rested.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "If I am not mistaken,{TAG:0e000a0001000000} this is your first\ntrip to this region of dream space,\nyes?{TAG:0e000a00000002002800} Allow me to orient you.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028002900040000cd0000}It is here that Slumber Islands are\nmade.{TAG:0e000a00000002002800} And what are they?{TAG:0e000a0002000000} Blank\ncanvases, brimming with potential.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Mmm{TAG:0e006e0000000000} If I may ask, has the waking\nworld ever held your imagination at\nbay? I am certain it has.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Sadly,{TAG:0e000a0001000000} the crude nature of reality\nmeans that things like inventory and\ntime must constrain one's ideas.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Yet on a Slumber Island,{TAG:0e000a0002000000} your\nimagination is free to decorate\nand renovate however it pleases.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000000040000cd0000}Alas, you seem confused{TAG:0e006e0000000000}or perhaps\nit is eagerness I sense.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}Both?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I would love to demonstrate Slumber\nIslands—or assist you otherwise—\nprovided we have {TAG:0e000000030002000100}internet access{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Demonstrate away!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Visit another's island.",
+      "dst": ""
+    },
+    {
+      "label": "004_c",
+      "src": "Maybe later...",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}Ah, the bytes flow ever so gently.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Next, if you would be so kind, please\nimagine an island{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "I will now ask you a few questions.{TAG:0e000a00000002002800}\nNone of your answers are permanent.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Just relax and be honest.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "Slumber's irresistible call beckons\nonce more, I see.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Welcome back.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002600040000cd0000}What would you like to dream about?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "My Slumber Island.",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "Someone else's island.",
+      "dst": ""
+    },
+    {
+      "label": "101_c",
+      "src": "Hang on. Where am I?",
+      "dst": ""
+    },
+    {
+      "label": "101_d",
+      "src": "I'd like to wake up.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "So{TAG:0e006e0000000000} Where may I guide your dream?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "My Slumber Island.",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "Someone else's island.",
+      "dst": ""
+    },
+    {
+      "label": "102_c",
+      "src": "Hang on. Where am I?",
+      "dst": ""
+    },
+    {
+      "label": "102_d",
+      "src": "I'd like to wake up.",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "{TAG:0e0028003700040000cd0000}Oh!{TAG:0e000a0002000000} You are in a special dream space\nwhere one may use the internet to\nvisit special Slumber Islands.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}These islands differ from reality in\nthat irritations such as inventory or\ntime no longer restrain one's ideas.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You may also share these islands,\nhosting a group dream where many\nmay decorate and renovate together.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}To dream of your islands, ask to visit\n\"{TAG:0e000000030002000100}My Slumber Island.{TAG:0e00000003000200ffff}\"{TAG:0e000a0002000000} Or you may\ndream of \"{TAG:0e000000030002000100}Someone else's island.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "161",
+      "src": "I understand.{TAG:0e000a00000002002800} Know that you are\nalways welcome here.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Farewell{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002900040000cd0000}Excellent.{TAG:0e000a00000002002800} One moment whilst\nI connect us to the {TAG:0e000000030002000100}internet{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "211",
+      "src": "We are now awash in bits and bytes.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Which of your Slumber Islands would\nyou like to dream of?",
+      "dst": ""
+    },
+    {
+      "label": "212",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Before I forget{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}You may save\nup to three Slumber Islands.{TAG:0e00000004000000}Then if you wish to {TAG:0e000000030002000100}revisit one of\nyour islands{TAG:0e00000003000200ffff}, you need only select it.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Or if you wish to conjure a {TAG:0e000000030002000100}new\nSlumber Island{TAG:0e00000003000200ffff}, simply select an\nempty slot, and it shall be.{TAG:0e00000004000000}Now, as I was saying{TAG:0e006e0000000000}{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}Which of your\nSlumber Islands would you like to\ndream of?",
+      "dst": ""
+    },
+    {
+      "label": "231",
+      "src": "{TAG:0e0028000600040000cd0000}A new Slumber Island?{TAG:0e000a0002000000} Perfect.{TAG:0e000a00000002002800}\nPlease close your eyes and imagine\nan island{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "232",
+      "src": "{TAG:0e0028003100040000cd0000}Gaze through your mind's eye{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nHow large is the island you see?",
+      "dst": ""
+    },
+    {
+      "label": "232_a",
+      "src": "Small.",
+      "dst": ""
+    },
+    {
+      "label": "232_b",
+      "src": "Medium.",
+      "dst": ""
+    },
+    {
+      "label": "232_c",
+      "src": "Large.",
+      "dst": ""
+    },
+    {
+      "label": "232_d",
+      "src": "I see...nothing.",
+      "dst": ""
+    },
+    {
+      "label": "232_01",
+      "src": "Very well.{TAG:0e000a0002000000} Please take a breath and{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nexhale.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Gaze once more through your mind's\neye.{TAG:0e000a0002000000} How large is the island you see?",
+      "dst": ""
+    },
+    {
+      "label": "232_01_a",
+      "src": "Small.",
+      "dst": ""
+    },
+    {
+      "label": "232_01_b",
+      "src": "Medium.",
+      "dst": ""
+    },
+    {
+      "label": "232_01_c",
+      "src": "Large.",
+      "dst": ""
+    },
+    {
+      "label": "232_01_d",
+      "src": "I see...nothing.",
+      "dst": ""
+    },
+    {
+      "label": "233",
+      "src": "Ah.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}A {TAG:0e000000030002000100}small island{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} Cozy, compact,\nsimilar in size to those found on\nMystery Tours.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Is this correct?",
+      "dst": ""
+    },
+    {
+      "label": "233_a",
+      "src": "Yes, that's correct.",
+      "dst": ""
+    },
+    {
+      "label": "233_b",
+      "src": "No, that's wrong.",
+      "dst": ""
+    },
+    {
+      "label": "234",
+      "src": "A {TAG:0e000000030002000100}medium island{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} {TAG:0e0028002500040000cd0000}Larger than a\nMystery Tour island,{TAG:0e000a0001000000} yet smaller than\nthe one you call home.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Correct?",
+      "dst": ""
+    },
+    {
+      "label": "234_a",
+      "src": "Yes, that's correct.",
+      "dst": ""
+    },
+    {
+      "label": "234_b",
+      "src": "No, that's wrong.",
+      "dst": ""
+    },
+    {
+      "label": "235",
+      "src": "You see a {TAG:0e000000030002000100}large island{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} {TAG:0e0028002500040000cd0000}So it is\nsimilar in size to the one on which\nyou live.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Is that correct?",
+      "dst": ""
+    },
+    {
+      "label": "235_a",
+      "src": "Yes, that's correct.",
+      "dst": ""
+    },
+    {
+      "label": "235_b",
+      "src": "No, that's wrong.",
+      "dst": ""
+    },
+    {
+      "label": "236",
+      "src": "{TAG:0e0028000000040000cd0000}Splendid.{TAG:0e000a0002000000} Now to compile your vision\ninto a digital dream.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Which of these\nislands calls clearest to you?",
+      "dst": ""
+    },
+    {
+      "label": "237",
+      "src": "A true beauty{TAG:0e006e0000000000} Now you need only\nto close your eyes.{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}And remember—\nno peeking.",
+      "dst": ""
+    },
+    {
+      "label": "237_01",
+      "src": "{TAG:0e0028003100040000cd0000}Together, we will now dream of your\nSlumber Island{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "238",
+      "src": "{TAG:0e0028000600040000cd0000}I sense such potential{TAG:0e006e0000000000}{TAG:0e000a0002000000} Now we\nneed only whisk ourselves away\nto your new Slumber Island.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you would, please close your eyes.{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}And no peeking—the compiler hates\nbeing watched.",
+      "dst": ""
+    },
+    {
+      "label": "251",
+      "src": "{TAG:0e0028002000040000cd0000}How sad!{TAG:0e000a0002000000} All seemed to be going so\nwell.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Intuition can be such a fickle\nthing.{TAG:0e000a0002000000} If you prefer, we can stop.",
+      "dst": ""
+    },
+    {
+      "label": "251_a",
+      "src": "I'll try again.",
+      "dst": ""
+    },
+    {
+      "label": "251_b",
+      "src": "Let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "252",
+      "src": "{TAG:0e0028002000040000cd0000}How sad!{TAG:0e000a0002000000} All seemed to be going so\nwell.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Intuition can be such a fickle\nthing.{TAG:0e000a0002000000} If you prefer, we can stop.",
+      "dst": ""
+    },
+    {
+      "label": "252_a",
+      "src": "I'll try again.",
+      "dst": ""
+    },
+    {
+      "label": "252_b",
+      "src": "I'll pick another size.",
+      "dst": ""
+    },
+    {
+      "label": "252_c",
+      "src": "Let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028000000040000cd0000}You wish to visit a friend's\nSlumber Island?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Of course.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "Thank you for reading that.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Next,\nto send you on your way, I will need\nto connect to the internet.{TAG:0e000a0002000000} May I?",
+      "dst": ""
+    },
+    {
+      "label": "302_a",
+      "src": "Please do!",
+      "dst": ""
+    },
+    {
+      "label": "302_b",
+      "src": "You may not.",
+      "dst": ""
+    },
+    {
+      "label": "302_01",
+      "src": "To send you on your way,{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}I will first\nneed to connect to the internet.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "We are connected with the world.{TAG:0e000a0002000000}\n{TAG:0e0028002400040000cd0000}How shall I find a Slumber Island\nfor you?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "Find a friend's island.",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "Search by Doze Code.",
+      "dst": ""
+    },
+    {
+      "label": "303_c",
+      "src": "Actually, cancel that.",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "Excellent.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}What is the Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "321",
+      "src": "{TAG:0e0028002900040000cd0000}At the moment,{TAG:0e000a0001000000} the only Slumber\nIsland I can find is being hosted\nby {TAG:0e0073000000020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "321_a",
+      "src": "That's it! Let's go!",
+      "dst": ""
+    },
+    {
+      "label": "321_b",
+      "src": "Please look again.",
+      "dst": ""
+    },
+    {
+      "label": "321_c",
+      "src": "Actually, cancel that.",
+      "dst": ""
+    },
+    {
+      "label": "322",
+      "src": "{TAG:0e0028000600040000cd0000}Thank you for your patience.{TAG:0e000a0002000000} Here\nare the Slumber Islands I found\nhosting guests right now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "323",
+      "src": "Success.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}I hope you enjoy your visit.{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "324",
+      "src": "{TAG:0e0028002600040000cd0000}Do you still wish to find an island\nto visit?",
+      "dst": ""
+    },
+    {
+      "label": "324_a",
+      "src": "Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "324_b",
+      "src": "Look again!",
+      "dst": ""
+    },
+    {
+      "label": "392",
+      "src": "{TAG:0e0028002000040000cd0000}Oh. It appears the host of that\nSlumber Island stopped{TAG:0e006e0000000000}hosting.",
+      "dst": ""
+    },
+    {
+      "label": "392_01",
+      "src": "{TAG:0e0028000b00040000cd0000}I am terribly sorry,{TAG:0e000a0001000000} but I no longer\nseem able to connect you.{TAG:0e000a00000002002800} {TAG:0e0028002700040000cd0000}I am not\nsure what happened.",
+      "dst": ""
+    },
+    {
+      "label": "392_02",
+      "src": "{TAG:0e0028002400040000cd0000}Would you like to search for another\nSlumber Island?",
+      "dst": ""
+    },
+    {
+      "label": "392_02_a",
+      "src": "Yes, I would!",
+      "dst": ""
+    },
+    {
+      "label": "392_02_b",
+      "src": "No, thanks.",
+      "dst": "Thôi, cảm ơn."
+    },
+    {
+      "label": "394",
+      "src": "{TAG:0e0028000b00040000cd0000}Hmm{TAG:0e006e0000000000} It seems the host of that\nSlumber Island is busy at the\nmoment.",
+      "dst": ""
+    },
+    {
+      "label": "394_a",
+      "src": "Try again, please!",
+      "dst": ""
+    },
+    {
+      "label": "394_b",
+      "src": "What does that mean?",
+      "dst": ""
+    },
+    {
+      "label": "394_c",
+      "src": "Maybe later, then.",
+      "dst": ""
+    },
+    {
+      "label": "394_01",
+      "src": "{TAG:0e0028002900040000cd0000}I cannot send you to a Slumber\nIsland while its host is conversing\nor busy working on something.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}If this situation persists, it may be\nsimpler to try again later.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Or you might try contacting them\nanother way,{TAG:0e000a0001000000} then ask them to {TAG:0e000000030002000100}stop\nchatting or close their NookPhone{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "394_02",
+      "src": "Or I could try again{TAG:0e006e0000000000}{TAG:0e0028002400040000cd0000}just in case.",
+      "dst": ""
+    },
+    {
+      "label": "394_02_a",
+      "src": "Yes, please!",
+      "dst": "Vâng, làm ơn!"
+    },
+    {
+      "label": "394_02_b",
+      "src": "I'll try again later.",
+      "dst": ""
+    },
+    {
+      "label": "395",
+      "src": "Sadly,{TAG:0e000a0001000000} {TAG:0e0028002700040000cd0000}I was unable to find a Slumber\nIsland hosting guests.",
+      "dst": ""
+    },
+    {
+      "label": "395_a",
+      "src": "Try again, please!",
+      "dst": ""
+    },
+    {
+      "label": "395_b",
+      "src": "Maybe later, then.",
+      "dst": ""
+    },
+    {
+      "label": "396",
+      "src": "Ah.{TAG:0e000a0002000000} {TAG:0e0028002700040000cd0000}There does not appear to\nbe room for any more guests\non {TAG:0e0073000000020000cd}'s island.",
+      "dst": ""
+    },
+    {
+      "label": "396_a",
+      "src": "Try again, please!",
+      "dst": ""
+    },
+    {
+      "label": "396_b",
+      "src": "Maybe later, then.",
+      "dst": ""
+    },
+    {
+      "label": "396_01",
+      "src": "{TAG:0e0028002900040000cd0000}It seems that only those playing on\nthe Nintendo Switch 2 Edition may\nvisit {TAG:0e0073000000020000cd}'s island.",
+      "dst": ""
+    },
+    {
+      "label": "396_01_a",
+      "src": "Try again, please!",
+      "dst": ""
+    },
+    {
+      "label": "396_01_b",
+      "src": "What do you mean?",
+      "dst": ""
+    },
+    {
+      "label": "396_01_c",
+      "src": "Maybe later, then.",
+      "dst": ""
+    },
+    {
+      "label": "396_02",
+      "src": "{TAG:0e0028002900040000cd0000}It means that the island's host may\nonly invite those who are playing the\n{TAG:0e000000030002000100}Nintendo Switch 2 Edition{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}The host will need to recreate the\ninvitation as a \"{TAG:0e000000030002000100}regular session{TAG:0e00000003000200ffff}\" for\nyou to be able to join them.",
+      "dst": ""
+    },
+    {
+      "label": "396_03",
+      "src": "{TAG:0e0028002400040000cd0000}But I could also simply try again{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "396_03_a",
+      "src": "Yes, please!",
+      "dst": "Vâng, làm ơn!"
+    },
+    {
+      "label": "396_03_b",
+      "src": "I'll try again later.",
+      "dst": ""
+    },
+    {
+      "label": "397",
+      "src": "{TAG:0e0028002000040000cd0000}Oh{TAG:0e006e0000000000} Your Nintendo Switch system's\nfriend list appears to be empty.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Well, once you have registered your\nfriends, I am sure you will have a\nlovely time.",
+      "dst": ""
+    },
+    {
+      "label": "398",
+      "src": "{TAG:0e0028003900040000cd0000}Oh!{TAG:0e000a0002000000} Before we get to that, there are\nsome instructions I am obligated to\nshare.{TAG:0e000a0002000000} Please read them over.",
+      "dst": ""
+    },
+    {
+      "label": "399",
+      "src": "{TAG:0e0028002500040000cd0000}The parent or guardian who set up\nyour system's Parental Controls must\nenable \"Communicating with Others.\"{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Until this setting is changed,{TAG:0e000a0001000000} I will\nnot be able to connect you to your\nfriends' Slumber Islands.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028000b00040000cd0000}Mmm{TAG:0e006e0000000000} It appears the connection\nhas failed.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e0028002600040000cd0000}Shall I try it again?",
+      "dst": ""
+    },
+    {
+      "label": "402_a",
+      "src": "Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "402_b",
+      "src": "No, let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "901",
+      "src": "And thus we have arrived at your\nSlumber Island.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Welcome.",
+      "dst": ""
+    },
+    {
+      "label": "901_01",
+      "src": "{TAG:0e0028002500040000cd0000}Of course, it is worth reiterating that\nSlumber Islands work differently from\nwhat you may be used to.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Once you are out of bed, I will be\nhappy to explain.{TAG:0e000a0002000000} {TAG:0e0028003600040000cd0000}But do take your\ntime.{TAG:0e000a0002000000} You look very comfortable.",
+      "dst": ""
+    },
+    {
+      "label": "902",
+      "src": "And here we are.",
+      "dst": ""
+    },
+    {
+      "label": "902_01",
+      "src": "{TAG:0e0028000600040000cd0000}May your imagination run free.{TAG:0e000a00000002002800}\nPlease enjoy yourself.",
+      "dst": ""
+    },
+    {
+      "label": "951",
+      "src": "Mm!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Are you ready to wake?",
+      "dst": ""
+    },
+    {
+      "label": "951_a",
+      "src": "Yes!",
+      "dst": "Đúng vậy!"
+    },
+    {
+      "label": "951_b",
+      "src": "Not yet.",
+      "dst": ""
+    },
+    {
+      "label": "952",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} You still have an invitation open\nfor this Slumber Island.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} I must close\nit before I wake you.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Shall I?",
+      "dst": ""
+    },
+    {
+      "label": "952_a",
+      "src": "Yes!",
+      "dst": "Đúng vậy!"
+    },
+    {
+      "label": "952_b",
+      "src": "Not yet.",
+      "dst": ""
+    },
+    {
+      "label": "955",
+      "src": "{TAG:0e0028000600040000cd0000}Excellent.{TAG:0e000a0002000000} All is ready, then.{TAG:0e000a0002000000} You need\nonly close your eyes{TAG:0e006e0000000000}and relax{TAG:0e006e0000000000}{TAG:0e000a000800040028000000}",
+      "dst": ""
+    },
+    {
+      "label": "956",
+      "src": "{TAG:0e0028002500040000cd0000}Thus we part ways for now.{TAG:0e000a00000002002800} I am sure\nwe will see each other again soon{TAG:0e006e0000000000}{TAG:0e000a00080004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "961",
+      "src": "Of course.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Please enjoy yourself.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028002600040000cd0000}How may I assist you?",
+      "dst": ""
+    },
+    {
+      "label": "1001_a",
+      "src": "Invite others.",
+      "dst": ""
+    },
+    {
+      "label": "1001_b",
+      "src": "Name this island.",
+      "dst": ""
+    },
+    {
+      "label": "1001_c",
+      "src": "I need information.",
+      "dst": ""
+    },
+    {
+      "label": "1001_d",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028002600040000cd0000}How may I assist you?",
+      "dst": ""
+    },
+    {
+      "label": "1002_a",
+      "src": "Check my host status.",
+      "dst": ""
+    },
+    {
+      "label": "1002_b",
+      "src": "Name this island.",
+      "dst": ""
+    },
+    {
+      "label": "1002_c",
+      "src": "I need information.",
+      "dst": ""
+    },
+    {
+      "label": "1002_d",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028002600040000cd0000}How may I assist you?",
+      "dst": ""
+    },
+    {
+      "label": "1003_a",
+      "src": "Invite others.",
+      "dst": ""
+    },
+    {
+      "label": "1003_b",
+      "src": "Rename this island.",
+      "dst": ""
+    },
+    {
+      "label": "1003_c",
+      "src": "I need information.",
+      "dst": ""
+    },
+    {
+      "label": "1003_d",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "1004",
+      "src": "{TAG:0e0028002600040000cd0000}How may I assist you?",
+      "dst": ""
+    },
+    {
+      "label": "1004_a",
+      "src": "Check my host status.",
+      "dst": ""
+    },
+    {
+      "label": "1004_b",
+      "src": "Rename this island.",
+      "dst": ""
+    },
+    {
+      "label": "1004_c",
+      "src": "I need information.",
+      "dst": ""
+    },
+    {
+      "label": "1004_d",
+      "src": "I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "1011",
+      "src": "{TAG:0e0028000600040000cd0000}And here we are.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If you need advice about how these\nislands differ from those you may be\nused to, please let me know.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}With that, I shall cease bothering\nyou.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Please enjoy yourself!",
+      "dst": ""
+    },
+    {
+      "label": "1100",
+      "src": "I will be here should I be needed.",
+      "dst": ""
+    },
+    {
+      "label": "1101",
+      "src": "Remember that whenever you are\nready to wake,{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}you need only make\nyourself cozy in bed.",
+      "dst": ""
+    },
+    {
+      "label": "1102",
+      "src": "Certainly.{TAG:0e000a00000002002800} Well, you have guests, so\nI will not keep you from them.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Enjoy!",
+      "dst": ""
+    },
+    {
+      "label": "1999",
+      "src": "Hm{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "{TAG:0e0028000200040000cd0000}A name!{TAG:0e000a00000002002800} Naturally—a thing cannot\nhave meaning if it lacks a name.{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}What shall it be called?",
+      "dst": ""
+    },
+    {
+      "label": "2001_01",
+      "src": "A new name?{TAG:0e000a00000002002800} Of course.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}What shall\nits name become?",
+      "dst": ""
+    },
+    {
+      "label": "2002",
+      "src": "{TAG:0e0028000700040000cd0000}Excellent.{TAG:0e000a0002000000} From now on, it will be\nknown as {TAG:0e006e0021000000}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}With that done,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}I hope you enjoy\nyour time on {TAG:0e006e0021000000}.",
+      "dst": ""
+    },
+    {
+      "label": "2003",
+      "src": "{TAG:0e0028002000040000cd0000}Oh.{TAG:0e000a0002000000} Perhaps another time, then.",
+      "dst": ""
+    },
+    {
+      "label": "2051",
+      "src": "{TAG:0e0028002500040000cd0000}なるほど{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}ちなみに{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e000000000008000200040057307e30}島の{TAG:0e00000000000600020002008830}読み{TAG:0e00000000000800020004004b305f30}方は、{TAG:0e000a0001000000}{TAG:0e0028002900040000cd0000}{TAG:0e0073000200020000cd}{TAG:0e000000000008000200040057307e30}島、{TAG:0e000a0002000000}\n{TAG:0e0073000200020000cd}{TAG:0e000000000008000200040058307e30}島、{TAG:0e000a0002000000}\n{TAG:0e0073000200020000cd}{TAG:0e000000000008000200040068304630}島の{TAG:0e000a0002000000}　{TAG:0e0028002600040000cd0000}どれになさるの？",
+      "dst": ""
+    },
+    {
+      "label": "2051_a",
+      "src": "{TAG:0e0073000200020000cd}しま",
+      "dst": ""
+    },
+    {
+      "label": "2051_b",
+      "src": "{TAG:0e0073000200020000cd}じま",
+      "dst": ""
+    },
+    {
+      "label": "2051_c",
+      "src": "{TAG:0e0073000200020000cd}とう",
+      "dst": ""
+    },
+    {
+      "label": "2052",
+      "src": "ちなみにですが、\n{TAG:0e000000000008000200040057307e30}島の{TAG:0e00000000000600020002005830}字は、{TAG:0e000a0001000000}{TAG:0e0073000200020000cd}섬、{TAG:0e000a0001000000}\n{TAG:0e0073000200020000cd}도、{TAG:0e0028002600040000cd0000}どっちになさいます？",
+      "dst": ""
+    },
+    {
+      "label": "2052_a",
+      "src": "섬",
+      "dst": ""
+    },
+    {
+      "label": "2052_b",
+      "src": "도",
+      "dst": ""
+    },
+    {
+      "label": "3001",
+      "src": "{TAG:0e0028000600040000cd0000}So curious!{TAG:0e000a0002000000} Or at least, I presume so.{TAG:0e000a00000002002800}\nWould you like to know more about\nwhat you can do on Slumber Islands?",
+      "dst": ""
+    },
+    {
+      "label": "3001_a",
+      "src": "Yes, please!",
+      "dst": "Vâng, làm ơn!"
+    },
+    {
+      "label": "3001_b",
+      "src": "Just saying hello.",
+      "dst": ""
+    },
+    {
+      "label": "3001_01",
+      "src": "{TAG:0e0028000600040000cd0000}Ah!{TAG:0e000a0002000000} How kind.{TAG:0e000a00000002002800} Hello to you as well.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}But please do not mind me.{TAG:0e000a0002000000} Go forth\nand have fun.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh, and if you want to know more\nabout what you may do here, merely\ntell me, \"{TAG:0e000000030002000100}I need information.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "3002",
+      "src": "{TAG:0e0028002600040000cd0000}How may I inform you?",
+      "dst": ""
+    },
+    {
+      "label": "3002_a",
+      "src": "What can I do here?",
+      "dst": ""
+    },
+    {
+      "label": "3002_b",
+      "src": "How do I save?",
+      "dst": ""
+    },
+    {
+      "label": "3002_c",
+      "src": "Playing with others.",
+      "dst": ""
+    },
+    {
+      "label": "3002_d",
+      "src": "This island's name.",
+      "dst": ""
+    },
+    {
+      "label": "3002_e",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "3003",
+      "src": "{TAG:0e0028002600040000cd0000}Is there anything else I may assist\nyou with?",
+      "dst": ""
+    },
+    {
+      "label": "3003_a",
+      "src": "What can I do here?",
+      "dst": ""
+    },
+    {
+      "label": "3003_b",
+      "src": "How do I save?",
+      "dst": ""
+    },
+    {
+      "label": "3003_c",
+      "src": "Playing with others.",
+      "dst": ""
+    },
+    {
+      "label": "3003_d",
+      "src": "This island's name.",
+      "dst": ""
+    },
+    {
+      "label": "3003_e",
+      "src": "That's all for now.",
+      "dst": ""
+    },
+    {
+      "label": "3011",
+      "src": "Many things!{TAG:0e000a0002000000} Which of such things\nshall I tell you about?",
+      "dst": ""
+    },
+    {
+      "label": "3011_a",
+      "src": "Decorating.",
+      "dst": ""
+    },
+    {
+      "label": "3011_b",
+      "src": "My pockets.",
+      "dst": ""
+    },
+    {
+      "label": "3011_c",
+      "src": "Housing.",
+      "dst": ""
+    },
+    {
+      "label": "3011_d",
+      "src": "Construction.",
+      "dst": ""
+    },
+    {
+      "label": "3011_e",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "3012",
+      "src": "{TAG:0e0028002600040000cd0000}Are there any other topics in need of\nelucidation?{TAG:0e000a0002000000} You need only ask.",
+      "dst": ""
+    },
+    {
+      "label": "3012_a",
+      "src": "Decorating.",
+      "dst": ""
+    },
+    {
+      "label": "3012_b",
+      "src": "My pockets.",
+      "dst": ""
+    },
+    {
+      "label": "3012_c",
+      "src": "Housing.",
+      "dst": ""
+    },
+    {
+      "label": "3012_d",
+      "src": "Construction.",
+      "dst": ""
+    },
+    {
+      "label": "3012_e",
+      "src": "I'm OK now.",
+      "dst": ""
+    },
+    {
+      "label": "3013",
+      "src": "{TAG:0e0028002500040000cd0000}If you need advice about how these\nislands differ from those you may be\nused to, I would be happy to help.",
+      "dst": ""
+    },
+    {
+      "label": "3013_a",
+      "src": "Decorating.",
+      "dst": ""
+    },
+    {
+      "label": "3013_b",
+      "src": "My pockets.",
+      "dst": ""
+    },
+    {
+      "label": "3013_c",
+      "src": "Housing.",
+      "dst": ""
+    },
+    {
+      "label": "3013_d",
+      "src": "Construction.",
+      "dst": ""
+    },
+    {
+      "label": "3013_e",
+      "src": "I think I've got it.",
+      "dst": ""
+    },
+    {
+      "label": "3021",
+      "src": "{TAG:0e0028002900040000cd0000}Thanks to the wonder that is the\ninternet,{TAG:0e000a0002000000} experiences had on this\nisland are saved automatically.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If a {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}is in the upper right,{TAG:0e000a0001000000} it means\nthe island is saving,{TAG:0e000a0002000000} {TAG:0e0028002700040000cd0000}and you should\navoid touching the POWER Button!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Saving also occurs when you sleep\non a bed {TAG:0e0028002500040000cd0000}and when you wake up.",
+      "dst": ""
+    },
+    {
+      "label": "3022",
+      "src": "{TAG:0e0028000600040000cd0000}Friends and acquaintances can be\ninvited to visit this island through\nthe internet.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Invitations can be limited to friends,{TAG:0e000a0002000000}\nor a Doze Code may be created,\nwhich can be shared with others.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Whenever you wish to invite guests\nto your island, merely say to me,\n{TAG:0e0028002400040000cd0000}\"{TAG:0e000000030002000100}Invite others.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "3023",
+      "src": "This island has yet to be named.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}But\nif you have one in mind, say to me,\n\"{TAG:0e000000030002000100}Name this island.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "3023_01",
+      "src": "{TAG:0e0028000600040000cd0000}At the moment, the name of this\nisland is {TAG:0e006e0021000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}While I adore this name,{TAG:0e000a0002000000} if you have a\nbetter one in mind, just say to me,\n\"{TAG:0e000000030002000100}Rename this island.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "3031",
+      "src": "{TAG:0e0028002500040000cd0000}Ah yes, decorating!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}On Slumber Islands, you may set any\nitem you have at home—be it a tree,\nfurniture, or flowers—by pressing {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Be aware that items taken while here\nwill not go into your pockets,{TAG:0e000a0002000000} though\nyou can bring them back out with {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "3032",
+      "src": "{TAG:0e0028002500040000cd0000}A set of common tools is already in\nyour pockets.{TAG:0e000a0002000000} Simply press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to\nswitch to {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, then press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "3033",
+      "src": "{TAG:0e0028000000040000cd0000}On this Slumber Island is a house\nmirroring the size of the one you\nhave in the real world.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You may redecorate its interior as\nyou please,{TAG:0e000a0002000000} though some features\nare disabled while you have guests.",
+      "dst": ""
+    },
+    {
+      "label": "3033_01",
+      "src": "{TAG:0e0028000600040000cd0000}You are welcome to redecorate the\nhouse on this island as you please.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You should know, however,{TAG:0e000a0002000000} that while\nin the same room as someone else,\nsome options may be disabled.",
+      "dst": ""
+    },
+    {
+      "label": "3034",
+      "src": "{TAG:0e0028002900040000cd0000}Pressing {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to switch to {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} will let\nyou place fences,{TAG:0e000a0001000000} while switching\nto {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}lets you landscape.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You may use any fencing you have\nat home and any landscaping\nfeatures you are permitted for.",
+      "dst": ""
+    },
+    {
+      "label": "3035",
+      "src": "{TAG:0e0028002500040000cd0000}For larger projects,{TAG:0e000a0001000000} such as moving\na house or building bridges and\ninclines,{TAG:0e000a0002000000} please speak to {TAG:0e000000030002000300}Lloid{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "3035_01",
+      "src": "{TAG:0e0028002900040000cd0000}Larger projects,{TAG:0e000a0002000000} like moving a house\nand building a bridge or incline,{TAG:0e000a0002000000} can\nonly be done by the {TAG:0e000000030002000100}island's host{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "4006",
+      "src": "Of course.{TAG:0e000a0002000000} It will be just a moment{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "4011",
+      "src": "{TAG:0e0028002600040000cd0000}Should this be a {TAG:0e000000030002000100}regular session\n{TAG:0e00000003000200ffff}or a {TAG:0e000000030002000100}12-player session{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "4011_a",
+      "src": "Regular session.",
+      "dst": ""
+    },
+    {
+      "label": "4011_b",
+      "src": " 12-player session.",
+      "dst": ""
+    },
+    {
+      "label": "4011_c",
+      "src": "What's the difference?",
+      "dst": ""
+    },
+    {
+      "label": "4011_d",
+      "src": "Actually, let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "4011_01",
+      "src": "{TAG:0e0028002500040000cd0000}Understood.{TAG:0e000a0002000000} A regular session.",
+      "dst": ""
+    },
+    {
+      "label": "4011_02",
+      "src": "{TAG:0e0028002500040000cd0000}Understood.{TAG:0e000a0002000000} A 12-player session.{TAG:0e000a00000002002800}\nI will only invite those playing the\n{TAG:0e000000030002000100}Nintendo Switch 2 Edition{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "4012",
+      "src": "{TAG:0e0028002400040000cd0000}And how would you like your guests\nto join you?",
+      "dst": ""
+    },
+    {
+      "label": "4012_a",
+      "src": "Invite friends.",
+      "dst": ""
+    },
+    {
+      "label": "4012_b",
+      "src": "Invite Best Friends.",
+      "dst": ""
+    },
+    {
+      "label": "4012_c",
+      "src": "Create a Doze Code.",
+      "dst": ""
+    },
+    {
+      "label": "4012_d",
+      "src": "Never mind. Let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "4013",
+      "src": "{TAG:0e0028002400040000cd0000}And how would you like your guests\nto join you?",
+      "dst": ""
+    },
+    {
+      "label": "4013_a",
+      "src": "Invite friends.",
+      "dst": ""
+    },
+    {
+      "label": "4013_b",
+      "src": "Create a Doze Code.",
+      "dst": ""
+    },
+    {
+      "label": "4013_c",
+      "src": "Never mind. Let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "4014",
+      "src": "{TAG:0e0028002900040000cd0000}Unless I am mistaken,{TAG:0e000a0002000000} this is your\nfirst time inviting guests to a\nSlumber Island using a Doze Code.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}It is very simple.{TAG:0e000a0002000000} Once the invitation\nis prepared, I will then generate a\n{TAG:0e000000030002000100}5-character Doze Code{TAG:0e00000003000200ffff} for you.{TAG:0e00000004000000}Share this Doze Code with those you\nwish to invite, and have them {TAG:0e000000030002000100}seek to{TAG:0e00000003000200ffff}\n{TAG:0e0028002400040000cd0000}{TAG:0e000000030002000100}visit another's island{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Also, be aware that a new Doze Code\nis made each time an invitation is set\nup.{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Data is such a fickle thing{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "4015",
+      "src": "{TAG:0e0028002600040000cd0000}Would you like to limit who can use\nthis Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "4015_a",
+      "src": "Friends only.",
+      "dst": ""
+    },
+    {
+      "label": "4015_b",
+      "src": "Best Friends only.",
+      "dst": ""
+    },
+    {
+      "label": "4015_c",
+      "src": "Anyone is welcome.",
+      "dst": ""
+    },
+    {
+      "label": "4016",
+      "src": "{TAG:0e0028002600040000cd0000}Would you like to limit who can use\nthis Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "4016_a",
+      "src": "Friends only.",
+      "dst": ""
+    },
+    {
+      "label": "4016_b",
+      "src": "Anyone is welcome.",
+      "dst": ""
+    },
+    {
+      "label": "4017",
+      "src": "{TAG:0e0028003900040000cd0000}That choice may result in strangers\nvisiting your island.{TAG:0e000a00000002002800} Are you sure?",
+      "dst": ""
+    },
+    {
+      "label": "4017_a",
+      "src": "I'm sure!",
+      "dst": ""
+    },
+    {
+      "label": "4017_b",
+      "src": "Only invite friends.",
+      "dst": ""
+    },
+    {
+      "label": "4017_c",
+      "src": "Actually, let's stop.",
+      "dst": ""
+    },
+    {
+      "label": "4021",
+      "src": "{TAG:0e0028000600040000cd0000}Excellent.{TAG:0e000a0002000000} In that case, all is ready.",
+      "dst": ""
+    },
+    {
+      "label": "4022",
+      "src": "The Doze Code for this session is\n{TAG:0e000000030002000100}{TAG:0e006e0019000000}{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}Invitees may use it to visit\nby asking to visit another's island.",
+      "dst": ""
+    },
+    {
+      "label": "4501",
+      "src": "{TAG:0e0028002000040000cd0000}Oh{TAG:0e006e0000000000} Your Nintendo Switch system's\nfriend list appears to be empty.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Well, once you have registered your\nfriends, I am sure you will have a\nlovely time.",
+      "dst": ""
+    },
+    {
+      "label": "4511",
+      "src": "{TAG:0e0028003900040000cd0000}Oh!{TAG:0e000a0002000000} Before we get to that, there are\nsome instructions I am obligated to\nshare.{TAG:0e000a0002000000} Please read them over.",
+      "dst": ""
+    },
+    {
+      "label": "4512",
+      "src": "Thank you for reading that. {TAG:0e0028002600040000cd0000}Shall\nI set up the invite now?",
+      "dst": ""
+    },
+    {
+      "label": "4512_a",
+      "src": "Yes, please!",
+      "dst": "Vâng, làm ơn!"
+    },
+    {
+      "label": "4512_b",
+      "src": "No. We should stop.",
+      "dst": ""
+    },
+    {
+      "label": "4521",
+      "src": "{TAG:0e0028001200040000cd0000}The parent or guardian who set up\nyour system's Parental Controls must\nenable \"Communicating with Others.\"{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Once this setting is enabled, I will be\nmore than happy to help you invite\nothers here.",
+      "dst": ""
+    },
+    {
+      "label": "4531",
+      "src": "{TAG:0e0028000b00040000cd0000}{TAG:0e000000020002004b00}Oh dear{TAG:0e006e0000000000} How do I put this delicately{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}It seems that the contents of your\npassport may be in violation of\nNintendo's Community Guidelines.{TAG:0e00000004000000}This means that those who see your\npassport while playing online may\nbecome a bit{TAG:0e006e0000000000}{TAG:0e0028003a00040000cd0000}uncomfortable.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I must ask that you update your\npassport before we proceed.{TAG:0e000a00000002002800} Please\nsee me again once this is done.",
+      "dst": ""
+    },
+    {
+      "label": "4541",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Aha!{TAG:0e000a00000002002800} How special!{TAG:0e000a0002000000} It seems this is\nyour first time playing with a friend.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}May I present the \"{TAG:0e000000030002000100}Best Friends List{TAG:0e00000003000200ffff}\"\nNookPhone app.{TAG:0e000a00000002002800} It works whether\nyou are dreaming or awake.",
+      "dst": ""
+    },
+    {
+      "label": "4541_01",
+      "src": "{TAG:0e0028002400040000cd0000}Would you take out your NookPhone\nso I can install it for you?",
+      "dst": ""
+    },
+    {
+      "label": "4542",
+      "src": "{TAG:0e0028002500040000cd0000}There.{TAG:0e000a0002000000} The app itself should be able\nto tell you everything you need to\nknow.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}And tell your friends!",
+      "dst": ""
+    },
+    {
+      "label": "4551",
+      "src": "{TAG:0e0028002000040000cd0000}Interesting!{TAG:0e000a00000002002800} Somehow, I only just\nnoticed that you are playing the\nNintendo Switch 2 Edition.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}In that case,{TAG:0e000a0001000000} you should know what\nmakes the Nintendo Switch 2 Edition\nspecial.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Take a look.",
+      "dst": ""
+    },
+    {
+      "label": "4552",
+      "src": "There are some things that make the\nNintendo Switch 2 Edition different.{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Take a look.",
+      "dst": ""
+    },
+    {
+      "label": "5001",
+      "src": "{TAG:0e0028000000040000cd0000}The invitation for your {TAG:0e000000030002000100}friends{TAG:0e00000003000200ffff} to join\nyou here is ongoing.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Would you like\nto cancel it?",
+      "dst": ""
+    },
+    {
+      "label": "5001_a",
+      "src": "Cancel the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5001_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5002",
+      "src": "{TAG:0e0028000000040000cd0000}You have an ongoing invitation out\nto your {TAG:0e000000030002000100}Best Friends{TAG:0e00000003000200ffff} to join you here.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Would you like to cancel it?",
+      "dst": ""
+    },
+    {
+      "label": "5002_a",
+      "src": "Cancel the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5002_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5003",
+      "src": "{TAG:0e0028000000040000cd0000}You have an active {TAG:0e000000030002000100}Doze Code{TAG:0e00000003000200ffff} that\nallows anyone to find their way here.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Would you like assistance with it?",
+      "dst": ""
+    },
+    {
+      "label": "5003_a",
+      "src": "Cancel the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5003_b",
+      "src": "What's my Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "5003_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5004",
+      "src": "{TAG:0e0028000000040000cd0000}You have an active Doze Code for\nbringing your {TAG:0e000000030002000100}friends{TAG:0e00000003000200ffff} here.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Would\nyou like assistance with it?",
+      "dst": ""
+    },
+    {
+      "label": "5004_a",
+      "src": "Cancel the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5004_b",
+      "src": "What's my Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "5004_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5005",
+      "src": "{TAG:0e0028000000040000cd0000}You have an active Doze Code for\nbringing your {TAG:0e000000030002000100}Best Friends{TAG:0e00000003000200ffff} here.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Would you like assistance with it?",
+      "dst": ""
+    },
+    {
+      "label": "5005_a",
+      "src": "Cancel the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5005_b",
+      "src": "What's my Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "5005_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5011",
+      "src": "{TAG:0e0028000000040000cd0000}You have company visiting, and you\nhave an active invitation.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}May I\nhelp you?",
+      "dst": ""
+    },
+    {
+      "label": "5011_a",
+      "src": "Suspend the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5011_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5012",
+      "src": "{TAG:0e0028000000040000cd0000}You have company visiting, and you\nhave an active invitation.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}May I\nhelp you?",
+      "dst": ""
+    },
+    {
+      "label": "5012_a",
+      "src": "Suspend the invitation.",
+      "dst": ""
+    },
+    {
+      "label": "5012_b",
+      "src": "What's my Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "5012_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5021",
+      "src": "{TAG:0e0028000000040000cd0000}You no longer have any guests\nvisiting, and your invitation is\nclosed.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}How might I assist you?",
+      "dst": ""
+    },
+    {
+      "label": "5021_a",
+      "src": "Reopen the invite.",
+      "dst": ""
+    },
+    {
+      "label": "5021_b",
+      "src": "I'll play alone.",
+      "dst": ""
+    },
+    {
+      "label": "5021_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5022",
+      "src": "{TAG:0e0028000000040000cd0000}You no longer have any guests\nvisiting, and your invitation is\nclosed.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}How might I assist you?",
+      "dst": ""
+    },
+    {
+      "label": "5022_a",
+      "src": "Reopen the invite.",
+      "dst": ""
+    },
+    {
+      "label": "5022_b",
+      "src": "I'll play alone.",
+      "dst": ""
+    },
+    {
+      "label": "5022_c",
+      "src": "What's my Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "5022_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5031",
+      "src": "{TAG:0e0028000000040000cd0000}You currently have guests visiting,\nthough no more visitors are being\nadmitted.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}How may I help you?",
+      "dst": ""
+    },
+    {
+      "label": "5031_a",
+      "src": "Reopen the invite.",
+      "dst": ""
+    },
+    {
+      "label": "5031_b",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5032",
+      "src": "{TAG:0e0028000000040000cd0000}You currently have guests visiting,\nthough no more visitors are being\nadmitted.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}How may I help you?",
+      "dst": ""
+    },
+    {
+      "label": "5032_a",
+      "src": "Reopen the invite.",
+      "dst": ""
+    },
+    {
+      "label": "5032_b",
+      "src": "What's my Doze Code?",
+      "dst": ""
+    },
+    {
+      "label": "5032_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "5101",
+      "src": "Certainly.{TAG:0e000a0002000000} No one else will be invited.",
+      "dst": ""
+    },
+    {
+      "label": "5102",
+      "src": "If you wish to resume inviting guests,{TAG:0e000a0001000000}\n{TAG:0e0028002400040000cd0000}please let me know!",
+      "dst": ""
+    },
+    {
+      "label": "5111",
+      "src": "Very well.{TAG:0e000a0002000000} No more guests will arrive.{TAG:0e000a0001000000}\n{TAG:0e0028002400040000cd0000}However, those who are already here\nare free to stay.",
+      "dst": ""
+    },
+    {
+      "label": "5112",
+      "src": "{TAG:0e0028002400040000cd0000}Of course!{TAG:0e000a0002000000} I will reopen the invitation\nimmediately.",
+      "dst": ""
+    },
+    {
+      "label": "5113",
+      "src": "{TAG:0e0028002500040000cd0000}The Doze Code for this session is\n{TAG:0e000000030002000100}{TAG:0e006e0019000000}{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} Your invitees may visit\nby asking to {TAG:0e0028002400040000cd0000}visit another island.",
+      "dst": ""
+    },
+    {
+      "label": "5114",
+      "src": "Ah, of course.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}If you need anything,\nplease let me know.",
+      "dst": ""
+    }
+  ]
+}

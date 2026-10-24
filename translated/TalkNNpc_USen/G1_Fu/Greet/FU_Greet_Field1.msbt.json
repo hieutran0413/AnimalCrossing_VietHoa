@@ -1,0 +1,76 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Greet/FU_Greet_Field1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Good morning!{TAG:0e000a0003000000} And here's hoping\nit'll be a good day,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000101}",
+      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi sáng!{TAG:0e000a0003000000} And here's hoping\nit'll be a good day,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000101}"
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Good afternoon,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Nice running into you,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Good evening to you!{TAG:0e000a0003000000} Don't you\nlove an evening walk, {TAG:0e000a0002000000}{TAG:0e006e0005000000}?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000200040000cd0000}How's your day going,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e000a000f0002000101}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000200040000cd0000}Well, hello,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000200040000cd0000}So happy to see you,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000200040000cd0000}Hi, {TAG:0e006e0003000000},{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0003000000}.{TAG:0e000a0003000000} How are\nthings,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000200040000cd0000}Great to see you, {TAG:0e006e0003000000},{TAG:0e000a0002000000}\n{TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e000e000000}Oh,{TAG:0e000a0002000000} it's {TAG:0e006e0003000000}{TAG:0f006e000e00}!\n{TAG:0e000a0002000000}{TAG:0e000a0003000000}Glad to see you.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e000e000000}{TAG:0e00320003000000}{TAG:0e006e0003000000}{TAG:0f006e000e00}!{TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}\nHow are you,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028002200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e000e000000}{TAG:0e00320003000000}{TAG:0e006e0003000000},{TAG:0e000a0002000000} hey{TAG:0f006e000e00}!{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Nice to see you!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

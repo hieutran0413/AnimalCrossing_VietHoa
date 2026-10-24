@@ -1,0 +1,406 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "man/SP_man_WherearenOffice.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "004",
+      "src": "You can pay later{TAG:0e00960005000000}since you only\nhave one item.{TAG:0e000a00000002002800} Do you want to make\nthe purchase?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please!",
+      "dst": "{TAG:0e0028002500040000cd0000}Vâng, làm ơn!"
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": "{TAG:0e0028002700040000cd0000}Thôi, cảm ơn."
+    },
+    {
+      "label": "005",
+      "src": "Your pockets{TAG:0e00960005000000}{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}are very full.{TAG:0e000a00000002002800} You can\nstore items in the cabinet{TAG:0e00960005000000}on the\nsecond floor.{TAG:0e000a00000002002800} If you want.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "Those{TAG:0e00960005000000}are {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}souvenir chocolates{TAG:0e00000003000200ffff}.\nThey are sweet. {TAG:0e000a0002000000}And yummy.{TAG:0e000a0002000000}\nA truly great gift{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "Hello{TAG:0e00960005000000}{TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I really appreciate your business{TAG:0e00960005000000}{TAG:0e000a00000002002800}\nYou're one of our best customers.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Just let me know{TAG:0e00960005000000}if you ever want\nto place a special order.{TAG:0e0028000000040000cd0000}{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I can help\nyou with that!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e00960005000000}I have news.{TAG:0e00000004000000}We've started{TAG:0e00960005000000}{TAG:0e000a0002000000}a new service.{TAG:0e00000004000000}{TAG:0e000000030002000100}{TAG:0e0028002500040000cd0000}{TAG:0e00000003000200ffff}Employees of {TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff}{TAG:0e00960005000000}\ncan pay for their purchases later{TAG:0e00960005000000}{TAG:0e000a0002000000}\nif they don't have enough Poki.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}So{TAG:0e00960005000000}just let me know if you're\ninterested{TAG:0e00960005000000}in anything.",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028002500040000cd0000}OK! {TAG:0e000a0002000000}Please be sure to pay{TAG:0e00960005000000}at\nanother time, please.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e00960005000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}OK.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e00960005000000}{TAG:0e000a0002000000}Morning.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e00960005000000}{TAG:0e000a0002000000}Hello.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e00960005000000}{TAG:0e000a0002000000}Evening.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e00960005000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000}Morning{TAG:0e00960005000000}{TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e00960005000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000}Hi{TAG:0e00960005000000}{TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e00960005000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000}Evening{TAG:0e00960005000000}{TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "120",
+      "src": "{TAG:0e00960005000000}{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "121",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "121_01",
+      "src": "{TAG:0e0028000600040000cd0000}You're{TAG:0e00960005000000}{TAG:0e000a0002000000}looking prepared today.",
+      "dst": ""
+    },
+    {
+      "label": "121_02",
+      "src": "Don't overwork{TAG:0e00960005000000}{TAG:0e0028002500040000cd0000}yourself, OK?",
+      "dst": ""
+    },
+    {
+      "label": "122",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "122_01",
+      "src": "Are you{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}{TAG:0e00960005000000}getting used to the job?",
+      "dst": ""
+    },
+    {
+      "label": "122_02",
+      "src": "The shop items change{TAG:0e00960005000000}{TAG:0e000a0002000000}every day.",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "123_01",
+      "src": "{TAG:0e0028000600040000cd0000}Let's work hard today{TAG:0e00960005000000}too.",
+      "dst": ""
+    },
+    {
+      "label": "123_02",
+      "src": "I recommend{TAG:0e00960005000000}{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}all of the items.",
+      "dst": ""
+    },
+    {
+      "label": "141",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "141_01",
+      "src": "{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "141_02",
+      "src": "{TAG:0e00960005000000}{TAG:0e000a0002000000}Are you working right now?",
+      "dst": ""
+    },
+    {
+      "label": "141_03",
+      "src": "{TAG:0e00960005000000}{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Good luck.",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "151_a",
+      "src": "...Can I order a thing?",
+      "dst": ""
+    },
+    {
+      "label": "151_b",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "152",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "152_a",
+      "src": "I'd like to pay...",
+      "dst": ""
+    },
+    {
+      "label": "152_b",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "153",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "153_a",
+      "src": "...Can I order a thing?",
+      "dst": ""
+    },
+    {
+      "label": "153_b",
+      "src": "I'd like to pay...",
+      "dst": ""
+    },
+    {
+      "label": "153_c",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "154",
+      "src": "{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "162",
+      "src": "Thank you{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "171",
+      "src": "{TAG:0e0028002500040000cd0000}Oh.{TAG:0e000a0002000000} You're paying{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "172",
+      "src": "{TAG:0e00960005000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thanks.",
+      "dst": ""
+    },
+    {
+      "label": "173",
+      "src": "{TAG:0e0028002000040000cd0000}Oh{TAG:0e00960005000000}{TAG:0e000a00000002002800} You paid{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} the full amount.{TAG:0e00000004000000}If you don't have enough in the\nfuture{TAG:0e00960005000000}{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}you can always use this\nservice again.",
+      "dst": ""
+    },
+    {
+      "label": "174",
+      "src": "{TAG:0e00960005000000}Well then.{TAG:0e000a0002000000} See you{TAG:0e00960005000000}later.",
+      "dst": ""
+    },
+    {
+      "label": "191",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "191_a",
+      "src": "Let's dance!",
+      "dst": ""
+    },
+    {
+      "label": "191_b",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "192",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "192_a",
+      "src": "...Can I order a thing?",
+      "dst": ""
+    },
+    {
+      "label": "192_b",
+      "src": "Let's dance!",
+      "dst": ""
+    },
+    {
+      "label": "192_c",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "193",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "193_a",
+      "src": "I'd like to pay...",
+      "dst": ""
+    },
+    {
+      "label": "193_b",
+      "src": "Let's dance!",
+      "dst": ""
+    },
+    {
+      "label": "193_c",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "194",
+      "src": "What's up{TAG:0e00960005000000}my friend?",
+      "dst": ""
+    },
+    {
+      "label": "194_a",
+      "src": "...Can I order a thing?",
+      "dst": ""
+    },
+    {
+      "label": "194_b",
+      "src": "I'd like to pay...",
+      "dst": ""
+    },
+    {
+      "label": "194_c",
+      "src": "Let's dance!",
+      "dst": ""
+    },
+    {
+      "label": "194_d",
+      "src": "...",
+      "dst": ""
+    },
+    {
+      "label": "199",
+      "src": "{TAG:0e0028001b00040000cd0000}Wurf!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e000a0004000000} OK{TAG:0e00960005000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}let's all go together.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "303_01",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "303_02",
+      "src": "I believe you{TAG:0e0028002500040000cd0000}{TAG:0e00960005000000}{TAG:0e000a00000002002800}will do well.",
+      "dst": ""
+    },
+    {
+      "label": "303_03",
+      "src": "Say hello to {TAG:0e000000030002000300}Niko{TAG:0e00000003000200ffff}{TAG:0e00960005000000}{TAG:0e000a00000002002800}for me.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "305_01",
+      "src": "{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "305_02",
+      "src": "Will you please{TAG:0e00960005000000}{TAG:0e000a00000002002800}help {TAG:0e000000030002000300}Niko {TAG:0e00000003000200ffff}for me?",
+      "dst": ""
+    },
+    {
+      "label": "305_03",
+      "src": "Say hello to {TAG:0e000000030002000300}Niko{TAG:0e00000003000200ffff}{TAG:0e00960005000000}{TAG:0e000a00000002002800}for me.",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "306_01",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "306_02",
+      "src": "Nice{TAG:0e00960005000000}{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I'm pleased.",
+      "dst": ""
+    },
+    {
+      "label": "308",
+      "src": "Thank you{TAG:0e00960005000000}{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}for earlier.",
+      "dst": ""
+    },
+    {
+      "label": "309",
+      "src": "We should listen to sounds together\nagain sometime{TAG:0e00960005000000}{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} I enjoy that time\nwith you.",
+      "dst": ""
+    },
+    {
+      "label": "310",
+      "src": "I hope you find it peaceful{TAG:0e00960005000000}{TAG:0e000a00000002002800}when\nyou listen to the sounds of\nthe world.",
+      "dst": ""
+    }
+  ]
+}

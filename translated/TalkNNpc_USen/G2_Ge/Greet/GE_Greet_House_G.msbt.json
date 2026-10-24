@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/Greet/GE_Greet_House_G.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002600040000cd0000}Are you here to see\n{TAG:0e0073000100020000cd} too,\n{TAG:0e006e0003000000}?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}Ohmigosh! {TAG:0e000a0002000000}Did you totally\nknow I was here?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000600040000cd0000}I totally came to see\n{TAG:0e0073000100020000cd} too!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

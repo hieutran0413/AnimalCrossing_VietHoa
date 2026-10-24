@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "bev/SP_bev_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001400040000cd0000}It's best to hand stuff like this to the\nprofessionals, so I'll leave you to it!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, I get to choose, do I?{TAG:0e000a0002000000} Hmm{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}What do you think?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": "Nhà một tầng."
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": "Nhà hai tầng rộng rãi."
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}Mm-hmm, I agree.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} I think just one\nfloor will do, then.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}Mm-hmm, I agree.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} I think two floors\nwill do, then.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028001400040000cd0000}Hello, hello, hello! You must be\n{TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028002500040000cd0000}Hmm, I see! Looks great in the\nphoto, I gotta say.",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028000200040000cd0000}I'll leave it in your hands!",
+      "dst": ""
+    }
+  ]
+}

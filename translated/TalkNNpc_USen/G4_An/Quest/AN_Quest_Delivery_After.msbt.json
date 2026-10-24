@@ -1,0 +1,501 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Quest/AN_Quest_Delivery_After.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}Yo, everything go OK with gettin'\nthat thing to {TAG:0e0073000100020000cd}?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Thanks for takin' care of that!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001b00040000cd0000}Yo! {TAG:0e000a0002000000}Everything work out with that\n{TAG:0e0073000100020000cd} thing?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Cool,\ncool. {TAG:0e000a0002000000}Thanks for that, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}You know me{TAG:0e006e0000000000}{TAG:0e000a0002000000}I ask someone to do\na favor and then worry about them\ndoin' it right. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Way to handle it!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003b00040000cd0000}So, uh, {TAG:0e000a0002000000}did {TAG:0e0073000100020000cd}\nsay anything?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028000000040001cd0000}Yeah, {TAG:0e003200110014000f0000cd04006800650006007300680065000000} said...",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "{TAG:0e0028000000040001cd0000}I forget.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028003b00040000cd0000}So, uh, {TAG:0e000a0002000000}did {TAG:0e0073000100020000cd}\nsay anything?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028000000040001cd0000}Actually, um...",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028000000040001cd0000}Uh, I forget.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000b00040000cd0000}Well, if you can't remember, {TAG:0e000a0002000000}must not\nhave been that important. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}But {TAG:0e003200110014000f0000cd04006800650006007300680065000000}\ngot it, and that's what matters.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028001d00040000cd0000}What the{TAG:0e006e0000000000}{TAG:0e000a0002000000}you opened a WRAPPED\npackage?! {TAG:0e000a00000002002800}{TAG:0e0028000e00040000cd0000}You have no idea how\nhard I tried to get that lookin' nice!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}I get that you're dyin' to know\nwhat's in it, {TAG:0e000a0002000000}but learn some\npatience, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028001d00040000cd0000}Are you kiddin' me?! {TAG:0e000a0002000000}You OPENED\na wrapped package addressed to\nsomeone else?!{TAG:0e000a00000002002800} {TAG:0e0028000900040000cd0000}NOT {TAG:0e000a0002000000}COOL!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Now it looks like I didn't care enough\nto wrap it{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000a00040000cd0000}Ugh! {TAG:0e000a0002000000}You can't just go\ndoin' stuff like that, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028003200040000cd0000}Awww! {TAG:0e000a0002000000}She said all that about me?\n{TAG:0e000a0002000000}Consider my day made!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Thanks for takin' care of that,\n{TAG:0e006e0003000000}. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}You're alright,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} For real!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028003200040000cd0000}Heh{TAG:0e006e0000000000}{TAG:0e000a0002000000}sometimes I think she gets me\nmore than I know.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Well, I'm glad we could get\nher stuff back to her. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thanks\na bunch, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028003200040000cd0000}Ha! {TAG:0e000a0002000000}She knows I'm always good\nfor it sooner or later! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}But that was\nstill cool of her to say.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}Welp, glad that's settled! {TAG:0e000a0002000000}Thanks for\nhelpin' me knock one more thing off\nmy list, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028003200040000cd0000}She knows the score! {TAG:0e000a0002000000}I bet she was\nimpressed with my sick wrapping job.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Check another thing off the ol' to-do\nlist, {TAG:0e006e0005000000}. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thanks for doin'\nyour part, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah, sounds about right. {TAG:0e000a0002000000}That kid's\nmore perceptive than he looks,{TAG:0e000a0002000000}\ny'know what I mean?{TAG:0e00000004000000}I'm just glad I finally got him his stuff\nback. {TAG:0e000a0002000000}Or that you did. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Anyway,\n{TAG:0e000a0002000000}thanks for helpin' out, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028001400040000cd0000}Heh, no foolin'? {TAG:0e000a0002000000}I shoulda guessed\nthat's what he'd say.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Anyway, I'm glad we got him his stuff\nback. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I couldn't've done it without\nyou, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028003200040000cd0000}He really said all that? {TAG:0e000a0002000000}Figures I'd\nonly hear it secondhand.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}But I can rest easier knowin'\nhe's got his stuff back. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thanks\nfor that, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028001400040000cd0000}Bwa ha ha! {TAG:0e000a0002000000}Yeah, that's him all over.{TAG:0e000a0002000000}\nIt's hard to boil down what he says\nto get at what he actually means{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm just happy I got his stuff back to\nhim. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}And I've got you to thank for\nthat, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, you got {TAG:0e0073000100020000cd} that\nthing {TAG:0e00320007000e000400680065000600730068006500} forgot? {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Cool.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028001b00040000cd0000}You get that {TAG:0e0073000100020000cd}\nsituation taken care of for me?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Cool,{TAG:0e000a0002000000} thanks for the hand.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}You know how it is{TAG:0e006e0000000000}{TAG:0e000a0002000000}I give you the\njob, and right away, I start stressin'\nabout it, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028003b00040000cd0000}Just curious{TAG:0e006e0000000000}{TAG:0e000a0002000000} Did {TAG:0e0073000100020000cd}\nsay anything?",
+      "dst": ""
+    },
+    {
+      "label": "103_a",
+      "src": "{TAG:0e0028000000040001cd0000}Oh, totally.",
+      "dst": ""
+    },
+    {
+      "label": "103_b",
+      "src": "{TAG:0e0028000000040001cd0000}Uh, I forget.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028003b00040000cd0000}Just outta curiosity, {TAG:0e000a0002000000}did\n{TAG:0e0073000100020000cd} say\nanything to you?",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "{TAG:0e0028000000040001cd0000}So, the thing is...",
+      "dst": ""
+    },
+    {
+      "label": "104_b",
+      "src": "{TAG:0e0028000000040001cd0000}Uh, I forget.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000f00040000cd0000}Argh! {TAG:0e000a0002000000}You've gotta be kiddin' me!\n{TAG:0e000a0002000000}Well, it couldn't have been much if\nyou don't remember.{TAG:0e00000004000000}That's alright. {TAG:0e000a0002000000}The important thing\nis that {TAG:0e0073000100020000cd} got {TAG:0e0032000700100006006800690073000600680065007200}\nstuff back. {TAG:0e000a0002000000}Thanks, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028001d00040000cd0000}You opened the package?! {TAG:0e000a0002000000}I don't\nbelieve I'm hearin' this! {TAG:0e000a00000002002800}{TAG:0e0028000e00040000cd0000}It took me\nsix tries to wrap that thing up nice{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I get that you were curious{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}but you\nknow what they say about curiosity\nand cats, right, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028001d00040000cd0000}Wait, you OPENED it?! {TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}Like, you\ntook it out of the paper? {TAG:0e000a0002000000}The paper\nI spent hours gettin' it into?!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Way to make it look like I didn't\neven try, {TAG:0e006e0005000000}. {TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}Have some\nself-control!",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028001d00040000cd0000}Whaddaya mean, {TAG:0e003200110014000f0000cd04006800650006007300680065000000} already got\nanother one?!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Guess I kept it a little too long{TAG:0e006e0000000000}{TAG:0e000a00000002003c00}\n{TAG:0e0028000000040000cd0000}Whoops. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Well, thanks for doin'\nyour part, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e003200110014000f0000cd04004800650006005300680065000000} didn't notice it was gone yet?{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}Ha! {TAG:0e000a0002000000}Lucky me, right?{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Either way, {TAG:0e000a0002000000}you did me a solid gettin'\nit back to {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000}. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thanks a ton!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028001b00040000cd0000}No problems gettin' that package to\n{TAG:0e0073000100020000cd}? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Cool.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028001b00040000cd0000}Everything go good with that\n{TAG:0e0073000100020000cd} thingie?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Nice!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Not that I was worried anything\nwould go wrong. {TAG:0e000a0002000000}O-of course not!{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Thanks a bunch, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028003b00040000cd0000}Oh yeah, {TAG:0e000a0002000000}did {TAG:0e0073000100020000cd}\nsay anything?",
+      "dst": ""
+    },
+    {
+      "label": "203_a",
+      "src": "{TAG:0e0028000000040001cd0000}Yeah, {TAG:0e003200110014000f0000cd04006800650006007300680065000000} said...",
+      "dst": ""
+    },
+    {
+      "label": "203_b",
+      "src": "{TAG:0e0028000000040001cd0000}I dunno, I forgot.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028003b00040000cd0000}So what'd {TAG:0e0073000100020000cd} say\nwhen {TAG:0e00320007000e000400680065000600730068006500} got the package?",
+      "dst": ""
+    },
+    {
+      "label": "204_a",
+      "src": "{TAG:0e0028000000040001cd0000}So, about that...",
+      "dst": ""
+    },
+    {
+      "label": "204_b",
+      "src": "{TAG:0e0028000000040001cd0000}I dunno, I forgot.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000c00040000cd0000}Awwww. {TAG:0e000a0002000000}I was really nervous about\nthat part. {TAG:0e000a0002000000}Then again, you'd probably\nremember if {TAG:0e003200110014000f0000cd04006800650006007300680065000000} was mad, huh?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Anyway, thanks for helpin' me out\nwith the delivery. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I can always count\non you, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028001d00040000cd0000}Wait, for real? {TAG:0e000a0002000000}You{TAG:0e006e0000000000}{TAG:0e000a0002000000}you opened\nthe{TAG:0e006e0000000000} {TAG:0e000a00000002002800}{TAG:0e0028000900040000cd0000}WHY WOULD YOU DO THAT?!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Have some sluggin' respect for\nfolks' privacy, {TAG:0e006e0005000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000c00040000cd0000}Some folks' children, I swear{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028001d00040000cd0000}Did I hear that right? {TAG:0e000a0002000000}You opened\nthe package?! {TAG:0e000a00000002002800}{TAG:0e0028000a00040000cd0000}I don't care if you had\na good excuse, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}I don't BELIEVE this. {TAG:0e000a0002000000}Now it looks\nlike I didn't even care enough to\nwrap it right.",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Wait, the package was a present for\nyou this whole time? {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}That's wild!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Maybe I shoulda delivered it myself\nafter all. {TAG:0e000a0002000000}Oh well. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thanks all the\nsame, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "209",
+      "src": "{TAG:0e0028002500040000cd0000}Glad that's all straightened out.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}I dunno what this place would\ndo without you, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028001b00040000cd0000}Any problems gettin' that present\nover to {TAG:0e0073000100020000cd}? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}No?\n{TAG:0e000a0002000000}Cool, cool.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028003400040000cd0000}Just outta curiosity{TAG:0e006e0000000000}{TAG:0e000a0002000000}did\n{TAG:0e0073000100020000cd} say anything?",
+      "dst": ""
+    },
+    {
+      "label": "302_a",
+      "src": "{TAG:0e0028000000040001cd0000}Yeah, {TAG:0e003200110014000f0000cd04006800650006007300680065000000} said...",
+      "dst": ""
+    },
+    {
+      "label": "302_b",
+      "src": "{TAG:0e0028000000040001cd0000}I don't remember.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028003400040000cd0000}Just outta curiosity{TAG:0e006e0000000000}{TAG:0e000a0002000000}did\n{TAG:0e0073000100020000cd} say anything?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "{TAG:0e0028000000040001cd0000}So, actually...",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "{TAG:0e0028000000040001cd0000}I don't remember.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e0028000c00040000cd0000}You really don't remember? {TAG:0e000a0002000000}Yikes.\n{TAG:0e000a0002000000}That takes the wind right outta my\nsails. {TAG:0e000a0002000000}Well, as long as {TAG:0e003200110014000f0000cd04006800650006007300680065000000} got it{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Thanks, {TAG:0e006e0003000000}. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I owe\nyou for that, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e0028001d00040000cd0000}You opened SOMEONE ELSE's gift?!{TAG:0e000a00000002002800}\n{TAG:0e0028000900040000cd0000}How selfish can you be?!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}I've been a troublemaker in my time,\n{TAG:0e000a0002000000}but I never did anything this low!{TAG:0e000a00000002002800}\n{TAG:0e0028000c00040000cd0000}Get it together, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e0028001d00040000cd0000}Hold up. {TAG:0e000a0002000000}You opened the present?!\n{TAG:0e000a0002000000}What possessed you to do THAT?!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}It's real simple, {TAG:0e006e0005000000}. {TAG:0e000a0002000000}Is your\nname on the present?{TAG:0e000a0002000000} It isn't?{TAG:0e000a00000002002800}\n{TAG:0e0028000900040000cd0000}THEN DON'T OPEN IT!",
+      "dst": ""
+    },
+    {
+      "label": "307",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}No way! {TAG:0e000a0002000000}{TAG:0e003200110014000f0000cd04004800650006005300680065000000} changed into it right\non the spot?! {TAG:0e000a0002000000}NICE! {TAG:0e000a00000002002800}{TAG:0e0028003200040000cd0000}I oughta go see\nhow it looks on {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000}, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "308",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, cool. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Sounds like {TAG:0e003200110014000f0000cd04006800650006007300680065000000}\ndidn't hate it, so I'll count that as\na win. {TAG:0e000a0002000000}Thanks for reportin' back!",
+      "dst": ""
+    },
+    {
+      "label": "309",
+      "src": "{TAG:0e0028002500040000cd0000}So it went like that, huh? {TAG:0e000a00000002002800}{TAG:0e0028003100040000cd0000}Well,\nmaybe I'll luck out and get to see\n{TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000} wear it sometime.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Thanks for playin' courier. {TAG:0e000a0002000000}I wasn't\ntoo sure about this one, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}so I didn't\nwanna see {TAG:0e003200110016000f0000cd060068006900730006006800650072000000} face if I was wrong.",
+      "dst": ""
+    },
+    {
+      "label": "310",
+      "src": "{TAG:0e0028002a00040000cd0000}Uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}OK, then. {TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}Well, everybody needs\nsomethin' to wear on laundry day,\nI guess. {TAG:0e000a0002000000}Heh{TAG:0e006e0000000000}{TAG:0e000a0002000000}heh.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm sure {TAG:0e003200110014000f0000cd04006800650006007300680065000000} was happy enough to\nget a present at all. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}{TAG:0e003200110014000f0000cd04004800650006005300680065000000} knows what\nI was gettin' at, right, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "312",
+      "src": "{TAG:0e0028003200040000cd0000}Yeah, I figured {TAG:0e0073000100020000cd}\nand me would have a bunch\nin common.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'm stoked to hear she liked\nit, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "313",
+      "src": "{TAG:0e0028002900040000cd0000}I ain't one to keep up with what's\ntrendy, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}but I'm glad I got somethin'\n{TAG:0e0073000100020000cd} is happy with.",
+      "dst": ""
+    },
+    {
+      "label": "314",
+      "src": "{TAG:0e0028002900040000cd0000}{TAG:0e0073000100020000cd} can be kinda\npicky, {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}so findin' somethin she likes\nfeels like a win to me, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "315",
+      "src": "{TAG:0e0028002900040000cd0000}I wasn't sure {TAG:0e0073000100020000cd}\nwould even take any gifts, {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}so I'm\nglad she liked mine, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "316",
+      "src": "{TAG:0e0028002900040000cd0000}Felt like kind of a risk givin' him\nsomethin' besides food, {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}so I'm glad\nto hear it worked out, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "317",
+      "src": "{TAG:0e0028002900040000cd0000}Who knew {TAG:0e0073000100020000cd} cared\nabout anything but workin' out?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Glad I found somethin' he likes!",
+      "dst": ""
+    },
+    {
+      "label": "318",
+      "src": "I thought he'd be all, {TAG:0e000a0002000000}{TAG:0e0028000800040000cd0000}\"Don't gimme\nmore junk I don't need!\" {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}So it's good\nto hear he was decent about it.",
+      "dst": ""
+    },
+    {
+      "label": "319",
+      "src": "{TAG:0e0028002900040000cd0000}He's the kinda guy who'd be happy\nwith anything, {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}but I'm glad to hear\nhe liked it all the same.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e0073000100020000cd} got that apology\ngift, right? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Whew. {TAG:0e000a0002000000}A lot was ridin' on\nthat package.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e0028003400040000cd0000}Sooo{TAG:0e006e0000000000}{TAG:0e000a0002000000}did {TAG:0e0073000100020000cd}\nsay anything?",
+      "dst": ""
+    },
+    {
+      "label": "402_a",
+      "src": "{TAG:0e0028000000040001cd0000}Yeah! {TAG:0e003200110014000f0000cd04004800650006005300680065000000} said...",
+      "dst": ""
+    },
+    {
+      "label": "402_b",
+      "src": "{TAG:0e0028000000040001cd0000}Sorry, I forgot.",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e0028003400040000cd0000}Sooo{TAG:0e006e0000000000}{TAG:0e000a0002000000}did {TAG:0e0073000100020000cd}\nsay anything?",
+      "dst": ""
+    },
+    {
+      "label": "403_a",
+      "src": "{TAG:0e0028000000040001cd0000}So, uh, actually...",
+      "dst": ""
+    },
+    {
+      "label": "403_b",
+      "src": "{TAG:0e0028000000040001cd0000}Eh, I don't remember.",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0028000f00040000cd0000}Nooo! {TAG:0e000a0002000000}That was the whole point!{TAG:0e000a0002000000}\nWhy you gotta play me like that?!{TAG:0e00000004000000}{TAG:0e0028000c00040000cd0000}Ah, well. {TAG:0e000a0002000000}I like you too much to use\nany of my memory-joggin' techniques\non you. {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Thanks anyway{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "405",
+      "src": "{TAG:0e0028001d00040000cd0000}Get outta here{TAG:0e006e0000000000}{TAG:0e000a0002000000} You OPENED it?!{TAG:0e000a0002000000}\nDon't you get what that box meant\nto me and {TAG:0e0073000100020000cd}?{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Everything might be square between\nme and {TAG:0e0073000100020000cd}, {TAG:0e000a0002000000}{TAG:0e0028000800040000cd0000}but you\nand me are on thin ice, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "406",
+      "src": "{TAG:0e0028001d00040000cd0000}Hold up{TAG:0e006e0000000000}{TAG:0e000a0002000000} You opened it?! {TAG:0e000a0002000000}Why?!{TAG:0e000a0002000000}\n{TAG:0e0028000900040000cd0000}I spend all that time wrapping it\nand you{TAG:0e006e0000000000}{TAG:0e000a0002000000}you{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000900040000cd0000}UGH!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}There's no excuse.{TAG:0e000a00000002002800} {TAG:0e0028000800040000cd0000}I never wanna\nhear about you doin' something so\nboneheaded again, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "407",
+      "src": "{TAG:0e0028000300040000cd0000}For real?! {TAG:0e000a0002000000}Whew{TAG:0e006e0000000000}{TAG:0e000a0002000000}felt like our\nfriendship was spinnin' outta control,\nbut now we're back on track.{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Thanks for bein' the one to set us\nstraight. {TAG:0e000a0002000000}I ain't gonna let things get\nthat bad off course again!",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0028003400040000cd0000}So, y'know that thing I gave you to\nreturn to {TAG:0e0073000100020000cd}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you haven't delivered it yet,{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}can I just have it back?",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028003400040000cd0000}Hmm. {TAG:0e000a0002000000}You still got that thing\nthat {TAG:0e0073000100020000cd} forgot at\nmy place?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you haven't delivered it yet,{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}can I just have it back?",
+      "dst": ""
+    },
+    {
+      "label": "503",
+      "src": "{TAG:0e0028003400040000cd0000}Yo, did you deliver that package for\n{TAG:0e0073000100020000cd} that got sent to\nme by mistake?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}'Cause if not{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}can I just have\nit back?",
+      "dst": ""
+    },
+    {
+      "label": "504",
+      "src": "{TAG:0e0028003400040000cd0000}Hey{TAG:0e006e0000000000}{TAG:0e000a0002000000}you still got the present\nI gave you to hand off\nto {TAG:0e0073000100020000cd}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you haven't delivered it yet,{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}can I just have it back?",
+      "dst": ""
+    },
+    {
+      "label": "505",
+      "src": "{TAG:0e0028003400040000cd0000}I've really been stewin' over that\napology gift I gave you to deliver to\n{TAG:0e0073000100020000cd} and, {TAG:0e000a0002000000}well{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you haven't delivered it yet,{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}can I just have it back?",
+      "dst": ""
+    },
+    {
+      "label": "506",
+      "src": "{TAG:0e0028003700040000cd0000}I figured it'd be better to return it to\n{TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000} myself, {TAG:0e000a0002000000}that's all. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Sorry to put\nyou out, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "507",
+      "src": "{TAG:0e0028003700040000cd0000}I thought maybe I oughta take it to\n{TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000} myself, y'know? {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Sorry for the\nhassle, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "508",
+      "src": "{TAG:0e0028003700040000cd0000}I didn't wanna fob it off on you after\nall, {TAG:0e000a0002000000}so I'm just gonna take it to {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000}\nmyself. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Sorry about that!",
+      "dst": ""
+    },
+    {
+      "label": "509",
+      "src": "{TAG:0e0028003700040000cd0000}Feels like if I'm gonna give someone\na present, {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}I should go give it to {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000}\nmyself, y'know?",
+      "dst": ""
+    },
+    {
+      "label": "510",
+      "src": "{TAG:0e0028003700040000cd0000}I gotta grit my teeth and do this\nthing on my own. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Thanks for offerin'\nto help though, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "511",
+      "src": "{TAG:0e0028001c00040000cd0000}Huh? {TAG:0e000a0002000000}You opened it?! {TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}Oh for cryin'\nout loud{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000c00040000cd0000}Now I gotta wrap it up again on top\nof deliverin' it myself. {TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000}Thanks for\nnothin', {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "512",
+      "src": "{TAG:0e0028001c00040000cd0000}What'd you gotta go and open it\nfor, {TAG:0e006e0005000000}?! {TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}Of all the\nhalf-baked{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Nothin' for it but to wrap it back up\nand take it over myself, I guess.{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}Shoulda done that from the start{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "513",
+      "src": "{TAG:0e0028001c00040000cd0000}You opened it?! {TAG:0e000a0002000000}WHY?! {TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}Some day\nthis is turnin' out to be{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Alright, I'll fix this. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Just gotta wrap\nit back up and take it to {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000} like\nnothin's wrong, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "514",
+      "src": "{TAG:0e0028001c00040000cd0000}Wait, {TAG:0e000a0002000000}you opened it?! {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}What made you\ngo and do that, {TAG:0e006e0005000000}?!{TAG:0e000a0002000000} Didja\nthink it was for you or somethin'?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Oh well. {TAG:0e000a0002000000}I still got some stuff left\nover{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can wrap it up again and give\nit to {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000} myself.{TAG:0e000a00000002002800} {TAG:0e0028002700040000cd0000}Thanks a lot.",
+      "dst": ""
+    },
+    {
+      "label": "515",
+      "src": "{TAG:0e0028001c00040000cd0000}You opened my gift? {TAG:0e000a0002000000}My APOLOGY\ngift? {TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}The one I sent you to mend\nfences with?!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Wow, was that a mistake. {TAG:0e000a0002000000}Guess I'd\nbetter wrap it back up and do this\nmyself, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "516",
+      "src": "You{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001d00040000cd0000}you LOST it?! {TAG:0e000a00000002002800}That wasn't even\nmine! {TAG:0e000a0002000000}I was just borrowing it!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Ugh{TAG:0e006e0000000000}{TAG:0e000a0002000000}now I've gotta go fix this.{TAG:0e000a00000002002800} {TAG:0e0028000c00040000cd0000}How\nhard is it to just do what you say\nyou're gonna do, {TAG:0e006e0005000000}?!",
+      "dst": ""
+    },
+    {
+      "label": "517",
+      "src": "{TAG:0e0028001d00040000cd0000}Wait, you went and LOST it?!\n{TAG:0e000a0002000000}What am I supposed to tell\n{TAG:0e0073000100020000cd} now?!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}What a mess{TAG:0e006e0000000000} {TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}Y'know, agreein' to\ndo me a favor won't win you any\nbrownie points if you don't DO IT.",
+      "dst": ""
+    },
+    {
+      "label": "518",
+      "src": "Wh{TAG:0e006e0000000000}{TAG:0e000a0002000000}what happened to the package?\n{TAG:0e000a0002000000}That was {TAG:0e0073000100020000cd}'s! {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}Am I\ngonna get busted for mail fraud?!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}I better straighten this out before it\ngets outta hand. {TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}Ugh{TAG:0e006e0000000000}{TAG:0e000a0002000000}you had\nONE JOB, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "519",
+      "src": "{TAG:0e0028001d00040000cd0000}You WHAT?! {TAG:0e000a0002000000}It's GONE?! {TAG:0e000a0002000000}I thought\nI told you that was supposed to be\na present for {TAG:0e0073000100020000cd}!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Now I've gotta get {TAG:0e003200110016000f0000cd0600680069006d0006006800650072000000} somethin'\nelse{TAG:0e006e0000000000}{TAG:0e000a0002000000}and I ain't made of money.{TAG:0e000a0002000000}\n{TAG:0e0028000c00040000cd0000}Do your job next time, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "520",
+      "src": "{TAG:0e0028001d00040000cd0000}You LOST it?! {TAG:0e000a0002000000}Maybe I didn't make it\nclear, but that thing was my apology\nto {TAG:0e0073000100020000cd}!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Now I'm a fool twice{TAG:0e006e0000000000}{TAG:0e000a0002000000}once for not\ntakin' care of this myself, {TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}and once\nfor trustin' you, {TAG:0e006e0005000000}.",
+      "dst": ""
+    }
+  ]
+}

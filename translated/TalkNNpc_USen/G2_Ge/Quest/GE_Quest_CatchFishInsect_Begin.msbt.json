@@ -1,0 +1,346 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/Quest/GE_Quest_CatchFishInsect_Begin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003100040000cd0000}I bet it'd be way cool to live with\n{TAG:0e00320002000000}{TAG:0e007d000200020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028000000040000cd0000}Want me to catch one?",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "{TAG:0e0028002500040001cd0000}I hope you get to!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000b00040000cd0000}Another {TAG:0e007d000200020000cd}\ngot away from me!{TAG:0e000a0003000000} {TAG:0e0028000e00040000cd0000}I'm so not\nhaving a good bug-catching day!",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028000000040000cd0000}I could help you!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028002500040001cd0000}You'll catch one!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028003400040000cd0000}It'd be pretty fab to watch\n{TAG:0e00320002000000}{TAG:0e007d000300020000cd} swim{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}around every day.",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "{TAG:0e0028000000040000cd0000}Want me to catch one?",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "{TAG:0e0028002500040001cd0000}Try catching one!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028003800040000cd0000}I've been trying to catch {TAG:0e00320002000000}\n{TAG:0e007d000300020000cd},{TAG:0e000a0002000000} but I'm having\nlegit the worst luck!",
+      "dst": ""
+    },
+    {
+      "label": "009_a",
+      "src": "{TAG:0e0028000000040000cd0000}Want me to help?",
+      "dst": ""
+    },
+    {
+      "label": "009_b",
+      "src": "{TAG:0e0028002500040001cd0000}You'll get one!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001500040000cd0000}Yay!{TAG:0e000a0003000000} It's so cool of you to do that!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001500040000cd0000}Really?{TAG:0e000a0002000000} You're the best!{TAG:0e000a0003000000} I can't wait\nto see it!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028001e00040000cd0000}Really?!{TAG:0e000a0003000000} {TAG:0e0028001500040000cd0000}Ohmigosh! I'm so excited!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028002000040000cd0000}Yeah?!{TAG:0e000a0003000000} Awesome!{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Happy hunting!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028003200040000cd0000}I'm going to try {TAG:0e000a0002000000}SO{TAG:0e000a0002000000} hard{TAG:0e000a0002000000} to find one!\n{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Wish me luck!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028002200040000cd0000}Well,{TAG:0e000a0002000000} I've already got all I need to\nkeep one as a pet.{TAG:0e000a0002000000}{TAG:0e0028003100040000cd0000} Now I just\nneed to catch one!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000600040000cd0000}Thanks for saying that!{TAG:0e000a0003000000} {TAG:0e0028000700040000cd0000}You've got\nme all pumped up! {TAG:0e000a0002000000}I'm going to go\nlook some more!",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028002200040000cd0000}Nice pep talk!{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}I'm not giving up{TAG:0e000a0002000000}\nuntil I catch one!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028003400040000cd0000}You're pretty good at catching bugs,{TAG:0e000a0001000000}\naren't you,{TAG:0e000a0001000000} {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028001f00040000cd0000}I really want a rhino beetle in my life,\nyou know, as a pet-slash-captive\naudience, but I just can't catch one!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}{TAG:0e000a0002000000}Can you catch me one?\n{TAG:0e000a0002000000}Pretty please?",
+      "dst": ""
+    },
+    {
+      "label": "021_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "021_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028002600040000cd0000}Are you good at catching bugs,\n{TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I want to watch a stag beetle work\nhis weird scissor jaws{TAG:0e006e0000000000}but I can't\ncatch one no matter how hard I try!{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}{TAG:0e000a0002000000}Pleeeaaase can you catch me\na stag beetle?",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028003800040000cd0000}Have you ever wanted a thing so bad\nit's all you think about when you're\nasleep or awake?\nI reeeaaally want a cicada. I'd write\nsongs about it. Maybe sing a duet.{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}{TAG:0e000a0002000000}But they always get away,\n{TAG:0e006e0006000000}. {TAG:0e0028003400040000cd0000}{TAG:0e000a0002000000}Can you maybe\ncatch me a cicada? {TAG:0e000a0002000000}Pretty please?",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028000200040000cd0000}Don't you think butterflies are supes\nadorbs, {TAG:0e006e0003000000}? {TAG:0e0028000400040000cd0000}{TAG:0e000a0002000000}I love\nthem SO much!{TAG:0e00000004000000}{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}But they always flutter off when\nI try to catch one, {TAG:0e006e0006000000}.{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}Can you help me out and catch me a\nbutterfly? Any kind of butterfly you\nfind is way cool. {TAG:0e000a00000002002800}{TAG:0e000000020002004b00}They're all so pretty{TAG:0e006e0000000000}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "025_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "025_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028001500040000cd0000}Aren't dragonfly wings sooo\npretty? {TAG:0e000a00000002002800}It'd be way neat to\nsee some up close!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}But the little dorks always zip off the\nsecond I get close!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Hey, {TAG:0e006e0003000000}, do you think\nyou can catch one for me?",
+      "dst": ""
+    },
+    {
+      "label": "026_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "026_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028003400040000cd0000}Hey, {TAG:0e006e0003000000}, can I ask\nyou a favor?{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I want to catch a bug off a flower,\nbut I just end up facedown in a\nflower bed.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And that's just, like, mean to the\nflowers.{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000} Think you can catch me\na flower bug?",
+      "dst": ""
+    },
+    {
+      "label": "027_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "027_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e000a00000002002800} I want to catch\na bug off a tree stump because I\nsigned up for a weird challenge.{TAG:0e00000004000000}But I can't do it! So, I don't know,\nI'm going to{TAG:0e006e0000000000}{TAG:0e000a0002000000}forget the challenge\n{TAG:0e0028003800040000cd0000}and ask someone to do it,{TAG:0e0028003300040000cd0000}{TAG:0e000a0002000000} I guess?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Unless you'd like to help your fave\npop star, that is. {TAG:0e000a0002000000}Can you catch me\na bug you found on a stump?",
+      "dst": ""
+    },
+    {
+      "label": "028_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "028_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028001500040000cd0000}River fish are le trendy and that's\ncool for me because I like my fish\nfresh and in style.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Buuuuut {TAG:0e000a0001000000}I can't catch one! Because\nfishing means I have to sit still{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028003b00040000cd0000}\nand COME ON!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Hey, {TAG:0e006e0003000000}{TAG:0e006e0000000000}can you\ncatch me a fish?{TAG:0e000a0002000000} Any fish from\na river!",
+      "dst": ""
+    },
+    {
+      "label": "031_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "031_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028000200040000cd0000}What are your feelings about fish\nfrom the sea, {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}They're, like, my new \"in\" thing.{TAG:0e000a0002000000}\nYou know, the briny depths, the shiny scales and all.{TAG:0e000a0002000000} {TAG:0e0028001200040000cd0000}{TAG:0e000a0002000000}But I can't catch one.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Aren't you super good at fishing,\n{TAG:0e006e0003000000}?{TAG:0e000a0002000000} Could you catch\nme a fish from the sea?!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "032_a",
+      "src": "I'll take care of it!\nI'm on it!\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "032_b",
+      "src": "Sorry.\nI can't right now.\nSorry, but I can't.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002200040000cd0000}Hey, {TAG:0e006e0003000000}? Could you\nmaybe do a thing for me?{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}I'm looking for {TAG:0e00320002000000}\n{TAG:0e007d000200020000cd},{TAG:0e000a0002000000} {TAG:0e0028000b00040000cd0000}but\nI can't find one anywhere{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Since you're, like, way, waaay better\nat catching bugs than I am{TAG:0e006e0000000000}\n{TAG:0e0028002500040000cd0000}could you catch one for me?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "Sure!",
+      "dst": "Chắc chắn rồi!"
+    },
+    {
+      "label": "101_b",
+      "src": "I'm busy right now.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000c00040000cd0000}Ugh!{TAG:0e000a0002000000} I {TAG:0e000a0002000000}can{TAG:0e000a0002000000}not{TAG:0e000a0002000000} catch {TAG:0e00320002000000}\n{TAG:0e007d000200020000cd}{TAG:0e000a0002000000} no\nmatter how hard I try!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I can't find one! And I've been\nlooking for a super long time!",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "I'll catch one for you.",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "{TAG:0e0028002500040001cd0000}Keep trying!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028002000040000cd0000}Really?! {TAG:0e0028001500040000cd0000}{TAG:0e000a0002000000}That's so super excellent of\nyou, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh{TAG:0e006e0000000000} 'K{TAG:0e006e0000000000} {TAG:0e000a0003000000}{TAG:0e0028002200040000cd0000}I'll just keep searching on\nmy own!",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002000040000cd0000}Really?! {TAG:0e0028001500040000cd0000}You're my favorite\nbug hunter!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "Well, thanks for listening to my\ncomplaints, at least! {TAG:0e0028002200040000cd0000}{TAG:0e000a0002000000}I'm going\nto go look some more!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028001300040000cd0000}I need your help, {TAG:0e006e0003000000}!\nI keep trying, but I can't catch\n{TAG:0e00320002000000}{TAG:0e007d000300020000cd}!{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}The stress is really getting to me.\nAnd there's nothing worse for your\nmusical creativity than fish stress.",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "I'll help you!",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "Kinda busy right now.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028003800040000cd0000}I tried really hard{TAG:0e006e0000000000}but I can't\ncatch {TAG:0e00320002000000}{TAG:0e007d000300020000cd}.\n{TAG:0e0028000b00040000cd0000}{TAG:0e000a0002000000}Like{TAG:0e006e0000000000}at all.{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Maybe {TAG:0e000a0002000000}I'm just bad at fishing?{TAG:0e000a0003000000}\n{TAG:0e0028001000040000cd0000}Maybe I'm {TAG:0e000a00000002002800}THE {TAG:0e000a00000002002800}WOOOOOOORST!{TAG:0e000a0004000000}\n{TAG:0e0028000c00040000cd0000}Could you catch one for me? Please? ",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "Chill. I got this.",
+      "dst": ""
+    },
+    {
+      "label": "202_b",
+      "src": "Calm down. Try again!",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028001500040000cd0000}YAY! {TAG:0e000a0002000000}Thank you so much!{TAG:0e000a0003000000} You're the\nbest, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028000b00040000cd0000}I understand{TAG:0e006e0000000000} {TAG:0e0028002500040000cd0000}I'll go{TAG:0e0028000600040000cd0000} look for it\nby myself!",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028001c00040000cd0000}R-{TAG:0e000a0002000000}really?!{TAG:0e000a0003000000} {TAG:0e0028001500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}, you\nare, like, SO totally dependable!",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "'K{TAG:0e006e0000000000} {TAG:0e0028002500040000cd0000}Yeah{TAG:0e006e0000000000} I feel a little better now.{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}\nI'm going to go look some more!",
+      "dst": ""
+    }
+  ]
+}

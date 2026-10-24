@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Greet/AN_Greet_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}You again, {TAG:0e006e0005000000}? {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Didja\nforget something last time?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}Still got more to say, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Whoa, {TAG:0e006e0005000000}!{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Someone's\nfeelin' chatty.{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002400040000cd0000}What's buggin' you, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "Yeah? {TAG:0e000a0002000000}What's up, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

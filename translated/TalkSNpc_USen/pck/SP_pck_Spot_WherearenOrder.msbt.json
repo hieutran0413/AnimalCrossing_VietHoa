@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "pck/SP_pck_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001500040000cd0000}Yes, you will do this for {TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\n{TAG:0e0028003900040000cd0000}{TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff} must not be burdened with\nthe trifling details.{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Go now!{TAG:0e000a00000002002800} {TAG:0e0028003100040000cd0000}And create a vacation villa\nworthy of the grace and splendor\nof {TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001a00040000cd0000}This kind of thing is possible?{TAG:0e000a0002000000}\n{TAG:0e0028000b00040000cd0000}{TAG:0e000000030002000300}Pavé {TAG:0e00000003000200ffff}does not want to make\nthis decision.{TAG:0e00000004000000}{TAG:0e0028003b00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}!{TAG:0e000a0002000000} What would you\ndo if you were {TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": "Nhà một tầng."
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": "Nhà hai tầng rộng rãi."
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000700040000cd0000}Very well! {TAG:0e000a0002000000}{TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff} will have the one-\nfloor vacation home!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000700040000cd0000}Very well! {TAG:0e000a0002000000}{TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff} will have the two-\nfloor vacation home!",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028000300040000cd0000}Dance! {TAG:0e000a0001000000}Dance! {TAG:0e000a0001000000}Make a scene!{TAG:0e000a0002000000}\n{TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff}'s home will be a dream!{TAG:0e000a00000002002800}\n{TAG:0e0028003900040000cd0000}Good luck.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000300}Pavé {TAG:0e00000003000200ffff}is pleased with this! {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}{TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff}\nwill dance now. {TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000}NOW!",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028000600040000cd0000}Good luck with this encore. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Let your\npassion ignite as you work for {TAG:0e000000030002000300}Pavé{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_92_OtherSettings.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Hello, {TAG:0e006e0001000000}.{TAG:0e000a0004000000}\nThis is where I take on important\nrequests related to save data.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}The requests I accept here are very\nserious ones, so children should get\nhelp from a parent or guardian.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Hello, {TAG:0e006e0001000000}.{TAG:0e000a0004000000}\nThis is where I take on important\nrequests related to settings.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}The requests I accept here are very\nserious ones, so{TAG:0e000a0002000000} children should get\nhelp from a parent or guardian.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "010_01",
+      "src": "{TAG:0e0028003900040000cd0000}Now, {TAG:0e000a0002000000}with that said{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "010_02",
+      "src": "{TAG:0e0028003900040000cd0000}And that should cover everything.{TAG:0e000a0004000000}\nYes, yes, as I said before{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "I can help you with a few things now.\nWhat will it be?",
+      "dst": ""
+    },
+    {
+      "label": "011_a",
+      "src": "Delete resident registration.",
+      "dst": ""
+    },
+    {
+      "label": "011_b",
+      "src": "Listen to explanation.",
+      "dst": ""
+    },
+    {
+      "label": "011_c",
+      "src": "I'm done talking.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "Now, with that said,{TAG:0e000a0002000000} how can I\nhelp you?",
+      "dst": ""
+    },
+    {
+      "label": "012_a",
+      "src": "Delete resident registration.",
+      "dst": ""
+    },
+    {
+      "label": "012_b",
+      "src": "Listen to explanation.",
+      "dst": ""
+    },
+    {
+      "label": "012_c",
+      "src": "I'm done talking.",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "Now, what settings would you like to\ntalk about today?",
+      "dst": ""
+    },
+    {
+      "label": "020_a",
+      "src": "Save data.",
+      "dst": ""
+    },
+    {
+      "label": "020_b",
+      "src": "NookLink.",
+      "dst": ""
+    },
+    {
+      "label": "020_c",
+      "src": "Nothing right now.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000200040000cd0000}Save data settings, hm?{TAG:0e000a0002000000}\nOf course! Of course!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "Now, what settings would you like to\ntalk about today?",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "Save data.",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "NookLink.",
+      "dst": ""
+    },
+    {
+      "label": "022_c",
+      "src": "Island backup.",
+      "dst": ""
+    },
+    {
+      "label": "022_d",
+      "src": "I'm done talking.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "Now,{TAG:0e000a0001000000} how can I help you today?",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "Move to a new island.",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "Save data.",
+      "dst": ""
+    },
+    {
+      "label": "023_c",
+      "src": "NookLink.",
+      "dst": ""
+    },
+    {
+      "label": "023_d",
+      "src": "Island backup.",
+      "dst": ""
+    },
+    {
+      "label": "023_e",
+      "src": "I'm done talking.",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes, I understand!{TAG:0e000a0004000000} In that case,\nlet's return you to the title screen.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000}I hope you continue to enjoy life on\n{TAG:0e006e0009000000}!",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes, {TAG:0e000a0002000000}we don't need to do\nanything right now.{TAG:0e000a0004000000} In that case,\nlet's return you to the title screen.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000}I hope {TAG:0e000a0002000000}you continue to enjoy life on\n{TAG:0e006e0009000000}!",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "Well, {TAG:0e000a0002000000}I do hope we will meet again\nsomeday, somewhere.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "Now, {TAG:0e000a0002000000}let's return to the title screen.{TAG:0e000a0004000000}\n{TAG:0e0028002500040000cd0000}See you on {TAG:0e006e0009000000}!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028000200040000cd0000}I'm relieved to hear that!{TAG:0e000a0004000000} In that\ncase, let's get you back to the title\nscreen, hm?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000}I hope you continue enjoying life on\n{TAG:0e006e0009000000}!",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, yes, {TAG:0e000a0002000000}I can explain things, but it\nmay take a little bit of time.{TAG:0e0028000200040000cd0000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}It's all very important information,{TAG:0e000a0002000000}\nso do listen carefully before making\nany decisions.",
+      "dst": ""
+    },
+    {
+      "label": "062_01",
+      "src": "{TAG:0e0028002900040000cd0000}Here, residents like you can see me\nabout deleting their resident\nregistration.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}In other words, {TAG:0e000a0002000000}I'm talking about\n{TAG:0e000000030002000100}deleting your player save data{TAG:0e00000003000200ffff}\nfor {TAG:0e000000030002000200}Animal Crossing: New Horizons{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}You can't delete just the save data\nfor a player from System Settings on\nthe Nintendo Switch HOME Menu.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}So, {TAG:0e000a0002000000}if you want to delete information\nabout you living on this island,{TAG:0e000a0002000000}\nplease talk to me here instead.",
+      "dst": ""
+    },
+    {
+      "label": "062_02",
+      "src": "{TAG:0e0028003900040000cd0000}Now, {TAG:0e000a0002000000}allow me to explain in more\ndetail what it means to delete your\nresident registration{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If deleted, all memories of you and\nyour property on {TAG:0e006e0009000000}\nwill be erased.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}This includes your home, money, and\nmiles. But you'll also be erased from\nmy and other residents' memories.",
+      "dst": ""
+    },
+    {
+      "label": "062_03",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So, {TAG:0e000a0002000000}I strongly suggest that you\nonly proceed with this drastic step\nwhen it's absolutely necessary.",
+      "dst": ""
+    },
+    {
+      "label": "062_04",
+      "src": "{TAG:0e0028002900040000cd0000}Additionally, if you enabled island\nbackup,{TAG:0e000a00000002001e00} {TAG:0e0028003900040000cd0000}that setting will also be\nerased.",
+      "dst": ""
+    },
+    {
+      "label": "062_05",
+      "src": "{TAG:0e0028002900040000cd0000}Additionally, if {TAG:0e0073000000020000cd}\nenabled island backup,{TAG:0e000a00000002001e00}{TAG:0e0028003900040000cd0000} that\nsetting will also be erased.",
+      "dst": ""
+    },
+    {
+      "label": "062_06",
+      "src": "{TAG:0e0028002900040000cd0000}Additionally, if that resident enabled\nisland backup,{TAG:0e000a00000002001e00} {TAG:0e0028003900040000cd0000}that setting will also\nbe erased.",
+      "dst": ""
+    },
+    {
+      "label": "063_01",
+      "src": "{TAG:0e0028003900040000cd0000}I should give you some information\nabout deleting resident\nregistrations{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If deleted, all memory and property\nof {TAG:0e0073000000020000cd} on\n{TAG:0e006e0009000000} will be erased.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}This includes their home, money, and\nmiles. But they'll also be erased from\nmy and other residents' memories.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Since their data is not tied to a user\naccount on this Nintendo Switch\nsystem, {TAG:0e000a0002000000}they can't play on the island.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}However, if someone used a user\naccount not tied to a resident\nregistration{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}they could opt to play as\n{TAG:0e0073000000020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "064_01",
+      "src": "{TAG:0e0028002900040000cd0000}Usually, residents like you can chat\nwith me here about deleting\nresident registrations.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}In other words, {TAG:0e000a0002000000}I'm talking about\n{TAG:0e000000030002000100}deleting player save data {TAG:0e00000003000200ffff}for\n{TAG:0e000000030002000200}Animal Crossing: New Horizons{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}You can't delete only one player's\nsave data from System Settings on\nthe Nintendo Switch HOME Menu.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}So, {TAG:0e000a0002000000}if you want to delete information\nabout a player living on this island,{TAG:0e000a0002000000}\nplease talk to me here instead.",
+      "dst": ""
+    },
+    {
+      "label": "064_02",
+      "src": "{TAG:0e0028003900040000cd0000}Now, {TAG:0e000a0002000000}allow me to explain in more\ndetail what it means to delete a\nplayer's resident registration{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If deleted, all memories of them and\ntheir property on {TAG:0e006e0009000000}\nwill be erased.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}This includes their home, money, and\nmiles. But they'll also be erased from\nmy and other residents' memories.",
+      "dst": ""
+    },
+    {
+      "label": "064_03",
+      "src": "{TAG:0e0028003900040000cd0000}However, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nYour situation is different.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You play a very important role on\n{TAG:0e006e0009000000} as the Resident\nRepresentative.{TAG:0e00000004000000}You and this island are a set{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0009000000} would no longer\nbe able to function properly if\nyou were to leave us.{TAG:0e00000004000000}That's why I cannot accept any\nrequests from you here to delete\nyour own resident registration.",
+      "dst": ""
+    },
+    {
+      "label": "071_01",
+      "src": "{TAG:0e0028000b00040000cd0000}If you insist on deleting your data,\n{TAG:0e006e0001000000}, since you are the\nResident Representative{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}your only option is to delete all save\ndata for the game!{TAG:0e00000004000000}To do this, go to the Nintendo Switch\nHOME Menu and select {TAG:0e000000030002000100}System\nSettings{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Once there, select {TAG:0e000000030002000100}Data Management{TAG:0e00000003000200ffff},\nthen look for {TAG:0e000000030002000100}Delete Save Data{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Select {TAG:0e000000030002000200}Animal Crossing: New\nHorizons{TAG:0e00000003000200ffff}. After that, choose to\n{TAG:0e000000030002000100}delete the software's save data{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You should know, though, that this\nmethod can't be used to just delete a\nsingle player's save data.{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Again, it will delete all save data for\nthe game.{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000} That is, it'll delete the\nentire island of {TAG:0e006e0009000000}!",
+      "dst": ""
+    },
+    {
+      "label": "071_02",
+      "src": "{TAG:0e0028000b00040000cd0000}If you insist on deleting the\nResident Representative's data{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}your only option is to delete all save\ndata for the game!{TAG:0e00000004000000}To do this, go to the Nintendo Switch\nHOME Menu and select {TAG:0e000000030002000100}System\nSettings{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Once there, select {TAG:0e000000030002000100}Data Management{TAG:0e00000003000200ffff},\nthen look for {TAG:0e000000030002000100}Delete Save Data{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Select {TAG:0e000000030002000200}Animal Crossing: New\nHorizons{TAG:0e00000003000200ffff}. After that, choose to\n{TAG:0e000000030002000100}delete the software's save data{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You should know, though, that this\nmethod can't be used to just delete a\nsingle player's save data.{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Again, it will delete all save data for\nthe game.{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000} That is, it'll delete the\nentire island of {TAG:0e006e0009000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "Hm, so you'd like to delete\nsomeone's resident registration.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So, {TAG:0e000a0002000000}I strongly suggest carrying out\nthis process only when it is\nabsolutely necessary.{TAG:0e00000004000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}, do you still want\nto delete your resident registration?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "{TAG:0e000000030002000600}Delete resident registration.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "Now, {TAG:0e000a0002000000}there is currently a resident\non {TAG:0e006e0009000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}not tied to a user account on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "103_02",
+      "src": "Now, {TAG:0e000a0002000000}there are currently residents\non {TAG:0e006e0009000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}not tied to user accounts on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0001000000},{TAG:0e000a0002000000} are you thinking\nabout deleting your own resident\nregistration or someone else's?",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "Delete my own data.",
+      "dst": ""
+    },
+    {
+      "label": "104_b",
+      "src": "Delete another's data.",
+      "dst": ""
+    },
+    {
+      "label": "104_c",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "105_01",
+      "src": "In that case, {TAG:0e000a0002000000}here is the resident\ncurrently not tied to a user account\non this Nintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "105_02",
+      "src": "In that case, {TAG:0e000a0002000000}here are the residents\nnot tied to any user account on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "105_03",
+      "src": "In that case, {TAG:0e000a0002000000}excluding the Resident\nRepresentative{TAG:0e006e0000000000}{TAG:0e00000004000000}here is the resident currently not\ntied to a user account on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "105_04",
+      "src": "In that case, {TAG:0e000a0002000000}excluding the Resident\nRepresentative{TAG:0e006e0000000000}{TAG:0e00000004000000}here are the residents currently not\ntied to any user account on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "So, you are considering deleting\n{TAG:0e0073000000020000cd}'s data.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So, {TAG:0e000a0002000000}if {TAG:0e0073000000020000cd}'s resident\nregistration is deleted, you'll never\nbe able to do that in the future.{TAG:0e00000004000000}I strongly suggest doing this process\nonly when it's absolutely necessary.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Do you still want to delete\n{TAG:0e0073000000020000cd}'s{TAG:0e000a0002000000} resident\nregistration?",
+      "dst": ""
+    },
+    {
+      "label": "107_a",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "107_b",
+      "src": "{TAG:0e000000030002000600}Delete resident registration.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028000d00040000cd0000}Right now, {TAG:0e000a0002000000}there is one resident on\n{TAG:0e006e0009000000} who is not linked\nwith a Nintendo Switch user account.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}However, that resident is the island's\nResident Representative, so their\ndata can't be deleted.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That means, at the moment, {TAG:0e000a0001000000}the only\nresident registration I can delete is\nyour own, {TAG:0e006e0001000000}.\n{TAG:0e0028002600040000cd0000}What would you like to do?",
+      "dst": ""
+    },
+    {
+      "label": "111_a",
+      "src": "Delete my own data.",
+      "dst": ""
+    },
+    {
+      "label": "111_b",
+      "src": "Delete Resident Rep.?",
+      "dst": ""
+    },
+    {
+      "label": "111_c",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "Right now, {TAG:0e000a0002000000}there are residents on\n{TAG:0e006e0009000000} not linked with\nNintendo Switch user accounts.\n{TAG:0e0028000b00040000cd0000}However, {TAG:0e000a0001000000}one of those residents is\nthe island's Resident Representative.{TAG:0e00000004000000}There'd be all sorts of trouble if I\ndeleted their resident registration,\nso I can't accept that request here.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Now then{TAG:0e006e0000000000}{TAG:0e000a0001000000}whose resident\nregistration are you thinking\nof deleting?",
+      "dst": ""
+    },
+    {
+      "label": "112_a",
+      "src": "Delete my own data.",
+      "dst": ""
+    },
+    {
+      "label": "112_b",
+      "src": "Delete another's data.",
+      "dst": ""
+    },
+    {
+      "label": "112_c",
+      "src": "Delete Resident Rep.?",
+      "dst": ""
+    },
+    {
+      "label": "112_d",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So, {TAG:0e000a0001000000}if {TAG:0e0073000000020000cd}'s resident\nregistration is deleted, {TAG:0e000a0001000000}{TAG:0e0028002700040000cd0000}you'll never\nbe able to do that in the future.",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028002500040000cd0000}I strongly suggest doing this process\nonly when absolutely necessary.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Do you still wish to delete\n{TAG:0e0073000000020000cd}'s resident\nregistration?",
+      "dst": ""
+    },
+    {
+      "label": "114_a",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "114_b",
+      "src": "{TAG:0e000000030002000600}Delete resident registration.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003900040000cd0000}You want to delete a resident?{TAG:0e000a0003000000}\nYes, yes, {TAG:0e000a0002000000}I can help with that.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}However, {TAG:0e000a0002000000}{TAG:0e006e0001000000}, you are\nthe Resident Representative, and\nthings would be tricky without you.",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e006e0000000000}As such, {TAG:0e000a0002000000}{TAG:0e0028001300040000cd0000}there's nothing I can do\nfor you here, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_01_a",
+      "src": "I understand.",
+      "dst": ""
+    },
+    {
+      "label": "202_01_b",
+      "src": "How do I delete my data?",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e006e0000000000}So, {TAG:0e000a0002000000}{TAG:0e0028001300040000cd0000}as I mentioned before, there's\nnothing I can do for you here,\n{TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_02_a",
+      "src": "I understand.",
+      "dst": ""
+    },
+    {
+      "label": "202_02_b",
+      "src": "Explain that again.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028002900040000cd0000}For other residents, as a general\nrule, I need to meet with them if they\nwant to delete their registration.",
+      "dst": ""
+    },
+    {
+      "label": "204_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Now, {TAG:0e000a0002000000}there is currently a resident\non {TAG:0e006e0009000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}not tied to a user account on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "204_02",
+      "src": "{TAG:0e0028000d00040000cd0000}Now, {TAG:0e000a0002000000}there are currently residents\non {TAG:0e006e0009000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}not tied to user accounts on this\nNintendo Switch system.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000000040000cd0000}I can accept requests to delete the\nresident data in this case.{TAG:0e000a0002000000} What\nwould you like to do, hm?",
+      "dst": ""
+    },
+    {
+      "label": "205_a",
+      "src": "Delete another's data.",
+      "dst": ""
+    },
+    {
+      "label": "205_b",
+      "src": "I don't want to do that.",
+      "dst": ""
+    }
+  ]
+}

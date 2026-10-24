@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "man/SP_man_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}That sounds nice{TAG:0e00960005000000}{TAG:0e000a00000002002800} I can't wait to see\nhow it turns out, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003900040000cd0000}Mrrm{TAG:0e00960005000000}{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Which do you recommend?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": "Nhà một tầng."
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": "Nhà hai tầng rộng rãi."
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}OK.{TAG:0e000a00000002002800} One floor, then{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}OK.{TAG:0e000a00000002002800} Two floors, then{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028000600040000cd0000}So{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028001400040000cd0000}Hurf hurf{TAG:0e00960005000000}{TAG:0e000a0002000000}hurf{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028000600040000cd0000}Yes, please{TAG:0e00960005000000}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Greet/HA_Greet_House3.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Back for more?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Hey, I'll hang out for\nas long as you're willing to put up\nwith me, {TAG:0e006e0005000000}.{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}If you like my place so much, relax\nand stay a while, {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}What's going on?{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Hey, there's a\ndifference between doing squats{TAG:0e006e0000000000}\nand squatting, {TAG:0e006e0005000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

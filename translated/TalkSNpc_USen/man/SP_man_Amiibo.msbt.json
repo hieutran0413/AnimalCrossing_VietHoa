@@ -1,0 +1,26 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "man/SP_man_Amiibo.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "101",
+      "src": "Hello?{TAG:0e000a00000002002800} Oh{TAG:0e00960005000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000} {TAG:0e00320003000000}{TAG:0e006e0001000000}.{TAG:0e00000004000000}How nice to speak with you{TAG:0e00960005000000}{TAG:0e000a00000002002800}again.{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}A vacation home{TAG:0e00960005000000}{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Interesting.{TAG:0e000a00000002002800}\nYou're taking care of everything?{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}Doubly interesting{TAG:0e00960005000000}{TAG:0e0028002500040000cd0000} OK.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028002600040000cd0000}Hello{TAG:0e00960005000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}A hotel?{TAG:0e000a0003000000}{TAG:0e0028002000040000cd0000} A VIP room?{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028002500040000cd0000}I will see you soon.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "",
+      "dst": ""
+    }
+  ]
+}

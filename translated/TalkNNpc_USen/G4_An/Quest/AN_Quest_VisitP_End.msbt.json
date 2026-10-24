@@ -1,0 +1,166 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Quest/AN_Quest_VisitP_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002600040000cd0000}Oh{TAG:0e006e0000000000}{TAG:0e000a0002000000} You headin' out?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Yup.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Oops! No.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh? {TAG:0e000a0002000000}Gonna run some errands?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Yeah, I gotta run.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Nah, I'm sticking around.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0002000000}Where're you going?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "I'm heading out.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "I'm staying here.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah, I should probably be going too.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}This rocked, {TAG:0e006e0005000000}! We need\nto do it again.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}Cool! I'll head out with you.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Thanks\nfor an awesome time, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah, time to hightail it.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Thanks for\nputtin' up with me, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000500040000cd0000}Then{TAG:0e006e0000000000}{TAG:0e000a0002000000}why're you over there?",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028001300040000cd0000}I was gonna say{TAG:0e006e0000000000}{TAG:0e000a0002000000}it'd be kinda weird\nto leave someone in your house\nall alone, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000500040000cd0000}Hey, no big deal if you've gotta go.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, time for me to head\nhome.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I had an awesome time.\n{TAG:0e000a0002000000}Thanks, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002900040000cd0000}Well, I'm calling it.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}It's been\na blast hangin' with you!\n{TAG:0e000a0002000000}Thanks, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002500040000cd0000}It was awesome hanging at your\nplace. We gotta do it again!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Thanks\nfor having me, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "200_01",
+      "src": "I should get out of your hair soon.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}I don't wanna wear out my welcome.",
+      "dst": ""
+    },
+    {
+      "label": "200_01_a",
+      "src": "{TAG:0e0028000000040001cd0000}Let's hang some more!",
+      "dst": ""
+    },
+    {
+      "label": "200_01_b",
+      "src": "{TAG:0e0028000000040001cd0000}Later!",
+      "dst": ""
+    },
+    {
+      "label": "200_02",
+      "src": "{TAG:0e0028002000040000cd0000}Whoa,{TAG:0e000a0001000000} I totally lost track of time!{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Guess I should take off soon.",
+      "dst": ""
+    },
+    {
+      "label": "200_02_a",
+      "src": "{TAG:0e0028000000040001cd0000}Let's hang some more!",
+      "dst": ""
+    },
+    {
+      "label": "200_02_b",
+      "src": "{TAG:0e0028000000040001cd0000}Later!",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028000700040000cd0000}Who am I to turn down an invitation\nlike that,{TAG:0e000a0001000000} {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "203_02",
+      "src": "Fine,{TAG:0e000a0001000000} fine.{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}You know I can't say no\nto you!{TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000} I'm down to keep chilling\ntogether,{TAG:0e000a0001000000} {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "204_01",
+      "src": "{TAG:0e0028002200040000cd0000}Your home is pretty rad.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks for\nhangin' out with me,{TAG:0e000a0001000000} {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "204_02",
+      "src": "{TAG:0e0028000600040000cd0000}Thanks for showing me a little slice\nof your life.{TAG:0e000a0002000000} I had a great time.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} See\nya around,{TAG:0e000a00000002002800} {TAG:0e006e0006000000}!",
+      "dst": ""
+    }
+  ]
+}

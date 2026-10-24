@@ -1,0 +1,1551 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "dod/SP_dod_AirPort.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Welcome to your one\nand only gateway to the skies,{TAG:0e000a00000002001e00}{TAG:0e0028001800040000cd0000}\nthe {TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e000a000d000000}{TAG:0e006e0009000000}{TAG:0f000a000d00} Airport{TAG:0e00000003000200ffff}.\n{TAG:0e0028000600040000cd0000}Nice to meetcha—{TAG:0e000a0002000000}I'm {TAG:0e000000030002000300}Orville{TAG:0e00000003000200ffff},\nground crew for Dodo Airlines.{TAG:0e00000004000000}Dodo Airlines: {TAG:0e000a0003000000}{TAG:0e0028002800040000cd0000}the crew may be\nflightless{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000}but that doesn't mean\nYOU have to be!",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028002500040000cd0000}If you want to visit another island\nor invite friends to this one, this\nhere's the place to do it.",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028002500040000cd0000}If you want to visit another island,\ninvite friends to this one, or go on a\nMystery Tour, this is the place to be.",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! And we've also got a {TAG:0e000000030002000100}mail {TAG:0e00000003000200ffff}service\nat this airport! {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}Sometimes a letter's\njust better, you know?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}If you want to send someone a note,\ntake a gander to your right. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}We got\nall kinds of cards at the {TAG:0e000000030002000100}card stand{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "001_03_01",
+      "src": "By the way{TAG:0e006e0000000000}{TAG:0e000a0003000000}\nyou're {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e006e0001000000}, right?{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}It's a small island. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Word gets around.",
+      "dst": ""
+    },
+    {
+      "label": "001_03_02",
+      "src": "{TAG:0e0028002900040000cd0000}I just got a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket {TAG:0e00000003000200ffff}from\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} with \"{TAG:0e006e0001000000}\"\nwritten on it, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}which makes it yours.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}So if you want to use this ticket,\nyou just gotta say the magic words\n\"{TAG:0e000000030002000100}I wanna fly!{TAG:0e00000003000200ffff}\"{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Got it?",
+      "dst": ""
+    },
+    {
+      "label": "001_03_03",
+      "src": "{TAG:0e0028002500040000cd0000}So yeah, we've got a lotta services\nhere, {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}but we can only offer 'em to\nresidents.\n{TAG:0e0028002900040000cd0000}It can be in a tent, {TAG:0e000a0002000000}but you gotta live\non the island. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Come talk to me when\nyou're squared away on that.",
+      "dst": ""
+    },
+    {
+      "label": "001_03_04",
+      "src": "{TAG:0e0028002900040000cd0000}Hey, look—I've been yappin' my beak\nfor a while and you're busy playin'\nwith your human friends. {TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}Sorry.\n{TAG:0e0028002400040000cd0000}But if you wanna visit another island\nor invite folks here,{TAG:0e000a0002000000} just come back\nwhen you're not quite so{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}sociable.",
+      "dst": ""
+    },
+    {
+      "label": "001_04",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So. {TAG:0e000a00000002002800}{TAG:0e00320003000000}{TAG:0e006e0001000000}.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}You got\nanything to tell me?",
+      "dst": ""
+    },
+    {
+      "label": "001_04_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "001_04_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "001_04_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all good right now.",
+      "dst": ""
+    },
+    {
+      "label": "001_05",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So. {TAG:0e000a00000002002800}{TAG:0e00320003000000}{TAG:0e006e0001000000}.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}You got\nanything to tell me?",
+      "dst": ""
+    },
+    {
+      "label": "001_05_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "001_05_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "001_05_c",
+      "src": "I want to go to work.",
+      "dst": ""
+    },
+    {
+      "label": "001_05_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all good right now.",
+      "dst": ""
+    },
+    {
+      "label": "001_06",
+      "src": "{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}So. {TAG:0e000a00000002002800}{TAG:0e00320003000000}{TAG:0e006e0001000000}.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}You got\nanything to tell me?",
+      "dst": ""
+    },
+    {
+      "label": "001_06_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "001_06_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "001_06_c",
+      "src": "{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "001_06_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all good right now.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Welcome to your one\nand only gateway to the skies,{TAG:0e000a00000002001e00}{TAG:0e0028001800040000cd0000}\nthe {TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e000a000d000000}{TAG:0e006e0009000000}{TAG:0f000a000d00} Airport{TAG:0e00000003000200ffff}.\n{TAG:0e0028002600040000cd0000}How can I help you out today?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "002_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "002_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Welcome to your one\nand only gateway to the skies,{TAG:0e000a00000002001e00}{TAG:0e0028001800040000cd0000}\nthe {TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e000a000d000000}{TAG:0e006e0009000000}{TAG:0f000a000d00} Airport{TAG:0e00000003000200ffff}.\n{TAG:0e0028002600040000cd0000}How can I help you out today?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "002_01_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "002_01_c",
+      "src": "I want to go to work.",
+      "dst": ""
+    },
+    {
+      "label": "002_01_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Welcome to your one\nand only gateway to the skies,{TAG:0e000a00000002001e00}{TAG:0e0028001800040000cd0000}\nthe {TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e000a000d000000}{TAG:0e006e0009000000}{TAG:0f000a000d00} Airport{TAG:0e00000003000200ffff}.\n{TAG:0e0028002600040000cd0000}How can I help you out today?",
+      "dst": ""
+    },
+    {
+      "label": "002_02_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "002_02_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "002_02_c",
+      "src": "{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "002_02_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "003_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "003_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "003_01_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "003_01_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "003_01_c",
+      "src": "I want to go to work.",
+      "dst": ""
+    },
+    {
+      "label": "003_01_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "003_02_a",
+      "src": "I wanna fly!",
+      "dst": "Tôi muốn bay đi chơi!"
+    },
+    {
+      "label": "003_02_b",
+      "src": "I want visitors.",
+      "dst": ""
+    },
+    {
+      "label": "003_02_c",
+      "src": "{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "003_02_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger!",
+      "dst": ""
+    },
+    {
+      "label": "005_01",
+      "src": "{TAG:0e0028000200040000cd0000}By the way, I got a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket\n{TAG:0e00000003000200ffff}with your name on it behind the desk\nhere, so use that whenever.",
+      "dst": ""
+    },
+    {
+      "label": "005_02",
+      "src": "{TAG:0e0028000200040000cd0000}By the way, it looks like you've\ngot a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff} on you,\nin case you feel like using that.",
+      "dst": ""
+    },
+    {
+      "label": "006_01",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "006_01_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "006_01_b",
+      "src": "Use {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "006_01_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "006_02",
+      "src": "{TAG:0e0028000200040000cd0000}By the way, I got a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket\n{TAG:0e00000003000200ffff}with your name on it behind the desk\nhere, so use that whenever.",
+      "dst": ""
+    },
+    {
+      "label": "006_02_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "006_02_b",
+      "src": "Use {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "006_02_c",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "006_02_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "006_03",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "006_03_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "006_03_b",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "006_03_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "006_04",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "006_04_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "006_04_b",
+      "src": "Use {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "006_04_c",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "006_04_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Welcome to your one\nand only gateway to the skies,{TAG:0e000a00000002001e00}{TAG:0e0028001800040000cd0000}\nthe {TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e000a000d000000}{TAG:0e006e0009000000}{TAG:0f000a000d00} Airport{TAG:0e00000003000200ffff}.\n{TAG:0e0028001e00040000cd0000}Oh, it's you!{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} Good timing!",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Hm{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Hang on a sec—{TAG:0e000a0001000000}how'd you get\nin here?{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} Coulda swore I locked\nthe front door{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Eh, doesn't matter. {TAG:0e000a0002000000}We're still getting\nset up in here, so{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}there's no flights\ntoday.{TAG:0e00000004000000}Sorry 'bout that. {TAG:0e0028002500040000cd0000}Should be open\nfor flights tomorrow, though, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}so be\nsure to come back then!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "{TAG:0e0028002200040000cd0000}Oh, you need to know what a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket {TAG:0e00000003000200ffff}is good for?{TAG:0e000a0003000000}{TAG:0e0028003900040000cd0000}\nFriend, you've asked the right dodo.",
+      "dst": ""
+    },
+    {
+      "label": "031_02",
+      "src": "The {TAG:0e000000030002000100}{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e000a0002000000}{TAG:0e00000003000200ffff} {TAG:0e0028003b00040000cd0000}is good for\none Mystery Tour, a journey to the\nfarthest reaches of the imagination!\n{TAG:0e0028003100040000cd0000}Could be anywhere from tiny islands\nto atolls—{TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}there are no limits! {TAG:0e000a0002000000}Just\nany rock our pilot DARES to land on!\n{TAG:0e0028002900040000cd0000}We created this service for TRUE fans\nof uncharted land—for these folks,{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}\nno island can be deserted ENOUGH.\n{TAG:0e0028002900040000cd0000}You can harvest anything you want,\nso bring your tools. And who knows,{TAG:0e0028000700040000cd0000}{TAG:0e000a0001000000}\nyou might meet your next neighbor!\n{TAG:0e0028003900040000cd0000}{TAG:0e000000020002004b00}Tickets available only at {TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff}. Offer void\nwhere prohibited. Dodo Airlines does not\nassume responsibility for anything, ever.{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028002500040000cd0000}Aaaand that about sums up the epic\nthrill ride we call the Dodo Airlines{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}\nMystery Tour!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}So we can leave right now, if you\ngot your tools ready and everything.\n{TAG:0e000a0003000000}{TAG:0e0028002600040000cd0000}Whaddaya say?",
+      "dst": ""
+    },
+    {
+      "label": "032_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "032_b",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "035",
+      "src": "{TAG:0e0028000600040000cd0000}So you wanna use your\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}?{TAG:0e000a0003000000} {TAG:0e002d000300040000cd0000}Roger!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "035_01",
+      "src": "{TAG:0e0028000200040000cd0000}In that case,{TAG:0e000a0002000000} I'll just take this ticket\nI got from {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "036",
+      "src": "{TAG:0e0028002500040000cd0000}I'm ready to get you in the sky right\nthis minute, but let's just check—\n{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}you all packed? {TAG:0e000a0002000000}Tools all ready?",
+      "dst": ""
+    },
+    {
+      "label": "036_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "036_b",
+      "src": "Can you tell me more?",
+      "dst": ""
+    },
+    {
+      "label": "036_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "037",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e000a0005000000}Alright!{TAG:0f000a000500}{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Let's get you airborne.{TAG:0e000a00080004003c000000}\n",
+      "dst": ""
+    },
+    {
+      "label": "037_01",
+      "src": "{TAG:0e000a000c000000}{TAG:0e002d000200040000cd0000}{TAG:0e000a00000002001e00}{TAG:0e0064000300020001cd}{TAG:0e000a0002000000}{TAG:0e000000020002004b00}Dodo One, this is Dodo Tower{TAG:0e000a0001000000}—{TAG:0e000000030002000300}Wilbur{TAG:0e00000003000200ffff}, you\ncopy? {TAG:0e000a0002000000}Got a walker who needs wings, {TAG:0e000a00000002001e00}over.{TAG:0e000a00000002005a00}\n{TAG:0e000000030002000500}Roger!{TAG:0e000a0002000000} Ready when you are!{TAG:0e00000003000200ffff}{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e0064000300020002cd}{TAG:0e000a000800040028000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e000a00000002003200}{TAG:0e0028000600040000cd0000}OK—{TAG:0e000a0001000000}have a good flight, friend!{TAG:0e000a00000002002800}\nAnd when you need to travel, just\nthink,{TAG:0e002d000300040000cd0000} \"What would dodos do?\"{TAG:0e000a00000002003c00}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "037_02",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "037_03",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "039",
+      "src": "{TAG:0e0028000600040000cd0000}Oh yeah, I totally understand!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Go get\nyourself prepped and ready before\nsetting off, friend.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Just come on back when you've\ngot all your ducks in a row—{TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000}er,\nso to speak.",
+      "dst": ""
+    },
+    {
+      "label": "090_01",
+      "src": "{TAG:0e0028000700040000cd0000}Ah!{TAG:0e000a0002000000} So you wanna go visit somebody\non another island?",
+      "dst": ""
+    },
+    {
+      "label": "090_02",
+      "src": "{TAG:0e0028002000040000cd0000}Ah, you wanna have company over?{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Sounds like fun!",
+      "dst": ""
+    },
+    {
+      "label": "091_01",
+      "src": "{TAG:0e0028002900040000cd0000}So, the first time you connect with\nfolks on another island, {TAG:0e000a0002000000}whether\nletting them in or visiting 'em{TAG:0e006e0000000000}\n{TAG:0e0028003800040000cd0000}The legal eagles say I gotta make\nsure you see some {TAG:0e000000030002000100}important info{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}It's kinda long, {TAG:0e000a0002000000}but it's a big deal,{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}\nso please read the whole thing.",
+      "dst": ""
+    },
+    {
+      "label": "091_02",
+      "src": "{TAG:0e0028000700040000cd0000}Thanks for sticking with me through\nthe yawnfest there.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Let's move on to\nthe next step{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "091",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "092",
+      "src": "{TAG:0e0028000600040000cd0000}Sounds good!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oh, and sorry if we showed you this\nbefore,{TAG:0e000a0002000000} but the legal eagles say we\ngotta before someone plays online.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002600040000cd0000}You wanna head to a nearby island\non {TAG:0e000000030002000100}local play{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} or some far-off {TAG:0e000a0002000000}island\nusing {TAG:0e000000030002000100}online play{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "Via local play.",
+      "dst": "Chơi qua mạng cục bộ."
+    },
+    {
+      "label": "101_b",
+      "src": "Via online play.",
+      "dst": "Chơi qua Internet."
+    },
+    {
+      "label": "101_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, drumsticks{TAG:0e006e0000000000}{TAG:0e000a00000002001e00} {TAG:0e0028001f00040000cd0000}Looks like there\naren't any islands we can take you\nto right now{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}Sorry about that.",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "Try searching again.",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "I'll try another time.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "Oh, hang on—{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}which island you\nwanna go to?",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000d00040000cd0000}Looks like we got a flight for\n{TAG:0e0073000200020000cd} right now{TAG:0e006e0000000000}{TAG:0e000a00000002001e00}\n{TAG:0e0028002600040000cd0000}That where you wanted to go?",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "Let's fly!",
+      "dst": ""
+    },
+    {
+      "label": "104_b",
+      "src": "Try searching again.",
+      "dst": ""
+    },
+    {
+      "label": "104_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028003900040000cd0000}OK, I found a place called\n{TAG:0e0073000200020000cd}{TAG:0e006e0000000000}{TAG:0e000a00000002001e00}{TAG:0e0028001f00040000cd0000}but it's at full\ncapacity and not taking visitors.",
+      "dst": ""
+    },
+    {
+      "label": "105_a",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "105_b",
+      "src": "I'll try another time.",
+      "dst": ""
+    },
+    {
+      "label": "105_01",
+      "src": "{TAG:0e0028000b00040000cd0000}Hmm{TAG:0e006e0000000000} That's strange{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001b00040000cd0000}Oh,\nI see!{TAG:0e000a0002000000} It looks like {TAG:0e0073000200020000cd}\nis accepting visitors, but{TAG:0e006e0000000000}{TAG:0e000a00000002001e00}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}It's only open for folks visiting with\nthe Nintendo Switch 2 Edition,{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000} so it's\na no-fly zone for right now. Sorry!",
+      "dst": ""
+    },
+    {
+      "label": "105_01_a",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "105_01_b",
+      "src": "What do you mean?",
+      "dst": ""
+    },
+    {
+      "label": "105_01_c",
+      "src": "I'll try another time.",
+      "dst": ""
+    },
+    {
+      "label": "105_02",
+      "src": "Well, that island's {TAG:0e0028002500040000cd0000}currently only\nopen for visitors who are playing\nthe {TAG:0e000000030002000100}Nintendo Switch 2 Edition{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I won't be able to take you there\nunless they reopen their island for\na{TAG:0e000a0001000000} \"{TAG:0e000000030002000100}regular session{TAG:0e00000003000200ffff}\"{TAG:0e000a0001000000} instead.",
+      "dst": ""
+    },
+    {
+      "label": "105_03",
+      "src": "I could check again, if you'd like.",
+      "dst": ""
+    },
+    {
+      "label": "105_03_a",
+      "src": "Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "105_03_b",
+      "src": "Let's try another time.",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028001b00040000cd0000}Hang on!{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You need a special\n{TAG:0e000000030002000100}Dodo Code™{TAG:0e00000003000200ffff} to visit this island.{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}Couldja gimme those four digits?",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028002700040000cd0000}Oooh! Looks like that's not the\nDodo Code™.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}You wanna try\nentering it again?",
+      "dst": ""
+    },
+    {
+      "label": "107_a",
+      "src": "Let me try again.",
+      "dst": ""
+    },
+    {
+      "label": "107_b",
+      "src": "Eh, never mind.",
+      "dst": "Thôi, bỏ qua đi."
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028001b00040000cd0000}Wuh-oh!{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} Looks like we're getting\ninterference{TAG:0e006e0000000000} Hang on{TAG:0e006e0000000000} {TAG:0e000a00000002002800}{TAG:0e0028000800040000cd0000}{TAG:0e000000020002004b00}Someone not\nput their NookPhone into airplane mode again?{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "108_a",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "108_b",
+      "src": "What do you mean?",
+      "dst": ""
+    },
+    {
+      "label": "108_c",
+      "src": "I'll try another time.",
+      "dst": ""
+    },
+    {
+      "label": "108_01",
+      "src": "{TAG:0e0028001b00040000cd0000}Wuh-oh!{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} Looks like we're getting\ninterference{TAG:0e006e0000000000} Hang on{TAG:0e006e0000000000} {TAG:0e000a00000002002800}{TAG:0e0028000800040000cd0000}{TAG:0e000000020002004b00}Someone not\nput their NookPhone into airplane mode again?{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "108_01_a",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "108_01_b",
+      "src": "What do you mean?",
+      "dst": ""
+    },
+    {
+      "label": "108_01_c",
+      "src": "I'll try another time.",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028000600040000cd0000}Alrighty then—you're all set!{TAG:0e000a0002000000}\nAnd when you need to travel, just\nthink,{TAG:0e002d000300040000cd0000} \"What would dodos do?\"{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028002600040000cd0000}You wanna invite someone from a\nnearby island on {TAG:0e000000030002000100}local play{TAG:0e00000003000200ffff} or one\nfrom a far-off island via {TAG:0e000000030002000100}online play{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "110_a",
+      "src": "Via local play.",
+      "dst": "Chơi qua mạng cục bộ."
+    },
+    {
+      "label": "110_b",
+      "src": "Via online play.",
+      "dst": "Chơi qua Internet."
+    },
+    {
+      "label": "110_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028000600040000cd0000}Alright, gimme a sec to set up\nlocal play.",
+      "dst": ""
+    },
+    {
+      "label": "111_a",
+      "src": "Roger!",
+      "dst": ""
+    },
+    {
+      "label": "111_b",
+      "src": "Actually, never mind.",
+      "dst": "Thôi, để sau đi."
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028001800040000cd0000}You got it! {TAG:0e000a0001000000}{TAG:0e0028000000040000cd0000}I'll turn off the internet\nconnection{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}and set things up for\nlocal play.",
+      "dst": ""
+    },
+    {
+      "label": "112_a",
+      "src": "Roger!",
+      "dst": ""
+    },
+    {
+      "label": "112_b",
+      "src": "Actually, never mind.",
+      "dst": "Thôi, để sau đi."
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028000600040000cd0000}So, you want me to fling open the\ngates and let anyone using local\nplay to come on in?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}Or set a special {TAG:0e000000030002000100}Dodo Code™{TAG:0e00000003000200ffff}\n{TAG:0e0028002600040000cd0000}to keep out the riffraff?",
+      "dst": ""
+    },
+    {
+      "label": "113_a",
+      "src": "Fling 'em open!",
+      "dst": "Mở cổng luôn đi!"
+    },
+    {
+      "label": "113_b",
+      "src": "Let's set a code.",
+      "dst": "Thiết lập mã Dodo."
+    },
+    {
+      "label": "113_c",
+      "src": "Eh, never mind.",
+      "dst": "Thôi, bỏ qua đi."
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger!{TAG:0e000a0004000000} Alright—gimme a four-digit\nnumber.",
+      "dst": ""
+    },
+    {
+      "label": "115_01",
+      "src": "{TAG:0e0028000700040000cd0000}You got it!{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Openin' the gate now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "115_02",
+      "src": "{TAG:0e0028000700040000cd0000}You got it{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}OH!",
+      "dst": ""
+    },
+    {
+      "label": "116_01",
+      "src": "{TAG:0e0028000700040000cd0000}You got it!{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Openin' the gate now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "116_02",
+      "src": "{TAG:0e0028000600040000cd0000}Underst—{TAG:0e0028001a00040000cd0000}OH!",
+      "dst": ""
+    },
+    {
+      "label": "117_01",
+      "src": "{TAG:0e0028003700040000cd0000}See, {TAG:0e000a0002000000}we can't take off for an island\nif someone there is in the middle of\ntalking or workin' on something.\n{TAG:0e0028002500040000cd0000}If you try a few times and it keeps\nnot connecting,{TAG:0e000a0002000000} you might wanna\njust try it again later.\n{TAG:0e0028001e00040000cd0000}Oh,{TAG:0e000a0002000000} but if you can get ahold of your\nhost a different way,{TAG:0e000a0002000000} it might be\nquicker to send 'em a message!\n{TAG:0e0028000d00040000cd0000}Maybe something like, \"{TAG:0e000000030002000100}I wanna come\nvisit,{TAG:0e000a0002000000} but first I need you to stop\nchatting and close your NookPhone{TAG:0e00000003000200ffff}.\"\n{TAG:0e0028000600040000cd0000}Just be sure to be diplomatic about\nit. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Everybody gets lost in their\nphone sometimes, right?",
+      "dst": ""
+    },
+    {
+      "label": "117_02",
+      "src": "{TAG:0e0028002600040000cd0000}So did you want me to try again\nright now?",
+      "dst": ""
+    },
+    {
+      "label": "117_02_a",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "117_02_b",
+      "src": "Let's try another time.",
+      "dst": ""
+    },
+    {
+      "label": "118_01",
+      "src": "{TAG:0e0028003700040000cd0000}See, {TAG:0e000a0002000000}we can't take off from an island\nif someone here is in the middle of\ntalking or workin' on something.\n{TAG:0e0028002500040000cd0000}If you try a few times and it keeps\nnot connecting,{TAG:0e000a0002000000} you might wanna\njust try it again later.\n{TAG:0e0028001e00040000cd0000}Oh,{TAG:0e000a0002000000} but if you can get ahold of your\nhost a different way,{TAG:0e000a0002000000} it might be\nquicker to send 'em a message!\n{TAG:0e0028000d00040000cd0000}Maybe something like, \"{TAG:0e000000030002000100}I wanna take\noff,{TAG:0e000a0002000000} but first I need you to stop\nchatting and close your NookPhone{TAG:0e00000003000200ffff}.\"\n{TAG:0e0028000600040000cd0000}Just be sure to be diplomatic about\nit. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Everybody gets lost in their\nphone sometimes, right?",
+      "dst": ""
+    },
+    {
+      "label": "118_02",
+      "src": "{TAG:0e0028002600040000cd0000}So did you want me to try again\nright now?",
+      "dst": ""
+    },
+    {
+      "label": "118_02_a",
+      "src": "Can you check again?",
+      "dst": ""
+    },
+    {
+      "label": "118_02_b",
+      "src": "Let's try another time.",
+      "dst": ""
+    },
+    {
+      "label": "120",
+      "src": "{TAG:0e0028000700040000cd0000}Alright, here we go!{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Openin' the\ngate now.",
+      "dst": ""
+    },
+    {
+      "label": "120_01",
+      "src": "{TAG:0e0028000b00040000cd0000}Looks like you're busy doing\n{TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}stuff.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Sorry, but the regs say we can't let\nyou use the {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app\nduring flights or network play.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}So I gotta shut that down for you.{TAG:0e000a0002000000}\nThanks for understanding.{TAG:0e000a00070004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "120_02",
+      "src": "{TAG:0e0028000700040000cd0000}Hey, thanks for humoring us!{TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000} The\ndodos at the other airports tease us\nwhen we make a mess.{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "121_01",
+      "src": "{TAG:0e0028001300040000cd0000}Oh, dang it!{TAG:0e000a00000002002800} {TAG:0e0028003700040000cd0000}Looks like I forgot\nto check if you were using your\n{TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app.{TAG:0e000a00070004003c000000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}You can't use that app during flights\nor network play, so{TAG:0e000a0002000000} I'll go ahead and\nshut it down for ya{TAG:0e006e0000000000}{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "121_02",
+      "src": "{TAG:0e0028000600040000cd0000}Appreciate your patience, pal.{TAG:0e000a0002000000}{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "122",
+      "src": "{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Openin' the gate now!",
+      "dst": ""
+    },
+    {
+      "label": "125",
+      "src": "{TAG:0e0028002900040000cd0000}Just so you know, the gate's open,\nso visitors might show up anytime.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}There might even be folks you don't\nknow—{TAG:0e0028002500040000cd0000}it's a big ocean full of islands\nout there, after all.\n{TAG:0e0028000200040000cd0000}So if you're playing with a pal and\nyou want to keep out the rabble,\n{TAG:0e000a0002000000}{TAG:0e0028003300040000cd0000}let me know and I'll close the gate.\n{TAG:0e0028000600040000cd0000}Alright, you go enjoy yourself.{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}Don't dodo anything I wouldn't dodo!",
+      "dst": ""
+    },
+    {
+      "label": "126",
+      "src": "{TAG:0e0028000600040000cd0000}Just give your Dodo Code™, {TAG:0e000000030002000100}{TAG:0e006e001a000000}{TAG:0e00000003000200ffff},\nto anybody you want to invite.{TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000} Makin'\nfriends has never been so easy!",
+      "dst": ""
+    },
+    {
+      "label": "130",
+      "src": "Gotcha. {TAG:0e000a0002000000}Lemme just connect you\nto the ol' internet for some online\nplay, then{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "130_a",
+      "src": "Roger!",
+      "dst": ""
+    },
+    {
+      "label": "130_b",
+      "src": "Actually, never mind.",
+      "dst": "Thôi, để sau đi."
+    },
+    {
+      "label": "140",
+      "src": "{TAG:0e0028000b00040000cd0000}Well, dang. {TAG:0e000a0002000000}Someone went {TAG:0e0028001f00040000cd0000}and\nclosed the gate over there.",
+      "dst": ""
+    },
+    {
+      "label": "150",
+      "src": "{TAG:0e0028002600040000cd0000}You wanna try going someplace\nelse?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} I can search again.",
+      "dst": ""
+    },
+    {
+      "label": "150_a",
+      "src": "Try searching again.",
+      "dst": ""
+    },
+    {
+      "label": "150_b",
+      "src": "Let's try another time.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "200_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "200_b",
+      "src": "End communications.",
+      "dst": ""
+    },
+    {
+      "label": "200_c",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "200_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "End communications.",
+      "dst": ""
+    },
+    {
+      "label": "201_c",
+      "src": "I forgot my Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "201_d",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "201_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "202_b",
+      "src": "End communications.",
+      "dst": ""
+    },
+    {
+      "label": "202_c",
+      "src": "I forgot the Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "202_d",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "202_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "210",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "210_a",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "210_b",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "210_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "211",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "211_a",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "211_b",
+      "src": "I forgot my Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "211_c",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "211_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "212",
+      "src": "{TAG:0e0028000200040000cd0000}Hey there again!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What can I do\nyou for?",
+      "dst": ""
+    },
+    {
+      "label": "212_a",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "212_b",
+      "src": "I forgot the Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "212_c",
+      "src": "Actually, I want to travel.",
+      "dst": ""
+    },
+    {
+      "label": "212_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "220",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, so instead of having visitors,\n{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}you wanna do some traveling?",
+      "dst": ""
+    },
+    {
+      "label": "220_a",
+      "src": "Yep, that's right.",
+      "dst": ""
+    },
+    {
+      "label": "220_b",
+      "src": "Eh, never mind.",
+      "dst": "Thôi, bỏ qua đi."
+    },
+    {
+      "label": "221",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "221_01",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "222",
+      "src": "{TAG:0e0028002500040000cd0000}So you want to stop communication\nand close the gate? {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Well, we don't\nhave any visitors, so no problem!",
+      "dst": ""
+    },
+    {
+      "label": "223",
+      "src": "{TAG:0e0028002500040000cd0000}Sure thing! {TAG:0e000a0002000000}The code right\nnow is{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} \"{TAG:0e000000030002000100}{TAG:0e006e001a000000}{TAG:0e00000003000200ffff}\"!",
+      "dst": ""
+    },
+    {
+      "label": "224",
+      "src": "{TAG:0e0028002500040000cd0000}Sure thing! The code right now\nis{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}\"{TAG:0e000000030002000100}{TAG:0e006e0019000000}{TAG:0e00000003000200ffff}\"!",
+      "dst": ""
+    },
+    {
+      "label": "251_01",
+      "src": "{TAG:0e0028000600040000cd0000}You got it, friend.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Prepare for\nradio silence. {TAG:0e000a0002000000}I'm turning off\ncommunications!",
+      "dst": ""
+    },
+    {
+      "label": "251_02",
+      "src": "{TAG:0e0028000200040000cd0000}Hope you'll be back to use our\nservices again soon!",
+      "dst": ""
+    },
+    {
+      "label": "252",
+      "src": "{TAG:0e0028002500040000cd0000}Gotcha.{TAG:0e000a0002000000} If you want to let more\ncompany in,{TAG:0e000a00000002001e00}{TAG:0e0028000000040000cd0000} just let me know\n{TAG:0e0028002400040000cd0000}and I'll open the gate up.",
+      "dst": ""
+    },
+    {
+      "label": "261",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "262",
+      "src": "{TAG:0e0028002500040000cd0000}When you're ready to close the gate,{TAG:0e000a0002000000}\n{TAG:0e0028002400040000cd0000}just say the word.",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey!{TAG:0e000a00000002003c00} {TAG:0e0028002500040000cd0000}Hope you're ready to\ngreet some company{TAG:0e0028000600040000cd0000} from another\nisland.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "By the way,{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} is there anything I can\ndo to help you out?",
+      "dst": ""
+    },
+    {
+      "label": "301_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "301_b",
+      "src": "I forgot my Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "301_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "By the way,{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} is there anything I can\ndo to help you out?",
+      "dst": ""
+    },
+    {
+      "label": "302_a",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "302_b",
+      "src": "I forgot my Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "302_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "By the way,{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} is there anything I can\ndo to help you out?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "I forgot the Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "303_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "By the way,{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} is there anything I can\ndo to help you out?",
+      "dst": ""
+    },
+    {
+      "label": "304_a",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "304_b",
+      "src": "I forgot the Dodo Code™.",
+      "dst": ""
+    },
+    {
+      "label": "304_c",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "By the way,{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} is there anything I can\ndo to help you out?",
+      "dst": ""
+    },
+    {
+      "label": "305_a",
+      "src": "Please open the gate.",
+      "dst": ""
+    },
+    {
+      "label": "305_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all set for now.",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "By the way,{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} is there anything I can\ndo to help you out?",
+      "dst": ""
+    },
+    {
+      "label": "306_a",
+      "src": "Please close the gate.",
+      "dst": ""
+    },
+    {
+      "label": "306_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm all set for now.",
+      "dst": ""
+    },
+    {
+      "label": "350",
+      "src": "{TAG:0e0028000700040000cd0000}Hey there, social butterfly! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Glad to\nsee you spending time with your\nfellow humans!\n{TAG:0e0028002900040000cd0000}Oh, but if you want to fly anywhere\nor invite anyone in, {TAG:0e000a0002000000}come talk to me\nwhen you're alone, wouldja?",
+      "dst": ""
+    },
+    {
+      "label": "400",
+      "src": "{TAG:0e0028000600040000cd0000}Fixin' to travel to another\nisland, huh?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Well, {TAG:0e000a00000002002800}you'll need someone to turn\non \"Communicating with Others\"\nin Parental Controls.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028000600040000cd0000}Lookin' to invite a friend to the\nisland, huh?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Well, {TAG:0e000a00000002002800}you'll need someone to turn\non \"Communicating with Others\"\nin Parental Controls.",
+      "dst": ""
+    },
+    {
+      "label": "601",
+      "src": "{TAG:0e0028002200040000cd0000}Welcome, welcome!{TAG:0e000a00000002002800}{TAG:0e0028001a00040000cd0000} Oh, wow{TAG:0e006e0000000000}you're\nhere from another island, aren't ya?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}But{TAG:0e006e0000000000}I didn't see your name on any\npassenger list{TAG:0e006e0000000000}and I've got 'em all\nmemorized, y'see{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}{TAG:0e000000030002000400}How could someone fly here without\nan airplane?{TAG:0e000a0004000000} {TAG:0e0028001a00040000cd0000}OH! {TAG:0e000a00000002002800}{TAG:0e0028001200040000cd0000}Of course. {TAG:0e000a0002000000}They\nmust have swam here!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}{TAG:0e00000003000200ffff}Well, no matter! {TAG:0e000a0002000000}You're here\nnow, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}so enjoy your time on\n{TAG:0e006e0008000000}, won't ya?",
+      "dst": ""
+    },
+    {
+      "label": "602",
+      "src": "{TAG:0e0028000700040000cd0000}Hello again! {TAG:0e000a0002000000}You've come a long\nway to visit {TAG:0e006e0008000000}, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}so I\nhope you make the most of it.",
+      "dst": ""
+    },
+    {
+      "label": "700",
+      "src": "{TAG:0e0028000200040000cd0000}Howdy! Always good to have\nvisitors to {TAG:0e006e0008000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}Can I help you with something?",
+      "dst": ""
+    },
+    {
+      "label": "700_a",
+      "src": "I want to go home.",
+      "dst": ""
+    },
+    {
+      "label": "700_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "701",
+      "src": "Roger! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Just lemme know when you\nwanna take off.",
+      "dst": ""
+    },
+    {
+      "label": "800",
+      "src": "Gotcha. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Well, come on back anytime!",
+      "dst": ""
+    },
+    {
+      "label": "801",
+      "src": "Understood. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Well, come on\nback anytime!",
+      "dst": ""
+    },
+    {
+      "label": "802",
+      "src": "{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "810",
+      "src": "{TAG:0e0028000200040000cd0000}Alright.{TAG:0e000a0002000000} Clear skies to ya!{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "900_01",
+      "src": "{TAG:0e0028002600040000cd0000}Huh? {TAG:0e000a0003000000}Harv's Island{TAG:0e006e0000000000}{TAG:0e000a0004000000}\n{TAG:0e0028000d00040000cd0000}Where could{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028001a00040000cd0000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}OH! {TAG:0e000a0001000000}I know!{TAG:0e000a0003000000} You're talking about\nthat island {TAG:0e000000030002000300}Harvey{TAG:0e00000003000200ffff} lives on!{TAG:0e000a0003000000}\n{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger that, good buddy!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "900_02",
+      "src": "{TAG:0e0028000600040000cd0000}Harv's Island?{TAG:0e000a00000002002800}\n{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger that, good buddy!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "901",
+      "src": "I can set you up right now, but are\nyou ready?{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} All packed and stuff?",
+      "dst": ""
+    },
+    {
+      "label": "901_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "901_b",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "903",
+      "src": "{TAG:0e0028002000040000cd0000}Ah, gotcha. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Well, hope to see you\nflying with us another time. {TAG:0e000a0002000000}Toodles!",
+      "dst": ""
+    },
+    {
+      "label": "998",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0002000000}Oh, hang on a sec!{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}If you wanna use\nour postal services, you gotta come\nover and hear the whole rigmarole.",
+      "dst": ""
+    },
+    {
+      "label": "999_01",
+      "src": "{TAG:0e0028000700040000cd0000}Hey hey hey! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Welcome to your one\nand only gateway to the skies,{TAG:0e000a00000002001e00}{TAG:0e0028001800040000cd0000}\nthe {TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e000a000d000000}{TAG:0e006e0009000000}{TAG:0f000a000d00} Airport{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "999_02",
+      "src": "{TAG:0e0028002500040000cd0000}So yeah, we've got a lotta services\nhere, {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}but we can only offer 'em to\nresidents.\n{TAG:0e0028002900040000cd0000}It can be in a tent, {TAG:0e000a0002000000}but you gotta live\non the island. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Come talk to me when\nyou're squared away on that.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000600040000cd0000}Ah, so you're going to work!{TAG:0e000a00000002002800}\n{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger that!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "I can set you up right now, but are\nyou ready?{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} All packed and stuff?",
+      "dst": ""
+    },
+    {
+      "label": "1002_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "1002_b",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1005",
+      "src": "{TAG:0e0028002500040000cd0000}It's your gateway to the skies,{TAG:0e000a00000002001e00}\n{TAG:0e0028001800040000cd0000}the {TAG:0e006e0009000000} airport{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Oh! {TAG:0e000a0002000000}It's you, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "1006",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh, that's right! {TAG:0e000a0002000000}Also{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1007",
+      "src": "{TAG:0e000000030002000300}President Nook {TAG:0e00000003000200ffff}told me you're\nworking at {TAG:0e000000030002000300}Miss{TAG:0e00000003000200ffff} {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}'s place,\n{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}{TAG:0e006e0001000000}. Exciting!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Whenever you need to head over\nthere, {TAG:0e0028002800040000cd0000}tell me, \"{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "1008",
+      "src": "{TAG:0e0028002900040000cd0000}So, anytime you want to head to\n{TAG:0e000000030002000300}Miss{TAG:0e00000003000200ffff} {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}'s office, just tell me,\n\"{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}\"\n{TAG:0e002d000300040000cd0000}We'll get you there lickety-split!{TAG:0e000a0002000000}\nDodo Airlines:{TAG:0e000a0001000000} {TAG:0e0028000700040000cd0000}because if our wings\nare good enough, yours are too.",
+      "dst": ""
+    },
+    {
+      "label": "1300",
+      "src": "{TAG:0e0028000200040000cd0000}By the way, I got a limited-time-only\n{TAG:0e000000030002000100}May Day Ticket {TAG:0e00000003000200ffff}with your name on it\nhere, so take advantage of it!",
+      "dst": ""
+    },
+    {
+      "label": "1301",
+      "src": "{TAG:0e0028002900040000cd0000}I got a {TAG:0e000000030002000100}May Day Ticket {TAG:0e00000003000200ffff}here from\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} with \"{TAG:0e006e0001000000}\"\nwritten on it, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}which makes it yours.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}It's only good for a limited time, so\nwhen you want to use it, say the\nmagic words, \"{TAG:0e000000030002000100}I wanna fly!{TAG:0e00000003000200ffff}\"{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Got it?",
+      "dst": ""
+    },
+    {
+      "label": "1302",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "1302_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "1302_b",
+      "src": "Go on {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1302_c",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1302_02",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "1302_02_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "1302_02_b",
+      "src": "Go on {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1302_02_c",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "1302_02_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1302_04",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "1302_04_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "1302_04_b",
+      "src": "Go on {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1302_04_c",
+      "src": "Use {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1302_04_d",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1302_06",
+      "src": "{TAG:0e0028000000040000cd0000}So{TAG:0e006e0000000000}{TAG:0e000a0002000000}just to get the paperwork all\nofficial, {TAG:0e0028002600040000cd0000}where didja want to go?",
+      "dst": ""
+    },
+    {
+      "label": "1302_06_a",
+      "src": "I wanna visit someone.",
+      "dst": ""
+    },
+    {
+      "label": "1302_06_b",
+      "src": "Go on {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1302_06_c",
+      "src": "Use {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1302_06_d",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "1302_06_e",
+      "src": "Actually, I'm good.",
+      "dst": "Thôi, tôi ổn rồi."
+    },
+    {
+      "label": "1303",
+      "src": "{TAG:0e0028000200040000cd0000}You're ready to go on a {TAG:0e000000030002000100}May Day\nTour{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800}{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000} Roger that!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1304",
+      "src": "{TAG:0e0028002900040000cd0000}This {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff} is a special trip\nto a faraway island. {TAG:0e000a0002000000}It's all organized\nby {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}As for what awaits you there{TAG:0e006e0000000000}{TAG:0e0028003600040000cd0000} You'll\njust have to find out when you land!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}For this tour, {TAG:0e0028002500040000cd0000}you have to go {TAG:0e000000030002000100}empty-\nhanded{TAG:0e00000003000200ffff}. We'll hold on to all your\nbelongings here at the counter.{TAG:0e00000004000000}{TAG:0e0028002800040000cd0000}Don't worry! {TAG:0e000a0001000000}{TAG:0e0028000000040000cd0000}We'll be sure to {TAG:0e0028000200040000cd0000}return\nthem when you get back.",
+      "dst": ""
+    },
+    {
+      "label": "1305",
+      "src": "So{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}wanna stow your luggage and\nhead out on the {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1305_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "1305_b",
+      "src": "Not yet.",
+      "dst": ""
+    },
+    {
+      "label": "1306",
+      "src": "{TAG:0e0028000700040000cd0000}Roger that!{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Just let me know when\nyou're ready to take to the skies!",
+      "dst": ""
+    },
+    {
+      "label": "1307",
+      "src": "{TAG:0e0028002500040000cd0000}So, you're going to go on a\n{TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff}, are you?{TAG:0e000a0002000000} {TAG:0e002d000300040000cd0000}Solid copy!{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Wait—scrub that!{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}Sorry, but the\n{TAG:0e000000030002000100}May Day{TAG:0e00000003000200ffff} event is going to require\nsome {TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff} work from you.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Before you go,{TAG:0e000a0001000000} I'll need you to taxi\nover to {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} and talk to\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} about his {TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}workshop{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1308",
+      "src": "By the by,{TAG:0e000a0002000000} {TAG:0e0028003900040000cd0000}it looks like you're under\nthe effect of a transformation wand\nat the moment.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Since we need you to go empty-\nhanded,{TAG:0e000a0002000000} we're gonna need to undo\nthat transformation.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Hope that's not too much of an\ninconvenience for you!",
+      "dst": ""
+    },
+    {
+      "label": "1309",
+      "src": "{TAG:0e0028000600040000cd0000}This {TAG:0e000000030002000100}May Day Tour{TAG:0e00000003000200ffff} was put together\nby {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}and he insists that\neveryone go {TAG:0e000000030002000100}empty-handed{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}We'll hold on to your things here at\nthe counter.{TAG:0e000a0002000000} {TAG:0e0028002800040000cd0000}But don't worry!{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}We'll\nreturn them as soon as you get back.",
+      "dst": ""
+    },
+    {
+      "label": "1400",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, hey—the island-wide broadcast\nis about to start.{TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000} I'll have to close\ndown for a minute.\n{TAG:0e0028000700040000cd0000}Don't worry—we'll get you where\nyou're goin', {TAG:0e0028002200040000cd0000}but I never miss the\nbroadcast!",
+      "dst": ""
+    },
+    {
+      "label": "1401",
+      "src": "{TAG:0e0028002000040000cd0000}Oooh, hang on—the island-wide\nbroadcast is about to start.{TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000} I'll have\nto close down for a minute.\n{TAG:0e0028000700040000cd0000}Don't worry—we'll get you where\nyou're goin', {TAG:0e0028002200040000cd0000}but I never miss the\nbroadcast!",
+      "dst": ""
+    },
+    {
+      "label": "1500",
+      "src": "{TAG:0e0028001300040000cd0000}Oh!{TAG:0e000a0002000000} I'm so sorry, but{TAG:0e006e0000000000}{TAG:0e0028002e00040000cd0000} Well, I forgot\nabout the {TAG:0e000000030002000100}outfit you borrowed from\nthe hotel{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You'll have to return it before you\nhead out, {TAG:0e0028002500040000cd0000}so I'll need to go ahead\nand get that back from you.{TAG:0e000a000700040096000000}",
+      "dst": ""
+    },
+    {
+      "label": "1501",
+      "src": "{TAG:0e0028001300040000cd0000}Oh!{TAG:0e000a0002000000} I'm so sorry, but{TAG:0e006e0000000000}{TAG:0e0028000b00040000cd0000} Well, you're\nstill wearing the {TAG:0e000000030002000100}outfit you borrowed\nfrom the hotel{TAG:0e00000003000200ffff}.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}We'll need to get that back from you\nbefore you leave the island.{TAG:0e000a000700040078000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}It's policy.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}I'm sure you understand.{TAG:0e000a000700040096000000}",
+      "dst": ""
+    },
+    {
+      "label": "1502",
+      "src": "Aaand we'll just reclaim the{TAG:0e000000030002000100} outfit\nyou borrowed from the hotel{TAG:0e00000003000200ffff}.{TAG:0e000a00070004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "1503",
+      "src": "{TAG:0e0028002900040000cd0000}Also, the {TAG:0e000000030002000100}outfit you borrowed from\nthe hotel{TAG:0e00000003000200ffff} must be returned before\nyou leave the island.{TAG:0e000a00070004005a000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I can just {TAG:0e0028002500040000cd0000}go ahead and get that back\nfrom you now.{TAG:0e000a000700040096000000}",
+      "dst": ""
+    }
+  ]
+}

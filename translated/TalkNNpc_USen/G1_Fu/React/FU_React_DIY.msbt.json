@@ -1,0 +1,196 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/React/FU_React_DIY.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028003400040000cd0000}Sorry,{TAG:0e000a0002000000} I'm in the middle of\nsomething right now{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01_a",
+      "src": "{TAG:0e0028000000040000cd0000}What are you up to?",
+      "dst": ""
+    },
+    {
+      "label": "001_01_b",
+      "src": "{TAG:0e0028000000040000cd0000}Sorry to bug you.",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028001a00040000cd0000}It's nice of you to stop by,{TAG:0e000a0002000000} but{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028000b00040000cd0000}I'm kind of preoccupied just now.",
+      "dst": ""
+    },
+    {
+      "label": "001_02_a",
+      "src": "{TAG:0e0028000000040000cd0000}What are you making?",
+      "dst": ""
+    },
+    {
+      "label": "001_02_b",
+      "src": "{TAG:0e0028000000040000cd0000}Sorry, don't mind me.",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0028003200040000cd0000}Sorry,{TAG:0e000a0002000000} I was really focused on this{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_03_a",
+      "src": "{TAG:0e0028000000040000cd0000}What are you doing?",
+      "dst": ""
+    },
+    {
+      "label": "001_03_b",
+      "src": "{TAG:0e0028000000040000cd0000}Oh—sorry to bug you!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002900040000cd0000}I'm currently crafting {TAG:0e00320002000000}\n{TAG:0e007d00000002000000},{TAG:0e000a0002000000} just {TAG:0e0028001200040000cd0000}to\nsee how I do at it.\n{TAG:0e0028002500040000cd0000}DIY is a great way to learn by doing{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028000400040000cd0000}I'm totally obsessed with it!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0003000000},{TAG:0e000a0002000000} want to learn\nhow to make {TAG:0e0028002400040000cd0000}your own\n{TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Sure.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "That's OK, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000600040000cd0000}OK,{TAG:0e000a0002000000} then I guess I'll get back to it.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002000040000cd0000}Wait,{TAG:0e000a0002000000} something tells me that\n{TAG:0e0028003b00040000cd0000}you already know how to make\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "I do!",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "You're not wrong.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028002500040000cd0000}I'm not surprised.{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}You never fail\nto impress,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh no,{TAG:0e000a0002000000} {TAG:0e0028001f00040000cd0000}your pockets are too full.{TAG:0e000a0003000000}\n{TAG:0e0028000b00040000cd0000}That's a shame,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000700040000cd0000}Alright.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} I wrote down all the details\nright here.{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}It should be easy for you.",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "Give it a try {TAG:0e0028002200040000cd0000}when you have the\ntime and materials,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028000d00040000cd0000}You must know a do-it-yourselfer\nout there{TAG:0e000a0002000000} who wants to learn to make\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}.\n{TAG:0e0028001e00040000cd0000}Why don't I give this recipe to you{TAG:0e000a0002000000} to\npass on {TAG:0e0028000600040000cd0000}to someone who can use it?",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028000200040000cd0000}Anything that encourages crafting\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}\nis worthwhile!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh right,{TAG:0e000a0002000000} I was going to give\nyou instructions to craft {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "{TAG:0e0028002900040000cd0000}You know, that recipe needs an\nessential ingredient from the\nHalloween season{TAG:0e006e0000000000}pumpkin!{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}You might love the results even\nmore if you grow your own pumpkins\nfor it, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028002900040000cd0000}Oh, another thought. To customize\nthat, you'll need pumpkins of\ndifferent colors, {TAG:0e006e0006000000}!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}The tricky thing is how to get\nthose{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Fortunately, if you plant lots\nof pumpkins, nature will provide!",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028002900040000cd0000}You didn't have any room earlier,\nbut if you're ready now{TAG:0e006e0000000000}{TAG:0e0028002400040000cd0000}I still\nhave something to give you.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028002000040000cd0000}It seems like you already know\nthis recipe, {TAG:0e006e0003000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028001600040000cd0000}Well, of course you do!",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028001e00040000cd0000}I know! How about some handy\nmaterials instead?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Here, have these {TAG:0e000000030002000100}pumpkins{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "I hope you can put those to good\nuse. {TAG:0e0028000600040000cd0000}{TAG:0e000000030002000100}Pumpkins{TAG:0e00000003000200ffff} are key for Halloween\nDIY projects, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "036",
+      "src": "{TAG:0e0028001e00040000cd0000}Aha, I've got it!{TAG:0e000a00000002003200} {TAG:0e0028000000040000cd0000}Halloween is on\nthe way.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}You'll need {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "037",
+      "src": "{TAG:0e0028003700040000cd0000}I'm looking forward to Halloween a\nlot,{TAG:0e000a0001000000} so I got too much {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}I'm\nglad to share some, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "{TAG:0e0028002000040000cd0000}It seems like you already know\nthis recipe, {TAG:0e006e0003000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028001600040000cd0000}Well, of course you do!",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! It always helps to have some\ngood material.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} You can have these\nif you want, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028000200040000cd0000}The world can always be a little\nbrighter.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} You never know when you'll\nneed {TAG:0e000000030002000100}{TAG:0e007d00000002000102}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e0028002900040000cd0000}You didn't have any room earlier,\nbut if you're ready now{TAG:0e006e0000000000}{TAG:0e0028002400040000cd0000}I still\nhave something to give you.",
+      "dst": ""
+    }
+  ]
+}

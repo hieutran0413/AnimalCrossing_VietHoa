@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/Greet/BO_Greet_House3.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Yaaaay{TAG:0e006e0000000000}it's you again.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}We've been chatting a bunch today,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} Um, didja forget\nwhere your own house is?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}You're not tired of me yet?\n{TAG:0e000a0002000000}Well{TAG:0e006e0000000000}good!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

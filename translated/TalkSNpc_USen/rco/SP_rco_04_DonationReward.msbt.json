@@ -1,0 +1,356 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_04_DonationReward.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, splendid! {TAG:0e000a0002000000}Let's have a look,\nshall we?",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, splendid! {TAG:0e000a0002000000}Let's have a look,\nshall we?",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, another creature?{TAG:0e000a0004000000} {TAG:0e0028000200040000cd0000}Well, let's\nhave a look at that one as well.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000500040000cd0000}Changed your mind, hm?{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Well, I'm\nalways here if you change it back.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028000200040000cd0000}Well! {TAG:0e000a0001000000}You found another\n{TAG:0e007d00000002000000}, I see!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I am still in possession of the last\none you found, so I'll give this one\nback to you.\n{TAG:0e0028000000040000cd0000}Please feel free to keep it{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000}or sell it!{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}And if you find something new,\ndo please share it with me, hm?",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e000a0001000000}{TAG:0e00320002000000}{TAG:0e007d00000002000000}!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Believe it or not, I already have\none of these wonderful creatures\nin my possession.\n{TAG:0e0028000000040000cd0000}Please feel free to keep it{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001e00040000cd0000}or sell it!{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}And if you find something new,\ndo please share it with me, hm?",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, what a catch! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}I do believe this is\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "005_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000} If this island can support\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Why, who knows what other\nfantastic creatures we might\nfind living here!{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}, I have an idea.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}An old friend of mine runs a\nmuseum, and I'd love to send\nit to him for a closer look.\n{TAG:0e0028002600040000cd0000}Would you be OK with that?",
+      "dst": ""
+    },
+    {
+      "label": "005_01_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "005_01_b",
+      "src": "I don't know...",
+      "dst": ""
+    },
+    {
+      "label": "005_02",
+      "src": "{TAG:0e0028003400040000cd0000}I do hate to ask again, but{TAG:0e006e0000000000}in the\ninterest of science{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}would you mind letting me keep\nthis {TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}I just know that my friend from the\nmuseum would find it absolutely\nfascinating.",
+      "dst": ""
+    },
+    {
+      "label": "005_02_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "005_02_b",
+      "src": "I don't know...",
+      "dst": ""
+    },
+    {
+      "label": "005_03",
+      "src": "{TAG:0e0028002600040000cd0000}Would you mind if I sent this\nmagnificent creature along to my\nmuseum-curating friend as well?",
+      "dst": ""
+    },
+    {
+      "label": "005_03_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "005_03_b",
+      "src": "I don't know...",
+      "dst": ""
+    },
+    {
+      "label": "006_01",
+      "src": "{TAG:0e0028000300040000cd0000}Thank you! {TAG:0e000a0002000000}I promise that\nI'll take extra-good care of\nyour {TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "007_01",
+      "src": "{TAG:0e0028000200040000cd0000}I hope you'll keep bringing me new\ndiscoveries to examine.{TAG:0e000a0002000000} It's all a part\nof the island experience! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028000b00040000cd0000}Oho! That's a no, is it?{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Then back to\nyou it goes.{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}If you change your mind,\nI'd love your cooperation, hm?",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0002000000}That reminds me{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "011_01_01",
+      "src": "{TAG:0e0028000200040000cd0000}This is in no way tied to your\ngenerous donation just now, but\nI have a useful app to show you.",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "{TAG:0e0028000200040000cd0000}I sent you the {TAG:0e000000030002000100}Critterpedia{TAG:0e00000003000200ffff} app. It's a\nterrific resource for an aspiring\nisland researcher such as yourself.\n{TAG:0e0028000600040000cd0000}With this one app, you'll get all the\nimportant details about the bugs and\nfish you catch. Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "011_02_01",
+      "src": "{TAG:0e0028000200040000cd0000}I sent you the {TAG:0e000000030002000100}Critterpedia{TAG:0e00000003000200ffff} app. It's a\nterrific resource for an aspiring\nisland researcher such as yourself.\n{TAG:0e0028000600040000cd0000}With this one app, you'll get all the\nimportant details about the bugs,\nfish, and sea creatures you catch.",
+      "dst": ""
+    },
+    {
+      "label": "011_03",
+      "src": "{TAG:0e0028000200040000cd0000}I do hope you'll continue to fill it\nup with your discoveries—and share\nthem with me too!\n{TAG:0e0028000500040000cd0000}I'm sure I'll be able to come up with\nsome kind of additional reward, hm?",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh, by the way{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Have you been\ntaking advantage of my {TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff}\nworkbench lately?",
+      "dst": ""
+    },
+    {
+      "label": "012_01_a",
+      "src": "I have!",
+      "dst": ""
+    },
+    {
+      "label": "012_01_b",
+      "src": "Not really.",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "{TAG:0e0028000300040000cd0000}That's great!{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}Come to think of it, I have seen\nyou tinkering around a bit over\nthere. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Keep up the good work!",
+      "dst": ""
+    },
+    {
+      "label": "012_03",
+      "src": "{TAG:0e0028000200040000cd0000}That's great!{TAG:0e000a0004000000} {TAG:0e0028001400040000cd0000}Come to think of it,\nI did see you tinkering around over\nthere just a moment ago.{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "012_04",
+      "src": "{TAG:0e0028001a00040000cd0000}Is that so?{TAG:0e000a0004000000} {TAG:0e0028001400040000cd0000}Well, I suppose I haven't\nbeen paying much attention.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "012_05",
+      "src": "{TAG:0e0028001e00040000cd0000}That reminds me{TAG:0e006e0000000000} I've been meaning\nto share more DIY recipes with you.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Mind turning on your phone?",
+      "dst": ""
+    },
+    {
+      "label": "012_06",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, I'm sorry to hear that! {TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000}You do\nknow that you're welcome to use\nit at any time, hm?\n{TAG:0e0028000d00040000cd0000}Perhaps you could just use some\nnew DIY ideas. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Do you mind turning\non your phone?",
+      "dst": ""
+    },
+    {
+      "label": "012_07",
+      "src": "{TAG:0e0028000200040000cd0000}I just sent you a number of DIY\nrecipes that require wood{TAG:0e006e0000000000}along\nwith the recipe to craft an {TAG:0e000000030002000100}axe{TAG:0e00000003000200ffff}!\n{TAG:0e0028003100040000cd0000}Yes, yes{TAG:0e006e0000000000}I think an axe would come\nin quite useful on this island{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Because so many other things are\nmade of {TAG:0e000000030002000100}wood{TAG:0e00000003000200ffff}, hm?",
+      "dst": ""
+    },
+    {
+      "label": "013_01",
+      "src": "{TAG:0e0028003500040000cd0000}By the way, I have a proper reward\nfor you this time.",
+      "dst": ""
+    },
+    {
+      "label": "013_02",
+      "src": "{TAG:0e0028000200040000cd0000}I've given you {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000002}{TAG:0e00000003000200ffff}—{TAG:0e000a0004000000}just a\nlittle sampling of a product we sell.{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}Go ahead and do some planting, and\nafter a few days, you'll have beautiful\nblooming flowers.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Anyway, give it a whirl. {TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}And if you\nenjoy gardening, stop by and buy\nmore!",
+      "dst": ""
+    },
+    {
+      "label": "013_03",
+      "src": "{TAG:0e0028000200040000cd0000}I've given you {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000002}{TAG:0e00000003000200ffff}!{TAG:0e000a0004000000} Just a\nlittle sampling of a product we sell.{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}Go ahead and do some planting, and\nafter a few days, you'll have beautiful\nblooming flowers.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Anyway, give it a whirl. {TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}And if you\nenjoy gardening, you can always buy\nmore product at the shop!",
+      "dst": ""
+    },
+    {
+      "label": "014_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0002000000} Remember the flower samples I\ngave you? {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}I forgot to mention\nsomething{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "014_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0002000000} There's something I forgot to tell\nyou {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}about the flower samples I gave\nyou before{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "014_03",
+      "src": "{TAG:0e0028002900040000cd0000}The flowers that grow will be very\nstrong. They'll spring up even if you\njust plant them and forget them.\n{TAG:0e0028002500040000cd0000}Ah, but if you {TAG:0e000000030002000100}water{TAG:0e00000003000200ffff} them each day{TAG:0e006e0000000000}\nthat's where the magic happens!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Watering opens up the possibility\nof propagating and crossbreeding\nyour flowers to develop rare colors.",
+      "dst": ""
+    },
+    {
+      "label": "014_04",
+      "src": "{TAG:0e0028002600040000cd0000}And how might you water them,\nyou ask?{TAG:0e000a0004000000} {TAG:0e0028003600040000cd0000}Well, I've just sent you\nthe DIY recipe for a {TAG:0e000000030002000100}watering can{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "014_05",
+      "src": "{TAG:0e0028000b00040000cd0000}My accountant warned me about\ngiving this sort of thing away for\nfree{TAG:0e006e0000000000}\n{TAG:0e0028000600040000cd0000}But you've collected creatures for\nme, {TAG:0e006e0001000000},{TAG:0e000a00000002001e00}{TAG:0e0028001400040000cd0000} so this is\njust part of island give-and-take!",
+      "dst": ""
+    },
+    {
+      "label": "015_01",
+      "src": "Hold the phone—someone's calling!{TAG:0e000a00070004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "015_02",
+      "src": "{TAG:0e000000030002000300}{TAG:0e0028002600040000cd0000}Blathers{TAG:0e00000003000200ffff}, is that you?{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Oho,\nwhat splendid timing!",
+      "dst": ""
+    },
+    {
+      "label": "015_03",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, yes{TAG:0e006e0000000000} Do you remember\nthe venture we discussed?{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}\nWell, it's come to fruition!\n{TAG:0e0028002900040000cd0000}I am currently stationed on an\nisland that we've decided to\ncall {TAG:0e006e0008000000}!\n{TAG:0e0028000300040000cd0000}Yes, yes{TAG:0e006e0000000000} The local fauna are as\nabundant as expected. {TAG:0e000a0002000000}Just as I\ntold you!",
+      "dst": ""
+    },
+    {
+      "label": "015_04",
+      "src": "{TAG:0e0028003100040000cd0000}{TAG:0e000000020002004b00}Mm-hmm{TAG:0e006e0000000000}{TAG:0e000a00070004003c000000}{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}How many precisely, you ask?{TAG:0e000a00000002002800}\n{TAG:0e0028002700040000cd0000}Well, there's no way of knowing\njust yet.\n{TAG:0e0028000d00040000cd0000}But I have received{TAG:0e006e0000000000}let's see{TAG:0e006e0000000000}\nfive outstanding specimens so far!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000020002004b00}Mm-hmm{TAG:0e006e0000000000}{TAG:0e000a0001000000} Mm-hmm{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0e000a0002000000}\n{TAG:0e0028001a00040000cd0000}What?! {TAG:0e000a0002000000}Seriously?!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Well, that is VERY exciting. {TAG:0e000a0004000000}{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0002000000} But\nyou'll have to excuse me. {TAG:0e000a0002000000}I'm with\na customer right now.",
+      "dst": ""
+    },
+    {
+      "label": "015_05",
+      "src": "{TAG:0e0028002300040000cd0000}I'm so sorry to keep you waiting.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}That was my friend {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff},\nthe one who curates a museum.",
+      "dst": ""
+    },
+    {
+      "label": "015_06",
+      "src": "{TAG:0e0028001500040000cd0000}Believe it or not, he's going to come\nto our island to help us identify and\npreserve the local creatures!",
+      "dst": ""
+    },
+    {
+      "label": "015_07",
+      "src": "{TAG:0e0028000500040000cd0000}Ah, but I could use your help,\n{TAG:0e006e0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "015_08",
+      "src": "{TAG:0e0028002600040000cd0000}Since you've done so much scouting\nand collecting already, would you be\nable to help find a spot for {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "015_09",
+      "src": "{TAG:0e0028000d00040000cd0000}We'll need a good-sized space to\nreally build out a world-class\nmuseum{TAG:0e006e0000000000}so do keep that in mind.",
+      "dst": ""
+    },
+    {
+      "label": "015_10",
+      "src": "{TAG:0e0028002200040000cd0000}This is exciting! {TAG:0e000a0002000000}It's all coming\ntogether. {TAG:0e000a0002000000}Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028001b00040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I take it you found a suitable spot\nfor {TAG:0e000000030002000300}Blathers {TAG:0e00000003000200ffff}to set up, hm?",
+      "dst": ""
+    },
+    {
+      "label": "016_a",
+      "src": "I did!",
+      "dst": ""
+    },
+    {
+      "label": "016_b",
+      "src": "It's perfect!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000300040000cd0000}I knew I could count on you!{TAG:0e000a0002000000}\nThank you!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'll let {TAG:0e000000030002000300}Blathers {TAG:0e00000003000200ffff}know that he can\nmove in as soon as he wants.",
+      "dst": ""
+    },
+    {
+      "label": "018_01",
+      "src": "{TAG:0e0028000200040000cd0000}In any case, you just got here,\nso I'd hate to see you push\nyourself too far on day one.\n{TAG:0e0028001400040000cd0000}But it's no fur off my nose if you\nwant to rack up those Nook Miles\nand pay me back quickly!",
+      "dst": ""
+    },
+    {
+      "label": "018_02",
+      "src": "{TAG:0e000a0001000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}By the way, {TAG:0e006e0001000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}You are saving up Nook Miles, right?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}There's no rush to pay me back,\nof course.{TAG:0e000a0002000000} I'm just excited to see\nthe program in action!",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028000200040000cd0000}I've got a few tips for racking up the\nol' Nook Miles, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}so don't hesitate to\nask if you need a little advice.",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Oh, I know! {TAG:0e000a0001000000}We'll just call this a little\nreward for your assistance.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I think\nyou'll like it.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028000200040000cd0000}It's some {TAG:0e000000030002000100}{TAG:0e00320000000400000400cd}fish bait{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} Just sprinkle this\nin a river or the ocean, and fish are\nsure to appear!{TAG:0e00000004000000}I do hope you enjoy that.{TAG:0e000a0002000000} {TAG:0e0028000500040000cd0000}I'll try to\nthink up some other kind of reward\nfor next time.",
+      "dst": ""
+    },
+    {
+      "label": "121",
+      "src": "{TAG:0e0028000200040000cd0000}I have lots of recipes for items made\nfrom wood, {TAG:0e000a0001000000}including an {TAG:0e000000030002000100}axe{TAG:0e00000003000200ffff} which is\nneeded to cut {TAG:0e000000030002000100}wood {TAG:0e00000003000200ffff}from trees!{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0001000000}But perhaps you already know\nall of these, {TAG:0e006e0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "122",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000} I'm afraid I don't have any\nother fancy recipes to give you.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}But I owe you, {TAG:0e000a0001000000}so I need to make this\nright.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}I know! {TAG:0e000a0001000000}Allow me to present\nyou with your very own{TAG:0e006e0000000000}{TAG:0e0028003500040000cd0000}{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}flimsy axe{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e0028002900040000cd0000}As you may know, {TAG:0e000a0002000000}tools such as axes\neventually break with use.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}That's why\nit's always good to have a spare!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Yes, yes!{TAG:0e000a0001000000} I'm sure that axe will help\nyou gather up lots of wood.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Then you\ncan use that wood in {TAG:0e000000030002000100}DIY projects{TAG:0e00000003000200ffff}!\n{TAG:0e0028002500040000cd0000}I hope this helps you get a better\ngrip on the \"self-sufficient\"{TAG:0e000a0001000000} lifestyle\nwe have here on {TAG:0e006e0009000000}.",
+      "dst": ""
+    },
+    {
+      "label": "141",
+      "src": "{TAG:0e0028002900040000cd0000}The flowers that grow will be very\nstrong. {TAG:0e000a0001000000}They'll spring up even if you\njust plant them and forget them.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Ah, but if you water them each day{TAG:0e006e0000000000}{TAG:0e000a0001000000}\nthat's when the magic happens!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Have\nyou ever made a {TAG:0e000000030002000100}watering can{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "141_a",
+      "src": "Yes, I have!",
+      "dst": ""
+    },
+    {
+      "label": "141_b",
+      "src": "I know how to make one.",
+      "dst": ""
+    },
+    {
+      "label": "142",
+      "src": "{TAG:0e0028002000040000cd0000}Oho! {TAG:0e000a0002000000}I was about to teach you how to\nmake one, but if you already know,{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}then you're good to go!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Instead, how about I thank you for\nthe critter{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}by giving you another\nproduct sample!",
+      "dst": ""
+    },
+    {
+      "label": "143",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes!{TAG:0e000a0001000000} I'm going to give you\n{TAG:0e00320002000000}{TAG:0e007d00000002000002}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}These are certain to grow into lovely\nflowers.{TAG:0e000a0002000000} {TAG:0e0028000500040000cd0000}And if you enjoy them, you\ncan always come back and buy more!",
+      "dst": ""
+    },
+    {
+      "label": "143_01",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes! {TAG:0e000a0001000000}I'm going to give you\n{TAG:0e00320002000000}{TAG:0e007d00000002000002}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}These are certain to grow into lovely\nflowers.{TAG:0e000a0002000000} {TAG:0e0028001500040000cd0000}And if you enjoy them, you\ncan buy more from the shop!",
+      "dst": ""
+    }
+  ]
+}

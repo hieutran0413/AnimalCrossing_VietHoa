@@ -1,0 +1,236 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Quest/FU_Quest_LostProperty_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, wow!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}You found my bag!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}My bag!{TAG:0e000a0002000000} You found it!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000700040000cd0000}You found my bag for me!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000300040000cd0000}This is it!{TAG:0e000a0002000000} This is my bag!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000200040000cd0000}That's my book!{TAG:0e000a0002000000} You found it!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000200040000cd0000}You found the book I lost!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028000700040000cd0000}You found my journal!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028001500040000cd0000}My journal!{TAG:0e000a0002000000} This is so great!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001a00040000cd0000}You found my lost bag!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001a00040000cd0000}I searched everywhere for this bag!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028001a00040000cd0000}I was desperately trying to find this!{TAG:0e000a00000002001e00}\n{TAG:0e0028003800040000cd0000}It had something important inside{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0002000000} This is my bag.{TAG:0e000a00000002001e00}\n{TAG:0e0028003900040000cd0000}I thought I'd never\nget this back again!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh wow,{TAG:0e000a0002000000} you found my book!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028001a00040000cd0000}I thought I'd lost this book for good!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028001a00040000cd0000}My lost journal!{TAG:0e000a00000002002800} You found it!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a00000002002800} You found my lost journal.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks so much for returning this!{TAG:0e000a00000002001e00}\nI feel like I owe you a reward now.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you so much for this.{TAG:0e000a00000002001e00}\nI need to thank you properly.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks for getting this back to me!{TAG:0e000a00000002001e00}\nPlease,{TAG:0e000a0002000000} let me return your kindness.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000200040000cd0000}This helps me more than you know!{TAG:0e000a00000002001e00}\nLet me give you something in return.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you for going out of your way\nto bring this back to me!{TAG:0e000a00000002001e00} I want to\ngive you a little something in return.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks so much.{TAG:0e000a00000002001e00} Can I give you\na gift to show my appreciation?",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you for returning this!{TAG:0e000a00000002001e00}\nAnd I have something for you.",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "{TAG:0e0028000200040000cd0000}I didn't think I'd see this again.{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}I feel like I owe you big time!",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "I really feel like {TAG:0e0028000600040000cd0000}you earned\n{TAG:0e00320002000000}{TAG:0e007d00040002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Please take it,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028000600040000cd0000}I'm hoping you can use {TAG:0e00320002000000}\n{TAG:0e007d00040002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}Hope that's something you can use.",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "{TAG:0e0028002900040000cd0000}I thought you might like to have\n{TAG:0e00320002000000}{TAG:0e007d00040002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "036",
+      "src": "{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}It's all yours if you want it.",
+      "dst": ""
+    },
+    {
+      "label": "038",
+      "src": "{TAG:0e0028001b00040000cd0000}You really found it?",
+      "dst": ""
+    },
+    {
+      "label": "039",
+      "src": "{TAG:0e0028001500040000cd0000}Look at that!{TAG:0e000a0002000000} Wow!",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "{TAG:0e0028003400040000cd0000}What do you have there?",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028000200040000cd0000}Are you teasing me right now?",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e0028002400040000cd0000}Maybe? {TAG:0e000a0001000000}What is it?",
+      "dst": ""
+    },
+    {
+      "label": "044",
+      "src": "{TAG:0e0028002400040000cd0000}Ooh,{TAG:0e000a0002000000} can you show me?",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e0028002600040000cd0000}Oh,{TAG:0e000a0002000000} is something wrong?",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e0028002600040000cd0000}Did you change your mind?",
+      "dst": ""
+    },
+    {
+      "label": "048",
+      "src": "{TAG:0e0028003800040000cd0000}I still can't remember where I set\ndown my bag after shopping{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028000d00040000cd0000}Could it be outside somewhere?",
+      "dst": ""
+    },
+    {
+      "label": "049",
+      "src": "{TAG:0e0028003400040000cd0000}Still looking for that bag I lost\nwhen I was out and about{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}Something I really need was inside it!",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e0028002700040000cd0000}No idea where I lost my book.{TAG:0e000a00000002002800}\n{TAG:0e0028003800040000cd0000}I really hope it gets found{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028000c00040000cd0000}I still can't find my lost journal.{TAG:0e000a00000002001e00}\n{TAG:0e0028003400040000cd0000}It has to be somewhere out there{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "I'm sorry,{TAG:0e000a0002000000} but {TAG:0e0028002700040000cd0000}this isn't mine{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}But now that I think about it,{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}this\ncould belong to {TAG:0e0073000100020000cd}{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "Sorry,{TAG:0e000a0002000000} but {TAG:0e0028002700040000cd0000}this isn't mine.{TAG:0e00000004000000}Although{TAG:0e000a0001000000}{TAG:0e006e0000000000} I think it may just belong\n{TAG:0e0028000000040000cd0000}to {TAG:0e0073000100020000cd},{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028002000040000cd0000}Oh{TAG:0e000a0001000000}{TAG:0e006e0000000000} {TAG:0e0028002700040000cd0000}This doesn't belong to me.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Come to think of it,{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}I did hear\n{TAG:0e0073000100020000cd} was looking for a\nlost item,{TAG:0e000a0002000000} {TAG:0e006e0005000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    }
+  ]
+}

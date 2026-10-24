@@ -1,0 +1,936 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_14_CoordinateNpcHouse.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Oho!{TAG:0e000a0002000000} You'd like to pitch some new\nhome designs to a resident?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}We can\ncertainly arrange that.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}To get started, I'll need {TAG:0e000000030002000100}9,000{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}Bells\n{TAG:0e00000003000200ffff}up front.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}That's a lot, so I'll give you\nsome {TAG:0e000000030002000100}miles{TAG:0e00000003000200ffff} once the work is done.",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "What do you say, hm?{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Are you ready\nto brainstorm some ideas?",
+      "dst": ""
+    },
+    {
+      "label": "001_01_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yep!",
+      "dst": "{TAG:0e0028002500040001cd0000}Ừ!"
+    },
+    {
+      "label": "001_01_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not now.",
+      "dst": "{TAG:0e0028002700040000cd0000}Để sau."
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000700040000cd0000}Fantastic!{TAG:0e000a0002000000} Let's not waste any time.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}Who would you like to talk to about\nredesigning their home?",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e0073000100020000cd}, hm?{TAG:0e000a0002000000} Alright.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Then let's call {TAG:0e003200070010000600680069006d000600680065007200} over here and get\n{TAG:0e0032000700100006006800690073000600680065007200} thoughts on the matter.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Now then,{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}did you want to start with\nthe home's {TAG:0e000000030002000100}interior {TAG:0e00000003000200ffff}or its {TAG:0e000000030002000100}exterior{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028002900040000cd0000}Interior.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028002900040000cd0000}Exterior.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "Oh!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Did you come up with some new\ndesign ideas? {TAG:0e000a0002000000}Either for an existing\npitch or maybe a new one?",
+      "dst": ""
+    },
+    {
+      "label": "011_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes!",
+      "dst": "{TAG:0e0028002500040001cd0000}Đúng vậy!"
+    },
+    {
+      "label": "011_b",
+      "src": "{TAG:0e0028002700040001cd0000}No.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "No problem.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Who is it?",
+      "dst": ""
+    },
+    {
+      "label": "013_01",
+      "src": "{TAG:0e0028000600040000cd0000}OK! The fee is {TAG:0e000000030002000100}9,000 Bells{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Ready to call {TAG:0e0073000100020000cd} over\nto hear your ideas?",
+      "dst": ""
+    },
+    {
+      "label": "013_01_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yep!",
+      "dst": "{TAG:0e0028002500040001cd0000}Ừ!"
+    },
+    {
+      "label": "013_01_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not now.",
+      "dst": "{TAG:0e0028002700040000cd0000}Để sau."
+    },
+    {
+      "label": "013_02",
+      "src": "{TAG:0e0028002200040000cd0000}Understood!{TAG:0e000a0002000000} Let's get the lucky\nresident here so we can get started!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028002900040000cd0000}{TAG:0e006e0000000000}And that about covers it.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do\nyou think?{TAG:0e000a0001000000} Are you OK entrusting\n{TAG:0e006e0001000000} with your home?",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000200040000cd0000}Oho!{TAG:0e000a0001000000} Glad to hear it.{TAG:0e000a0002000000} Your house is\nin good hands.{TAG:0e000a0001000000} Leave everything to\n{TAG:0e006e0001000000} and me.",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000600040000cd0000}Yes, yes!{TAG:0e000a0002000000} Now that everyone's\non board, I just need to collect the\n{TAG:0e000000030002000100}9,000 Bell{TAG:0e00000003000200ffff} fee, and we'll start!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028000600040000cd0000}Got it!{TAG:0e000a0002000000} We'll work on the interior.",
+      "dst": ""
+    },
+    {
+      "label": "020_01",
+      "src": "{TAG:0e0028002900040000cd0000}I'd like you to imagine\n{TAG:0e0073000100020000cd}'s home{TAG:0e006e0000000000}{TAG:0e00000004000000}Once it's clear in your mind,{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I want\nyou to describe all the ideas you\nhave for its interior.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000600040000cd0000}Got it!{TAG:0e000a00000002002800} Then let's have a look at the\ncatalog together, and you can tell me\nwhat you think looks best.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000200040000cd0000}That sounds great!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Well, now that\nwe've got the exterior squared away,{TAG:0e000a0001000000}\n{TAG:0e0028002600040000cd0000}want to chat about the interior?",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes.",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's leave that as is.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000700040000cd0000}Understood!{TAG:0e000a00000002002800} You want the exterior\nto be redesigned,{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}but you'd like to\nleave the interior as is.",
+      "dst": ""
+    },
+    {
+      "label": "023_01",
+      "src": "{TAG:0e0028002500040000cd0000}You've done your part—now it's time\nfor me to do mine.{TAG:0e000a00000002002800} {TAG:0e0028002800040000cd0000}I'll work with\n{TAG:0e0073000100020000cd} so we can start!",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000600040000cd0000}Everything should be just like we\ntalked about by tomorrow.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Be sure to\ndrop by and see how it came out.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000} But {TAG:0e0073000100020000cd} just\nmoved in today.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I think it might be a bit soon for {TAG:0e003200070010000600680069006d000600680065007200}\nto worry about {TAG:0e0032000700100006006800690073000600680065007200} home's design\njust yet.{TAG:0e000a0002000000} {TAG:0e00320007000e000400480065000600530068006500} hasn't even unpacked!{TAG:0e00000004000000}Why don't we wait a bit and {TAG:0e0028000200040000cd0000}let\n{TAG:0e0073000100020000cd} settle in first?",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000} {TAG:0e0073000100020000cd} is about\nto leave {TAG:0e006e0009000000}.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Moving is already hard enough as\nit is.{TAG:0e000a0002000000} Let's not make it any more\nstressful for {TAG:0e003200070010000600680069006d000600680065007200}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}But if there's someone else you'd\nlike to pitch home designs to,{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}please\nlet me know, hm?",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh? {TAG:0e0073000100020000cd}?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}What a coincidence!{TAG:0e000a0002000000} I was just\nworking with {TAG:0e003200070010000600680069006d000600680065007200}.{TAG:0e000a0002000000} We planned out\nsomething very interesting too!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Well, we wouldn't want to overwhelm\n{TAG:0e003200070010000600680069006d000600680065007200},{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}so let's wait and see how the\nother design comes together, hm?",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028001400040000cd0000}Oho!{TAG:0e000a0002000000} That was a good one!{TAG:0e000a0002000000} You're\nnot seriously suggesting we remodel\n{TAG:0e0073000100020000cd}'s tent{TAG:0e0028003900040000cd0000}{TAG:0e006e0000000000}right?\n{TAG:0e0028002900040000cd0000}{TAG:0e006e0000000000}On the off chance you are, don't\nworry.{TAG:0e000a0002000000} We can talk remodels just as\nsoon as {TAG:0e00320007000e000400680065000600730068006500} has a house of {TAG:0e0032000700100006006800690073000600680065007200} own.",
+      "dst": ""
+    },
+    {
+      "label": "034_01",
+      "src": "{TAG:0e0028000d00040000cd0000}{TAG:0e0073000100020000cd}? Hm{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I actually called {TAG:0e003200070010000600680069006d000600680065007200} earlier,{TAG:0e000a0001000000} and it\nsounded like {TAG:0e00320007000e000400680065000600730068006500} was feeling quite\nunder the weather.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}This isn't a good day to bother {TAG:0e003200070010000600680069006d000600680065007200}\nwith this.{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Let's talk to {TAG:0e003200070010000600680069006d000600680065007200} about your\ndesigns after {TAG:0e00320007000e000400680065000600730068006500}'s recovered, hm?",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "{TAG:0e0028000700040000cd0000}Excellent!{TAG:0e000a0001000000} Why don't we{TAG:0e006e0000000000} {TAG:0e0028002000040000cd0000}Oh dear!{TAG:0e000a0002000000}\nIt looks like you don't have enough\nBells to cover the fee right now.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I'm afraid the fee needs to be paid\nup front and all at once,{TAG:0e000a0001000000} so let's talk\nagain when you're ready to pay.",
+      "dst": ""
+    },
+    {
+      "label": "036",
+      "src": "{TAG:0e0028001a00040000cd0000}Cancel?{TAG:0e000a00000002002800} {TAG:0e0028000d00040000cd0000}It's possible, but it will be\nlike those design ideas never existed.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Are you sure you want to cancel?",
+      "dst": ""
+    },
+    {
+      "label": "036_a",
+      "src": "{TAG:0e0028002500040000cd0000}Cancel all changes.",
+      "dst": ""
+    },
+    {
+      "label": "036_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, wait!",
+      "dst": ""
+    },
+    {
+      "label": "037",
+      "src": "That's too bad.{TAG:0e000a0002000000} {TAG:0e0028003700040000cd0000}But they were your\ndesigns, so it's your decision.",
+      "dst": ""
+    },
+    {
+      "label": "037_01_01",
+      "src": "{TAG:0e0028002900040000cd0000}Since we're canceling,{TAG:0e000a0001000000} I'll go ahead\nand refund the {TAG:0e000000030002000100}9,000{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}Bell{TAG:0e00000003000200ffff} fee.",
+      "dst": ""
+    },
+    {
+      "label": "037_01_02",
+      "src": "{TAG:0e0028002900040000cd0000}Since we're canceling,{TAG:0e000a0001000000} I'll go ahead\nand refund the {TAG:0e000000030002000100}9,000{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}Bell{TAG:0e00000003000200ffff} fee to\nyour Bank of Nook account.",
+      "dst": ""
+    },
+    {
+      "label": "037_02",
+      "src": "{TAG:0e0028000000040000cd0000}Let me know if you'd like to pitch\nmore design ideas to someone.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Yes,\nyes! I'm always eager to help!",
+      "dst": ""
+    },
+    {
+      "label": "038",
+      "src": "{TAG:0e0028000200040000cd0000}Understood!{TAG:0e000a0002000000} Then we'll start on\nthe redesign for {TAG:0e0073000100020000cd}'s\nhome tomorrow.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}This is exciting!{TAG:0e000a0002000000} I think it's going to\nlook great when it's done.",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "Hm?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}You'd like to chat about\n{TAG:0e0073000100020000cd}'s home again?",
+      "dst": ""
+    },
+    {
+      "label": "041_01",
+      "src": "{TAG:0e0028002900040000cd0000}I already have your designs for\nboth the {TAG:0e000000030002000100}interior{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}exterior{TAG:0e00000003000200ffff} of\n{TAG:0e0073000100020000cd}'s home.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}But if you'd like to make changes,{TAG:0e000a0001000000}\nit's not too late!",
+      "dst": ""
+    },
+    {
+      "label": "041_01_a",
+      "src": "{TAG:0e0028002900040000cd0000}Change interior plans.",
+      "dst": ""
+    },
+    {
+      "label": "041_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change exterior plans.",
+      "dst": ""
+    },
+    {
+      "label": "041_01_c",
+      "src": "{TAG:0e0028002900040000cd0000}Cancel the redesign!",
+      "dst": ""
+    },
+    {
+      "label": "041_01_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "041_02",
+      "src": "{TAG:0e0028000600040000cd0000}We've already put together plans for\n{TAG:0e0073000100020000cd}'s {TAG:0e000000030002000100}interior{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you want to make changes to\nthose or add plans for the {TAG:0e000000030002000100}exterior{TAG:0e00000003000200ffff}?{TAG:0e000a0002000000}\nI'm happy to help either way.",
+      "dst": ""
+    },
+    {
+      "label": "041_02_a",
+      "src": "{TAG:0e0028002900040000cd0000}Change interior plans.",
+      "dst": ""
+    },
+    {
+      "label": "041_02_b",
+      "src": "{TAG:0e0028002900040000cd0000}Plan the exterior.",
+      "dst": ""
+    },
+    {
+      "label": "041_02_c",
+      "src": "{TAG:0e0028002900040000cd0000}Cancel the redesign!",
+      "dst": ""
+    },
+    {
+      "label": "041_02_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "041_03",
+      "src": "{TAG:0e0028000600040000cd0000}We've already put together plans for\n{TAG:0e0073000100020000cd}'s {TAG:0e000000030002000100}exterior{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you want to make changes to\nthose or add plans for the {TAG:0e000000030002000100}interior{TAG:0e00000003000200ffff}?{TAG:0e000a0002000000}\nI'm happy to help either way.",
+      "dst": ""
+    },
+    {
+      "label": "041_03_a",
+      "src": "{TAG:0e0028002900040000cd0000}Change exterior plans.",
+      "dst": ""
+    },
+    {
+      "label": "041_03_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's plan the interior.",
+      "dst": ""
+    },
+    {
+      "label": "041_03_c",
+      "src": "{TAG:0e0028002900040000cd0000}Cancel the redesign!",
+      "dst": ""
+    },
+    {
+      "label": "041_03_d",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes.{TAG:0e000a0001000000} Got it!{TAG:0e000a0002000000} Try to imagine what\nthe plan is like now{TAG:0e006e0000000000}{TAG:0e0028002200040000cd0000}and tell me how\nyou'd like to change it.",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes.{TAG:0e000a0001000000} Of course!{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}I'll get the\ncatalog, and we can figure out how\nthings should change, hm?",
+      "dst": ""
+    },
+    {
+      "label": "044",
+      "src": "{TAG:0e0028002500040000cd0000}Sounds good.{TAG:0e000a0002000000} Alright, that's the\nexterior!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Did you want to make any\nchanges to the interior plans?",
+      "dst": ""
+    },
+    {
+      "label": "044_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes.",
+      "dst": ""
+    },
+    {
+      "label": "044_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's leave that as is.",
+      "dst": ""
+    },
+    {
+      "label": "044_01",
+      "src": "{TAG:0e0028002500040000cd0000}Perfect.{TAG:0e000a0002000000} OK, we've got the exterior\nsettled!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}How about the interior?{TAG:0e000a0001000000} Did\nyou want to change those plans too?",
+      "dst": ""
+    },
+    {
+      "label": "044_01_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes.",
+      "dst": ""
+    },
+    {
+      "label": "044_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's leave that as is.",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e0028000600040000cd0000}So the interior remodel will go\nforward as planned.{TAG:0e000a0002000000} No changes.",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e0028002500040000cd0000}We won't touch the interior at all,\nthen.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}No problem!",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "{TAG:0e0028000200040000cd0000}Well then, I think that's everything!{TAG:0e000a0002000000}\nAll the plans are settled.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'll write up the updates so they can\nbe implemented tomorrow.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}And I'll\nlet {TAG:0e0073000100020000cd} know too.",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0001000000} You don't want to work on the\nexterior?",
+      "dst": ""
+    },
+    {
+      "label": "055_a",
+      "src": "{TAG:0e0028002500040000cd0000}Correct.",
+      "dst": ""
+    },
+    {
+      "label": "055_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let me look again...",
+      "dst": ""
+    },
+    {
+      "label": "056",
+      "src": "{TAG:0e0028002500040000cd0000}I hear you loud and clear.{TAG:0e000a0002000000} Don't make\nany changes to the exterior.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}What about the interior though?",
+      "dst": ""
+    },
+    {
+      "label": "056_a",
+      "src": "{TAG:0e0028002500040000cd0000}Let's plan the interior.",
+      "dst": ""
+    },
+    {
+      "label": "056_b",
+      "src": "{TAG:0e0028002900040000cd0000}Cancel all plans.",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a0001000000} You want us to stop work\non all plans?{TAG:0e000a0002000000} {TAG:0e0028002700040000cd0000}That's a shame{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, are we stopping?{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Well, that's no\nproblem.{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}We can always do this later!",
+      "dst": ""
+    },
+    {
+      "label": "063",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, we{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001a00040000cd0000}Wait, what?{TAG:0e000a0002000000} How long have\nyou lived here?{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}And you still don't\nknow ANYONE on the island?{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Naturally, leaving your home in the\nhands of a stranger would make\nanyone at least a little uneasy.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Why don't you take some time\nand introduce yourself a little, hm?{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}I promise everyone's quite friendly!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Once you've gotten to know folks,\nwe'll talk about remodeling again.",
+      "dst": ""
+    },
+    {
+      "label": "067",
+      "src": "{TAG:0e0028003600040000cd0000}Changed your mind about changing\nyour plans, hm?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}No problem!{TAG:0e000a0001000000} We'll\ngo forward with the old proposals.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}It won't be long now either.{TAG:0e000a0002000000} We'll\nhave everything wrapped up at\n{TAG:0e0028002400040000cd0000}{TAG:0e0073000100020000cd}'s place tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "068",
+      "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0001000000} If you ever want to help your\nneighbors remodel, let me know.",
+      "dst": ""
+    },
+    {
+      "label": "071",
+      "src": "Ah!{TAG:0e000a0002000000} Just to be clear,{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}you are OK with\nkeeping the exterior plan as is?",
+      "dst": ""
+    },
+    {
+      "label": "071_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes.",
+      "dst": ""
+    },
+    {
+      "label": "071_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let me look again...",
+      "dst": ""
+    },
+    {
+      "label": "072",
+      "src": "{TAG:0e0028002500040000cd0000}Got it!{TAG:0e000a0001000000} Next up are the plans for the\ninterior.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Are there any changes you\nwanted to make?",
+      "dst": ""
+    },
+    {
+      "label": "072_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes.",
+      "dst": ""
+    },
+    {
+      "label": "072_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's leave that as is.",
+      "dst": ""
+    },
+    {
+      "label": "073",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, we'll go ahead with the plans\nfor the exterior as they are now.{TAG:0e00000004000000}While I have you,{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}did you want\nto put anything together for the\nhouse's interior?",
+      "dst": ""
+    },
+    {
+      "label": "073_a",
+      "src": "{TAG:0e0028002500040000cd0000}Plan the interior.",
+      "dst": ""
+    },
+    {
+      "label": "073_b",
+      "src": "{TAG:0e0028002900040000cd0000}Let's leave that as is.",
+      "dst": ""
+    },
+    {
+      "label": "074",
+      "src": "{TAG:0e0028000600040000cd0000}I see.{TAG:0e000a0001000000} You like the plans as they are,\nhm?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Excellent!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}We'll forge ahead, then.{TAG:0e000a0002000000} Everything\nis on schedule to be wrapped up at\n{TAG:0e0073000100020000cd}'s place tomorrow.",
+      "dst": ""
+    },
+    {
+      "label": "075",
+      "src": "{TAG:0e0028002400040000cd0000}Sure, I'll grab the catalog.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000b00040000cd0000}I noticed you have guests over\nright now, and since planning out\na remodel can take a while{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Why don't we wait until your guests\nleave, hm?{TAG:0e000a00000002002800} {TAG:0e0028003700040000cd0000}Rushing a remodel almost\nnever turns out well.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000d00040000cd0000}Actually, on second thought{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}a visitor could arrive at any moment.{TAG:0e000a0002000000}\nThat would be inopportune, hm?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If you wouldn't mind closing the\ngate at the {TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff},{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}we could discuss\nthe matter without interruption.\n{TAG:0e0028002200040000cd0000}Come back and see me when\nit's done. {TAG:0e000a0002000000}Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "991",
+      "src": "{TAG:0e0028002200040000cd0000}Hello, hello!{TAG:0e000a0002000000} Thank you so much for\ncoming, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}The reason I called earlier is that\nI had an idea I wanted to run by you\nregarding everyone's homes.",
+      "dst": "{TAG:0e0028002200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Thank you so much for\ncoming, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}The reason I called earlier is that\nI had an idea I wanted to run by you\nregarding everyone's homes."
+    },
+    {
+      "label": "992",
+      "src": "{TAG:0e0028000700040000cd0000}That's right!{TAG:0e000a00000002002800} I called earlier because\nI wanted to discuss an idea with you.{TAG:0e000a0002000000}\nIt involves everyone's homes.",
+      "dst": ""
+    },
+    {
+      "label": "993",
+      "src": "{TAG:0e0028003700040000cd0000}Perhaps it's because I've been\ndropping hints here and there, but{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Word of what you've been doing for\n{TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff} has spread, and\nit's started everyone talking.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've received inquiries from folks\nwho would like you to remodel their\nhomes.{TAG:0e000a00000002002800} {TAG:0e0028001400040000cd0000}Quite a few, in fact!",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000600040000cd0000}It sounds like that big music festival\n{TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff} sponsored went\noff without a hitch, hm?{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}I would've loved to have been\ninvolved in something so exciting.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Amazing work, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028000000040000cd0000}That isn't what I wanted to discuss\nwith you though.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Now, perhaps it's because I've been\ndropping hints here and there, but{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Word of what you've been doing for\n{TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff} has spread, and\nit's started everyone talking.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've received inquiries from folks\nwho would like you to remodel their\nhomes.{TAG:0e000a00000002002800} {TAG:0e0028001400040000cd0000}Quite a few, in fact!",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028000000040000cd0000}With that in mind,{TAG:0e000a0002000000} {TAG:0e0028003500040000cd0000}I'd like to begin\noffering a {TAG:0e000000030002000100}home-design consulting\n{TAG:0e00000003000200ffff}service here.",
+      "dst": ""
+    },
+    {
+      "label": "1004",
+      "src": "{TAG:0e0028000000040000cd0000}What this means for you is that\n{TAG:0e0028002500040000cd0000}whenever you have an idea for\nremodeling a resident's home{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}give those ideas to me here,{TAG:0e000a0002000000} and\nNook Inc. will work with the resident\nto make it all a reality!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Of course, there will be a fee to get\nthe ball rolling,{TAG:0e000a0002000000} but I'll give you some\nmiles for each design we finish.",
+      "dst": ""
+    },
+    {
+      "label": "1005",
+      "src": "{TAG:0e0028003600040000cd0000}Everyone on the island is eager to\nhave you work on their homes, so\nthere's no need to be shy!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Whenever you have an idea for\nsomeone's home,{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}I'll be here to\ncoordinate everything.",
+      "dst": ""
+    },
+    {
+      "label": "1006",
+      "src": "To sum up{TAG:0e006e0000000000}{TAG:0e0028002500040000cd0000}whenever you'd like to\nredecorate or remodel someone's\nhouse, tell me,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}\"{TAG:0e000000030002000100}Let's talk homes.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "1007",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes!{TAG:0e000a0001000000} Anyway, enough about that.",
+      "dst": ""
+    },
+    {
+      "label": "1011",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, that reminds me! I had an idea\nthat I think will interest you.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Now that we have this big, beautiful\nbuilding for Resident Services,{TAG:0e000a0001000000} I have\na new amenity I'd like to offer.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Yes, yes.{TAG:0e000a0001000000} I'd like to begin offering a\n{TAG:0e000000030002000100}home-design consulting {TAG:0e00000003000200ffff}service for\nthe residents of {TAG:0e006e0009000000}.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}And because I've heard you're quite\nthe design talent, I feel confident\nyour ideas would go over very well.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you ever want to help a resident to\nremodel or redecorate their house,\ntell me,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}\"{TAG:0e000000030002000100}Let's talk homes.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "{TAG:0e0028000600040000cd0000}Alright!{TAG:0e000a0001000000} Let's get down to business.{TAG:0e000a0002000000}\n{TAG:0e0028002900040000cd0000}Tell me what you have in mind\nfor {TAG:0e0073000100020000cd}'s home.",
+      "dst": ""
+    },
+    {
+      "label": "2001_01",
+      "src": "{TAG:0e0028002900040000cd0000}Just work through your idea exactly\nlike how you would for {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "2001_02",
+      "src": "{TAG:0e0028003700040000cd0000}There is one limitation though{TAG:0e006e0000000000}{TAG:0e000a0002000000} We\ncan't change the size of any rooms.{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}Otherwise, anything goes!",
+      "dst": ""
+    },
+    {
+      "label": "2001_03",
+      "src": "{TAG:0e0028002500040000cd0000}If it helps, you can also press in {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to\nimagine {TAG:0e0073000100020000cd} in here.",
+      "dst": ""
+    },
+    {
+      "label": "2002",
+      "src": "{TAG:0e0028000600040000cd0000}Alright!{TAG:0e000a0001000000} Let's get started.{TAG:0e000a0002000000} What\ndo you want to change about the\ninterior plans?",
+      "dst": ""
+    },
+    {
+      "label": "2003_01",
+      "src": "{TAG:0e0028000600040000cd0000}Let me know when you're done or if\nyou'd like to work on {TAG:0e0028002200040000cd0000}remodeling the\nhome's exterior.",
+      "dst": ""
+    },
+    {
+      "label": "2003_02",
+      "src": "{TAG:0e0028002200040000cd0000}Let me know when you're done!",
+      "dst": ""
+    },
+    {
+      "label": "2003_03",
+      "src": "{TAG:0e0028000600040000cd0000}Let me know when you're done or\nif you'd like to {TAG:0e0028002200040000cd0000}make changes to the\nhome's exterior plans.",
+      "dst": ""
+    },
+    {
+      "label": "2011",
+      "src": "{TAG:0e0028002600040000cd0000}Hm?{TAG:0e000a0002000000} What can I do for you?",
+      "dst": ""
+    },
+    {
+      "label": "2011_a",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "2011_b",
+      "src": "{TAG:0e0028002900040000cd0000}Plan the exterior.",
+      "dst": ""
+    },
+    {
+      "label": "2011_c",
+      "src": "{TAG:0e0028002900040000cd0000}I'm quitting.",
+      "dst": ""
+    },
+    {
+      "label": "2011_d",
+      "src": "{TAG:0e0028002700040000cd0000}Never mind.",
+      "dst": "{TAG:0e0028002700040000cd0000}Bỏ qua đi."
+    },
+    {
+      "label": "2012",
+      "src": "{TAG:0e0028002600040000cd0000}Hm?{TAG:0e000a0002000000} What can I do for you?",
+      "dst": ""
+    },
+    {
+      "label": "2012_a",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "2012_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change exterior plans.",
+      "dst": ""
+    },
+    {
+      "label": "2012_c",
+      "src": "{TAG:0e0028002900040000cd0000}I'm quitting.",
+      "dst": ""
+    },
+    {
+      "label": "2012_d",
+      "src": "{TAG:0e0028002700040000cd0000}Never mind.",
+      "dst": "{TAG:0e0028002700040000cd0000}Bỏ qua đi."
+    },
+    {
+      "label": "2013",
+      "src": "{TAG:0e0028002600040000cd0000}Hm?{TAG:0e000a0002000000} What can I do for you?",
+      "dst": ""
+    },
+    {
+      "label": "2013_a",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "2013_b",
+      "src": "{TAG:0e0028002900040000cd0000}Plan the exterior.",
+      "dst": ""
+    },
+    {
+      "label": "2013_c",
+      "src": "{TAG:0e0028002900040000cd0000}Leave the plan as is.",
+      "dst": ""
+    },
+    {
+      "label": "2013_d",
+      "src": "{TAG:0e0028002700040000cd0000}Never mind.",
+      "dst": "{TAG:0e0028002700040000cd0000}Bỏ qua đi."
+    },
+    {
+      "label": "2014",
+      "src": "{TAG:0e0028002600040000cd0000}Hm?{TAG:0e000a0002000000} What can I do for you?",
+      "dst": ""
+    },
+    {
+      "label": "2014_a",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "2014_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change exterior plans.",
+      "dst": ""
+    },
+    {
+      "label": "2014_c",
+      "src": "{TAG:0e0028002900040000cd0000}Leave the plan as is.",
+      "dst": ""
+    },
+    {
+      "label": "2014_d",
+      "src": "{TAG:0e0028002700040000cd0000}Never mind.",
+      "dst": "{TAG:0e0028002700040000cd0000}Bỏ qua đi."
+    },
+    {
+      "label": "2021",
+      "src": "{TAG:0e0028000700040000cd0000}OK!{TAG:0e000a0002000000} I'm ready to plan out the exterior\nremodel if you are!",
+      "dst": ""
+    },
+    {
+      "label": "2021_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes, I am!",
+      "dst": ""
+    },
+    {
+      "label": "2021_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not really.",
+      "dst": ""
+    },
+    {
+      "label": "2022",
+      "src": "{TAG:0e0028000000040000cd0000}Alright!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Is there anything you want\nto change about the plans for the\nexterior remodel?",
+      "dst": ""
+    },
+    {
+      "label": "2022_a",
+      "src": "{TAG:0e0028002500040001cd0000}Change the exterior too.",
+      "dst": ""
+    },
+    {
+      "label": "2022_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, leave that as is.",
+      "dst": ""
+    },
+    {
+      "label": "2023",
+      "src": "{TAG:0e0028003600040000cd0000}Yes, yes, this all looks excellent.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}I believe that's everything.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}What do\nyou think?{TAG:0e000a0001000000} Ready to call it done?",
+      "dst": ""
+    },
+    {
+      "label": "2023_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yep! We're done!",
+      "dst": ""
+    },
+    {
+      "label": "2023_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2024",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh,{TAG:0e000a0001000000} so you don't want to change the\nexterior.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}No problem!{TAG:0e000a0002000000} Interior plans\nonly.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Is that everything, then?",
+      "dst": ""
+    },
+    {
+      "label": "2024_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes!",
+      "dst": "{TAG:0e0028002500040001cd0000}Đúng vậy!"
+    },
+    {
+      "label": "2024_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2025",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh?{TAG:0e000a0002000000} You'd like to leave plans for the\nexterior as they are?",
+      "dst": ""
+    },
+    {
+      "label": "2025_a",
+      "src": "{TAG:0e0028002500040001cd0000}Correct. No changes.",
+      "dst": ""
+    },
+    {
+      "label": "2025_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2026",
+      "src": "{TAG:0e0028002500040000cd0000}Understood!{TAG:0e000a0002000000} Everything's ready,\nthen.{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}Great work!",
+      "dst": ""
+    },
+    {
+      "label": "2026_01",
+      "src": "{TAG:0e0028000000040000cd0000}Alright!{TAG:0e000a0002000000} We'll go forward with these\nremodel plans, then.{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}Excellent work!",
+      "dst": ""
+    },
+    {
+      "label": "2027",
+      "src": "{TAG:0e0028002500040000cd0000}Understood!{TAG:0e000a0002000000} Everything's ready,\nthen.{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}Great work!",
+      "dst": ""
+    },
+    {
+      "label": "2027_01",
+      "src": "{TAG:0e0028000000040000cd0000}Alright!{TAG:0e000a0002000000} We'll go forward with these\nremodel plans, then.{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}Excellent work!",
+      "dst": ""
+    },
+    {
+      "label": "2031",
+      "src": "{TAG:0e0028000600040000cd0000}Got it!{TAG:0e000a00000002002800} Then let's have a look at the\ncatalog together, and you can tell me\nwhat you think looks best.",
+      "dst": ""
+    },
+    {
+      "label": "2032",
+      "src": "{TAG:0e0028000200040000cd0000}Yes, yes.{TAG:0e000a0001000000} Of course!{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}I'll get the\ncatalog, and we can figure out how\nthings should change, hm?",
+      "dst": ""
+    },
+    {
+      "label": "2033",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} I have your plan for the home's\nexterior jotted down.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Keep plugging away at that interior\ndesign.{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Yes, yes. I'm eager to see\nhow it'll all come together!",
+      "dst": ""
+    },
+    {
+      "label": "2034",
+      "src": "{TAG:0e0028002900040000cd0000}I think that's everything I need for\nthe exterior.{TAG:0e000a0002000000} I'll let you work on\nthose changes to the interior plans.",
+      "dst": ""
+    },
+    {
+      "label": "2035",
+      "src": "{TAG:0e0028002200040000cd0000}OK, I've got everything recorded.{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}I'll let you get back to work on those\ninterior plans.",
+      "dst": ""
+    },
+    {
+      "label": "2036",
+      "src": "{TAG:0e0028002000040000cd0000}Changed your mind?{TAG:0e000a0002000000} No problem.{TAG:0e000a00000002002800}\n{TAG:0e0028003900040000cd0000}There's a lot to consider, so take\nyour time.",
+      "dst": ""
+    },
+    {
+      "label": "2051",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a0002000000} The plans you're working\non will all be thrown out.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Are you\nabsolutely sure?",
+      "dst": ""
+    },
+    {
+      "label": "2051_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes. Throw them away.",
+      "dst": ""
+    },
+    {
+      "label": "2051_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2052",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a0002000000} The plans you're working\non, including the exterior, will all be\nthrown out.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Are you absolutely sure? ",
+      "dst": ""
+    },
+    {
+      "label": "2052_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes. Throw them away.",
+      "dst": ""
+    },
+    {
+      "label": "2052_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2053",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a0002000000} In that case, we'll use the old\nplans.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Are you absolutely sure? ",
+      "dst": ""
+    },
+    {
+      "label": "2053_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes. Use the old plan.",
+      "dst": ""
+    },
+    {
+      "label": "2053_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2054",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a0001000000} In that case, we'll use the old\nexterior plan and throw out any plans\nfor the interior.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Are you sure?",
+      "dst": ""
+    },
+    {
+      "label": "2054_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes. Use the old plan.",
+      "dst": ""
+    },
+    {
+      "label": "2054_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2055",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a0002000000} In that case, we'll use the\nold interior plan.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Is that OK?",
+      "dst": ""
+    },
+    {
+      "label": "2055_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes. Use the old plan.",
+      "dst": ""
+    },
+    {
+      "label": "2055_b",
+      "src": "{TAG:0e0028002700040000cd0000}Wait, no!",
+      "dst": ""
+    },
+    {
+      "label": "2061",
+      "src": "That's too bad{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001200040000cd0000}But you're the\ndesigner, so it's your decision.",
+      "dst": ""
+    },
+    {
+      "label": "2062",
+      "src": "{TAG:0e0028002500040000cd0000}Completely understood!{TAG:0e000a0001000000} No changes.{TAG:0e000a0002000000}\nWe're going to go forward with what\nwe had earlier.",
+      "dst": ""
+    },
+    {
+      "label": "2063",
+      "src": "{TAG:0e0028003900040000cd0000}No problem.{TAG:0e000a0002000000} There's a lot to\nconsider, so take your time.",
+      "dst": ""
+    },
+    {
+      "label": "2101",
+      "src": "{TAG:0e0028002000040000cd0000}Hm?{TAG:0e000a0002000000} Is there something wrong?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}If\nyou need anything, come talk to me.",
+      "dst": ""
+    },
+    {
+      "label": "2102",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, yes, I see.{TAG:0e000a00000002002800} {TAG:0e0028003400040000cd0000}Um{TAG:0e006e0000000000} May I offer\nsome constructive criticism?{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}How do I put this?{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}Nook Inc. tries to\nguarantee a certain level of comfort\nfor our customers.{TAG:0e000a0002000000} Unfortunately{TAG:0e006e0000000000}\n{TAG:0e0028001200040000cd0000}You've barely left room for the client\nto move around.{TAG:0e000a00000002002800} I'd like you to clear\nsome space.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Tell me when it's done.",
+      "dst": ""
+    },
+    {
+      "label": "2103",
+      "src": "{TAG:0e0028002500040000cd0000}Oho!{TAG:0e000a0001000000} I see.{TAG:0e000a00000002002800} {TAG:0e0028003400040000cd0000}I have some feedback,\nif you have a moment.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}At Nook Inc. we like to ensure that\nour customers are able to, um{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000}get\ninside their homes.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Please take a moment to make sure\nthe entrance isn't blocked,{TAG:0e000a0002000000} and then\nwe should be able to call it a day.",
+      "dst": ""
+    },
+    {
+      "label": "3101",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks again for all your hard\nwork, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "3102",
+      "src": "{TAG:0e0028001500040000cd0000}I know this pitch is going to go\nover great with {TAG:0e0073000100020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "3103",
+      "src": "{TAG:0e0028002500040000cd0000}You've done your part—now it's time\nfor me to do mine.{TAG:0e000a00000002002800} {TAG:0e0028002800040000cd0000}I'll work with\n{TAG:0e0073000100020000cd} so we can start!",
+      "dst": ""
+    },
+    {
+      "label": "3104",
+      "src": "{TAG:0e0028000600040000cd0000}Everything should be just like we\ntalked about by tomorrow.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Be sure to\ndrop by and see how it came out.",
+      "dst": ""
+    },
+    {
+      "label": "3111",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you so much for all your\neffort, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I have all the changes logged and\nready to implement.{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Oh, and I'll let\n{TAG:0e0073000100020000cd} know too!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Yes, yes!{TAG:0e000a0001000000} With all of that out of the\nway, work on the house will be done\nby tomorrow.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Very exciting, hm?",
+      "dst": ""
+    },
+    {
+      "label": "3112",
+      "src": "{TAG:0e0028002900040000cd0000}OK, so we'll go ahead with the plans\nfrom before.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}No new changes!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}That'll make it easy to get it all done\nby tomorrow.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}I can't wait to see the\nsmile on {TAG:0e0073000100020000cd}'s face!",
+      "dst": ""
+    }
+  ]
+}

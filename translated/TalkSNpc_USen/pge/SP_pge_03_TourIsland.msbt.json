@@ -1,0 +1,131 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "pge/SP_pge_03_TourIsland.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002000040000cd0000}Coo{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}You out here looking for\ngyroids too?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "That's right.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "You know a {TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "001_c",
+      "src": "I'm looking for you.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Coo{TAG:0e006e0000000000}{TAG:0e000a0003000000} You need something?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "You know a {TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "I'm looking for you.",
+      "dst": ""
+    },
+    {
+      "label": "002_c",
+      "src": "Never mind.",
+      "dst": "Bỏ qua đi."
+    },
+    {
+      "label": "011",
+      "src": "I hope you find a gyroid{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "Is that so?{TAG:0e000a0003000000} Very well{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e0028003900040000cd0000}{TAG:0e006e0000000000}Do I know a who? Coo{TAG:0e006e0000000000} {TAG:0e0028000000040000cd0000}You're\nlooking at him{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e0028002000040000cd0000}You're looking for me?",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "Mind if I ask what you're after?",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "{TAG:0e0028002900040001cd0000}{TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} sent me to...",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "{TAG:0e0028002900040001cd0000}So let me tell you...",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028002500040000cd0000}{TAG:0e000a0001000000}I see{TAG:0e006e0000000000}{TAG:0e000a0003000000} I hear you.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e006e0000000000}Tell him that{TAG:0e000a0002000000} for me.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, and also{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "025_01",
+      "src": "{TAG:0e0028000600040000cd0000}This is yours if you want it{TAG:0e006e0000000000}{TAG:0e000a0002000000} It's\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Plant it in the ground. Give it some\nwater and some time.{TAG:0e000a0002000000} It will grow up\nstrong the next day{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Gyroids take root fast{TAG:0e000a0002000000} when you\nreturn them to the ground.",
+      "dst": ""
+    },
+    {
+      "label": "025_02",
+      "src": "If you find a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}gyroid fragment{TAG:0e00000003000200ffff} on\nthis island, you should take it home\nwith you{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If you plant it in the ground and\nwater it,{TAG:0e000a0002000000} it will grow up strong\nthe next day{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Once a gyroid has been returned\nto the ground,{TAG:0e000a0002000000} it will naturally take\nroot there.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "Well then, {TAG:0e000a0002000000}be seeing you{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "031_01",
+      "src": "I'll be seeing you on your\nisland soon{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "031_02",
+      "src": "Well then, {TAG:0e000a0002000000}be seeing you{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "031_03",
+      "src": "Give {TAG:0e000000030002000300}Blathers {TAG:0e00000003000200ffff}my best{TAG:0e006e0000000000}",
+      "dst": ""
+    }
+  ]
+}
