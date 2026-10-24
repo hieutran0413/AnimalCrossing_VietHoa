@@ -10,17 +10,17 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000700040000cd0000}Hey! This looks great!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}And it feels\nlike the perfect spot for developing\nnew recipes.",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Này! Điều này có vẻ tuyệt vời! {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Và cảm giác đó\ngiống như nơi hoàn hảo để phát triển\ncông thức nấu ăn mới."
     },
     {
       "label": "001_01",
       "src": "{TAG:0e0028000200040000cd0000}I'll let you get to it, then! I'm\nexpecting something great!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Vậy tôi sẽ để bạn làm việc đó! tôi là\nmong đợi một điều gì đó tuyệt vời!"
     },
     {
       "label": "002",
       "src": "{TAG:0e0028000600040000cd0000}How's it cooking?{TAG:0e000a0002000000} Are you finished?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Nấu ăn thế nào? {TAG:0e000a0002000000}Bạn xong chưa?"
     },
     {
       "label": "002_a",
@@ -35,7 +35,7 @@
     {
       "label": "002_01",
       "src": "{TAG:0e0028000600040000cd0000}How's it cooking?{TAG:0e000a0002000000} Are you finished?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Nấu ăn thế nào? {TAG:0e000a0002000000}Bạn xong chưa?"
     },
     {
       "label": "002_01_a",
@@ -55,37 +55,37 @@
     {
       "label": "003_01",
       "src": "{TAG:0e0028001400040000cd0000}What a joker!{TAG:0e000a0002000000} You haven't even\ngone inside yet!",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}Thật là một trò đùa! {TAG:0e000a0002000000}Bạn thậm chí còn chưa\nđã vào trong chưa!"
     },
     {
       "label": "003_02",
       "src": "{TAG:0e0028001200040000cd0000}How much more stuffing could you\nstuff into this room?{TAG:0e000a0002000000} I need to be\nable to move around, you know?",
-      "dst": ""
+      "dst": "{TAG:0e0028001200040000cd0000}Bạn có thể nhồi thêm bao nhiêu nữa\nđồ vào phòng này à? {TAG:0e000a0002000000}Tôi cần phải như vậy\ncó thể di chuyển xung quanh, bạn biết không?"
     },
     {
       "label": "003_03",
       "src": "{TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}I can't be comfortable with so much\nstuffed in this place. {TAG:0e0028001200040000cd0000}{TAG:0e000a0002000000}I can't even\nwalk around!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}Sorry to send back my order, but\ncan you try organizing things a\nbit better?",
-      "dst": ""
+      "dst": "{TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}Tôi không thể thoải mái với quá nhiều thứ\nnhồi nhét ở nơi này.  {TAG:0e0028001200040000cd0000}{TAG:0e000a0002000000}Tôi thậm chí còn không thể\nđi bộ xung quanh! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}Xin lỗi vì đã gửi lại đơn hàng của tôi, nhưng\nbạn có thể thử sắp xếp mọi thứ được không\ntốt hơn một chút?"
     },
     {
       "label": "003_04",
       "src": "Can we talk about the other room?\n{TAG:0e0028001200040000cd0000}{TAG:0e000a0002000000}There's so much stuff, I'll trip over\nsomething! Can you fix it?",
-      "dst": ""
+      "dst": "Chúng ta có thể nói về phòng khác được không?\n {TAG:0e0028001200040000cd0000}{TAG:0e000a0002000000}Nhiều đồ quá, em sẽ vấp ngã\ncái gì đó! Bạn có thể sửa nó được không?"
     },
     {
       "label": "004",
       "src": "{TAG:0e0028000700040000cd0000}Oh, you don't say! Then let's get a\nlook at your brand of \"homestyle\"\nhome styling!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Ồ, anh không nói! Sau đó chúng ta hãy lấy một\nhãy nhìn vào thương hiệu \"homestyle\" của bạn\nphong cách nhà!"
     },
     {
       "label": "005",
       "src": "{TAG:0e0028002500040000cd0000}Understood. Let me know when\nit's all ready!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Đã hiểu. Hãy cho tôi biết khi nào\ntất cả đã sẵn sàng!"
     },
     {
       "label": "006",
       "src": "{TAG:0e0028002000040000cd0000}Oh, we can still mix it up?{TAG:0e000a0003000000} {TAG:0e0028003700040000cd0000}I didn't\nplan on a second helping of floors,\nbut I think I'd love one!",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}Ồ, chúng ta vẫn có thể kết hợp được à? {TAG:0e000a0003000000}{TAG:0e0028003700040000cd0000}Tôi không có\nlên kế hoạch hỗ trợ tầng thứ hai,\nnhưng tôi nghĩ tôi sẽ thích một cái!"
     },
     {
       "label": "006_a",
@@ -100,87 +100,87 @@
     {
       "label": "007",
       "src": "{TAG:0e0028001400040000cd0000}Fire up the grill, and let's get\ncookin'!",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}Hãy đốt lò nướng lên và bắt đầu nào\nđang nấu ăn!"
     },
     {
       "label": "008",
       "src": "{TAG:0e0028001400040000cd0000}That's fine. {TAG:0e000a0002000000}I thought it might be one\nfloor too many anyway. {TAG:0e000a0002000000}Alright then,\nI'll let you get back to it!",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}Không sao đâu.  {TAG:0e000a0002000000}Tôi nghĩ nó có thể là một\ntầng quá nhiều dù sao.  {TAG:0e000a0002000000}Được rồi,\nTôi sẽ để bạn quay lại với nó!"
     },
     {
       "label": "011",
       "src": "{TAG:0e0028002500040000cd0000}It takes time to do good work. Same\nway it takes time for a good stew to,\nwell, stew.{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Just tell when it's ready.",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Cần có thời gian để làm tốt công việc. giống nhau\nđể có một món hầm ngon cần phải có thời gian,\nà, món hầm. {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Chỉ cần nói khi nào nó sẵn sàng."
     },
     {
       "label": "013",
       "src": "{TAG:0e0028001c00040000cd0000}You prepped my home that quick?\n{TAG:0e0028001400040000cd0000}I need more folks like you working\nfor me!",
-      "dst": ""
+      "dst": "{TAG:0e0028001c00040000cd0000}Cậu chuẩn bị nhà cho tôi nhanh thế à?\n {TAG:0e0028001400040000cd0000}Tôi cần nhiều người như bạn làm việc hơn\ncho tôi!"
     },
     {
       "label": "016",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "016_01",
       "src": "{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}I knew you were the right person for\nthis job. {TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}I'm feeling mighty satisfied!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Anh biết em là người phù hợp\ncông việc này.  {TAG:0e0028000700040000cd0000}​​{TAG:0e000a0002000000}Tôi cảm thấy vô cùng hài lòng!"
     },
     {
       "label": "017",
       "src": "What are your plans for the rest of\ntoday? {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Care to kick back and relax\nhere for a bit?",
-      "dst": ""
+      "dst": "Kế hoạch của bạn cho thời gian còn lại là gì\nhôm nay?  {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Hãy thư giãn và thư giãn\nở đây một chút nhé?"
     },
     {
       "label": "017_a",
       "src": "{TAG:0e0028000000040001cd0000}May I take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos?",
-      "dst": ""
+      "dst": "{TAG:0e0028000000040001cd0000}Tôi có thể chụp ảnh {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}được không?"
     },
     {
       "label": "017_b",
       "src": "{TAG:0e0028000000040001cd0000}I should get going.",
-      "dst": ""
+      "dst": "{TAG:0e0028000000040001cd0000}Tôi nên đi thôi."
     },
     {
       "label": "017_01",
       "src": "{TAG:0e0028000600040000cd0000}Alright. Guess we'll call it a day,\nthen. Thanks for your help today.\n{TAG:0e0028002200040000cd0000}Come by and say hi anytime.",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi. Đoán là chúng ta sẽ gọi nó là một ngày,\nsau đó. Cảm ơn sự giúp đỡ của bạn ngày hôm nay.\n {TAG:0e0028002200040000cd0000}Hãy ghé qua và chào bất cứ lúc nào nhé."
     },
     {
       "label": "017_02",
       "src": "{TAG:0e0028002500040000cd0000}Sure, take all the photos you want!{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Let me know when you're done.",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Chắc chắn rồi, hãy chụp tất cả những bức ảnh bạn muốn! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Hãy cho tôi biết khi bạn hoàn thành."
     },
     {
       "label": "017_04",
       "src": "{TAG:0e0028001e00040000cd0000}Oh! You should take some pictures of\nthe place.{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} Let's show folks how tasty\nit looks!",
-      "dst": ""
+      "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Bạn nên chụp vài tấm hình\nnơi này. {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Hãy cho mọi người thấy ngon thế nào nhé\ncó vẻ như vậy!"
     },
     {
       "label": "017_04_a",
       "src": "{TAG:0e0028000000040001cd0000}Yes, I'll take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos.",
-      "dst": ""
+      "dst": "{TAG:0e0028000000040001cd0000}Có, tôi sẽ chụp ảnh {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
     },
     {
       "label": "017_04_b",
       "src": "{TAG:0e0028000000040001cd0000}I need to head back.",
-      "dst": ""
+      "dst": "{TAG:0e0028000000040001cd0000}Tôi cần phải quay lại."
     },
     {
       "label": "017_05",
       "src": "{TAG:0e0028002500040000cd0000}Yeah, that'll be good!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}OK, {TAG:0e0028000600040000cd0000}go on and\ntake shots until you're satisfied!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Ừ, sẽ tốt thôi! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Được rồi, {TAG:0e0028000600040000cd0000}tiếp tục và\nchụp ảnh cho đến khi bạn hài lòng!"
     },
     {
       "label": "017_06",
       "src": "Oh yeah? {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Well, I want to give thanks\nfor all you did today. {TAG:0e000a0002000000}You're welcome\nto {TAG:0e0028002200040000cd0000}pop up here anytime!",
-      "dst": ""
+      "dst": "Ồ vâng?  {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Chà, tôi muốn cảm ơn\ncho tất cả những gì bạn đã làm ngày hôm nay.  {TAG:0e000a0002000000}Không có gì\nđể {TAG:0e0028002200040000cd0000}bật lên ở đây bất cứ lúc nào!"
     },
     {
       "label": "018",
       "src": "{TAG:0e0028000600040000cd0000}There's my favorite sous-chef!{TAG:0e000a0002000000}\nNeed something?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Có đầu bếp phó yêu thích của tôi! {TAG:0e000a0002000000}Cần một cái gì đó?"
     },
     {
       "label": "018_a",
@@ -195,47 +195,47 @@
     {
       "label": "020",
       "src": "{TAG:0e0028002400040000cd0000}No need to rush back on my account.{TAG:0e000a0001000000}\nFeel free to take your time.",
-      "dst": ""
+      "dst": "{TAG:0e0028002400040000cd0000}Không cần phải vội lấy lại tài khoản của mình đâu. {TAG:0e000a0001000000}Hãy thoải mái dành thời gian của bạn."
     },
     {
       "label": "021",
       "src": "{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Oh, already?{TAG:0e000a0003000000}{TAG:0e0028002200040000cd0000} Well, thanks for your\nhelp, and have a safe trip back.",
-      "dst": ""
+      "dst": "{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Ồ, xong rồi à? {TAG:0e000a0003000000}{TAG:0e0028002200040000cd0000}Chà, cảm ơn vì\ngiúp đỡ và có chuyến đi an toàn trở về."
     },
     {
       "label": "022",
       "src": "{TAG:0e0028000200040000cd0000}Say, did you have a tasty theme\nname in mind for this vacation\nhome?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} I'd love to hear what it is.",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Này, bạn có chủ đề nào ngon không\ntên trong tâm trí cho kỳ nghỉ này\nvề nhà? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Tôi rất muốn biết nó là gì."
     },
     {
       "label": "023",
       "src": "{TAG:0e0028002900040000cd0000}So far, the theme for this place has\nbeen {TAG:0e000000030002000100}{TAG:0e0096000000020000cd}{TAG:0e00000003000200ffff}.\n{TAG:0e0028002600040000cd0000}Want to change it?",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Cho đến nay chủ đề của nơi này đã có\nđã {TAG:0e000000030002000100}{TAG:0e0096000000020000cd}{TAG:0e00000003000200ffff}.\n {TAG:0e0028002600040000cd0000}Bạn muốn thay đổi nó?"
     },
     {
       "label": "023_a",
       "src": "{TAG:0e0028000000040001cd0000}I'll pick a new name.",
-      "dst": ""
+      "dst": "{TAG:0e0028000000040001cd0000}Tôi sẽ chọn một cái tên mới."
     },
     {
       "label": "023_b",
       "src": "{TAG:0e0028000000040001cd0000}I like the name as is.",
-      "dst": ""
+      "dst": "{TAG:0e0028000000040001cd0000}Tôi thích cái tên đó."
     },
     {
       "label": "024",
       "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0001000000}Oooh! Spicing things up! What's the\nnew theme going to be?",
-      "dst": ""
+      "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0001000000}Ôi! Gia vị mọi thứ lên! cái gì vậy\nchủ đề mới sẽ có?"
     },
     {
       "label": "025",
       "src": "{TAG:0e0028002500040000cd0000}It IS a good name. Like an old family\nrecipe.{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000} I'm kind of glad we aren't\nchanging it!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Đó là một cái tên hay. Giống như một gia đình cũ\ncông thức. {TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Tôi khá vui vì chúng ta không như vậy\nthay đổi nó!"
     },
     {
       "label": "026",
       "src": "{TAG:0e0028002600040000cd0000}Does this mean we aren't going to\nspice up the theme name?",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Điều này có nghĩa là chúng ta sẽ không\nthêm gia vị cho tên chủ đề?"
     },
     {
       "label": "026_a",
@@ -250,17 +250,17 @@
     {
       "label": "027",
       "src": "{TAG:0e0028001400040000cd0000}You've got the recipe for making\nme curious!{TAG:0e0028000600040000cd0000} So what's it going\nto be?",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}Bạn đã có công thức làm\ntôi tò mò! {TAG:0e0028000600040000cd0000}Thế chuyện gì đang xảy ra vậy\nđược không?"
     },
     {
       "label": "028",
       "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000000030002000100}{TAG:0e00320003000000}{TAG:0e0096000000020000cd}{TAG:0e00000003000200ffff}?{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Sounds delicious!",
-      "dst": ""
+      "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000000030002000100}{TAG:0e00320003000000}{TAG:0e0096000000020000cd}{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Nghe ngon quá!"
     },
     {
       "label": "101",
       "src": "{TAG:0e0028000200040000cd0000}Well, if it isn't {TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}Looking to chew the fat?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Chà, nếu không phải là {TAG:0e006e0001000000}! {TAG:0e000a0003000000}{TAG:0e0028002600040000cd0000}Đang muốn nhai mỡ?"
     },
     {
       "label": "101_a",
@@ -285,7 +285,7 @@
     {
       "label": "101_01",
       "src": "My home?{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} Why?{TAG:0e000a0001000000} Something on\nyour mind?",
-      "dst": ""
+      "dst": "Nhà của tôi? {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tại sao? {TAG:0e000a0001000000}Có chuyện gì đó xảy ra\ntâm trí của bạn?"
     },
     {
       "label": "101_01_a",
@@ -310,7 +310,7 @@
     {
       "label": "102_01",
       "src": "{TAG:0e0028002500040000cd0000}Remodeling my vacation home, hm?\n{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}I'll leave it up to you to cook up\nsomething good!",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Tu sửa nhà nghỉ của tôi à?\n {TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Anh sẽ để em nấu ăn nhé\nmột cái gì đó tốt!"
     },
     {
       "label": "102_01_a",
@@ -325,17 +325,17 @@
     {
       "label": "104_01",
       "src": "{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}You're pretty fired up!{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Go ahead and\nget cooking!",
-      "dst": ""
+      "dst": "{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}Bạn khá hăng hái! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Hãy tiếp tục và\nđi nấu ăn!"
     },
     {
       "label": "107",
       "src": "{TAG:0e000000020002009600}{TAG:0e0028001c00040000cd0000}What?!{TAG:0e000a0003000000}{TAG:0e000000020002006400}\n{TAG:0e0028001200040000cd0000}{TAG:0e000a00000002002800}Well, alright then!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I know I get picky about ingredients,\nand I'm guessing you don't have\nwhat you need right now?\n{TAG:0e0028000200040000cd0000}Well, come talk to me again once\nyou've done all your prep.",
-      "dst": ""
+      "dst": "{TAG:0e000000020002009600}{TAG:0e0028001c00040000cd0000}Cái gì cơ?! {TAG:0e000a0003000000}{TAG:0e000000020002006400}{TAG:0e0028001200040000cd0000}{TAG:0e000a00000002002800}Thôi được rồi! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tôi biết mình rất kén chọn nguyên liệu,\nvà tôi đoán bạn không có\nnhững gì bạn cần ngay bây giờ?\n {TAG:0e0028000200040000cd0000}Thôi, đến nói chuyện với anh một lần nữa nhé\nbạn đã hoàn tất mọi việc chuẩn bị."
     },
     {
       "label": "108",
       "src": "{TAG:0e0028001b00040000cd0000}Moving! Now there's a conversation I\ndidn't expect!{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000} Change is the spice of\nlife though, gobble gob.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}So this means{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000} you're coming up with\nthe recipe for this plan, yeah?\n{TAG:0e0028002200040000cd0000}{TAG:0e000a0002000000}Well, I'm game if you are!",
-      "dst": ""
+      "dst": "{TAG:0e0028001b00040000cd0000}Di chuyển! Bây giờ có một cuộc trò chuyện mà tôi\nkhông mong đợi! {TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Thay đổi là gia vị của\nmặc dù cuộc sống, gobble gob. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Vậy điều này có nghĩa là {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}bạn đang nghĩ ra\ncông thức cho kế hoạch này phải không?\n {TAG:0e0028002200040000cd0000}{TAG:0e000a0002000000}Chà, nếu bạn cũng vậy thì tôi cũng là trò chơi!"
     },
     {
       "label": "108_a",
@@ -350,97 +350,97 @@
     {
       "label": "108_01",
       "src": "{TAG:0e0028000200040000cd0000}I wish I could be your sous-chef on\nthis one, but I'd just get in the way.\n{TAG:0e0028002500040000cd0000}This is something better left to pros!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Ước gì tôi có thể trở thành bếp phó của bạn\ncái này, nhưng tôi chỉ cản đường thôi.\n {TAG:0e0028002500040000cd0000}Việc này tốt hơn nên để cho dân chuyên nghiệp!"
     },
     {
       "label": "109",
       "src": "You mean sharing my vacation home\nwith someone else? {TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}Huh. Might be\nnice to have a taste tester{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}\nNah, on second thought, I'll pass.{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}\nI can't risk sharing my secret recipes\nwith anybody!",
-      "dst": ""
+      "dst": "Ý bạn là chia sẻ ngôi nhà nghỉ dưỡng của tôi\nvới người khác?  {TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}Ơ. Có thể\nRất vui được nếm thử {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Không, nghĩ lại thì tôi sẽ vượt qua. {TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}Tôi không thể mạo hiểm chia sẻ công thức nấu ăn bí mật của mình\nvới bất cứ ai!"
     },
     {
       "label": "110",
       "src": "{TAG:0e0028000200040000cd0000}Oh, is that so!{TAG:0e000a0002000000}{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} Well, it's an 11-course\njourney to get here—you might as\nwell relax before heading back!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Ồ, vậy à! {TAG:0e000a0002000000}{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Ờ, 11 khóa học\ncuộc hành trình để đến được đây—bạn có thể như\nhãy thư giãn trước khi quay trở lại!"
     },
     {
       "label": "110_01",
       "src": "Oh? {TAG:0e0028001400040000cd0000}Did you get a whiff of something\ntasty coming from my house?",
-      "dst": ""
+      "dst": "Ồ?  {TAG:0e0028001400040000cd0000}Bạn có ngửi thấy mùi gì đó không\nngon đến từ nhà tôi?"
     },
     {
       "label": "111",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "111_01",
       "src": "{TAG:0e0028000600040000cd0000}I feel bad I don't have anything to\nserve you at the moment.{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} I spend all\nmy time here {TAG:0e0028000600040000cd0000}thinking up recipes.\n{TAG:0e0028003100040000cd0000}Someday,{TAG:0e000a0002000000} I'm going to come up with\na recipe so delicious, I'll have to\npatent it.",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Tôi cảm thấy thật tệ vì chẳng có gì để làm\nphục vụ bạn vào lúc này. {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Tôi tiêu hết\nthời gian tôi ở đây {TAG:0e0028000600040000cd0000}nghĩ ra công thức nấu ăn.\n {TAG:0e0028003100040000cd0000}Một ngày nào đó, {TAG:0e000a0002000000}Tôi sẽ nghĩ ra\nmột công thức rất ngon, tôi sẽ phải làm\ncấp bằng sáng chế cho nó."
     },
     {
       "label": "111_02",
       "src": "{TAG:0e0028001200040000cd0000}Every bird says their nest is the best,\nso forgive the cliché, but{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}This little getaway spot is, in my\nprofessional opinion, a perfect\npairing for my own home.",
-      "dst": ""
+      "dst": "{TAG:0e0028001200040000cd0000}Chim nào cũng nói tổ của mình là đẹp nhất,\nnên hãy tha thứ cho những lời sáo rỗng, nhưng {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nơi nghỉ ngơi nhỏ bé này, trong lòng tôi\ný kiến chuyên môn, một sự hoàn hảo\nghép đôi cho chính ngôi nhà của mình."
     },
     {
       "label": "111_03",
       "src": "{TAG:0e0028000600040000cd0000}Cooking a few meals here would\nmake for a nice change of pace.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I guess I could bring the ingredients\nfrom home, but I'd rather buy them\nfresh from local farmers.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Are there any farmers vacationing\nout here? {TAG:0e000a0003000000}If so, {TAG:0e0028003700040000cd0000}is there any chance\nthey relax by{TAG:0e006e0000000000}farming more?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Nấu vài bữa ở đây sẽ\ntạo nên một sự thay đổi nhịp độ tốt đẹp. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Tôi đoán tôi có thể mang nguyên liệu tới\ntừ nhà, nhưng tôi thích mua chúng hơn\ntươi từ nông dân địa phương. {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Có bác nông dân nào đi nghỉ mát không\nngoài này à?  {TAG:0e000a0003000000}Nếu vậy thì {TAG:0e0028003700040000cd0000}có cơ hội không\nhọ thư giãn bằng cách {TAG:0e006e0000000000}farm nhiều hơn?"
     },
     {
       "label": "111_04",
       "src": "{TAG:0e0028000d00040000cd0000}More and more folks are sharing\nrecipes through online videos{TAG:0e006e0000000000}{TAG:0e00000004000000}I should make a few videos of my\nown from this vacation home. {TAG:0e000a0003000000}{TAG:0e0028002000040000cd0000}That\ncould be a fun way to self-advertise!{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}I might be invited to cook at events\nall over the world!{TAG:0e000a0003000000} {TAG:0e0028001200040000cd0000}Not that my plate\nisn't already full, gobble gob.",
-      "dst": ""
+      "dst": "{TAG:0e0028000d00040000cd0000}Ngày càng có nhiều người chia sẻ\ncông thức nấu ăn qua video trực tuyến {TAG:0e006e0000000000}{TAG:0e00000004000000}Mình nên làm một vài video về công thức nấu ăn của mình\nsở hữu từ nhà nghỉ này.  {TAG:0e000a0003000000}{TAG:0e0028002000040000cd0000}Cái đó\ncó thể là một cách thú vị để tự quảng cáo! {TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Có thể tôi sẽ được mời nấu ăn ở các sự kiện\ntrên toàn thế giới! {TAG:0e000a0003000000}{TAG:0e0028001200040000cd0000}Không phải đĩa của tôi đâu\nvẫn chưa đầy đâu, gobble gob."
     },
     {
       "label": "119",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "119_01",
       "src": "{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}I'm a chef. I know what my customers\nwant. To give it to them, I have to get\nin the head of my ingredients.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}What is that tomato thinking?\n{TAG:0e000a0002000000}What about that bag of flour?\n{TAG:0e000a0002000000}That lettuce? {TAG:0e000a0002000000}That olive oil?{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}{TAG:0e000a0001000000}They're NOT thinking, gobble gob!{TAG:0e0028000000040000cd0000}\nThey're ingredients, not folks!\n{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}A real chef knows these things.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}Tôi là đầu bếp. Tôi biết những gì khách hàng của tôi\nmuốn. Để đưa nó cho họ, tôi phải lấy\ntrong phần đầu các thành phần của tôi. {TAG:0e00000004000000}​​{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}Quả cà chua đó đang nghĩ gì vậy?\n {TAG:0e000a0002000000}Còn túi bột đó thì sao?\n {TAG:0e000a0002000000}Rau diếp đó à?  {TAG:0e000a0002000000}Dầu ôliu đó à? {TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}{TAG:0e000a0001000000}Họ KHÔNG suy nghĩ đâu, ngấu nghiến! {TAG:0e0028000000040000cd0000}Chúng là nguyên liệu, không phải con người!\n {TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}Một đầu bếp thực thụ sẽ biết những điều này."
     },
     {
       "label": "119_02",
       "src": "{TAG:0e0028002500040000cd0000}Having a place to hang your chef's\nhat is pretty important. {TAG:0e0028000000040000cd0000}You've done\na great job with my vacation home.{TAG:0e00000004000000}Thanks, {TAG:0e006e0001000000}. I'm so\nhappy, I might name a dish\nafter you.",
-      "dst": ""
+      "dst": "{TAG:0e0028002500040000cd0000}Có chỗ treo đầu bếp\nchiếc mũ khá quan trọng.  {TAG:0e0028000000040000cd0000}Bạn đã hoàn thành\nmột công việc tuyệt vời với nhà nghỉ của tôi. {TAG:0e00000004000000}​​Cảm ơn, {TAG:0e006e0001000000}. tôi quá\nhạnh phúc, tôi có thể kể tên một món ăn\ntheo sau bạn."
     },
     {
       "label": "119_03",
       "src": "{TAG:0e0028003100040000cd0000}This yard would make a perfect spot\nfor growing my own ingredients{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}But my skills are in cooking and\ncatering, {TAG:0e0028002700040000cd0000}not growing and gardening.{TAG:0e000a0002000000}\nEating, not weeding. {TAG:0e000a0002000000}You follow me?",
-      "dst": ""
+      "dst": "{TAG:0e0028003100040000cd0000}Sân này sẽ là một nơi hoàn hảo\nđể tự trồng nguyên liệu {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Nhưng kỹ năng của tôi là nấu ăn và\nphục vụ ăn uống, {TAG:0e0028002700040000cd0000}không trồng trọt và làm vườn. {TAG:0e000a0002000000}Ăn uống, không làm cỏ.  {TAG:0e000a0002000000}Bạn theo dõi tôi à?"
     },
     {
       "label": "119_04",
       "src": "{TAG:0e0028000d00040000cd0000}Hmm. {TAG:0e000a0002000000}Could host a big-to-bursting\noutdoor party in a yard like this.{TAG:0e000a0002000000}\nI wonder what I'd serve{TAG:0e006e0000000000}",
-      "dst": ""
+      "dst": "{TAG:0e0028000d00040000cd0000}Ừm.  {TAG:0e000a0002000000}Có thể tổ chức một sự kiện lớn đến bùng nổ\nbữa tiệc ngoài trời ở sân như thế này. {TAG:0e000a0002000000}Tôi tự hỏi tôi sẽ phục vụ gì {TAG:0e006e0000000000}"
     },
     {
       "label": "124",
       "src": "{TAG:0e0028000700040000cd0000}You picked out a nice patch of land.\n{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Like they say, you need solid\ningredients to make a good meal!",
-      "dst": ""
+      "dst": "{TAG:0e0028000700040000cd0000}Bạn đã chọn được một mảnh đất đẹp.\n {TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Như người ta nói, bạn cần sự vững chắc\nNguyên liệu để có một bữa ăn ngon!"
     },
     {
       "label": "124_01",
       "src": "{TAG:0e0028000200040000cd0000}Now's the time for you to show off\nyour skills as a professional. {TAG:0e000a0003000000}I can't\nwait to see what you cook up.",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Giờ là lúc để bạn thể hiện\nkỹ năng của bạn như một chuyên gia.  {TAG:0e000a0003000000}Tôi không thể\nchờ xem bạn nấu món gì."
     },
     {
       "label": "129_06",
       "src": "{TAG:0e0028001500040000cd0000}You did it! Two floors!{TAG:0e000a0003000000} It looks good\nenough to eat!{TAG:0e000a0004000000} {TAG:0e0028002600040000cd0000}Are you liking these\nfood puns? {TAG:0e000a0002000000}I can never tell.",
-      "dst": ""
+      "dst": "{TAG:0e0028001500040000cd0000}Bạn đã làm được rồi! Hai tầng! {TAG:0e000a0003000000}Trông ổn đấy\nđủ ăn rồi! {TAG:0e000a0004000000}{TAG:0e0028002600040000cd0000}Bạn có thích những thứ này không\nchơi chữ đồ ăn?  {TAG:0e000a0002000000}Tôi không bao giờ có thể nói được."
     },
     {
       "label": "129_07",
       "src": "OK then, {TAG:0e0028000200040000cd0000}keep up the great work,\ngobble gob!",
-      "dst": ""
+      "dst": "Được rồi, {TAG:0e0028000200040000cd0000}hãy tiếp tục phát huy nhé,\nngấu nghiến ngấu nghiến!"
     },
     {
       "label": "148",
       "src": "Alright. You have a safe trip back.\n{TAG:0e0028002200040000cd0000}{TAG:0e000a0002000000}Feel free to stop by here anytime!",
-      "dst": ""
+      "dst": "Được rồi. Bạn có một chuyến đi an toàn trở lại.\n {TAG:0e0028002200040000cd0000}{TAG:0e000a0002000000}Hãy ghé qua đây bất cứ lúc nào nhé!"
     }
   ]
 }

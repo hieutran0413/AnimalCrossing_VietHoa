@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000200040000cd0000}Good morning, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nEarly, isn't it?",
-      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi sáng, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nEarly, isn't it?"
+      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi sáng, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}Early, isn't it?"
     },
     {
       "label": "002",
@@ -20,12 +20,12 @@
     {
       "label": "003",
       "src": "{TAG:0e0028000200040000cd0000}Hello, {TAG:0e006e0001000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, {TAG:0e006e0001000000}!"
     },
     {
       "label": "004",
       "src": "{TAG:0e0028000200040000cd0000}Hi, {TAG:0e006e0001000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, {TAG:0e006e0001000000}!"
     },
     {
       "label": "005",
@@ -35,57 +35,57 @@
     {
       "label": "006",
       "src": "{TAG:0e0028000200040000cd0000}Good evening, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nYou're sure up late.",
-      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi tối, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nYou're sure up late."
+      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi tối, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}You're sure up late."
     },
     {
       "label": "101",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "101_01",
       "src": "Oho!{TAG:0e000a0001000000} That coffee smells so good{TAG:0e006e0000000000}{TAG:0e0028000200040000cd0000}\nI can hardly wait!",
-      "dst": ""
+      "dst": "Ôi! {TAG:0e000a0001000000}Mùi cà phê đó thơm quá {TAG:0e006e0000000000}{TAG:0e0028000200040000cd0000}Tôi khó có thể chờ đợi!"
     },
     {
       "label": "101_02",
       "src": "{TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}'s coffee is the best.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}My\nbrother and I both love it.",
-      "dst": ""
+      "dst": "Cà phê của {TAG:0e000000030002000300}Brewster {TAG:0e00000003000200ffff}là ngon nhất. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Của tôi\nanh trai và tôi đều thích nó."
     },
     {
       "label": "101_03",
       "src": "This coffee tastes so refined.{TAG:0e000a0002000000} {TAG:0e0028003200040000cd0000}Plus\nit really helps me work better!",
-      "dst": ""
+      "dst": "Cà phê này có vị rất tinh tế. {TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000}Thêm\nnó thực sự giúp tôi làm việc tốt hơn!"
     },
     {
       "label": "101_04",
       "src": "My brother and I make sure not to\ntake our breaks at the same time.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Right now, he's running the shop.",
-      "dst": ""
+      "dst": "Anh trai tôi và tôi đảm bảo không làm vậy\nchúng ta nghỉ giải lao cùng một lúc. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hiện tại anh ấy đang điều hành cửa hàng."
     },
     {
       "label": "101_05",
       "src": "{TAG:0e0028000600040000cd0000}It's hard to beat a nice, refreshing\ncoffee break,{TAG:0e000a0001000000} don't you think?",
-      "dst": ""
+      "dst": "{TAG:0e0028000600040000cd0000}Thật khó để đánh bại một cảm giác dễ chịu, sảng khoái\nnghỉ giải lao, {TAG:0e000a0001000000}bạn có nghĩ vậy không?"
     },
     {
       "label": "201",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "201_01",
       "src": "{TAG:0e0028002200040000cd0000}Enjoy your coffee!",
-      "dst": ""
+      "dst": "{TAG:0e0028002200040000cd0000}Thưởng thức cà phê của bạn nhé!"
     },
     {
       "label": "201_02",
       "src": "{TAG:0e0028000200040000cd0000}I'll see you around!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Hẹn gặp lại bạn nhé!"
     },
     {
       "label": "201_03",
       "src": "{TAG:0e0028000200040000cd0000}OK, time to get back to the shop!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Được rồi, đến lúc quay lại cửa hàng rồi!"
     }
   ]
 }

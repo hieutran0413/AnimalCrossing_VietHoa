@@ -10,22 +10,22 @@
     {
       "label": "000_01",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "000_02",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "000_03",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "101",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "101_a",
@@ -35,12 +35,12 @@
     {
       "label": "101_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "101_c",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "101_d",
@@ -50,7 +50,7 @@
     {
       "label": "102",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "102_a",
@@ -60,12 +60,12 @@
     {
       "label": "102_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "102_c",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "102_d",
@@ -75,7 +75,7 @@
     {
       "label": "103",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "103_a",
@@ -85,7 +85,7 @@
     {
       "label": "103_b",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "103_c",
@@ -95,7 +95,7 @@
     {
       "label": "104",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "104_a",
@@ -105,17 +105,17 @@
     {
       "label": "104_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "104_c",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "104_d",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "104_e",
@@ -125,7 +125,7 @@
     {
       "label": "105",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "105_a",
@@ -135,17 +135,17 @@
     {
       "label": "105_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "105_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "105_d",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "105_e",
@@ -155,7 +155,7 @@
     {
       "label": "106",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "106_a",
@@ -165,17 +165,17 @@
     {
       "label": "106_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "106_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "106_d",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "106_e",
@@ -185,7 +185,7 @@
     {
       "label": "107",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "107_a",
@@ -195,12 +195,12 @@
     {
       "label": "107_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "107_c",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "107_d",
@@ -210,7 +210,7 @@
     {
       "label": "108",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "108_a",
@@ -220,22 +220,22 @@
     {
       "label": "108_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "108_c",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "108_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "108_e",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "108_f",
@@ -245,7 +245,7 @@
     {
       "label": "201",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "201_a",
@@ -255,7 +255,7 @@
     {
       "label": "201_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "201_c",
@@ -270,7 +270,7 @@
     {
       "label": "202",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "202_a",
@@ -280,7 +280,7 @@
     {
       "label": "202_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "202_c",
@@ -295,7 +295,7 @@
     {
       "label": "203",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "203_a",
@@ -315,7 +315,7 @@
     {
       "label": "204",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "204_a",
@@ -325,12 +325,12 @@
     {
       "label": "204_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "204_c",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "204_d",
@@ -345,7 +345,7 @@
     {
       "label": "205",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "205_a",
@@ -355,12 +355,12 @@
     {
       "label": "205_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "205_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "205_d",
@@ -375,7 +375,7 @@
     {
       "label": "206",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "206_a",
@@ -385,12 +385,12 @@
     {
       "label": "206_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "206_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "206_d",
@@ -405,7 +405,7 @@
     {
       "label": "207",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "207_a",
@@ -415,7 +415,7 @@
     {
       "label": "207_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "207_c",
@@ -430,7 +430,7 @@
     {
       "label": "208",
       "src": "{TAG:0e0028002600040000cd0000}What would you like to talk to me\nabout?{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'm all ears!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn muốn nói gì với tôi\nvề? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Tôi nghe hết rồi!"
     },
     {
       "label": "208_a",
@@ -440,17 +440,17 @@
     {
       "label": "208_b",
       "src": "{TAG:0e0028002900040000cd0000}I found a creature!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Tôi tìm thấy một sinh vật!"
     },
     {
       "label": "208_c",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "208_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "208_e",
@@ -465,7 +465,7 @@
     {
       "label": "501",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "501_a",
@@ -475,7 +475,7 @@
     {
       "label": "501_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "501_c",
@@ -485,7 +485,7 @@
     {
       "label": "501_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "501_e",
@@ -495,7 +495,7 @@
     {
       "label": "502",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "502_a",
@@ -510,7 +510,7 @@
     {
       "label": "502_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "502_d",
@@ -520,7 +520,7 @@
     {
       "label": "503",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "503_a",
@@ -530,12 +530,12 @@
     {
       "label": "503_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "503_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "503_d",
@@ -545,7 +545,7 @@
     {
       "label": "503_e",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "503_f",
@@ -555,7 +555,7 @@
     {
       "label": "504",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "504_a",
@@ -565,7 +565,7 @@
     {
       "label": "504_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "504_c",
@@ -575,7 +575,7 @@
     {
       "label": "504_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "504_e",
@@ -585,7 +585,7 @@
     {
       "label": "511",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "511_a",
@@ -595,7 +595,7 @@
     {
       "label": "511_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "511_c",
@@ -610,7 +610,7 @@
     {
       "label": "512",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "512_a",
@@ -630,7 +630,7 @@
     {
       "label": "513",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "513_a",
@@ -640,12 +640,12 @@
     {
       "label": "513_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "513_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "513_d",
@@ -660,7 +660,7 @@
     {
       "label": "514",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "514_a",
@@ -670,7 +670,7 @@
     {
       "label": "514_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "514_c",
@@ -685,7 +685,7 @@
     {
       "label": "601",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "601_a",
@@ -695,7 +695,7 @@
     {
       "label": "601_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "601_c",
@@ -705,7 +705,7 @@
     {
       "label": "601_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "601_e",
@@ -715,7 +715,7 @@
     {
       "label": "601_01",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "601_01_a",
@@ -725,7 +725,7 @@
     {
       "label": "601_01_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "601_01_c",
@@ -740,7 +740,7 @@
     {
       "label": "601_02",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "601_02_a",
@@ -750,12 +750,12 @@
     {
       "label": "601_02_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "601_02_c",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "601_02_d",
@@ -765,7 +765,7 @@
     {
       "label": "602",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "602_a",
@@ -780,7 +780,7 @@
     {
       "label": "602_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "602_d",
@@ -790,7 +790,7 @@
     {
       "label": "602_01",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "602_01_a",
@@ -810,7 +810,7 @@
     {
       "label": "602_02",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "602_02_a",
@@ -820,7 +820,7 @@
     {
       "label": "602_02_b",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "602_02_c",
@@ -830,7 +830,7 @@
     {
       "label": "603",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "603_a",
@@ -840,12 +840,12 @@
     {
       "label": "603_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "603_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "603_d",
@@ -855,7 +855,7 @@
     {
       "label": "603_e",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "603_f",
@@ -865,7 +865,7 @@
     {
       "label": "603_01",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "603_01_a",
@@ -875,12 +875,12 @@
     {
       "label": "603_01_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "603_01_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "603_01_d",
@@ -895,7 +895,7 @@
     {
       "label": "603_02",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "603_02_a",
@@ -905,17 +905,17 @@
     {
       "label": "603_02_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "603_02_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "603_02_d",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "603_02_e",
@@ -925,7 +925,7 @@
     {
       "label": "604",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "604_a",
@@ -935,7 +935,7 @@
     {
       "label": "604_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "604_c",
@@ -945,7 +945,7 @@
     {
       "label": "604_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "604_e",
@@ -955,7 +955,7 @@
     {
       "label": "604_01",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "604_01_a",
@@ -965,7 +965,7 @@
     {
       "label": "604_01_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "604_01_c",
@@ -980,7 +980,7 @@
     {
       "label": "604_02",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "604_02_a",
@@ -990,12 +990,12 @@
     {
       "label": "604_02_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "604_02_c",
       "src": "{TAG:0e0028002900040000cd0000}About my moving fees...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về phí chuyển nhà của tôi..."
     },
     {
       "label": "604_02_d",
@@ -1005,7 +1005,7 @@
     {
       "label": "1001",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1001_a",
@@ -1015,7 +1015,7 @@
     {
       "label": "1001_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1001_c",
@@ -1025,7 +1025,7 @@
     {
       "label": "1001_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1001_e",
@@ -1035,7 +1035,7 @@
     {
       "label": "1002",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1002_a",
@@ -1050,7 +1050,7 @@
     {
       "label": "1002_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1002_d",
@@ -1060,7 +1060,7 @@
     {
       "label": "1003",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1003_a",
@@ -1070,12 +1070,12 @@
     {
       "label": "1003_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1003_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1003_d",
@@ -1085,7 +1085,7 @@
     {
       "label": "1003_e",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1003_f",
@@ -1095,7 +1095,7 @@
     {
       "label": "1004",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1004_a",
@@ -1105,7 +1105,7 @@
     {
       "label": "1004_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1004_c",
@@ -1115,7 +1115,7 @@
     {
       "label": "1004_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1004_e",
@@ -1125,7 +1125,7 @@
     {
       "label": "1011",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1011_a",
@@ -1135,7 +1135,7 @@
     {
       "label": "1011_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1011_c",
@@ -1150,7 +1150,7 @@
     {
       "label": "1012",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1012_a",
@@ -1170,7 +1170,7 @@
     {
       "label": "1013",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1013_a",
@@ -1180,12 +1180,12 @@
     {
       "label": "1013_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1013_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1013_d",
@@ -1200,7 +1200,7 @@
     {
       "label": "1014",
       "src": "{TAG:0e0028000200040000cd0000}This is the {TAG:0e000000030002000100}construction consultation\ncounter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help you, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Đây là {TAG:0e000000030002000100}tư vấn xây dựng\nbộ đếm {TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}Tôi có thể giúp gì cho bạn, hm?"
     },
     {
       "label": "1014_a",
@@ -1210,7 +1210,7 @@
     {
       "label": "1014_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1014_c",
@@ -1225,7 +1225,7 @@
     {
       "label": "1101",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1101_a",
@@ -1235,7 +1235,7 @@
     {
       "label": "1101_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1101_c",
@@ -1245,7 +1245,7 @@
     {
       "label": "1101_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1101_e",
@@ -1255,7 +1255,7 @@
     {
       "label": "1102",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1102_a",
@@ -1270,7 +1270,7 @@
     {
       "label": "1102_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1102_d",
@@ -1280,7 +1280,7 @@
     {
       "label": "1103",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1103_a",
@@ -1290,12 +1290,12 @@
     {
       "label": "1103_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1103_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1103_d",
@@ -1305,7 +1305,7 @@
     {
       "label": "1103_e",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1103_f",
@@ -1315,7 +1315,7 @@
     {
       "label": "1104",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1104_a",
@@ -1325,7 +1325,7 @@
     {
       "label": "1104_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1104_c",
@@ -1335,7 +1335,7 @@
     {
       "label": "1104_d",
       "src": "{TAG:0e0028002900040000cd0000}Let's talk infrastructure.",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy nói về cơ sở hạ tầng."
     },
     {
       "label": "1104_e",
@@ -1345,7 +1345,7 @@
     {
       "label": "1111",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1111_a",
@@ -1355,7 +1355,7 @@
     {
       "label": "1111_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1111_c",
@@ -1370,7 +1370,7 @@
     {
       "label": "1112",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1112_a",
@@ -1390,7 +1390,7 @@
     {
       "label": "1113",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1113_a",
@@ -1400,12 +1400,12 @@
     {
       "label": "1113_b",
       "src": "{TAG:0e0028002900040000cd0000}About that workshop...",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Về buổi workshop đó..."
     },
     {
       "label": "1113_c",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1113_d",
@@ -1420,7 +1420,7 @@
     {
       "label": "1114",
       "src": "Is there{TAG:0e006e0000000000}{TAG:0e000a0002000000}anything else{TAG:0e0028002600040000cd0000} I can\nhelp you with, hm?",
-      "dst": ""
+      "dst": "Có {TAG:0e006e0000000000}{TAG:0e000a0002000000}còn gì nữa không {TAG:0e0028002600040000cd0000}tôi có thể\ngiúp bạn với, hm?"
     },
     {
       "label": "1114_a",
@@ -1430,7 +1430,7 @@
     {
       "label": "1114_b",
       "src": "{TAG:0e0028002900040000cd0000}Let's hold a ceremony!",
-      "dst": ""
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy tổ chức một buổi lễ nào!"
     },
     {
       "label": "1114_c",

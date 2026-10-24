@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000200040000cd0000}Hello, hello, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nGetting an early start, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Bắt đầu sớm nhỉ?"
     },
     {
       "label": "002",
@@ -20,12 +20,12 @@
     {
       "label": "003",
       "src": "{TAG:0e0028000200040000cd0000}Hello, hello, {TAG:0e006e0001000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào, {TAG:0e006e0001000000}!"
     },
     {
       "label": "004",
       "src": "{TAG:0e0028000200040000cd0000}Hello, {TAG:0e006e0001000000}!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, {TAG:0e006e0001000000}!"
     },
     {
       "label": "005",
@@ -35,57 +35,57 @@
     {
       "label": "006",
       "src": "{TAG:0e0028000200040000cd0000}Good evening, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nLooks like a late night for\nboth of us, hm?",
-      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi tối, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nLooks like a late night for\nboth of us, hm?"
+      "dst": "{TAG:0e0028000200040000cd0000}Chào buổi tối, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}Looks like a late night for\nboth of us, hm?"
     },
     {
       "label": "101",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "101_01",
       "src": "I've never had a bad {TAG:0e0028002500040000cd0000}cup of coffee\nfrom {TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}. It's always excellent.",
-      "dst": ""
+      "dst": "Tôi chưa bao giờ uống một tách cà phê {TAG:0e0028002500040000cd0000}dở\ntừ {TAG:0e000000030002000300}Brewster {TAG:0e00000003000200ffff}. Nó luôn luôn tuyệt vời."
     },
     {
       "label": "101_02",
       "src": "I like a lot of milk in my coffee, {TAG:0e0028002500040000cd0000}but\nyou really can't go wrong here.",
-      "dst": ""
+      "dst": "Tôi thích nhiều sữa trong cà phê của mình, {TAG:0e0028002500040000cd0000}nhưng\nbạn thực sự không thể sai ở đây."
     },
     {
       "label": "101_03",
       "src": "To think,{TAG:0e000a0001000000} here I am again popping\nin for a cup of {TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}'s fine brew.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Life here can't get much better.",
-      "dst": ""
+      "dst": "Nghĩ mà xem, {TAG:0e000a0001000000}tôi lại nổi lên đây\nđể thưởng thức một cốc bia hảo hạng của {TAG:0e000000030002000300}Brewster {TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Cuộc sống ở đây không thể tốt hơn được nữa."
     },
     {
       "label": "101_04",
       "src": "I'm on a short break, so I left {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}\nin charge of Resident Services.{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}It's\nimportant not to overwork yourself!",
-      "dst": ""
+      "dst": "Mình đang trong thời gian nghỉ ngơi nên đã rời {TAG:0e000000030002000300}Isabelle {TAG:0e00000003000200ffff}phụ trách Dịch vụ cư trú. {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Đó là\nquan trọng là đừng làm việc quá sức!"
     },
     {
       "label": "101_05",
       "src": "{TAG:0e0028002600040000cd0000}Are you taking a break too?{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}A quick\npick-me-up like this is the best way\nto keep my work in tip-top shape!",
-      "dst": ""
+      "dst": "{TAG:0e0028002600040000cd0000}Bạn cũng đang nghỉ ngơi à? {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Nhanh lên\nđón tôi như thế này là cách tốt nhất\nđể giữ cho công việc của tôi luôn ở trạng thái tốt nhất!"
     },
     {
       "label": "201",
       "src": "{TAG:0e003c0014000000}",
-      "dst": ""
+      "dst": "{TAG:0e003c0014000000}"
     },
     {
       "label": "201_01",
       "src": "{TAG:0e0028002200040000cd0000}See you around, hm?",
-      "dst": ""
+      "dst": "{TAG:0e0028002200040000cd0000}Hẹn gặp lại nhé, hm?"
     },
     {
       "label": "201_02",
       "src": "{TAG:0e0028000200040000cd0000}Yes, yes, {TAG:0e000a0001000000}time to head back!",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Vâng, vâng, {TAG:0e000a0001000000}đã đến lúc quay lại rồi!"
     },
     {
       "label": "201_03",
       "src": "{TAG:0e0028000200040000cd0000}Well then,{TAG:0e000a0001000000} if you'll excuse me.",
-      "dst": ""
+      "dst": "{TAG:0e0028000200040000cd0000}Vậy thì, {TAG:0e000a0001000000}thứ lỗi cho tôi."
     }
   ]
 }
