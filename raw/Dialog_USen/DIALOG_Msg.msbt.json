@@ -1,0 +1,3971 @@
+{
+  "archive": "Dialog_USen",
+  "file": "DIALOG_Msg.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "0001",
+      "src": "Are you OK with {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?\n{TAG:0e000000020002004b00}{TAG:0e000000030002000600}The world of Animal Crossing is\nwelcoming to all, so don't include\npersonal info or offensive words.{TAG:0e00000003000200ffff}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "0001_a",
+      "src": "Rethink It",
+      "dst": ""
+    },
+    {
+      "label": "0001_b",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "0003",
+      "src": "Are you OK with {TAG:0e000000030002000000}{TAG:0e0073000200020000cd}{TAG:0e00000003000200ffff}?\n{TAG:0e000000020002004b00}{TAG:0e000000030002000600}The world of Animal Crossing is\nwelcoming to all, so don't include\npersonal info or offensive words.{TAG:0e00000003000200ffff}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "0003_a",
+      "src": "Rethink It",
+      "dst": ""
+    },
+    {
+      "label": "0003_b",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "0004",
+      "src": "You've included a word or phrase\nthat can't be used.",
+      "dst": ""
+    },
+    {
+      "label": "0004_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "0005",
+      "src": "You can only use up to 5 numbers.",
+      "dst": ""
+    },
+    {
+      "label": "0005_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "0011",
+      "src": "Are you sure you want to delete your\nsave data, {TAG:0e006e0001000000}?\nYou won't be able to undo your\ndecision.",
+      "dst": ""
+    },
+    {
+      "label": "0011_a",
+      "src": "{TAG:0e000000030002000600}Delete it.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0011_b",
+      "src": "No, cancel.",
+      "dst": ""
+    },
+    {
+      "label": "0012",
+      "src": "Are you sure you want to delete\n{TAG:0e0073000000020001cd}'s save data?\nYou won't be able to undo your\ndecision.",
+      "dst": ""
+    },
+    {
+      "label": "0012_a",
+      "src": "{TAG:0e000000030002000600}Delete it.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0012_b",
+      "src": "No, cancel.",
+      "dst": ""
+    },
+    {
+      "label": "0101",
+      "src": "Craft {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "0101_a",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "0101_b",
+      "src": "Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "0102_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0103",
+      "src": "Your pockets are too full for doing\nany DIY projects right now.",
+      "dst": ""
+    },
+    {
+      "label": "0103_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0104",
+      "src": "Nothing changed! Select a design\nthat is different from the current one.",
+      "dst": ""
+    },
+    {
+      "label": "0104_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0105",
+      "src": "Some items can be customized with a\ncustom design. {TAG:0e000000030002000000}Items with a custom\ndesign cannot be dropped on the\nground outside of the player's house.\nIf a custom design is updated, any\nitems customized with it will use the\nupdated design.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0105_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0106",
+      "src": "Hang on there—you need to pick a\ndesign that it's not already using.",
+      "dst": ""
+    },
+    {
+      "label": "0106_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0111",
+      "src": "Craft\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000} × {TAG:0e005a00010002000100}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "0111_a",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "0111_b",
+      "src": "Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "0112",
+      "src": "Craft {TAG:0e000000030002000100}{TAG:0e005a00010002000100} {TAG:0e00320008002a0000010c0073007400610063006b0073000a0073007400610063006b000c0073007400610063006b007300} {TAG:0e00000003000200ffff}of\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "0112_a",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "0112_b",
+      "src": "Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "0201",
+      "src": "You don't have any songs you\ncan register!",
+      "dst": ""
+    },
+    {
+      "label": "0201_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0202",
+      "src": "Your pockets are too full to hold this.",
+      "dst": ""
+    },
+    {
+      "label": "0202_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0301",
+      "src": "Your pockets are too full to hold this.",
+      "dst": ""
+    },
+    {
+      "label": "0301_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0303_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0304_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0310",
+      "src": "Hold on just a sec, OK?",
+      "dst": ""
+    },
+    {
+      "label": "0321",
+      "src": "You can't favorite a message if you\nhaven't even read it yet!",
+      "dst": ""
+    },
+    {
+      "label": "0322",
+      "src": "You can't favorite shipments!",
+      "dst": ""
+    },
+    {
+      "label": "0331",
+      "src": "You can't throw away favorited\nmessages!",
+      "dst": ""
+    },
+    {
+      "label": "0332",
+      "src": "You can favorite up to {TAG:0e005a00020002000000} messages.",
+      "dst": ""
+    },
+    {
+      "label": "0333",
+      "src": "You can't throw away message cards\nthat have presents attached!",
+      "dst": ""
+    },
+    {
+      "label": "0334",
+      "src": "You've received a message card from\na friend! You can create and send\nmessage cards at the airport.",
+      "dst": ""
+    },
+    {
+      "label": "0335",
+      "src": "Once a message card is received, it\nis saved on the Nintendo Switch\nsystem and can't be received again.\nUnreceived message cards are\nstored on the server for 90 days.\nAfter 90 days, they are deleted.{TAG:0e00000004000000}You can have up to 300 message\ncards saved on the server. Once you\nexceed that amount, message cards\nwill be deleted in order from oldest to\nnewest, and the deleted cards can't\nbe received.",
+      "dst": ""
+    },
+    {
+      "label": "0402",
+      "src": "Enter a future day, OK?",
+      "dst": ""
+    },
+    {
+      "label": "0501",
+      "src": "You don't have anywhere to put\nthe clothes you're removing.",
+      "dst": ""
+    },
+    {
+      "label": "0502",
+      "src": "Select something to register!",
+      "dst": ""
+    },
+    {
+      "label": "0503",
+      "src": "Nothing to remove right now.",
+      "dst": ""
+    },
+    {
+      "label": "0504",
+      "src": "{TAG:0e000000030002000000}You can now use your closet to edit\nwand outfits!{TAG:0e00000003000200ffff}{TAG:0e00000004000000}If you use the {TAG:0e000000030002000100}Edit Wand Outfits\n{TAG:0e00000003000200ffff}option to create outfits, you can later\nswitch into them using a {TAG:0e000000030002000100}wand{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e000000030002000000}Using a wand outfit is considered a\ntransformation, rather than actually\nchanging your clothes.{TAG:0e00000004000000}What you're wearing underneath the\ntransformation will not change.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0505",
+      "src": "You can't change with a wet suit on.",
+      "dst": ""
+    },
+    {
+      "label": "0506",
+      "src": "You can't remove your work clothes\nright now.",
+      "dst": ""
+    },
+    {
+      "label": "0507",
+      "src": "You can't remove something they\nalways wear!",
+      "dst": ""
+    },
+    {
+      "label": "0508",
+      "src": "You can't remove the mannequin's\noriginal items.",
+      "dst": ""
+    },
+    {
+      "label": "0551",
+      "src": "You're not wearing anything that can\nbe part of an outfit!",
+      "dst": ""
+    },
+    {
+      "label": "0552",
+      "src": "This outfit can't fit in your storage\nright now.",
+      "dst": ""
+    },
+    {
+      "label": "0601",
+      "src": "Not enough miles.",
+      "dst": ""
+    },
+    {
+      "label": "0602",
+      "src": "Only {TAG:0e000000030002000100}Nook Miles+{TAG:0e00000003000200ffff} members can\norder this item.\n{TAG:0e000000030002000000}The Nook Miles+ service is for\ncustomers with home contracts.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0603",
+      "src": "Miles-redemption {TAG:0e000000030002000100}mail {TAG:0e00000003000200ffff}orders are\nlimited to 5 items per day.",
+      "dst": ""
+    },
+    {
+      "label": "0702",
+      "src": "You don't have enough {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}heart crystals{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "0702_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0802",
+      "src": "{TAG:0e000000030002000000}About Local and Online Play{TAG:0e00000003000200ffff}\nDuring local and online play, other\nplayers you play with can see player-\ngenerated {TAG:0e000000030002000100}text {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}graphics{TAG:0e00000003000200ffff} such as:{TAG:0e00000004000000}{TAG:0e000000030002000100}names{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}chat{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}bulletin-board posts{TAG:0e00000003000200ffff},\nthe{TAG:0e000000030002000100} look of the entire island{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}rooms in\nhomes{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}custom designs{TAG:0e00000003000200ffff}, and other\ncontent. Please be mindful of the\ncontent you share with others as you\nenjoy communicating with them.",
+      "dst": ""
+    },
+    {
+      "label": "0802_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "0803",
+      "src": "Sorry, that island can't accommodate\nany more visitors right now.",
+      "dst": ""
+    },
+    {
+      "label": "0803_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "0804",
+      "src": "{TAG:0e000000030002000100}Be considerate{TAG:0e00000003000200ffff}! Please do not share\nillegal content, personal information,\ncontent that infringes on the rights\nof others, or content that irritates\nothers.{TAG:0e00000004000000}Please don't cheat or behave in a\nway that would irritate other players.\nThe Nintendo Code of Conduct\napplies to in-game behavior and any\nshared content.{TAG:0e00000004000000}If your content or behavior is\ndeemed to violate the Nintendo Code\nof Conduct, action can be taken,\nincluding deleting content from the\nserver or restricting access to online\nplay.{TAG:0e00000004000000}You can press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to report\ninappropriate content and behavior.\n\nPlease be mindful of the Nintendo\nCode of Conduct, and be\nconsiderate of other players.",
+      "dst": ""
+    },
+    {
+      "label": "0804_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "0805",
+      "src": "The session was forcibly ended\nbecause a visitor or host didn't end\na conversation or close a window\nwithin a set amount of time.\nYour save data will be reverted to\nthe last time it was updated.",
+      "dst": ""
+    },
+    {
+      "label": "0805_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "0806",
+      "src": "Destination info cannot be shown\ndue to a communications error.",
+      "dst": ""
+    },
+    {
+      "label": "0806_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "0810",
+      "src": "Do you want to try to connect\nto the internet again?",
+      "dst": ""
+    },
+    {
+      "label": "0810_a",
+      "src": "Give Up",
+      "dst": ""
+    },
+    {
+      "label": "0810_b",
+      "src": "Try Again",
+      "dst": ""
+    },
+    {
+      "label": "0820",
+      "src": "Your profile could not be sent. If this\nprocess fails repeatedly, please retake\nyour profile photo and try again.",
+      "dst": ""
+    },
+    {
+      "label": "0820_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "0830",
+      "src": "{TAG:0e000000030002000600}Important Info on Sharing Dreams{TAG:0e00000003000200ffff}\nWhen you share a dream of your\nisland, other players—including ones\nyou don't know—will be able to visit\na version of your island.{TAG:0e00000004000000}{TAG:0e000000030002000100}That means that player-generated\ndata about your island and its\nresidents—captured at the time the\ndream is shared—will be made public.{TAG:0e00000004000000}{TAG:0e00000003000200ffff}{TAG:0e000000030002000600}This data includes your name, your\npassport info, the look of your entire\nisland, rooms in homes, your custom\ndesigns, any bulletin-board posts,\nand more.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0830_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "0831",
+      "src": "{TAG:0e000000030002000600}Important Info on Sharing Dreams{TAG:0e00000003000200ffff}\nWhen you share a dream of your\nisland, other players—including ones\nyou don't know—will be able to visit\na version of your island.{TAG:0e00000004000000}{TAG:0e000000030002000100}That means that data about your\nisland and its residents—captured\nat the time the dream is shared—will\nbe made public.{TAG:0e00000004000000}{TAG:0e00000003000200ffff}{TAG:0e000000030002000600}This data includes your name, your\npassport info for all residents, the\nlook of your entire island, rooms in\nhomes, your custom designs, any\nbulletin-board posts, and more.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0831_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "0841",
+      "src": "Do you want to remove the dream of\n{TAG:0e000000030002000000}{TAG:0e0073000200020000cd}{TAG:0e00000003000200ffff} from the list?",
+      "dst": ""
+    },
+    {
+      "label": "0841_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "0841_b",
+      "src": "Remove it.",
+      "dst": ""
+    },
+    {
+      "label": "0842",
+      "src": "Your favorite dreams cannot be\nremoved from the list.",
+      "dst": ""
+    },
+    {
+      "label": "0921",
+      "src": "You can make up to two posts during\none trip.",
+      "dst": ""
+    },
+    {
+      "label": "0921_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "0922",
+      "src": "You can make a maximum of two\nposts per trip.",
+      "dst": ""
+    },
+    {
+      "label": "0922_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "0951",
+      "src": "Do you want to erase everything you\ndrew by hand? (You can't undo this!)",
+      "dst": ""
+    },
+    {
+      "label": "0951_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "0951_b",
+      "src": "Erase it all.",
+      "dst": ""
+    },
+    {
+      "label": "0952",
+      "src": "Do you want to stop writing?",
+      "dst": ""
+    },
+    {
+      "label": "0952_a",
+      "src": "Keep writing.",
+      "dst": ""
+    },
+    {
+      "label": "0952_b",
+      "src": "Stop.",
+      "dst": ""
+    },
+    {
+      "label": "0953",
+      "src": "Do you want to stop editing with\nthe keyboard? {TAG:0e000000030002000000}*Anything you've\nentered this time will be removed.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "0953_a",
+      "src": "Keep writing.",
+      "dst": ""
+    },
+    {
+      "label": "0953_b",
+      "src": "Stop.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "Is {TAG:0e005a002300020000cd} {TAG:0e005a002400020000cd} your birthday?",
+      "dst": ""
+    },
+    {
+      "label": "1001_a",
+      "src": "Redo",
+      "dst": ""
+    },
+    {
+      "label": "1001_b",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1101",
+      "src": "Searching for products...",
+      "dst": ""
+    },
+    {
+      "label": "1102",
+      "src": "No products found.",
+      "dst": ""
+    },
+    {
+      "label": "1102_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1103",
+      "src": "Not enough Bells.",
+      "dst": ""
+    },
+    {
+      "label": "1103_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1104",
+      "src": "Order {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\nfor {TAG:0e000000030002000100}{TAG:0e005a001a0002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1104_a",
+      "src": "Cancel",
+      "dst": ""
+    },
+    {
+      "label": "1104_b",
+      "src": "Place Order",
+      "dst": ""
+    },
+    {
+      "label": "1105",
+      "src": "{TAG:0e000000030002000100}Order {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e000000030002000100}\nfor {TAG:0e000000030002000100}{TAG:0e005a001a0002000000}{TAG:0e000000030002000100}?{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1105_a",
+      "src": "Place Order",
+      "dst": ""
+    },
+    {
+      "label": "1105_b",
+      "src": "Send as Gift",
+      "dst": ""
+    },
+    {
+      "label": "1105_c",
+      "src": "Cancel",
+      "dst": ""
+    },
+    {
+      "label": "1106",
+      "src": "Order {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\nfor {TAG:0e000000030002000100}{TAG:0e005a001a0002000000}{TAG:0e00000003000200ffff}?\n{TAG:0e000000030002000000}To equip a new phone case, use the\ncustomization option at a workbench.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1106_a",
+      "src": "Cancel",
+      "dst": ""
+    },
+    {
+      "label": "1106_b",
+      "src": "Place Order",
+      "dst": ""
+    },
+    {
+      "label": "1107",
+      "src": "Order {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\nfor {TAG:0e000000030002000100}{TAG:0e005a001a0002000000}{TAG:0e00000003000200ffff}?\n{TAG:0e000000030002000000}To equip a new phone case, use the\ncustomization option at a workbench.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1107_a",
+      "src": "Place Order",
+      "dst": ""
+    },
+    {
+      "label": "1107_b",
+      "src": "Send as Gift",
+      "dst": ""
+    },
+    {
+      "label": "1107_c",
+      "src": "Cancel",
+      "dst": ""
+    },
+    {
+      "label": "1108",
+      "src": "Your order has been placed! Your\norder will be delivered shortly to\nyour home through the mail.",
+      "dst": ""
+    },
+    {
+      "label": "1108_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1111",
+      "src": "Catalog orders are limited to a\nmaximum of 5 items per customer\nper day.",
+      "dst": ""
+    },
+    {
+      "label": "1111_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1112",
+      "src": "That'll be {TAG:0e000000030002000100}{TAG:0e005a001a0002000000}{TAG:0e00000003000200ffff}.\nWould you like to send this item?",
+      "dst": ""
+    },
+    {
+      "label": "1112_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "1112_b",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "1113",
+      "src": "Do you want to erase this card\nand cancel your order for\n{TAG:0e000000030002000100}{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1113_a",
+      "src": "Keep writing.",
+      "dst": ""
+    },
+    {
+      "label": "1113_b",
+      "src": "Stop writing.",
+      "dst": ""
+    },
+    {
+      "label": "1114",
+      "src": "This item is not for sale and can't be\nordered right now.",
+      "dst": ""
+    },
+    {
+      "label": "1114_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1115",
+      "src": "Who is this going to?",
+      "dst": ""
+    },
+    {
+      "label": "1115_a",
+      "src": "A resident.",
+      "dst": ""
+    },
+    {
+      "label": "1115_b",
+      "src": "A friend.",
+      "dst": ""
+    },
+    {
+      "label": "1115_c",
+      "src": "Go back.",
+      "dst": ""
+    },
+    {
+      "label": "1116",
+      "src": "The item could not be sent.\nDo you want to try again?",
+      "dst": ""
+    },
+    {
+      "label": "1116_b",
+      "src": "Try again.",
+      "dst": ""
+    },
+    {
+      "label": "1116_a",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "1117",
+      "src": "Connecting to the internet...",
+      "dst": ""
+    },
+    {
+      "label": "1118",
+      "src": "Sending item...\n{TAG:0e000000030002000000}Do not touch  while saving.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1119",
+      "src": "The item's cost of {TAG:0e000000030002000100}{TAG:0e005a001a0002000000}{TAG:0e00000003000200ffff}\nwill be returned.",
+      "dst": ""
+    },
+    {
+      "label": "1119_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1120",
+      "src": "The item was sent off to\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1120_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1121",
+      "src": "You can't place orders while\ncompany is around.",
+      "dst": ""
+    },
+    {
+      "label": "1121_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1122",
+      "src": "You can't place orders while you're\nvisiting another player's island.",
+      "dst": ""
+    },
+    {
+      "label": "1122_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1123",
+      "src": "You can't place orders while the\nairport gate is open.",
+      "dst": ""
+    },
+    {
+      "label": "1123_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1124",
+      "src": "You can't place orders at this time.\nPlease close the connection at the\nairport counter.",
+      "dst": ""
+    },
+    {
+      "label": "1124_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1125",
+      "src": "You can't place orders at this time.",
+      "dst": ""
+    },
+    {
+      "label": "1125_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1126",
+      "src": "You cannot order this product.",
+      "dst": ""
+    },
+    {
+      "label": "1126_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1127",
+      "src": "This product is not currently for sale.",
+      "dst": ""
+    },
+    {
+      "label": "1127_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1201",
+      "src": "Are you sure you want to delete\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1201_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "1201_b",
+      "src": "Delete it.",
+      "dst": ""
+    },
+    {
+      "label": "1202",
+      "src": "Are you sure you want to delete\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndesigned by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1202_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "1202_b",
+      "src": "Delete it.",
+      "dst": ""
+    },
+    {
+      "label": "1203",
+      "src": "Select a custom design that can\nbe deleted.",
+      "dst": ""
+    },
+    {
+      "label": "1203_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1204",
+      "src": "Are you sure you want to delete\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\nsaved by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1204_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "1204_b",
+      "src": "Delete it.",
+      "dst": ""
+    },
+    {
+      "label": "1221",
+      "src": "Are you sure you want to overwrite\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1221_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "1221_b",
+      "src": "Overwrite it.",
+      "dst": ""
+    },
+    {
+      "label": "1222",
+      "src": "Are you sure you want to overwrite\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndesigned by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1222_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "1222_b",
+      "src": "Overwrite it.",
+      "dst": ""
+    },
+    {
+      "label": "1224",
+      "src": "Are you sure you want to overwrite\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\nsaved by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1224_a",
+      "src": "Actually, no.",
+      "dst": ""
+    },
+    {
+      "label": "1224_b",
+      "src": "Overwrite it.",
+      "dst": ""
+    },
+    {
+      "label": "1300",
+      "src": "Deleting save data.\n{TAG:0e000000030002000000}Do not touch the  POWER Button.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1308",
+      "src": "The system is set to a date outside\nthe supported range.{TAG:0e00000004000000}Please close the game from the\nHOME Menu and restart after\nsetting a date between\n1/1/2000 and 12/31/2060.",
+      "dst": ""
+    },
+    {
+      "label": "1310",
+      "src": "The save data is damaged. Would you\nlike to delete the damaged save data\nand start the game over?",
+      "dst": ""
+    },
+    {
+      "label": "1310_a",
+      "src": "Start over.",
+      "dst": ""
+    },
+    {
+      "label": "1310_b",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "1311",
+      "src": "The game cannot be played with\ndamaged save data. Please close\nthe game from the HOME Menu.",
+      "dst": ""
+    },
+    {
+      "label": "1312",
+      "src": "The save data has been deleted.\nThe game will now start.",
+      "dst": ""
+    },
+    {
+      "label": "1312_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1325",
+      "src": "It looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1326",
+      "src": "Character names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1327",
+      "src": "Please revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1328",
+      "src": "キャラクターの{TAG:0e00000000000a00040006006a307e304830}名前や\nゲーム{TAG:0e00000000000800020004006a304430}内の{TAG:0e00000000000c00040008007230873046305830}表示が{TAG:0e00000000000600020002004b30}変わってしまいますが\nこのまま{TAG:0e00000000000800020004006f305830}始めますか？\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1328_a",
+      "src": "いいえ / No",
+      "dst": ""
+    },
+    {
+      "label": "1328_b",
+      "src": "はい / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1329",
+      "src": "Character names and UI elements\nvary from language to language.\nDo you still want to start playing?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1329_a",
+      "src": "No / No",
+      "dst": ""
+    },
+    {
+      "label": "1329_b",
+      "src": "Yes / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1330",
+      "src": "Le nom des personnages et certains\néléments d'interface peuvent différer\nd'une langue à l'autre. Continuer?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1330_a",
+      "src": "Non / No",
+      "dst": ""
+    },
+    {
+      "label": "1330_b",
+      "src": "Oui / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1331",
+      "src": "Los nombres de los personajes y otros\naspectos del juego pueden cambiar\nsegún el idioma. ¿Quieres continuar?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1331_a",
+      "src": "No / No",
+      "dst": ""
+    },
+    {
+      "label": "1331_b",
+      "src": "Sí / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1332",
+      "src": "Character names and UI elements\nvary from language to language.\nDo you still want to start playing?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1332_a",
+      "src": "No / No",
+      "dst": ""
+    },
+    {
+      "label": "1332_b",
+      "src": "Yes / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1333",
+      "src": "Los nombres de los personajes y otros\naspectos del juego pueden cambiar\nsegún el idioma. ¿Quieres continuar?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1333_a",
+      "src": "No / No",
+      "dst": ""
+    },
+    {
+      "label": "1333_b",
+      "src": "Sí / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1334",
+      "src": "Le nom des personnages et certains\néléments d'interface peuvent différer\nd'une langue à l'autre. Continuer ?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1334_a",
+      "src": "Non / No",
+      "dst": ""
+    },
+    {
+      "label": "1334_b",
+      "src": "Oui / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1335",
+      "src": "Namen von Figuren, Menüs usw.\nkönnen sich in anderen Sprachen\nunterscheiden. Trotzdem fortfahren?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1335_a",
+      "src": "Nein / No",
+      "dst": ""
+    },
+    {
+      "label": "1335_b",
+      "src": "Ja / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1336",
+      "src": "I nomi dei personaggi e altri aspetti\ndel gioco possono cambiare in base\nalla lingua. Vuoi davvero continuare?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1336_a",
+      "src": "No / No",
+      "dst": ""
+    },
+    {
+      "label": "1336_b",
+      "src": "Sì / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1337",
+      "src": "Namen van personages en scherm-\nelementen zijn per taal anders. Wil je\nnog steeds beginnen met spelen?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1337_a",
+      "src": "Nee / No",
+      "dst": ""
+    },
+    {
+      "label": "1337_b",
+      "src": "Ja / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1338",
+      "src": "Имена персонажей и элементы\nинтерфейса различаются в разных\nязыках. Все равно начать игру?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1338_a",
+      "src": "Нет / No",
+      "dst": ""
+    },
+    {
+      "label": "1338_b",
+      "src": "Да / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1339",
+      "src": "캐릭터의 이름과\n게임 내 표시가 달라집니다.\n이대로 시작하시겠습니까?\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1339_a",
+      "src": "아니요 / No",
+      "dst": ""
+    },
+    {
+      "label": "1339_b",
+      "src": "예 / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1340",
+      "src": "角色的名字和游戏内的显示\n将会改变，就这样开始游戏吗？\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1340_a",
+      "src": "否 / No",
+      "dst": ""
+    },
+    {
+      "label": "1340_b",
+      "src": "是 / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1341",
+      "src": "角色名稱和遊戲內的顯示將會改變\n要直接開始遊戲嗎？\n\nCharacter names and UI elements\nvary from language to language.\nDo you still want to start playing?",
+      "dst": ""
+    },
+    {
+      "label": "1341_a",
+      "src": "否 / No",
+      "dst": ""
+    },
+    {
+      "label": "1341_b",
+      "src": "是 / Yes",
+      "dst": ""
+    },
+    {
+      "label": "1342",
+      "src": "{TAG:0e00000000000a0008000600db30fc30e030}HOMEメニューの　{TAG:0e00000000000c00040008005b30633066304430}設定で\n{TAG:0e000000000008000200040082306830}元の{TAG:0e00000000000a0004000600523093305430}言語に　{TAG:0e000000000008000200040082306930}戻してから\nゲームを{TAG:0e00000000000c0004000800553044304b304430}再開してください\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1343",
+      "src": "Please revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1344",
+      "src": "Réinitialise les paramètres de langue\ndans les paramètres de la console via\nle menu HOME, et redémarre le jeu.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1345",
+      "src": "Accede a la configuración de la\nconsola desde el menú HOME, revierte\nlos ajustes de idioma y reinicia el juego.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1346",
+      "src": "Please revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1347",
+      "src": "Accede a la configuración de la\nconsola desde el menú HOME, revierte\nlos ajustes de idioma y reinicia el juego.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1348",
+      "src": "Réinitialise les paramètres de langue\ndepuis les paramètres de la console\ndu menu HOME et redémarre le jeu.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1349",
+      "src": "Setze deine Spracheinstellungen in den\n Systemeinstellungen im HOME-Menü\nzurück und starte das Spiel erneut.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1350",
+      "src": "Reimposta la lingua della console\nin Impostazioni di sistema nel menu\nHOME e riavvia il gioco.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1351",
+      "src": "Stel via de systeeminstellingen in het\nHOME-menu je oorspronkelijke taal\nin en start de game opnieuw op.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1352",
+      "src": "Восстановите настройки языка,\nперейдя в системные настройки из\nменю HOME, и перезапустите игру.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1353",
+      "src": "HOME 메뉴의 설정에서\n원래 언어로 되돌린 후\n게임을 다시 시작해주세요.\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1354",
+      "src": "请在HOME菜单恢复语言设置后\n重新启动游戏。\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1355",
+      "src": "請於HOME選單的設定中\n回復原本的語言後\n再重新開啟遊戲\n\nPlease revert your language settings\nvia the System Settings in the\nHOME Menu and restart the game.",
+      "dst": ""
+    },
+    {
+      "label": "1356",
+      "src": "{TAG:0e00000000000c00040008005c3093304b304430}前回プレイ{TAG:0e00000000000600020002005830}時と\n{TAG:0e0000000000120008000e005230933054305b30633066304430}言語設定が{TAG:0e000000000008000200040053306830}異なるようです\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1356_a",
+      "src": "つぎへ / Next",
+      "dst": ""
+    },
+    {
+      "label": "1357",
+      "src": "It looks like your language settings\nhave changed since the last time\nyou played.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1357_a",
+      "src": "Next / Next",
+      "dst": ""
+    },
+    {
+      "label": "1358",
+      "src": "Les paramètres de langue ont été\nmodifiés depuis la dernière fois que\ntu as joué.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1358_a",
+      "src": "Suivant / Next",
+      "dst": ""
+    },
+    {
+      "label": "1359",
+      "src": "Los ajustes de idioma cambiaron\ndesde la última vez que jugaste.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1359_a",
+      "src": "Siguiente / Next",
+      "dst": ""
+    },
+    {
+      "label": "1360",
+      "src": "It looks like your language settings\nhave changed since the last time\nyou played.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1360_a",
+      "src": "Next / Next",
+      "dst": ""
+    },
+    {
+      "label": "1361",
+      "src": "Los ajustes de idioma han cambiado\ndesde la última vez que jugaste.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1361_a",
+      "src": "Siguiente / Next",
+      "dst": ""
+    },
+    {
+      "label": "1362",
+      "src": "Les paramètres de langue ont été\nmodifiés depuis la dernière fois que\ntu as joué.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1362_a",
+      "src": "Suivant / Next",
+      "dst": ""
+    },
+    {
+      "label": "1363",
+      "src": "Anscheinend haben sich deine\nSpracheinstellungen seit dem letzten\nSpielen geändert.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1363_a",
+      "src": "Weiter / Next",
+      "dst": ""
+    },
+    {
+      "label": "1364",
+      "src": "Le impostazioni relative alla lingua\nsono cambiate dall'ultima volta che\nhai giocato.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1364_a",
+      "src": "Avanti / Next",
+      "dst": ""
+    },
+    {
+      "label": "1365",
+      "src": "Het lijkt erop dat je taalinstellingen\nzijn gewijzigd sinds je voor het\nlaatst hebt gespeeld.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1365_a",
+      "src": "Volgende / Next",
+      "dst": ""
+    },
+    {
+      "label": "1366",
+      "src": "Похоже, что настройки языка\nизменились с последнего\nсеанса игры.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1366_a",
+      "src": "Далее / Next",
+      "dst": ""
+    },
+    {
+      "label": "1367",
+      "src": "지난번 플레이 때와\n언어 설정이 다릅니다.\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1367_a",
+      "src": "다음 / Next",
+      "dst": ""
+    },
+    {
+      "label": "1368",
+      "src": "语言设置似乎与上次游戏时不同。\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1368_a",
+      "src": "下一页 / Next",
+      "dst": ""
+    },
+    {
+      "label": "1370",
+      "src": "語言設定似乎與上次遊玩時不同\n\nIt looks like your language settings\nhave changed since the last time\nyou played.",
+      "dst": ""
+    },
+    {
+      "label": "1370_a",
+      "src": "下一頁 / Next",
+      "dst": ""
+    },
+    {
+      "label": "1372",
+      "src": "The save data will now be updated\ndue to the new release version.",
+      "dst": ""
+    },
+    {
+      "label": "1372_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1373",
+      "src": "Updating save data{TAG:0e006e0000000000}\n{TAG:0e000000030002000000}Do not touch .{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1374",
+      "src": "The save data has been updated\nand the game will now start.",
+      "dst": ""
+    },
+    {
+      "label": "1374_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1401",
+      "src": "Sent a Best Friend request to\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1402",
+      "src": "You're now Best Friends with\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1403",
+      "src": "You've withdrawn your request to\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1404",
+      "src": "You've rejected the request from\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1405",
+      "src": "The Best Friend designation between\nyou and {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} has been\nremoved.",
+      "dst": ""
+    },
+    {
+      "label": "1405_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1406",
+      "src": "You cannot send a request because\nyou've reached the Best Friends limit.",
+      "dst": ""
+    },
+    {
+      "label": "1406_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1407",
+      "src": "You cannot send a request because\nyou've reached your request limit.",
+      "dst": ""
+    },
+    {
+      "label": "1407_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1408",
+      "src": "You can't send a request because\nthe person you want to send it to has\nreached their request limit.",
+      "dst": ""
+    },
+    {
+      "label": "1408_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1409",
+      "src": "You can't become Best Friends\nbecause you've reached the Best\nFriends limit.",
+      "dst": ""
+    },
+    {
+      "label": "1409_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1410",
+      "src": "You can't become Best Friends\nbecause you've reached your\nlimit for requests.",
+      "dst": ""
+    },
+    {
+      "label": "1410_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1411",
+      "src": "This request has already been\nwithdrawn.",
+      "dst": ""
+    },
+    {
+      "label": "1411_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1412",
+      "src": "You can't remove someone from\nyour Best Friends List while you are\nplaying with them.",
+      "dst": ""
+    },
+    {
+      "label": "1412_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1413",
+      "src": "The other person has performed an\naction, so the list will now update.",
+      "dst": ""
+    },
+    {
+      "label": "1413_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1414",
+      "src": "Are you sure you want to stop being\nBest Friends?",
+      "dst": ""
+    },
+    {
+      "label": "1414_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1414_b",
+      "src": "Stop",
+      "dst": ""
+    },
+    {
+      "label": "1430",
+      "src": "You can't use this when a local\nwireless connection is active.",
+      "dst": ""
+    },
+    {
+      "label": "1430_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1431",
+      "src": "You can't use this when playing with\nother residents via Party Play.",
+      "dst": ""
+    },
+    {
+      "label": "1431_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1432",
+      "src": "At least one Best Friend is required\nbefore you can toggle this option.",
+      "dst": ""
+    },
+    {
+      "label": "1432_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1433",
+      "src": "The list must be updated before\nyour request can be processed.\nWould you like to update the list now?",
+      "dst": ""
+    },
+    {
+      "label": "1433_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1433_b",
+      "src": "Update",
+      "dst": ""
+    },
+    {
+      "label": "1450_a",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "1451",
+      "src": "Enable this communication feature?",
+      "dst": ""
+    },
+    {
+      "label": "1451_a",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "1451_b",
+      "src": "Enable it.",
+      "dst": ""
+    },
+    {
+      "label": "1452",
+      "src": "Disable this communication feature?",
+      "dst": ""
+    },
+    {
+      "label": "1452_a",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "1452_b",
+      "src": "Disable it.",
+      "dst": ""
+    },
+    {
+      "label": "1453",
+      "src": "Please press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to enable the\ncommunication feature and the\nability to send messages.",
+      "dst": ""
+    },
+    {
+      "label": "1453_a",
+      "src": "OK",
+      "dst": ""
+    },
+    {
+      "label": "1454",
+      "src": "{TAG:0e000000030002000200}{TAG:0e00320003000000}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} is offline, so you\ncan't send messages to them\nright now.",
+      "dst": ""
+    },
+    {
+      "label": "1454_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1455",
+      "src": "You can't send messages when no\nother players are online.",
+      "dst": ""
+    },
+    {
+      "label": "1455_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1456",
+      "src": "Communication has been turned off\nsince the network connection was\ndisrupted. Please turn it on and try\nagain.",
+      "dst": ""
+    },
+    {
+      "label": "1456_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1457",
+      "src": "You'll need to connect to the internet\nbefore using the Best Friends List\napp here. Connect now?",
+      "dst": ""
+    },
+    {
+      "label": "1457_a",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "1457_b",
+      "src": "Connect.",
+      "dst": ""
+    },
+    {
+      "label": "1501",
+      "src": "Are you sure you want to discard\nyour changes?",
+      "dst": ""
+    },
+    {
+      "label": "1501_a",
+      "src": "Keep editing!",
+      "dst": ""
+    },
+    {
+      "label": "1501_b",
+      "src": "Discard!",
+      "dst": ""
+    },
+    {
+      "label": "1502",
+      "src": "Do you want to revert all the color\nchanges you just made?",
+      "dst": ""
+    },
+    {
+      "label": "1502_a",
+      "src": "Make changes.",
+      "dst": ""
+    },
+    {
+      "label": "1502_b",
+      "src": "Revert.",
+      "dst": ""
+    },
+    {
+      "label": "1601",
+      "src": "Could not read this amiibo.",
+      "dst": ""
+    },
+    {
+      "label": "1602",
+      "src": "The controller you are using cannot\nbe used to read amiibo. Please use a\ncontroller that is compatible with\namiibo. {TAG:0e000000030002000100}Note that the Pro Controller\ncannot read amiibo while connected\nto the system via wired communication.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "1605",
+      "src": "{TAG:0e000000030002000300}{TAG:0e00320003000000}{TAG:0e0073000100020000cd} {TAG:0e00000003000200ffff}is already\nin Photopia.",
+      "dst": ""
+    },
+    {
+      "label": "1605_01",
+      "src": "{TAG:0e000000030002000300}{TAG:0e0073000100020000cd} {TAG:0e00000003000200ffff}can't be invited\nright now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1606",
+      "src": "{TAG:0e000000030002000300}{TAG:0e00320003000000}{TAG:0e0073000100020000cd} {TAG:0e00000003000200ffff}can't be invited\nto Photopia.",
+      "dst": ""
+    },
+    {
+      "label": "1607",
+      "src": "Up to 10 characters can be invited\nat once.",
+      "dst": ""
+    },
+    {
+      "label": "1608",
+      "src": "There's no free space available to\ninvite this character.",
+      "dst": ""
+    },
+    {
+      "label": "1609",
+      "src": "Would you like to call Timmy\nor Tommy?",
+      "dst": ""
+    },
+    {
+      "label": "1609_a",
+      "src": "Timmy.",
+      "dst": ""
+    },
+    {
+      "label": "1609_b",
+      "src": "Tommy.",
+      "dst": ""
+    },
+    {
+      "label": "1610",
+      "src": "You can't invite the Villager\nto Photopia.",
+      "dst": ""
+    },
+    {
+      "label": "1612",
+      "src": "When Airplane Mode is on, amiibo\ncan't be read. {TAG:0e000000030002000100}Hold down {TAG:0e00000003000200ffff} to\naccess Quick Settings, where you\ncan turn off Airplane Mode.",
+      "dst": ""
+    },
+    {
+      "label": "1613",
+      "src": "The device used is not an amiibo.",
+      "dst": ""
+    },
+    {
+      "label": "1614",
+      "src": "This amiibo is not supported.",
+      "dst": ""
+    },
+    {
+      "label": "1615",
+      "src": "This {TAG:0e000000030002000100}amiibo {TAG:0e00000003000200ffff}can be used to call\n{TAG:0e000000030002000300}Cece {TAG:0e00000003000200ffff}or{TAG:0e000000030002000300} Viché{TAG:0e00000003000200ffff}. Who would you\nlike to call?",
+      "dst": ""
+    },
+    {
+      "label": "1615_a",
+      "src": "Cece.",
+      "dst": ""
+    },
+    {
+      "label": "1615_b",
+      "src": "Viché.",
+      "dst": ""
+    },
+    {
+      "label": "1701",
+      "src": "This isn't any different from the\ncurrent exterior!",
+      "dst": ""
+    },
+    {
+      "label": "1701_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1801",
+      "src": "{TAG:0e000000030002000200}{TAG:0e00320003000000}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} doesn't have a\nhome yet and can't receive mail.",
+      "dst": ""
+    },
+    {
+      "label": "1801_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1900",
+      "src": "Report {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "1900_a",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "1900_b",
+      "src": "Send report.",
+      "dst": ""
+    },
+    {
+      "label": "1920",
+      "src": "Report process complete.",
+      "dst": ""
+    },
+    {
+      "label": "1920_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "1921",
+      "src": "The report could not be sent.",
+      "dst": ""
+    },
+    {
+      "label": "1921_a",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "1921_b",
+      "src": "Try again!",
+      "dst": ""
+    },
+    {
+      "label": "1930",
+      "src": "You can't send reports when using\nlocal wireless communication.",
+      "dst": ""
+    },
+    {
+      "label": "1930_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1931",
+      "src": "You have not connected to the\ninternet yet, so you can't send a\nreport.",
+      "dst": ""
+    },
+    {
+      "label": "1931_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1932",
+      "src": "You cannot report this post.",
+      "dst": ""
+    },
+    {
+      "label": "1932_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1933",
+      "src": "You cannot report this card.",
+      "dst": ""
+    },
+    {
+      "label": "1933_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1936",
+      "src": "You can't report this displayed\ndesign.",
+      "dst": ""
+    },
+    {
+      "label": "1936_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "1938",
+      "src": "You can't submit a report on your\nown account.",
+      "dst": ""
+    },
+    {
+      "label": "1938_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "1940",
+      "src": "This post was not made by an online\nplayer. A report can be sent instead\nfor {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}, who has not\ndeleted the post.",
+      "dst": ""
+    },
+    {
+      "label": "1941",
+      "src": "This custom-design display was not\nmade by an online player. A report\ncan be sent for {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff},\nwho has not deleted the design.",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "You don't have enough Bells.",
+      "dst": ""
+    },
+    {
+      "label": "2001_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "2002",
+      "src": "You don't have room in your pockets\nfor this purchase!",
+      "dst": ""
+    },
+    {
+      "label": "2002_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "2003",
+      "src": "You don't have room for this\npurchase in your pockets or storage.",
+      "dst": ""
+    },
+    {
+      "label": "2003_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "2004",
+      "src": "Ready to make your purchase?",
+      "dst": ""
+    },
+    {
+      "label": "2004_a",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "2004_b",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "2005",
+      "src": "Do you want to wear what you\npicked out?",
+      "dst": ""
+    },
+    {
+      "label": "2005_a",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "2005_b",
+      "src": "Yeah!",
+      "dst": ""
+    },
+    {
+      "label": "2101",
+      "src": "Do you want to connect to the\ninternet and download a custom\ndesign made for Nintendo 3DS\ngames?",
+      "dst": ""
+    },
+    {
+      "label": "2101_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2101_b",
+      "src": "Download",
+      "dst": ""
+    },
+    {
+      "label": "2102",
+      "src": "A custom design named\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff} was\nfound. Please select a save slot.",
+      "dst": ""
+    },
+    {
+      "label": "2102_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2102_b",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "2103",
+      "src": "A Pro custom design named\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff} was\nfound. Please select a save slot.",
+      "dst": ""
+    },
+    {
+      "label": "2103_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2103_b",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "2110",
+      "src": "We couldn't find any downloadable\ncustom designs made for\nNintendo 3DS games.\n\nPlease access {TAG:0e000000030002000100}NookLink{TAG:0e00000003000200ffff} from the\nNintendo Switch App to scan a\nQR code.",
+      "dst": ""
+    },
+    {
+      "label": "2120",
+      "src": "You've unlocked the Pro design tab.",
+      "dst": ""
+    },
+    {
+      "label": "2140",
+      "src": "{TAG:0e000000030002000100}Pro Designs{TAG:0e00000003000200ffff}\nPro designs offer players greater\ncontrol over the finer details of their\ndesigns.{TAG:0e00000004000000}You'll need to upgrade your Custom\nDesigns app to edit or create Pro\ndesigns. {TAG:0e000000030002000000}Even if you don't upgrade,\nyou can still use Pro designs.{TAG:0e00000003000200ffff}{TAG:0e00000004000000}You can upgrade the Custom Designs\napp by redeeming Nook Miles at the\n{TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff} in {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "2201",
+      "src": "You don't currently have any savings.",
+      "dst": ""
+    },
+    {
+      "label": "2202",
+      "src": "You can't add more to your savings.",
+      "dst": ""
+    },
+    {
+      "label": "2203",
+      "src": "You have no room for a withdrawal!",
+      "dst": ""
+    },
+    {
+      "label": "2301",
+      "src": "When your fee is transferred,\nany Bells that don't fit in your bank\naccount will be lost. Is that OK?",
+      "dst": ""
+    },
+    {
+      "label": "2301_a",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "2301_b",
+      "src": "Sell anyway!",
+      "dst": ""
+    },
+    {
+      "label": "2401",
+      "src": "Content you've set in your profile\nis in violation of the Nintendo\nCode of Conduct. Please review your\npassport photo and/or profile\ncomment and adjust them so they\nwon't cause discomfort to other\nplayers who may view them.",
+      "dst": ""
+    },
+    {
+      "label": "2401_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "2421",
+      "src": "{TAG:0e000000030002000000}Please Read Before Posting Designs{TAG:0e00000003000200ffff}\nThe custom designs you post can\nbe viewed by other players around\nthe world.{TAG:0e00000004000000}Please do not post designs that\ncontain illegal content or would make\nother players uncomfortable.{TAG:0e00000004000000}Posted designs can be deleted from\nthe server if they are deemed to be\ninappropriate and in violation of the\nNintendo Code of Conduct.",
+      "dst": ""
+    },
+    {
+      "label": "2421_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "2422",
+      "src": "Your creation is posted! The design\nID is {TAG:0e000000030002000100}{TAG:0e008c000f00020000cd}{TAG:0e00000003000200ffff}.\nWould you like to share this info\non social media?",
+      "dst": ""
+    },
+    {
+      "label": "2422_a",
+      "src": "No",
+      "dst": ""
+    },
+    {
+      "label": "2422_b",
+      "src": "Share It",
+      "dst": ""
+    },
+    {
+      "label": "2422_01",
+      "src": "Your creation is posted! The design\nID is {TAG:0e000000030002000100}{TAG:0e008c000f00020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "2423",
+      "src": "Your creation could not be posted.\nWould you like to try again?",
+      "dst": ""
+    },
+    {
+      "label": "2423_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "2423_b",
+      "src": "Try again.",
+      "dst": ""
+    },
+    {
+      "label": "2424",
+      "src": "Are you done using the kiosk?",
+      "dst": ""
+    },
+    {
+      "label": "2424_a",
+      "src": "Keep using it.",
+      "dst": ""
+    },
+    {
+      "label": "2424_b",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "2425",
+      "src": "Thank you for your interest in\nposting designs!{TAG:0e00000004000000}You are now registered as a creator.\nYour ID is {TAG:0e000000030002000100}{TAG:0e008c001100020000cd}{TAG:0e00000003000200ffff}.\nYou can check your creator ID at\nany time from the Passport app on\nyour NookPhone.",
+      "dst": ""
+    },
+    {
+      "label": "2425_a",
+      "src": "Got it!",
+      "dst": ""
+    },
+    {
+      "label": "2427",
+      "src": "Would you like to post another\ncreation?",
+      "dst": ""
+    },
+    {
+      "label": "2427_a",
+      "src": "Back to Menu",
+      "dst": ""
+    },
+    {
+      "label": "2427_b",
+      "src": "Post Design",
+      "dst": ""
+    },
+    {
+      "label": "2428",
+      "src": "You've reached the limit for the\nnumber of custom designs you can\npost. Please select one to delete.",
+      "dst": ""
+    },
+    {
+      "label": "2429",
+      "src": "You don't seem to have any custom\ndesigns of your own. Please try again\nafter you've made a custom design.",
+      "dst": ""
+    },
+    {
+      "label": "2430",
+      "src": "It seems this design has already\nbeen posted.\n{TAG:0e000000030002000000}You can repost it if you edit it.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "2430_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2431",
+      "src": "Searching custom designs...",
+      "dst": ""
+    },
+    {
+      "label": "2432",
+      "src": "You entered your own creator ID.\nDo you want to view your own\ndesigns, {TAG:0e000000030002000200}{TAG:0e006e0001000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "2432_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2432_b",
+      "src": "View Mine",
+      "dst": ""
+    },
+    {
+      "label": "2433",
+      "src": "There is no design listed with the ID\nof {TAG:0e000000030002000100}{TAG:0e008c000f00020000cd}{TAG:0e00000003000200ffff}.\nWould you like to enter the ID again?",
+      "dst": ""
+    },
+    {
+      "label": "2433_a",
+      "src": "Back to Menu",
+      "dst": ""
+    },
+    {
+      "label": "2433_b",
+      "src": "Redo",
+      "dst": ""
+    },
+    {
+      "label": "2434",
+      "src": "There are no designs for creator\nID {TAG:0e000000030002000100}{TAG:0e008c001100020000cd}{TAG:0e00000003000200ffff}.\nWould you like to enter the ID again?",
+      "dst": ""
+    },
+    {
+      "label": "2434_a",
+      "src": "Back to Menu",
+      "dst": ""
+    },
+    {
+      "label": "2434_b",
+      "src": "Redo",
+      "dst": ""
+    },
+    {
+      "label": "2434_01",
+      "src": "There are no designs for creator\nID {TAG:0e000000030002000100}{TAG:0e008c001100020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "2434_01_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2435",
+      "src": "The custom design has been deleted.",
+      "dst": ""
+    },
+    {
+      "label": "2436",
+      "src": "Please select a design to post.",
+      "dst": ""
+    },
+    {
+      "label": "2437",
+      "src": "{TAG:0e000000030002000100}{TAG:0e00320003000000}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff}...\nAre you sure you want to\ndelete this custom design?",
+      "dst": ""
+    },
+    {
+      "label": "2437_a",
+      "src": "Cancel",
+      "dst": ""
+    },
+    {
+      "label": "2437_b",
+      "src": "Delete",
+      "dst": ""
+    },
+    {
+      "label": "2438",
+      "src": "You don't have any posted designs.",
+      "dst": ""
+    },
+    {
+      "label": "2438_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2439",
+      "src": "The Custom Designs app will now\nopen. Please select a save slot.",
+      "dst": ""
+    },
+    {
+      "label": "2440",
+      "src": "You have entered the design ID of\none of your own designs. Do you\nwant to view your designs?",
+      "dst": ""
+    },
+    {
+      "label": "2440_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2440_b",
+      "src": "View Mine",
+      "dst": ""
+    },
+    {
+      "label": "2441",
+      "src": "An error has prevented the design\nfrom being shared on social media.",
+      "dst": ""
+    },
+    {
+      "label": "2442",
+      "src": "Remove {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} from\nyour favorites?",
+      "dst": ""
+    },
+    {
+      "label": "2442_a",
+      "src": "No",
+      "dst": ""
+    },
+    {
+      "label": "2442_b",
+      "src": "Yes",
+      "dst": ""
+    },
+    {
+      "label": "2444",
+      "src": "{TAG:0e00320003000000}{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} has been\nremoved from your favorites.",
+      "dst": ""
+    },
+    {
+      "label": "2445",
+      "src": "Your list of favorite creators is full.\nYou cannot add any more favorites\nat this time.",
+      "dst": ""
+    },
+    {
+      "label": "2446",
+      "src": "Your search criteria did not match\nany designs. Do you want to redo\nyour criteria and search again?",
+      "dst": ""
+    },
+    {
+      "label": "2447",
+      "src": "{TAG:0e000000030002000000}New Custom-Design Search Options{TAG:0e00000003000200ffff}\nYou can now search for custom\ndesigns from your favorite creators\nor by using a criteria search.{TAG:0e00000004000000}{TAG:0e000000030002000100}Criteria Search{TAG:0e00000003000200ffff}\nUse this option to search for designs\nby name or type.{TAG:0e00000004000000}{TAG:0e000000030002000100}Favorites Search{TAG:0e00000003000200ffff}\nUse this option to search for designs\nby creators who you have added\nto your list of favorites.{TAG:0e00000004000000}You can add a creator to your list of\nfavorites while you're viewing one\nof their designs. We hope you enjoy\nthese new search features!",
+      "dst": ""
+    },
+    {
+      "label": "2448",
+      "src": "{TAG:0e000000030002000000}Custom-Design Types{TAG:0e00000003000200ffff}\nYou can now assign a type to all\ncustom designs (excluding Pro\ndesigns) to facilitate searching.\nJust press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to assign a type to\nyour design. Previously posted\ndesigns can also be assigned a type.{TAG:0e00000004000000}{TAG:0e000000030002000000}Setting a type does not limit how a\ncustom design can be used. Also,\nit is possible to change a design's\ntype even after it has been posted.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "2449",
+      "src": "Design type changed.",
+      "dst": ""
+    },
+    {
+      "label": "2450",
+      "src": "No designs found associated with\ncreator ID {TAG:0e000000030002000100}{TAG:0e008c001100020000cd}{TAG:0e00000003000200ffff}.\nDo you want to make a different\nselection?",
+      "dst": ""
+    },
+    {
+      "label": "2450_a",
+      "src": "Back to Menu",
+      "dst": ""
+    },
+    {
+      "label": "2450_b",
+      "src": "Select Again",
+      "dst": ""
+    },
+    {
+      "label": "2446_a",
+      "src": "Back to Menu",
+      "dst": ""
+    },
+    {
+      "label": "2446_b",
+      "src": "Redo",
+      "dst": ""
+    },
+    {
+      "label": "2451",
+      "src": "Are you done using the\nCustom Designs Portal?",
+      "dst": ""
+    },
+    {
+      "label": "2451_a",
+      "src": "No, not yet!",
+      "dst": ""
+    },
+    {
+      "label": "2451_b",
+      "src": "Yes, close it.",
+      "dst": ""
+    },
+    {
+      "label": "2452",
+      "src": "{TAG:0e000000030002000000}Custom-Design Post Limit Increased{TAG:0e00000003000200ffff}\nYou can now post up to 200 custom\ndesigns! We hope you enjoy this new\nflexibility and continue to use the\nCustom Designs Portal.",
+      "dst": ""
+    },
+    {
+      "label": "2453",
+      "src": "They cannot wear a Pro custom\ndesign from a Nintendo 3DS title.",
+      "dst": ""
+    },
+    {
+      "label": "2453_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2454",
+      "src": "They cannot wear a Pro custom\ndesign from a Nintendo 3DS title.",
+      "dst": ""
+    },
+    {
+      "label": "2454_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "2501",
+      "src": "Each player can send up to 2\nmessages per day online through\nNook Shopping.",
+      "dst": ""
+    },
+    {
+      "label": "2601",
+      "src": "You are currently {TAG:0e000000030002000100}receiving tips {TAG:0e00000003000200ffff}on\nhow to live your best island life.\nWould you like these tips to stop?\n{TAG:0e000000030002000000}You will no longer receive tips.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "2601_a",
+      "src": "Keep tips on.",
+      "dst": ""
+    },
+    {
+      "label": "2601_b",
+      "src": "Turn tips off.",
+      "dst": ""
+    },
+    {
+      "label": "2602",
+      "src": "Tips have now been {TAG:0e000000030002000100}turned off{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}You can change this setting later\nif you want tips to appear again.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "2603",
+      "src": "You are {TAG:0e000000030002000100}not currently receiving tips\n{TAG:0e00000003000200ffff}on living your best island life. Would\nyou like to change this setting and\nreceive tips?",
+      "dst": ""
+    },
+    {
+      "label": "2603_a",
+      "src": "Keep tips off.",
+      "dst": ""
+    },
+    {
+      "label": "2603_b",
+      "src": "Turn tips on.",
+      "dst": ""
+    },
+    {
+      "label": "2604",
+      "src": "You will now {TAG:0e000000030002000100}receive tips {TAG:0e00000003000200ffff}on living\nyour best island life.\n{TAG:0e000000030002000000}Tips will appear as you start your\nactivities each day.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3001",
+      "src": "A voucher you can {TAG:0e000000030002000100}sell {TAG:0e00000003000200ffff}in the shop\nfor {TAG:0e000000030002000100}3,000 Bells{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}This voucher is issued immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3001_01",
+      "src": "A voucher you can {TAG:0e000000030002000100}sell {TAG:0e00000003000200ffff}in the shop\nfor {TAG:0e000000030002000100}3,000 Bells{TAG:0e00000003000200ffff}. Note that ordinances\nmay cause its value to change.\n{TAG:0e000000030002000000}This voucher is issued immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3002",
+      "src": "Take this ticket to the airport to\nparticipate in a special tour.\nEnquire at the airport for details.\n{TAG:0e000000030002000000}This ticket is issued immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3003",
+      "src": "A collection of 6 DIY recipes for\ntools with excellent durability.\n{TAG:0e000000030002000000}Data will be sent to the customer's\nNookPhone upon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3004",
+      "src": "Allows you to use the {TAG:0e000000030002000100}Tool Ring{TAG:0e00000003000200ffff} to\neasily swap between favorite tools.\n{TAG:0e000000030002000000}Detailed information will be printed\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3005",
+      "src": "Change up your look at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or{TAG:0e000000030002000100}\nvanity {TAG:0e00000003000200ffff}with these cool hairstyles!\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3006",
+      "src": "Change up your look at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or\n{TAG:0e000000030002000100}vanity {TAG:0e00000003000200ffff}with these pop hairstyles!\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3007",
+      "src": "Change up your look at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or\n{TAG:0e000000030002000100}vanity {TAG:0e00000003000200ffff}with these new hair colors!\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3008",
+      "src": "Information on pocket organization\nso you can carry more items.\n{TAG:0e000000030002000000}Printed immediately upon\nredemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3009",
+      "src": "Information on mastering pocket\norganization for carrying even more.\n{TAG:0e000000030002000000}Printed immediately upon\nredemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3010",
+      "src": "Adds professional design\nfeatures to the customer's\n{TAG:0e000000030002000100}Custom Designs {TAG:0e00000003000200ffff}app.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3011",
+      "src": "A special DIY recipe only obtainable\nby redeeming miles. Useful for\ncustomizing your island.\n{TAG:0e000000030002000000}Recipe will be printed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3012",
+      "src": "A special item only obtainable by\nredeeming miles. Useful for\ncustomizing your island.\n{TAG:0e000000030002000000}Item will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3013",
+      "src": "A {TAG:0e000000030002000100}DIY recipe{TAG:0e00000003000200ffff} for {TAG:0e000000030002000100}fencing{TAG:0e00000003000200ffff} for around\nyour home or garden. Useful for\ncustomizing your island.\n{TAG:0e000000030002000000}Recipe will be printed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3014",
+      "src": "A kit to swap your NookPhone case\nto a different design. It can be used\nat a {TAG:0e000000030002000100}workbench{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}Kit will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3015",
+      "src": "Adds a {TAG:0e000000030002000100}cliff construction permit {TAG:0e00000003000200ffff}to\nthe {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app, allowing the\ncreation and destruction of cliffs.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3016",
+      "src": "Adds a {TAG:0e000000030002000100}river construction permit {TAG:0e00000003000200ffff}to\nthe {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app, allowing the\ncreation and removal of water bodies.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3017",
+      "src": "Adds a {TAG:0e000000030002000100}permit{TAG:0e00000003000200ffff} for {TAG:0e000000030002000100}path{TAG:0e00000003000200ffff} design to the\n{TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3018",
+      "src": "Adds a {TAG:0e000000030002000100}permit{TAG:0e00000003000200ffff} for custom-design\n{TAG:0e000000030002000100}paths{TAG:0e00000003000200ffff} to the {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}app.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3019",
+      "src": "Original Nook Inc. goods.\nHave fun collecting the whole set—\nand looking great while you do it!\n{TAG:0e000000030002000000}Items will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3020",
+      "src": "Original Nook Inc. goods:\nHave fun collecting the whole set and\nthen designing your home interior!\n{TAG:0e000000030002000000}Items will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3021",
+      "src": "A custom-designed {TAG:0e000000030002000100}wet suit{TAG:0e00000003000200ffff} from\nNook Inc. Allows the user to swim\nand dive freely in the ocean.\n{TAG:0e000000030002000000}Item will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3022",
+      "src": "Change up your look at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or a{TAG:0e000000030002000100}\nvanity {TAG:0e00000003000200ffff}with fun body-paint varieties!\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3023",
+      "src": "Change up your look at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or a{TAG:0e000000030002000100}\nvanity {TAG:0e00000003000200ffff}with new eye-color choices!\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3025",
+      "src": "Adds new items you can create with\nPro designs to your {TAG:0e000000030002000100}Custom Designs\n{TAG:0e00000003000200ffff}app. {TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3026",
+      "src": "Learn about a variety of Reactions\nthat'll spice up your island life.\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3027",
+      "src": "Discover even more hairstyles to try\non at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or {TAG:0e000000030002000100}vanity{TAG:0e00000003000200ffff}!\n{TAG:0e000000030002000000}Book will be printed immediately\nupon redemption.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3028",
+      "src": "This will allow you to access the\n{TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff} from your\n{TAG:0e000000030002000100}Custom Designs {TAG:0e00000003000200ffff}app.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3029",
+      "src": "This will add {TAG:0e000000030002000100}food and drink recipes\n{TAG:0e00000003000200ffff}to the {TAG:0e000000030002000100}DIY Recipes{TAG:0e00000003000200ffff} app! Includes\nboth cooking and kitchen recipes.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3030",
+      "src": "This will let you use premade {TAG:0e000000030002000100}patterns{TAG:0e00000003000200ffff}\nwithin the {TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff} app.\nComes with 20 patterns to try!\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3031",
+      "src": "Take eye-level photos with your\n{TAG:0e000000030002000100}Camera {TAG:0e00000003000200ffff}using the new {TAG:0e000000030002000100}Handheld\nCamera{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Tripod Camera{TAG:0e00000003000200ffff} modes!\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3032",
+      "src": "This license allows the {TAG:0e000000030002000100}creation of\naccent walls{TAG:0e00000003000200ffff} and the ability to {TAG:0e000000030002000100}install\nceiling fixtures{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}License will be issued immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3033",
+      "src": "Introduces {TAG:0e000000030002000100}fencing customization{TAG:0e00000003000200ffff}\nmethods to use at workbenches, plus\ntwo recipes for customizable fences.\n{TAG:0e000000030002000000}Book will be printed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3034",
+      "src": "Change up your look at a {TAG:0e000000030002000100}mirror {TAG:0e00000003000200ffff}or{TAG:0e000000030002000100}\nvanity {TAG:0e00000003000200ffff}with these fabulous hairstyles!\n{TAG:0e000000030002000000}Book will be printed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3035",
+      "src": "Learn a variety of fun Reactions to\nmake your island life even more lively.\n{TAG:0e000000030002000000}Book will be printed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3036",
+      "src": "Installs the {TAG:0e000000030002000100}Island Life 101 {TAG:0e00000003000200ffff}app to\nyour NookPhone. Receive tips as\nyou begin each new day's activities!\n{TAG:0e000000030002000000}App will be installed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3037",
+      "src": "This license permits you to build two\nadditional bridges and two additional\ninclines on your island.{TAG:0e000000030002000000}\nLicense will be issued immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3038",
+      "src": "A {TAG:0e000000030002000100}DIY recipe{TAG:0e00000003000200ffff} for a {TAG:0e000000030002000100}storage shed{TAG:0e00000003000200ffff}.\nOnce built, the storage shed will be\nconnected to your home storage.\n{TAG:0e000000030002000000}Recipe will be printed immediately.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3039",
+      "src": "This {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}storage shed {TAG:0e00000003000200ffff}is connected to\nyour home storage, making it even\neasier to decorate your island.\n{TAG:0e000000030002000000}Items will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3040",
+      "src": "Access your Bank of Nook account\nfrom anywhere with this handy {TAG:0e000000030002000100}ABD{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}Items will be delivered by mail.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3101",
+      "src": "This group-stretching session will\nstart with {TAG:0e000000030002000100}button controls{TAG:0e00000003000200ffff} since you\nare not using a Joy-Con controller.",
+      "dst": ""
+    },
+    {
+      "label": "3101_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "3101_b",
+      "src": "Begin!",
+      "dst": ""
+    },
+    {
+      "label": "3102",
+      "src": "{TAG:0e000000030002000000}Group-Stretching Instructions\n{TAG:0e00000003000200ffff}There are two play options: move\nyour body while holding a Joy-Con\nor press buttons on a controller.\nYou must be using a Joy-Con\ncontroller to play using body\nmovement.{TAG:0e00000004000000}{TAG:0e000000030002000000}Group-Stretching Tips{TAG:0e00000003000200ffff}\nWhen the session starts, movement\nguides or button prompts will be\nshown on the screen.\n\nFollow along with the guide, and try\nto move with everyone else.",
+      "dst": ""
+    },
+    {
+      "label": "3103",
+      "src": "How would you like to participate in\ngroup stretching?\n\n{TAG:0e000000030002000000}If you have been advised to limit\nphysical activity or are unsure about\nworking out, choose \"Buttons.\"{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3103_a",
+      "src": "Buttons",
+      "dst": ""
+    },
+    {
+      "label": "3103_b",
+      "src": "Motion",
+      "dst": ""
+    },
+    {
+      "label": "3103_c",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "3104",
+      "src": "Please make sure you have enough\nroom to move your body and that\nthere aren't any people or objects\nin the way before you begin.\nKeep your activity within reasonable\nlimits and avoid excessive exertion.",
+      "dst": ""
+    },
+    {
+      "label": "3104_a",
+      "src": "Begin!",
+      "dst": ""
+    },
+    {
+      "label": "3105",
+      "src": "Hold a Joy-Con controller in your\nright hand during group stretching.",
+      "dst": ""
+    },
+    {
+      "label": "3106",
+      "src": "Please connect your Joy-Con with\na wireless connection, then hold\nJoy-Con (R) in your right hand\nand select Next.",
+      "dst": ""
+    },
+    {
+      "label": "3106_a",
+      "src": "Change controls",
+      "dst": ""
+    },
+    {
+      "label": "3106_b",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "3106_01",
+      "src": "There are no Joy-Con controllers\nconnected.",
+      "dst": ""
+    },
+    {
+      "label": "3107",
+      "src": "At least one player is not using a\nJoy-Con controller, so {TAG:0e000000030002000100}button\ncontrols{TAG:0e00000003000200ffff} will be used for this\ngroup-stretching session.",
+      "dst": ""
+    },
+    {
+      "label": "3107_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "3107_b",
+      "src": "Begin!",
+      "dst": ""
+    },
+    {
+      "label": "3108",
+      "src": "Please hold your Joy-Con in your\nright hand during group stretching.\n{TAG:0e000000030002000000}If using two Joy-Con controllers, hold\nthe Joy-Con (R) in your right hand.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3109",
+      "src": "You'll use your Joy-Con (R) during\ngroup stretching. Hold the Joy-Con (R)\nin your right hand, then select Next.",
+      "dst": ""
+    },
+    {
+      "label": "3109_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "3110",
+      "src": "How would you like to participate in\ngroup stretching?\n\n{TAG:0e000000030002000000}If you have been advised to limit\nphysical activity or are unsure about\nworking out, choose \"Buttons.\"{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "3110_a",
+      "src": "Buttons",
+      "dst": ""
+    },
+    {
+      "label": "3110_b",
+      "src": "Joy-Con",
+      "dst": ""
+    },
+    {
+      "label": "3111",
+      "src": "This group-stretching session will\nstart with {TAG:0e000000030002000100}button controls{TAG:0e00000003000200ffff} since you\nare not using a Joy-Con controller.",
+      "dst": ""
+    },
+    {
+      "label": "3111_a",
+      "src": "Begin!",
+      "dst": ""
+    },
+    {
+      "label": "5001",
+      "src": "{TAG:0e000000030002000100}Camera{TAG:0e00000003000200ffff}\nTake pictures using various\nfilters and effects.{TAG:0e00000004000000}{TAG:0e000000030002000000}The pictures will be saved to the\nAlbum on the HOME Menu, and other\nusers who use the same system will\nbe able to see them.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5002",
+      "src": "{TAG:0e000000030002000100}Displaying Control Guide{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100}Press  {TAG:0e00000003000200ffff}to toggle the control\nguide on or off.{TAG:0e00000004000000}{TAG:0e000000030002000000}You cannot turn the guide off when\nusing the solo horizontal grip on a\nJoy-Con controller.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5003",
+      "src": "{TAG:0e000000030002000100}Pro Camera: User Guide{TAG:0e00000003000200ffff}\nYou can use the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}to switch\nbetween different camera types, like\nHandheld and Tripod.{TAG:0e00000004000000}{TAG:0e000000030002000000}Handheld Camera{TAG:0e00000003000200ffff}\nThis mode lowers the camera to\neye level. Use it to take all kinds\nof high-impact, up-close photos!{TAG:0e00000004000000}{TAG:0e000000030002000000}Tripod Camera{TAG:0e00000003000200ffff}\nThis holds the camera in one spot\nat eye level, letting you move around\nto find the perfect angle and pose.",
+      "dst": ""
+    },
+    {
+      "label": "5011",
+      "src": "{TAG:0e000000030002000100}Nook Miles{TAG:0e00000003000200ffff}\nYou're enrolled in the\nNook Mileage Program!{TAG:0e00000004000000}Earn {TAG:0e000000030002000100}Nook Miles {TAG:0e00000003000200ffff}for completing\nisland activities.{TAG:0e00000004000000}Then trade those miles for various\nperks and goods at the {TAG:0e000000030002000100}Nook Stop\n{TAG:0e00000003000200ffff}in the {TAG:0e000000030002000100}Resident Services {TAG:0e00000003000200ffff}center.{TAG:0e00000004000000}Make the most out of island life.\nEarn Nook Miles!",
+      "dst": ""
+    },
+    {
+      "label": "5012",
+      "src": "{TAG:0e000000030002000100}Nook Miles{TAG:0e00000003000200ffff} with a {TAG:0e000000030002000100}+{TAG:0e00000003000200ffff}!\nYour rank has increased and you\ncan now use {TAG:0e000000030002000100}Nook Miles+ {TAG:0e00000003000200ffff}services.{TAG:0e00000004000000}{TAG:0e000000030002000100}Nook Miles+{TAG:0e00000003000200ffff} makes it even easier\nto earn miles as you go about\nenjoying island life.{TAG:0e00000004000000}There are also special redemption\noptions that only {TAG:0e000000030002000100}Nook Miles+\n{TAG:0e00000003000200ffff}members get.{TAG:0e00000004000000}Please take advantage of this\namazing opportunity!",
+      "dst": ""
+    },
+    {
+      "label": "5021",
+      "src": "{TAG:0e000000030002000100}Critterpedia{TAG:0e00000003000200ffff}\nCheck this app for information on\nthe bugs and fish you've caught.",
+      "dst": ""
+    },
+    {
+      "label": "5022",
+      "src": "{TAG:0e000000030002000100}Critterpedia{TAG:0e00000003000200ffff}\nCheck this app for information on\nthe bugs, fish, and sea creatures\nyou've caught.",
+      "dst": ""
+    },
+    {
+      "label": "5023",
+      "src": "{TAG:0e000000030002000100}Critterpedia{TAG:0e00000003000200ffff}\nYour app has been upgraded with\nadditional information about the\nsea creatures you've captured!",
+      "dst": ""
+    },
+    {
+      "label": "5031",
+      "src": "{TAG:0e000000030002000100}DIY Recipes{TAG:0e00000003000200ffff}\nCheck this app for info on the\nDIY Recipes you've collected.{TAG:0e00000004000000}You can also register frequently\ncrafted items as favorites, so make\ngood use of it while you DIY!",
+      "dst": ""
+    },
+    {
+      "label": "5032",
+      "src": "{TAG:0e000000030002000100}Cooking with{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}DIY Recipes{TAG:0e00000003000200ffff}\nYou can now craft food and\ndrinks with {TAG:0e000000030002000100}cooking {TAG:0e00000003000200ffff}recipes!{TAG:0e00000004000000}Instead of a workbench, you'll need\nto use a{TAG:0e000000030002000100} kitchen{TAG:0e00000003000200ffff} to prep these items.\nSee how many DIY-licious creations\nyou can cook up!",
+      "dst": ""
+    },
+    {
+      "label": "5041",
+      "src": "{TAG:0e000000030002000100}Call Resident{TAG:0e00000003000200ffff}\nUse this app to invite up to three\nother residents (players) living on the\nisland to play together in {TAG:0e000000030002000100}Party Play{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}Before you begin, you'll need enough\ncontrollers for the number of players.",
+      "dst": ""
+    },
+    {
+      "label": "5051",
+      "src": "{TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff}\nWith this app, you can create custom\ndesigns to wear on clothing or\ndisplay around the island.\nWhen you save custom designs to\nthe app, you can share them with\nother island residents.{TAG:0e00000004000000}{TAG:0e000000030002000000}There's a chance that your custom\ndesigns will be seen by other players\nduring network play sessions—when\nyou visit another island, for example.{TAG:0e00000004000000}Please don't create anything that\ninfringes on others' rights. Don't use\nprivate information (yours or anyone\nelse's) or offensive words or images.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5052",
+      "src": "{TAG:0e000000030002000100}Pro Designs{TAG:0e00000003000200ffff}\nThank you for upgrading to the {TAG:0e000000030002000100}Pro{TAG:0e00000003000200ffff}\nedition of {TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}The Pro edition allows you to:\n・Edit palette colors.\n・Create Pro Custom Designs.{TAG:0e00000004000000}We hope you enjoy creating\ncustom designs with the Pro\nediting features!",
+      "dst": ""
+    },
+    {
+      "label": "5053",
+      "src": "{TAG:0e000000030002000000}Custom Designs Marked With {TAG:0e00000003000200ffff}\nCustom designs you did not make\nare marked with {TAG:0e000000030002000000}{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}You cannot edit custom designs with\n{TAG:0e000000030002000000}{TAG:0e00000003000200ffff}. If you want to use that design slot,\nyou'll have to delete that design first.",
+      "dst": ""
+    },
+    {
+      "label": "5054",
+      "src": "{TAG:0e000000030002000100}Pro Designs{TAG:0e00000003000200ffff}\nThank you for upgrading your\n{TAG:0e000000030002000100}Custom Designs {TAG:0e00000003000200ffff}app again!{TAG:0e00000004000000}You can now create Pro designs\nfor face-cutout standees, handheld\nflags, umbrellas, and uchiwa fans.{TAG:0e00000004000000}Plus, you now have 50 additional\nslots for both regular custom\ndesigns and Pro designs!{TAG:0e00000004000000}We hope you enjoy creating fun, new\nPro item designs with this expanded\nfunctionality!",
+      "dst": ""
+    },
+    {
+      "label": "5055",
+      "src": "Your {TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff} app can now\naccess the {TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff}.\nThe designs of the world are at your\nfingertips anytime, day or night!\n{TAG:0e000000030002000000}Please note that you must have\nan active Nintendo Switch Online\nmembership to use this feature.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5056",
+      "src": "{TAG:0e000000030002000100}New Pattern Feature{TAG:0e00000003000200ffff}\nPress {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to open the Patterns page!\nUse it to easily wear or display them,\nor apply them to floors and walls.",
+      "dst": ""
+    },
+    {
+      "label": "5057",
+      "src": "{TAG:0e000000030002000100}Custom Designs and Slumber Islands{TAG:0e00000003000200ffff}{TAG:0e00000004000000}Custom designs can be saved to\n{TAG:0e000000030002000100}each Slumber Island{TAG:0e00000003000200ffff} separately from\nthose of your own island.{TAG:0e00000004000000}{TAG:0e000000030002000000}If you delete the Slumber Island, its\nsaved designs will be deleted too.{TAG:0e00000003000200ffff}{TAG:0e00000004000000}Press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to {TAG:0e000000030002000100}copy custom designs\nover{TAG:0e00000003000200ffff} from your home island.{TAG:0e00000004000000}{TAG:0e000000030002000000}You cannot bring designs from\nSlumber Islands to your home island.{TAG:0e00000003000200ffff}{TAG:0e00000004000000}Show off your creativity! Import your\nfavorite designs, and decorate your\nSlumber Islands with them!{TAG:0e00000004000000}{TAG:0e000000030002000000}Creating Designs on a Slumber Island{TAG:0e00000003000200ffff}\nThe Community Guidelines apply to\nall custom designs. These guidelines\ncan be found on Nintendo’s website.{TAG:0e00000004000000}{TAG:0e000000030002000000}Remember to treat others with\nrespect while playing online.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5058",
+      "src": "{TAG:0e000000030002000100}Custom Designs while on\nSomeone Else's Slumber Island{TAG:0e00000003000200ffff}{TAG:0e00000004000000}While visiting someone else's\nSlumber Island, you can press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to\n{TAG:0e000000030002000100}copy over{TAG:0e00000003000200ffff} your home island's custom\ndesigns to place or wear them.{TAG:0e00000004000000}Show off your creativity! Import and\nshare your favorite designs!",
+      "dst": ""
+    },
+    {
+      "label": "5061",
+      "src": "{TAG:0e000000030002000100}Map{TAG:0e00000003000200ffff}\nCheck the map for your\ncurrent location.{TAG:0e00000004000000}You can also press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to change\nthe settings and choose whether\nto display the minimap during\nyour day-to-day activities.",
+      "dst": ""
+    },
+    {
+      "label": "5081",
+      "src": "{TAG:0e000000030002000100}Passport{TAG:0e00000003000200ffff}\nYour Passport information\nis shown here.{TAG:0e00000004000000}{TAG:0e000000030002000000}This information may be seen by\nother players (when visiting\nanother island, for example).{TAG:0e00000004000000}{TAG:0e00000003000200ffff}You can change your photo, title,\nor comment at any time. Customize\nthem to show off your style!",
+      "dst": ""
+    },
+    {
+      "label": "5091",
+      "src": "{TAG:0e000000030002000000}Rescue Service{TAG:0e00000003000200ffff}\nUse this service for an emergency\nsituation on the island when your\npath is blocked and you're stuck!{TAG:0e00000004000000}You'll be sent to a place such as\nyour home or Resident Services.\n{TAG:0e000000030002000000}Nook Miles are generally required\nto use this service.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5101",
+      "src": "{TAG:0e000000030002000100}Best Friends List{TAG:0e00000003000200ffff}\nYou can use this app to check which\nfriends and Best Friends you've\nplayed with.{TAG:0e00000004000000}When you are Best Friends with\nanother player, you can tell when\nthey are playing online.{TAG:0e00000004000000}If both of you are online, you can use\nthe internet to send direct messages\nto each other.{TAG:0e00000004000000}{TAG:0e000000030002000000}If you do not want others to know if\nyou are online, or if you do not want\nto exchange messages, press  to\nenable or disable this feature.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5102",
+      "src": "You can now download custom\ndesigns uploaded via NookLink by\nreading QR codes made in\nNintendo 3DS games.\n{TAG:0e000000030002000000}Please access NookLink under\nGame-Specific Services in the\nNintendo Switch App for info on\nreading custom design QR codes.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "5111",
+      "src": "{TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff}\nThis app helps you develop and\nshape the island through\nconstruction projects that you direct.\nYou can redeem your Nook Miles\nat the Nook Stop for additional\nconstruction options and new\npath varieties.\nThere is also a {TAG:0e000000030002000100}cleanup service {TAG:0e00000003000200ffff}in\ncase you are doing construction\nwork and find yourself stuck due\nto items and such around you.\nFor more information on what this\ncleanup service involves, or on any\nof the other app features, please\n{TAG:0e000000030002000100}check the manual {TAG:0e00000003000200ffff}within the app.{TAG:0e00000004000000}So go ahead! Try your hand at this\napp, and start shaping your island to\nyour own personal preferences!",
+      "dst": ""
+    },
+    {
+      "label": "5121",
+      "src": "{TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}\nYou can now access Nook Shopping\nanytime, anywhere, thanks to this\nhandy-dandy app!\nShop at your own pace in a way that\nmatches your own style!",
+      "dst": ""
+    },
+    {
+      "label": "5122",
+      "src": "{TAG:0e000000030002000100}Chat Log{TAG:0e00000003000200ffff}\nYou can use this app to review the\nconversations you've had with other\nplayers anywhere, anytime!\nMaybe you didn't get a chance to\nread something someone said while\nyou were playing together.{TAG:0e00000004000000}Or maybe you want to reread a\nmessage sent from a Best Friend\nwho lives far away. Sounds like a\npretty convenient app, right?",
+      "dst": ""
+    },
+    {
+      "label": "5123_01",
+      "src": "{TAG:0e000000030002000100}Island Life 101{TAG:0e00000003000200ffff}\nWelcome to Island Life 101! Check\nthis app every day for useful tips\nabout how to make the most of island\nliving. Island Life 101 is a service of\nNook Inc.",
+      "dst": ""
+    },
+    {
+      "label": "5123_02",
+      "src": "{TAG:0e000000030002000100}Island Life 101{TAG:0e00000003000200ffff}\nWelcome to Island Life 101! Check\nthis app every day for useful tips\non how to make the most of island\nliving. Island Life 101 is a service of\nNook Inc.",
+      "dst": ""
+    },
+    {
+      "label": "5124",
+      "src": "{TAG:0e000000030002000100}Room Sketch{TAG:0e00000003000200ffff}\nThis app lets you practice designing\nrooms at any time, anywhere!{TAG:0e00000004000000}Room sketches created in this app can\nalso be used later when decorating\na client's vacation home, making it a\ngreat tool for testing your designs!",
+      "dst": ""
+    },
+    {
+      "label": "5201_00_01",
+      "src": "{TAG:0e000000030002000000}Party Play{TAG:0e00000003000200ffff}\nIsland residents can play together in\nParty Play, where one player is the\nLeader and the others are Followers.\nThe {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Followers {TAG:0e00000003000200ffff}can do\ndifferent things, but it's easy to\nswitch roles!{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as the Leader{TAG:0e00000003000200ffff}\nThe Leader can play pretty much the\nway they'd normally play.{TAG:0e00000004000000}{TAG:0e000000030002000100}Changing the Leader{TAG:0e00000003000200ffff}\nYou can change the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} by gently\nshaking the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}'s controller or\nselecting the {TAG:0e000000030002000100}Change Leader{TAG:0e00000003000200ffff} option\nfrom the {TAG:0e000000030002000100}Call Resident{TAG:0e00000003000200ffff} app.{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as a Follower{TAG:0e00000003000200ffff}\nFollowers can't chat, use the\nNookPhone, or access their pockets.\nThey can use tools, move furniture,\nand assist the Leader. Items they get\nwill be sent to the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff} in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "5201_00_02",
+      "src": "{TAG:0e000000030002000000}Horizontal Joy-Con Controls{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Open NookPhone\n{TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Control camera / Swap tools\n{TAG:0e000000030002000100}Followers\n{TAG:0e00000003000200ffff} Equip / Swap tools",
+      "dst": ""
+    },
+    {
+      "label": "5201_00_03",
+      "src": "{TAG:0e000000030002000100}Leader Horizontal Joy-Con Controls{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Open NookPhone / {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Reactions\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Control camera / Swap tools\n\n{TAG:0e000000030002000100}Follower Horizontal Joy-Con Controls\n {TAG:0e00000003000200ffff}Equip or Swap tools / {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Reactions\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Pick up / {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Repeat Reaction (if known)",
+      "dst": ""
+    },
+    {
+      "label": "5201_00_04",
+      "src": "{TAG:0e000000030002000000}Controls\n{TAG:0e00000003000200ffff}{TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}\nSame controls as in normal play.\n\n{TAG:0e000000030002000100}Followers\n{TAG:0e00000003000200ffff} Equip / Swap tools",
+      "dst": ""
+    },
+    {
+      "label": "5201_00_05",
+      "src": "{TAG:0e000000030002000100}Leader Controls{TAG:0e00000003000200ffff}\nSame controls as normal play.\n\n{TAG:0e000000030002000100}Follower Controls\n {TAG:0e00000003000200ffff}Equip or Swap tools\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Pick up / {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Reactions\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Repeat Reaction (if known)",
+      "dst": ""
+    },
+    {
+      "label": "5201_01",
+      "src": "{TAG:0e000000030002000000}Party Play{TAG:0e00000003000200ffff}\nIsland residents can play together in\nParty Play, where one player is the\nLeader and the others are Followers.\nThe {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Followers {TAG:0e00000003000200ffff}can do\ndifferent things, but it's easy to\nswitch roles!{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as the Leader{TAG:0e00000003000200ffff}\nThe Leader can play pretty much the\nway they'd normally play.{TAG:0e00000004000000}{TAG:0e000000030002000100}Changing the Leader{TAG:0e00000003000200ffff}\nYou can change the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} by gently\nshaking the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}'s controller or\nselecting the {TAG:0e000000030002000100}Change Leader{TAG:0e00000003000200ffff} option\nfrom the {TAG:0e000000030002000100}Call Resident{TAG:0e00000003000200ffff} app.{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as a Follower{TAG:0e00000003000200ffff}\nFollowers can't chat, use the\nNookPhone, or access their pockets.\nThey can use tools, move furniture,\nand assist the Leader. Items they get\nwill be sent to the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff} in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}Horizontal Joy-Con Controls{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Open NookPhone\n{TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Control camera / Swap tools\n{TAG:0e000000030002000100}Followers\n{TAG:0e00000003000200ffff} Equip / Swap tools",
+      "dst": ""
+    },
+    {
+      "label": "5201_02",
+      "src": "{TAG:0e000000030002000000}Party Play{TAG:0e00000003000200ffff}\nIsland residents can play together in\nParty Play, where one player is the\nLeader and the others are Followers.\nThe {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Followers {TAG:0e00000003000200ffff}can do\ndifferent things, but it's easy to\nswitch roles!{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as the Leader{TAG:0e00000003000200ffff}\nThe Leader can play pretty much the\nway they'd normally play.{TAG:0e00000004000000}{TAG:0e000000030002000100}Changing the Leader{TAG:0e00000003000200ffff}\nYou can change the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} by gently\nshaking the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}'s controller or\nselecting the {TAG:0e000000030002000100}Change Leader{TAG:0e00000003000200ffff} option\nfrom the {TAG:0e000000030002000100}Call Resident{TAG:0e00000003000200ffff} app.{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as a Follower{TAG:0e00000003000200ffff}\nFollowers can't chat, use the\nNookPhone, or access their pockets.\nThey can use tools, move furniture,\nand assist the Leader. Items they get\nwill be sent to the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff} in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000100}Leader Horizontal Joy-Con Controls{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Open NookPhone / {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Reactions\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Control camera / Swap tools\n\n{TAG:0e000000030002000100}Follower Horizontal Joy-Con Controls\n {TAG:0e00000003000200ffff}Equip or Swap tools / {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Reactions\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Pick up / {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Repeat Reaction (if known)",
+      "dst": ""
+    },
+    {
+      "label": "5201_03",
+      "src": "{TAG:0e000000030002000000}Party Play{TAG:0e00000003000200ffff}\nIsland residents can play together in\nParty Play, where one player is the\nLeader and the others are Followers.\nThe {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Followers {TAG:0e00000003000200ffff}can do\ndifferent things, but it's easy to\nswitch roles!{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as the Leader{TAG:0e00000003000200ffff}\nThe Leader can play pretty much the\nway they'd normally play.{TAG:0e00000004000000}{TAG:0e000000030002000100}Changing the Leader{TAG:0e00000003000200ffff}\nYou can change the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} by gently\nshaking the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}'s controller or\nselecting the {TAG:0e000000030002000100}Change Leader{TAG:0e00000003000200ffff} option\nfrom the {TAG:0e000000030002000100}Call Resident{TAG:0e00000003000200ffff} app.{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as a Follower{TAG:0e00000003000200ffff}\nFollowers can't chat, use the\nNookPhone, or access their pockets.\nThey can use tools, move furniture,\nand assist the Leader. Items they get\nwill be sent to the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff} in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000000}Controls\n{TAG:0e00000003000200ffff}{TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}\nSame controls as in normal play.\n\n{TAG:0e000000030002000100}Followers\n{TAG:0e00000003000200ffff} Equip / Swap tools",
+      "dst": ""
+    },
+    {
+      "label": "5201_04",
+      "src": "{TAG:0e000000030002000000}Party Play{TAG:0e00000003000200ffff}\nIsland residents can play together in\nParty Play, where one player is the\nLeader and the others are Followers.\nThe {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Followers {TAG:0e00000003000200ffff}can do\ndifferent things, but it's easy to\nswitch roles!{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as the Leader{TAG:0e00000003000200ffff}\nThe Leader can play pretty much the\nway they'd normally play.{TAG:0e00000004000000}{TAG:0e000000030002000100}Changing the Leader{TAG:0e00000003000200ffff}\nYou can change the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff} by gently\nshaking the {TAG:0e000000030002000100}Leader{TAG:0e00000003000200ffff}'s controller or\nselecting the {TAG:0e000000030002000100}Change Leader{TAG:0e00000003000200ffff} option\nfrom the {TAG:0e000000030002000100}Call Resident{TAG:0e00000003000200ffff} app.{TAG:0e00000004000000}{TAG:0e000000030002000100}Playing as a Follower{TAG:0e00000003000200ffff}\nFollowers can't chat, use the\nNookPhone, or access their pockets.\nThey can use tools, move furniture,\nand assist the Leader. Items they get\nwill be sent to the {TAG:0e000000030002000100}recycle box{TAG:0e00000003000200ffff} in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.\n{TAG:0e000000030002000100}Leader Controls{TAG:0e00000003000200ffff}\nSame controls as normal play.\n\n{TAG:0e000000030002000100}Follower Controls\n {TAG:0e00000003000200ffff}Equip or Swap tools\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Pick up / {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Reactions\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Repeat Reaction (if known)",
+      "dst": ""
+    },
+    {
+      "label": "5202",
+      "src": "Congratulations on the construction\nof your new home! Here are a few\ntips for comfortable living:{TAG:0e00000004000000}{TAG:0e000000030002000100} Turn lights on or off\n Enter decorating mode\n Open storage{TAG:0e00000004000000} Turn lights on or off\n{TAG:0e00000003000200ffff}You can make the room brighter\nor dimmer with this option.{TAG:0e00000004000000}{TAG:0e000000030002000100} Enter decorating mode{TAG:0e00000003000200ffff}\nThis feature lets you easily make\ndesign changes to an entire room.{TAG:0e00000004000000}{TAG:0e000000030002000100} Open storage{TAG:0e00000003000200ffff}\nAccess your home's storage to\nstash or retrieve items.{TAG:0e00000004000000}When in your home, you can open\nyour pockets to select furniture or\nother items and put them in storage.",
+      "dst": ""
+    },
+    {
+      "label": "5203",
+      "src": "{TAG:0e000000030002000100}Chat{TAG:0e00000003000200ffff} with other players!{TAG:0e00000004000000}Press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to send messages to\neveryone you are playing with.{TAG:0e00000004000000}You can also use the {TAG:0e000000030002000100}Chat Log{TAG:0e00000003000200ffff} app on\nyour NookPhone to see past messages.",
+      "dst": ""
+    },
+    {
+      "label": "5204",
+      "src": "{TAG:0e000000030002000000}Pro Decorating License{TAG:0e00000003000200ffff}\nTime to learn about accent walls and\nhanging items from the ceiling!{TAG:0e00000004000000}{TAG:0e000000030002000100}Accent Walls{TAG:0e00000003000200ffff}\nYou can hang a different type of\nwallpaper on one of the walls in a\nroom to create an accent wall.{TAG:0e00000004000000}While in Decorating Mode, use {TAG:0e000000030002000100}{TAG:0e00000003000200ffff},\nthen select the wallpaper. Press{TAG:0e000000030002000100} \n{TAG:0e00000003000200ffff}to set up the accent wall.{TAG:0e00000004000000}{TAG:0e000000030002000100}Hanging Items from the Ceiling{TAG:0e00000003000200ffff}\nYou can hang lighting fixtures and\nother items from a room's ceiling.{TAG:0e00000004000000}While in Decorating Mode, use the\n{TAG:0e000000030002000100} Button{TAG:0e00000003000200ffff} to swap modes so you can\nedit ceiling fixtures.",
+      "dst": ""
+    },
+    {
+      "label": "5205",
+      "src": "{TAG:0e000000030002000000}Polishing Items{TAG:0e00000003000200ffff}\nYou can use your new polishing\ntechniques in your own home as\nwell by using {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "5205_01",
+      "src": "{TAG:0e000000030002000000}Polishing Items{TAG:0e00000003000200ffff}\nYou can use your new polishing\ntechniques in your own home and\nPhotopia by using {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "5206",
+      "src": "{TAG:0e000000030002000000}Using Remodeling Techniques{TAG:0e00000003000200ffff}\nYou can use options found by pressing\n{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}in Decorating Mode in your home\ntoo. Room size cannot be changed.",
+      "dst": ""
+    },
+    {
+      "label": "5206_01",
+      "src": "{TAG:0e000000030002000000}Using Remodeling Techniques{TAG:0e00000003000200ffff}\nYou can use the options found by\npressing {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}in Decorating Mode in\nyour home and Photopia.\nRoom size cannot be changed in\nyour home or at Photopia.",
+      "dst": ""
+    },
+    {
+      "label": "5211",
+      "src": "{TAG:0e000000030002000000}Warning while Airport Gate Is Open{TAG:0e00000003000200ffff}\nIf you get visitors on the island\nwhile polishing furniture, you will\nautomatically stop polishing.",
+      "dst": ""
+    },
+    {
+      "label": "5301",
+      "src": "During {TAG:0e000000030002000100}Party Play{TAG:0e00000003000200ffff}, changes made to\ncustom designs you're using will\nnot be shown automatically.\n\nTo show off the changes to a\ncustom design, please select\nthe design again.",
+      "dst": ""
+    },
+    {
+      "label": "5302",
+      "src": "You have saved over a custom design\nthat you are currently using.\n\nTo show off the changes to a\ncustom design, please select\nthe design again.",
+      "dst": ""
+    },
+    {
+      "label": "5302_01",
+      "src": "You saved over a custom design\nthat you're currently using.\n\nTo show off the changes to a custom\ndesign, please select the design\nagain after leaving the dream.",
+      "dst": ""
+    },
+    {
+      "label": "5303",
+      "src": "You have registered a custom design\nto a transformation outfit. The design\non the outfit will not disappear even if\nthat design is changed with the editor.{TAG:0e00000004000000}However, if the custom design is\nchanged and you alter the outfit later\nor try to store it, please be aware that\npart of the outfit will be lost.",
+      "dst": ""
+    },
+    {
+      "label": "5304",
+      "src": "This outfit includes a custom design.\nThe custom design will not be stored.\nDo you still want to store this outfit?",
+      "dst": ""
+    },
+    {
+      "label": "5304_a",
+      "src": "No",
+      "dst": ""
+    },
+    {
+      "label": "5304_b",
+      "src": "Yes",
+      "dst": ""
+    },
+    {
+      "label": "5305",
+      "src": "{TAG:0e000000030002000000}Customizable Phone Case Kits{TAG:0e00000003000200ffff}\nThese kits can be used to change\nthe appearance of your NookPhone.{TAG:0e00000004000000}If you use a custom design, your\nNookPhone will keep its appearance\neven if that design is changed later.",
+      "dst": ""
+    },
+    {
+      "label": "6101",
+      "src": "You can't use the handheld\ncamera here!",
+      "dst": ""
+    },
+    {
+      "label": "6301",
+      "src": "{TAG:0e000000030002000000}Room Settings{TAG:0e00000003000200ffff}\nFrom here, you can change the {TAG:0e000000030002000100}size\nof the room{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}add or remove windows{TAG:0e00000003000200ffff},\nand {TAG:0e000000030002000100}make changes to the entrance{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "6302",
+      "src": "You can now make changes to the\ncolor and intensity of the {TAG:0e000000030002000100}lighting{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "6303",
+      "src": "{TAG:0e000000030002000000}Room Settings{TAG:0e00000003000200ffff}\nYou can change the {TAG:0e000000030002000100}size of a room{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}add or remove windows{TAG:0e00000003000200ffff}, and change\n{TAG:0e000000030002000100}various lighting settings{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "6304",
+      "src": "{TAG:0e000000030002000100}Soundscapes {TAG:0e00000003000200ffff}are now available,\nallowing you to change the ambient\nsounds you hear in a room.",
+      "dst": ""
+    },
+    {
+      "label": "6305",
+      "src": "{TAG:0e000000030002000000}Room Settings{TAG:0e00000003000200ffff}\nHere you can change the {TAG:0e000000030002000100}size of the\nroom{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}add or remove windows{TAG:0e00000003000200ffff}, select\na {TAG:0e000000030002000100}soundscape{TAG:0e00000003000200ffff}, and adjust the {TAG:0e000000030002000100}lighting{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "6306",
+      "src": "More {TAG:0e000000030002000100}soundscapes{TAG:0e00000003000200ffff} are now available!",
+      "dst": ""
+    },
+    {
+      "label": "6307",
+      "src": "{TAG:0e000000030002000100}Lighting{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}Soundscape{TAG:0e00000003000200ffff} settings\ncan now be adjusted.",
+      "dst": ""
+    },
+    {
+      "label": "8001",
+      "src": "{TAG:0e000000030002000600}Currently, there is existing resident\ndata for {TAG:0e006e0008000000} on this\nNintendo Switch system that is not\nlinked to any user account.{TAG:0e00000004000000}Would you like to play using existing\nresident data and link your user\naccount with it? Or would you prefer\nto create a new resident?{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "8001_a",
+      "src": "Existing data.",
+      "dst": ""
+    },
+    {
+      "label": "8001_b",
+      "src": "Start fresh.",
+      "dst": ""
+    },
+    {
+      "label": "8002",
+      "src": "In that case, you'll start the game as\na new participant in the Deserted\nIsland Getaway Package program.",
+      "dst": ""
+    },
+    {
+      "label": "8003",
+      "src": "Currently, there is only {TAG:0e000000030002000100}1 resident\n{TAG:0e00000003000200ffff}whose data is not linked with a user\naccount.",
+      "dst": ""
+    },
+    {
+      "label": "8003_a",
+      "src": "Display data.",
+      "dst": ""
+    },
+    {
+      "label": "8004",
+      "src": "Currently, there are {TAG:0e000000030002000100}multiple residents\n{TAG:0e00000003000200ffff}whose data is not linked to any user\naccounts. Which resident would you\nlike to play as?",
+      "dst": ""
+    },
+    {
+      "label": "8004_a",
+      "src": "Display data.",
+      "dst": ""
+    },
+    {
+      "label": "8005",
+      "src": "Would you like to begin the selection\nprocess from the beginning, or would\nyou like to end the game?",
+      "dst": ""
+    },
+    {
+      "label": "8005_a",
+      "src": "End the game.",
+      "dst": ""
+    },
+    {
+      "label": "8005_b",
+      "src": "Begin again.",
+      "dst": ""
+    },
+    {
+      "label": "8006",
+      "src": "Please close the game from the\nHOME Menu.",
+      "dst": ""
+    },
+    {
+      "label": "8007",
+      "src": "Would you like to start playing as\nisland resident {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "8007_a",
+      "src": "I'm not sure.",
+      "dst": ""
+    },
+    {
+      "label": "8007_b",
+      "src": "Yes.",
+      "dst": ""
+    },
+    {
+      "label": "8008",
+      "src": "You will now start playing the game\nas island resident {TAG:0e000000030002000200}{TAG:0e006e0001000000}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "8009",
+      "src": "{TAG:0e000000030002000600}There is currently resident data for\n8 residents on {TAG:0e006e0008000000} on\nthis Nintendo Switch system. This is\nthe maximum number of residents.{TAG:0e00000004000000}Would you like to delete data for a\nresident to start as a new resident or\nplay as an existing resident that is not\ncurrently linked to a user account?{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "8009_a",
+      "src": "Existing data.",
+      "dst": ""
+    },
+    {
+      "label": "8009_b",
+      "src": "Delete data.",
+      "dst": ""
+    },
+    {
+      "label": "8010",
+      "src": "You will need to delete the resident\ndata for one resident before you can\nstart as a new resident.{TAG:0e00000004000000}You can select from resident data\nthat is not currently linked to a\nuser account. {TAG:0e000000030002000600}You cannot delete the\ndata for the Resident Representative.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "8010_a",
+      "src": "Display data.",
+      "dst": ""
+    },
+    {
+      "label": "8011",
+      "src": "You will need to delete the resident\ndata for one resident before you can\nstart as a new resident.{TAG:0e00000004000000}You can select from resident data\nthat is not currently linked to a\nuser account.",
+      "dst": ""
+    },
+    {
+      "label": "8011_a",
+      "src": "Display data.",
+      "dst": ""
+    },
+    {
+      "label": "8012",
+      "src": "Currently, the only resident data not\nlinked to a user account is for\n{TAG:0e006e0008000000}'s Resident\nRepresentative.\nThis data cannot be deleted.{TAG:0e00000004000000}If you want to delete the data for a\ndifferent resident, please start the\ngame using the user account for that\nresident.\nThen you can press  on the title\nscreen to access the settings\nand delete that resident.",
+      "dst": ""
+    },
+    {
+      "label": "8013",
+      "src": "To close this screen, please close\nthe game from the HOME Menu.",
+      "dst": ""
+    },
+    {
+      "label": "8014",
+      "src": "The Nintendo Account linked to this\nuser is different than it was before.{TAG:0e00000004000000}Any features that use the internet,\nlike the Best Friends List, will be\nreset if you play again.{TAG:0e00000004000000}Do you want to start playing again\nas {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "8014_a",
+      "src": "I'm not sure.",
+      "dst": ""
+    },
+    {
+      "label": "8014_b",
+      "src": "Yes.",
+      "dst": ""
+    },
+    {
+      "label": "8015",
+      "src": "This user does not have a Nintendo\nAccount linked.{TAG:0e00000004000000}Any features that use the internet,\nlike the Best Friends List, will be\nreset if you play again.{TAG:0e00000004000000}Do you want to start playing again\nas {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "8015_a",
+      "src": "I'm not sure.",
+      "dst": ""
+    },
+    {
+      "label": "8015_b",
+      "src": "Yes.",
+      "dst": ""
+    },
+    {
+      "label": "8016",
+      "src": "The Nintendo Account linked to this\nuser is different than it was before.{TAG:0e00000004000000}Any features that use the internet,\nlike the Best Friends List, will be\nreset if you start playing again.\nDo you want to start playing again?",
+      "dst": ""
+    },
+    {
+      "label": "8016_a",
+      "src": "No",
+      "dst": ""
+    },
+    {
+      "label": "8016_b",
+      "src": "Yes",
+      "dst": ""
+    },
+    {
+      "label": "8017",
+      "src": "The link between this user account\nand a valid Nintendo Account needs\nto be verified via the internet.{TAG:0e00000004000000}If you begin playing before verifying,\nall features that use the internet—\nincluding the Best Friends List—will\nbe reset.{TAG:0e00000004000000}Do you want to reset all features that\nuse the internet and begin playing?",
+      "dst": ""
+    },
+    {
+      "label": "8017_a",
+      "src": "No",
+      "dst": ""
+    },
+    {
+      "label": "8017_b",
+      "src": "Yes",
+      "dst": ""
+    },
+    {
+      "label": "8018",
+      "src": "The link between this user account\nand a valid Nintendo Account needs\nto be verified via the internet.{TAG:0e00000004000000}You will now have a chance to\nconnect to the internet to complete\nthis process.",
+      "dst": ""
+    },
+    {
+      "label": "8018_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "8020",
+      "src": "The link between this user account\nand a valid Nintendo Account needs\nto be verified via the internet.{TAG:0e00000004000000}You will now have a chance to\nconnect to the internet to complete\nthis process.",
+      "dst": ""
+    },
+    {
+      "label": "8020_a",
+      "src": "No",
+      "dst": ""
+    },
+    {
+      "label": "8020_b",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "8019",
+      "src": "Starting game again.",
+      "dst": ""
+    },
+    {
+      "label": "8021",
+      "src": "Player data for an in-progress move\nfrom another island was detected.\nThe moving process will now resume.",
+      "dst": ""
+    },
+    {
+      "label": "8101",
+      "src": "The {TAG:0e000000030002000100}Nintendo Account{TAG:0e00000003000200ffff} linked to this\nuser is different from the one that\nwas used before.",
+      "dst": ""
+    },
+    {
+      "label": "8101_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8102",
+      "src": "The link between this user account\nand a valid {TAG:0e000000030002000100}Nintendo Account{TAG:0e00000003000200ffff} needs\nto be verified.",
+      "dst": ""
+    },
+    {
+      "label": "8102_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8111",
+      "src": "Connecting to the internet to verify\nthe status of your {TAG:0e000000030002000100}Nintendo Account{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "8112",
+      "src": "The status of the {TAG:0e000000030002000100}Nintendo Account\n{TAG:0e00000003000200ffff}linked to this user could not be\nverified. Do you want to try again?",
+      "dst": ""
+    },
+    {
+      "label": "8112_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "8112_b",
+      "src": "Yes.",
+      "dst": ""
+    },
+    {
+      "label": "8113",
+      "src": "The {TAG:0e000000030002000100}Nintendo Account {TAG:0e00000003000200ffff}linked to this\nuser cannot be used with this game.",
+      "dst": ""
+    },
+    {
+      "label": "8113_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8121",
+      "src": "The current resident has used\n{TAG:0e000000030002000100}features that require internet access{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "8121_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8121_01",
+      "src": "Features used that require internet\naccess include {TAG:0e000000030002000000}Best Friends{TAG:0e00000003000200ffff},{TAG:0e000000030002000000}\nSlumber Island data{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000000}posting\nto the Custom Designs Portal{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "8121_01_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8122",
+      "src": "Choosing not to use the previously\nlinked Nintendo Account requires\nthe data for these features to be\n{TAG:0e000000030002000100}erased{TAG:0e00000003000200ffff} and the game to relaunch.",
+      "dst": ""
+    },
+    {
+      "label": "8122_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8123",
+      "src": "Do you want to erase the data for\n{TAG:0e000000030002000100}features requiring internet access{TAG:0e00000003000200ffff}\nand relaunch the game?",
+      "dst": ""
+    },
+    {
+      "label": "8123_a",
+      "src": "{TAG:0e000000030002000600}Erase it.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "8123_b",
+      "src": "I'm not sure.",
+      "dst": ""
+    },
+    {
+      "label": "8131",
+      "src": "The resident {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} has\nused {TAG:0e000000030002000100}features that require\ninternet access{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "8131_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8132",
+      "src": "Do you want to erase the data for the\n{TAG:0e000000030002000100}features requiring internet access{TAG:0e00000003000200ffff},\nrelaunch the game, and play as\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "8132_a",
+      "src": "{TAG:0e000000030002000600}Erase it.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "8132_b",
+      "src": "I'm not sure.",
+      "dst": ""
+    },
+    {
+      "label": "8133",
+      "src": "This user may not be linked\nto a {TAG:0e000000030002000100}Nintendo Account{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "8133_a",
+      "src": "Next",
+      "dst": ""
+    },
+    {
+      "label": "8141",
+      "src": "Please close the game and confirm\nthat this user has been linked to a\n{TAG:0e000000030002000100}Nintendo Account{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "9001",
+      "src": "Do you want to begin island backup\nrestoration?",
+      "dst": ""
+    },
+    {
+      "label": "9001_a",
+      "src": "Cancel",
+      "dst": ""
+    },
+    {
+      "label": "9001_b",
+      "src": "Begin",
+      "dst": ""
+    },
+    {
+      "label": "9015",
+      "src": "The game will now start.",
+      "dst": ""
+    },
+    {
+      "label": "9015_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "9012",
+      "src": "Now checking island backup data...",
+      "dst": ""
+    },
+    {
+      "label": "9012_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "9013",
+      "src": "The island backup data check is\ncomplete. Gameplay will now resume.",
+      "dst": ""
+    },
+    {
+      "label": "9013_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "9016",
+      "src": "Saving.\n{TAG:0e000000030002000000}Do not touch .{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "9017",
+      "src": "Please note that the save-data\nrestoration process can take time.\nIf you are playing in handheld mode\nusing the console screen, please\nconnect the AC adapter before\ncontinuing with this process.",
+      "dst": ""
+    },
+    {
+      "label": "9017_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "9101",
+      "src": "The user account you are using does\nnot have a linked Nintendo Account.{TAG:0e00000004000000}Do you want to link a Nintendo Account\nnow so you can carry over save data\nrelated to features that use the\ninternet, like the Best Friends List?",
+      "dst": ""
+    },
+    {
+      "label": "9101_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "9101_b",
+      "src": "Link account.",
+      "dst": ""
+    },
+    {
+      "label": "9102",
+      "src": "If you do not link a Nintendo Account\nbefore proceeding, all features that\nuse the internet will be reset.\nDo you want to proceed?",
+      "dst": ""
+    },
+    {
+      "label": "9102_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "9102_b",
+      "src": "OK to reset.",
+      "dst": ""
+    },
+    {
+      "label": "9103",
+      "src": "The Nintendo Account linked to this\nuser account is different than the\nNintendo Account used on the\nprevious system.{TAG:0e00000004000000}This means all features that use the\ninternet, like the Best Friends List,\nwill be reset before the moving\nprocess continues. Proceed?",
+      "dst": ""
+    },
+    {
+      "label": "9103_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "9103_b",
+      "src": "OK to reset.",
+      "dst": ""
+    },
+    {
+      "label": "9104",
+      "src": "The save data for features that use\nthe internet has been reset.",
+      "dst": ""
+    },
+    {
+      "label": "9104_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "9105",
+      "src": "Please close the game using the\nHOME Menu. Then link a user\naccount to the same Nintendo\nAccount you used before moving.\nFinally, relaunch the game.",
+      "dst": ""
+    },
+    {
+      "label": "9105_01",
+      "src": "Close the game from the HOME Menu.\nThen relaunch the game with a user\naccount linked to the same Nintendo\nAccount you used before moving.",
+      "dst": ""
+    },
+    {
+      "label": "9111",
+      "src": "The target Nintendo Switch system\ndoes not have save data for the\n{TAG:0e000000030002000200}Animal Crossing: New Horizons{TAG:0e00000003000200ffff} game.{TAG:0e00000004000000}If you continue the moving process,\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} will become the\n{TAG:0e000000030002000100}Resident Representative{TAG:0e00000003000200ffff} on the\ntarget system's island. Proceed?",
+      "dst": ""
+    },
+    {
+      "label": "9111_a",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "9111_b",
+      "src": "Proceed.",
+      "dst": ""
+    },
+    {
+      "label": "9112",
+      "src": "The save data transfer process will\ntake some time. If you're playing in\nhandheld mode, please connect the\nsystem to the Nintendo Switch AC\nadapter before beginning the save\ndata transfer process.",
+      "dst": ""
+    },
+    {
+      "label": "9112_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "9113",
+      "src": "As a final step in the transfer\nprocess, your backed-up save\ndata will be updated.\n{TAG:0e000000030002000000}An internet connection is required\nto back up save data.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "9113_a",
+      "src": "I Understand",
+      "dst": ""
+    },
+    {
+      "label": "9114",
+      "src": "Save-data expansion failed.",
+      "dst": ""
+    },
+    {
+      "label": "9121",
+      "src": "The save data will be expanded to\ncreate the new resident data.",
+      "dst": ""
+    },
+    {
+      "label": "9122",
+      "src": "There isn't enough system memory to\nexpand the resident data. Go to the\nHOME Menu to close the game, then\nmanage your data in System Settings.",
+      "dst": ""
+    },
+    {
+      "label": "9901",
+      "src": "Prep {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "9901_a",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "9901_b",
+      "src": "Let's prep!",
+      "dst": ""
+    },
+    {
+      "label": "9902_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "9903",
+      "src": "Your pockets are too full to prep\nany items right now!",
+      "dst": ""
+    },
+    {
+      "label": "9903_a",
+      "src": "Close",
+      "dst": ""
+    },
+    {
+      "label": "9911",
+      "src": "Prep {TAG:0e000000030002000100}{TAG:0e007d00000002000000} × {TAG:0e005a00010002000100}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "9911_a",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "9911_b",
+      "src": "Let's prep!",
+      "dst": ""
+    },
+    {
+      "label": "9912",
+      "src": "Prep {TAG:0e000000030002000100}{TAG:0e005a00010002000100} {TAG:0e00320008002a0000010c0073007400610063006b0073000a0073007400610063006b000c0073007400610063006b007300}{TAG:0e00000003000200ffff} of\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "9912_a",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "9912_b",
+      "src": "Let's prep!",
+      "dst": ""
+    },
+    {
+      "label": "10101",
+      "src": "DIY benches and kitchens can now\nuse {TAG:0e000000030002000100}materials and ingredients in your\nhome storage{TAG:0e00000003000200ffff}. {TAG:0e000000030002000000}Stored items cannot\nbe used while on another island.{TAG:0e00000003000200ffff}{TAG:0e00000004000000}Any materials and ingredients in\nyour {TAG:0e000000030002000100}pockets will be used first{TAG:0e00000003000200ffff},\nbefore those in your home storage.",
+      "dst": ""
+    },
+    {
+      "label": "10101_01",
+      "src": "DIY benches and kitchens can now\nuse {TAG:0e000000030002000100}materials and ingredients in your\nhome storage{TAG:0e00000003000200ffff}. {TAG:0e000000030002000000}Stored items cannot\nbe used while visiting another island.{TAG:0e00000003000200ffff}{TAG:0e00000004000000}Any materials or ingredients in your\n{TAG:0e000000030002000100}pockets will be used first{TAG:0e00000003000200ffff}, before\nthose in storage.",
+      "dst": ""
+    },
+    {
+      "label": "10102",
+      "src": "During DIY, press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to set the\nquantity of items you want to make,\nup to 10. {TAG:0e000000030002000000}You must have enough\nmaterials or ingredients.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "10102_01",
+      "src": "During DIY, press {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to set the\nquantity of items you want to make,\nup to 10. {TAG:0e000000030002000000}You must have enough\nmaterials or ingredients.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "10103",
+      "src": "DIY benches can now use\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}customization kits directly\nfrom your home storage{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e000000030002000000}However, {TAG:0e00320000000400000103cd}customization kits can't be\nused from afar when you're visiting\nother islands. {TAG:0e00000003000200ffff}{TAG:0e000000030002000100}Kits in your pockets{TAG:0e00000003000200ffff} will\nbe used first over kits at home.",
+      "dst": ""
+    },
+    {
+      "label": "10202",
+      "src": "Order {TAG:0e000000030002000100}{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\nfor {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "10202_a",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "10202_b",
+      "src": "Place order.",
+      "dst": ""
+    },
+    {
+      "label": "10203",
+      "src": "Souvenir ordered! The order\nwill arrive in the mail soon.",
+      "dst": ""
+    },
+    {
+      "label": "10204",
+      "src": "Souvenir orders from the {TAG:0e000000030002000100}catalog\n{TAG:0e00000003000200ffff}are limited to five items per\ncustomer per day.",
+      "dst": ""
+    },
+    {
+      "label": "10205",
+      "src": "Not enough tickets.",
+      "dst": ""
+    },
+    {
+      "label": "10401",
+      "src": "It looks like {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} has\nbeen working on {TAG:0e00320001000000}{TAG:0e008c001d00020000cd}.{TAG:0e00000004000000}Are you sure you want to {TAG:0e000000030002000100}delete{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}'s progress and\nstart working on this room?",
+      "dst": ""
+    },
+    {
+      "label": "10401_a",
+      "src": "Don't delete.",
+      "dst": ""
+    },
+    {
+      "label": "10401_b",
+      "src": "Delete it.",
+      "dst": ""
+    },
+    {
+      "label": "10501",
+      "src": "This invitation can't be received\nbecause an invite to a VIP room\nby {TAG:0e000000030002000200}{TAG:0e0073000000020000cd} {TAG:0e00000003000200ffff}was accepted.",
+      "dst": ""
+    },
+    {
+      "label": "10501_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "10601",
+      "src": "Deleting the Slumber Island...",
+      "dst": ""
+    },
+    {
+      "label": "10602",
+      "src": "Slumber Island deleted.",
+      "dst": ""
+    },
+    {
+      "label": "10603",
+      "src": "Copying the Slumber Island...",
+      "dst": ""
+    },
+    {
+      "label": "10604",
+      "src": "Slumber Island copied.",
+      "dst": ""
+    },
+    {
+      "label": "10605",
+      "src": "Deletion failed.",
+      "dst": ""
+    },
+    {
+      "label": "10606",
+      "src": "Copy failed.",
+      "dst": ""
+    },
+    {
+      "label": "10701",
+      "src": "{TAG:0e000000030002000000}12-Player Sessions {TAG:0e00000003000200ffff}on the\nNintendo Switch 2 Edition{TAG:0e00000004000000}On the Nintendo Switch 2 Edition,\nyou can participate in a {TAG:0e000000030002000100}12-player{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000100}session{TAG:0e00000003000200ffff}. You can look for others to\njoin you via an internet connection.{TAG:0e00000004000000}In a 12-player session, up to\n{TAG:0e000000030002000100}12 players {TAG:0e00000003000200ffff}can be active in\na session at the same time.{TAG:0e00000004000000}To play in a 12-player session, {TAG:0e000000030002000100}all\nparticipants {TAG:0e00000003000200ffff}must be using the\nNintendo Switch 2 Edition and have a\nNintendo Switch Online membership.",
+      "dst": ""
+    },
+    {
+      "label": "10702",
+      "src": "You can't visit this island right now.",
+      "dst": ""
+    },
+    {
+      "label": "10702_a",
+      "src": "See details.",
+      "dst": ""
+    },
+    {
+      "label": "10702_b",
+      "src": "Close.",
+      "dst": ""
+    },
+    {
+      "label": "10703",
+      "src": "This island is accepting players using\nthe {TAG:0e000000030002000100}Nintendo Switch 2 Edition{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}To join, you also need to be playing\non the {TAG:0e000000030002000100}Nintendo Switch 2 Edition\n{TAG:0e00000003000200ffff}and have a {TAG:0e000000030002000100}Nintendo Switch Online\nmembership{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}To visit this island, the host will\nfirst need to restart the session\nas a {TAG:0e000000030002000100}regular session{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "10801",
+      "src": "A {TAG:0e000000030002000100}Nintendo Switch Online\n{TAG:0e00000003000200ffff}membership is required to\nplay this game.{TAG:0e00000004000000}Would you like to connect to\nthe internet to check your\n{TAG:0e000000030002000100}Nintendo Switch Online\n{TAG:0e00000003000200ffff}membership status?",
+      "dst": ""
+    },
+    {
+      "label": "10801_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "10801_b",
+      "src": "Check.",
+      "dst": ""
+    },
+    {
+      "label": "10802",
+      "src": "{TAG:0e000000030002000100}Nintendo Switch Online\n{TAG:0e00000003000200ffff}membership confirmed.",
+      "dst": ""
+    },
+    {
+      "label": "10803",
+      "src": "{TAG:0e000000030002000100}Nintendo Switch Online {TAG:0e00000003000200ffff}membership\ncould not be confirmed.",
+      "dst": ""
+    },
+    {
+      "label": "10803_a",
+      "src": "Back",
+      "dst": ""
+    },
+    {
+      "label": "10804",
+      "src": "Unable to confirm membership for\n{TAG:0e000000030002000100}Nintendo Switch Online{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Do you want to try checking your\n{TAG:0e000000030002000100}Nintendo Switch Online{TAG:0e00000003000200ffff}\nmembership status again?",
+      "dst": ""
+    },
+    {
+      "label": "10804_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "10804_b",
+      "src": "Check.",
+      "dst": ""
+    },
+    {
+      "label": "10805",
+      "src": "You can play this game if you have a\n{TAG:0e000000030002000100}Nintendo Switch Online{TAG:0e00000003000200ffff} membership.",
+      "dst": ""
+    },
+    {
+      "label": "10901",
+      "src": "Do you want to use this photo for\nthe room guide?",
+      "dst": ""
+    },
+    {
+      "label": "10901_a",
+      "src": "No.",
+      "dst": ""
+    },
+    {
+      "label": "10901_b",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "11001",
+      "src": "If you don't want to show the feed,\npress {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}to hide it.",
+      "dst": ""
+    },
+    {
+      "label": "11001_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "11002",
+      "src": "From here, your camera feed will be\ndisplayed on the game screen.",
+      "dst": ""
+    },
+    {
+      "label": "11002_a",
+      "src": "Next.",
+      "dst": ""
+    },
+    {
+      "label": "11003",
+      "src": "You can change the camera view by\npressing  and adjusting it in\nGameChat. If you don't want to share\nyour feed, turn the{TAG:0e000000030002000100} camera off{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "11003_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "11004",
+      "src": "If you don't want to share your feed,\nturn the{TAG:0e000000030002000100} camera off{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "11004_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "11005",
+      "src": "Press  to start GameChat.",
+      "dst": ""
+    },
+    {
+      "label": "11005_a",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "11101",
+      "src": "But you're in this room right now!",
+      "dst": ""
+    },
+    {
+      "label": "11101_a",
+      "src": "Close.",
+      "dst": ""
+    },
+    {
+      "label": "11201",
+      "src": "{TAG:0e000000030002000000}Handy Construction Skills{TAG:0e00000003000200ffff}{TAG:0e00000004000000}{TAG:0e000000030002000100}Facing Cardinal Directions{TAG:0e00000003000200ffff}\nOutside, press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to face the nearest\ndirection—up, down, left, or right.{TAG:0e00000004000000}{TAG:0e000000030002000100}Walking without Turning\n{TAG:0e00000003000200ffff}Hold {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} and tilt {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to move without\nchanging the direction you're facing.{TAG:0e00000004000000}{TAG:0e000000030002000100}Using Tools{TAG:0e00000003000200ffff}\nPress {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} while you're holding {TAG:0e000000030002000100}\n{TAG:0e00000003000200ffff}to use the tool in your hands.{TAG:0e00000004000000}{TAG:0e000000030002000100}Streamlining Construction{TAG:0e00000003000200ffff}\nNow put it all together! Hold {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} and\nmove with {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, then press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to use\ntools. You'll finish projects in no time!",
+      "dst": ""
+    }
+  ]
+}

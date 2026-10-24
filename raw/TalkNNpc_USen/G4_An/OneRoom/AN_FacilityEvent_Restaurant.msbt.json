@@ -1,0 +1,136 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/OneRoom/AN_FacilityEvent_Restaurant.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000d00040000cd0000}With enough of that spice, maybe I'll\nget the color I'm after{TAG:0e006e0000000000} {TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}What's up?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "{TAG:0e0028000000040000cd0000}What're you doing?",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "{TAG:0e0028000000040000cd0000}You look busy.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002000040000cd0000}Oh, hey.{TAG:0e000a0002000000} What're you doin' here?{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}Need something, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "{TAG:0e0028000000040000cd0000}What're you doing?",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "{TAG:0e0028000000040000cd0000}You look busy.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000d00040000cd0000}Definitely should've rinsed that bowl\nfirst.{TAG:0e000a0002000000} Ah well{TAG:0e006e0000000000} {TAG:0e0014000200020006cd}{TAG:0e0028002500040000cd0000}Oh, hey.{TAG:0e000a0002000000} What's up?",
+      "dst": ""
+    },
+    {
+      "label": "103_a",
+      "src": "{TAG:0e0028000000040000cd0000}What're you doing?",
+      "dst": ""
+    },
+    {
+      "label": "103_b",
+      "src": "{TAG:0e0028000000040000cd0000}You look busy.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028002900040000cd0000}Oh, this?{TAG:0e000a0002000000} I'm just trying out a new\n{TAG:0e007d00000002000000} recipe.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002200040000cd0000}Wanna know how to make it?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}I'll give\nyou the recipe.{TAG:0e000a0002000000} It's a cinch to make\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "105_a",
+      "src": "Teach me!",
+      "dst": ""
+    },
+    {
+      "label": "105_b",
+      "src": "Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000700040000cd0000}Right on!{TAG:0e000a0002000000} Here, it's all written down.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028000000040000cd0000}Trust me, it's super straightforward.{TAG:0e000a0002000000}\nLike, I'd barely glanced at the recipe\nand off I went, {TAG:0e006e0005000000}.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Enjoy!",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028001200040000cd0000}Yeah, kinda.{TAG:0e000a0002000000} I'm trying to figure out\nhow to make this look better than it\ntastes.{TAG:0e000a0002000000} 'Cause yikes, {TAG:0e006e0006000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028002000040000cd0000}You sure?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Well, I oughta get back\nto work.{TAG:0e000a0002000000} I got folks waiting for chow,\n{TAG:0e006e0005000000}.{TAG:0e000a0001000000} See ya around!",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028000500040000cd0000}And that look on your face says\nyou already know how to make\n{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "110_a",
+      "src": "{TAG:0e0028002500040001cd0000}Yes, I do!",
+      "dst": ""
+    },
+    {
+      "label": "110_b",
+      "src": "{TAG:0e0028002500040001cd0000}Yep.",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028003700040000cd0000}Yeah, I kinda figured.{TAG:0e000a0002000000} You're smart\nlike that.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028002900040000cd0000}Well, maybe you can share the recipe\nwith someone who doesn't know it.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}You might make someone's day!",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028001c00040000cd0000}Hold up!{TAG:0e000a0001000000} What's up with the full\npockets?{TAG:0e000a0002000000} Like, how are you even\nwalking, {TAG:0e006e0006000000}?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Know what? Doesn't matter. Go make\nsome room and come back, OK?",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028003600040000cd0000}Anyway I've got big,{TAG:0e000a0001000000} important chef\nstuff I still gotta do.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}See you later!",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028002600040000cd0000}Any chance you're back for this\n{TAG:0e007d00000002000000} recipe?",
+      "dst": ""
+    }
+  ]
+}

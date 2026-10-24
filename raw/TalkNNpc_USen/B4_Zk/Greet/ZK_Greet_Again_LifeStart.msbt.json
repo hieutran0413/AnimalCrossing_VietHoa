@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Greet/ZK_Greet_Again_LifeStart.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002200040000cd0000}Heya! {TAG:0e000a0002000000}You got something for me?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}Yo! You wanna chat? {TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}I don't\nblame you.{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002800040000cd0000}Looking for a rap session with\n{TAG:0e006e000a000000}, are you?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000500040000cd0000}Alright, you got my attention.{TAG:0e000a0002000000}\nWhat's up?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000500040000cd0000}What's up with you?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

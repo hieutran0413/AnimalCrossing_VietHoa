@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/GreetV/KO_GreetV_Again2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Heya, kiddo.{TAG:0e000a0002000000} Whaddaya want now?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Hey, so...{TAG:0e000a0002000000}{TAG:0e0028002000040000cd0000}what's up now?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}You again!{TAG:0e000a0002000000} Eh{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}need somethin'?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Greet/ZK_Greet_House3.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000500040000cd0000}Yo, do you wanna move in or what?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}Wow, you're really proactive today!{TAG:0e000a0002000000}\nDisrupting the old-fashioned\nhospitality model. {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}I like it!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}Yo, {TAG:0e006e0003000000}! {TAG:0e000a0002000000}When I said\n\"mi casa es su casa,\" you really\ntook it to heart, {TAG:0e006e0005000000}!{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

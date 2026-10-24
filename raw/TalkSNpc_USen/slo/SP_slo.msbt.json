@@ -1,0 +1,776 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "slo/SP_slo.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}I'd be happy to know{TAG:0e000a0001000000} what I can do\n{TAG:0e000a0002000000}for you today.",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "I'm here to shop!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Let's talk weeds!",
+      "dst": ""
+    },
+    {
+      "label": "004_c",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000200040002cd0000}I'm so happy to {TAG:0e000a0001000000}see you again!{TAG:0e000a0002000000}\n{TAG:0e0028002600040002cd0000}What can I do for you?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "I'm here to shop!",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "Let's talk weeds!",
+      "dst": ""
+    },
+    {
+      "label": "005_c",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028003400040000cd0000}Oh, yes.{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} I'd love to introduce you to\nall the little seeds and starts I've got\nwith me today!{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "You gotta do{TAG:0e000a0001000000} what makes you happy.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}I'll be here if you need me.{TAG:0e0028002400040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000700040000cd0000}That {TAG:0e000a0002000000}is the perfect choice!{TAG:0e000a00000002003c00} {TAG:0e0028000000040000cd0000}Oh, {TAG:0e000a0001000000}{TAG:0e0028003400040000cd0000}I just\nwish you had room in your pockets\nso you could take it home.\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}But at least I know we'll be seeing\neach other again{TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000} when you do!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000700040000cd0000}Aw, {TAG:0e000a0002000000}thank you!{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "If you've got weeds,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} I'm buying!{TAG:0e000a00000002003c00}\n{TAG:0e0028002500040000cd0000}{TAG:0e005a001a0002000200} a clump.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "Huh{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003400040000cd0000} I think your weeds must've\nsprouted off to another garden,\n{TAG:0e006e0001000000}.{TAG:0e000a0003000000} I don't see 'em.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}And I can't buy {TAG:0e000a0002000000}what you don't have.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000d00040000cd0000}If I'm counting right,{TAG:0e000a0002000000} you've got\n{TAG:0e005a00060002000300} {TAG:0e00320008002a0000030c0063006c0075006d00700073000a0063006c0075006d0070000c0063006c0075006d0070007300} of weeds{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Hmm{TAG:0e006e0000000000}{TAG:0e000a0003000000}\nWhich would be{TAG:0e006e0000000000}\n{TAG:0e0028002000040000cd0000}Hmm?{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Oh, yes!{TAG:0e000a0002000000} {TAG:0e005a001a0002000400}.\nSo, uh, {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}can I buy your weeds?",
+      "dst": ""
+    },
+    {
+      "label": "022_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "022_b",
+      "src": "Actually, not right now.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "Ah,{TAG:0e000a0001000000} so it goes.{TAG:0e000a0002000000}{TAG:0e000a00000002003c00} {TAG:0e0028000200040000cd0000}If you change your\nmind,{TAG:0e000a0001000000} I'd be happy to do business\nwith you.{TAG:0e0028002400040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000700040000cd0000}Thank you {TAG:0e000a0002000000}kindly!",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028000700040000cd0000}Thank you {TAG:0e000a0002000000}kindly!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}Your extra Bells\nare happily stashed{TAG:0e000a0002000000} in this bag here.",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "Can I help{TAG:0e000a0001000000}{TAG:0e0028002600040002cd0000} with anything else?",
+      "dst": ""
+    },
+    {
+      "label": "029_a",
+      "src": "Show me your stock!",
+      "dst": ""
+    },
+    {
+      "label": "029_b",
+      "src": "Let's talk weeds!",
+      "dst": ""
+    },
+    {
+      "label": "029_c",
+      "src": "I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028002400040000cd0000}Until next time!",
+      "dst": ""
+    },
+    {
+      "label": "038",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e000a0001000000}{TAG:0e007d00000002000000}!{TAG:0e000a0002000000}\nA perfectly wonderful selection.\n{TAG:0e0028000300040000cd0000}And they're available in bulk.{TAG:0e000a0003000000}\n{TAG:0e0028002600040002cd0000}How many {TAG:0e000a0002000000}would you like?",
+      "dst": ""
+    },
+    {
+      "label": "038_a",
+      "src": "Just 1. ({TAG:0e000000030002000100}{TAG:0e005a000c0002000000}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "038_b",
+      "src": "I'll take 5! ({TAG:0e000000030002000100}{TAG:0e005a000d0002000100}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "038_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "039",
+      "src": "{TAG:0e0028003400040000cd0000}Oh!{TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000} No worries. {TAG:0e000a0002000000}You know what's\nbest for your garden.{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} Is there\nanything else{TAG:0e000a0002000000} I can do for you?",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "{TAG:0e0028000200040000cd0000}Heya, heya!{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} And welcome.{TAG:0e000a00000002003c00}\n{TAG:0e0028002600040000cd0000}What should I call you, friend?",
+      "dst": ""
+    },
+    {
+      "label": "040_a",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "040_b",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0001000000}...",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028003400040000cd0000}Did you say {TAG:0e006e0001000000}?{TAG:0e000a00000002003c00}\n{TAG:0e0028000300040000cd0000}What a happy name.{TAG:0e000a0003000000}\n{TAG:0e0028000700040000cd0000}Oh, yes,{TAG:0e000a0002000000} and I'm {TAG:0e000000030002000300}Leif{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "I heard that my good pal {TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}\nmoved out here,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} so I thought I'd pay\nhim a visit.",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e000000030002000300}{TAG:0e0028003400040000cd0000}Timmy {TAG:0e00000003000200ffff}told me this was a deserted\nisland before you moved here{TAG:0e006e0000000000}{TAG:0e000a00000002003c00}\n{TAG:0e0028000300040000cd0000}What a happy adventure!\n{TAG:0e0028001a00040000cd0000}I bet you were up to your ear holes\nin weeds when you first arrived.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}But the island itself is a blank canvas\nthat you can paint however you like\nwith whatever plants you like.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I hope some of the rare flower seeds,\nshrubs, and produce starts I brought\n{TAG:0e0028003500040000cd0000}will be featured in your masterpiece.",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e000000030002000300}{TAG:0e0028003400040000cd0000}Timmy {TAG:0e00000003000200ffff}told me this was a deserted\nisland before you moved here{TAG:0e006e0000000000}{TAG:0e000a00000002003c00}\n{TAG:0e0028000300040000cd0000}What a happy adventure!\n{TAG:0e0028001a00040000cd0000}I bet you were up to your ear holes\nin weeds when you first arrived.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}But the island itself is a blank canvas\nthat you can paint however you like.{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}I hope some of the rare flower seeds\nand {TAG:0e000000030002000100}shrubs {TAG:0e00000003000200ffff}I brought with me{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000} will be\nfeatured in your final masterpiece.",
+      "dst": ""
+    },
+    {
+      "label": "043_a",
+      "src": "What's a shrub?",
+      "dst": ""
+    },
+    {
+      "label": "043_b",
+      "src": "Me too!",
+      "dst": ""
+    },
+    {
+      "label": "049",
+      "src": "Oh,{TAG:0e000a0001000000} what a happy coincidence. {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}I was\njust thinking to myself that {TAG:0e000000030002000100}shrubs{TAG:0e00000003000200ffff}\nare too often overlooked.\n{TAG:0e0028002500040000cd0000}Shrubs are kinda like little trees.{TAG:0e000a0003000000}{TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}\nOr are they more like flowers,{TAG:0e000a0001000000}\nbut bigger?\n{TAG:0e0028000000040000cd0000}However you see them, what matters{TAG:0e000a0002000000}\nis that they bloom seasonally{TAG:0e000a0001000000}{TAG:0e0028000400040000cd0000} and\nadd something special to a garden.",
+      "dst": ""
+    },
+    {
+      "label": "080",
+      "src": "{TAG:0e0028000200040000cd0000}I recommend lining them up around\nyour house,{TAG:0e000a0002000000} along with flowers,\nof course,{TAG:0e000a0001000000} for the best effect.\n{TAG:0e0028000300040000cd0000}You can't go wrong when you\nsurround yourself with such beauty!",
+      "dst": ""
+    },
+    {
+      "label": "081",
+      "src": "By the way,{TAG:0e000a0001000000} today I'm selling\nthe happiest shrub I know.{TAG:0e000a0003000000}{TAG:0e0028002200040000cd0000}\nThe {TAG:0e000000030002000100}{TAG:0e008c001400020000cd}{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And, lucky for us,{TAG:0e000a0002000000} it's currently in\nseason,{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000} so we don't have to wait to\nappreciate its lovely blossoms.",
+      "dst": ""
+    },
+    {
+      "label": "044",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, {TAG:0e000a0002000000}{TAG:0e006e0001000000}.{TAG:0e000a0003000000} {TAG:0e0028003400040000cd0000}Are you\ninterested in selling weeds?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Yeah,{TAG:0e000a0002000000} I know how it feels to start\npulling weeds and suddenly realize,{TAG:0e000a00000002003c00}\n{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}\"Wow. {TAG:0e000a0002000000}This could take a while.\"",
+      "dst": ""
+    },
+    {
+      "label": "044_a",
+      "src": "Exactly!",
+      "dst": ""
+    },
+    {
+      "label": "044_b",
+      "src": "Huh?",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e0028002500040000cd0000}I had a feeling{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e0028003600040000cd0000}Eh heh{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "{TAG:0e0028000300040000cd0000}But gardening should make you\nhappy, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Which is why I have decided to buy\nweeds from you{TAG:0e000a0002000000}{TAG:0e0028001600040000cd0000} at a very special\nhigh price point.\nAnd{TAG:0e000a0001000000} if you act now,{TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000} I'll {TAG:0e000000030002000100}double{TAG:0e00000003000200ffff} what\nplaces like Nook's Cranny offer.{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}That's {TAG:0e000000030002000100}20 Bells{TAG:0e00000003000200ffff} per clump of weeds.",
+      "dst": ""
+    },
+    {
+      "label": "059",
+      "src": "{TAG:0e0028000000040000cd0000}It's a win-win.{TAG:0e000a0003000000} {TAG:0e0028003400040000cd0000}You get paid for\nall the hard work that goes into\npulling weeds{TAG:0e006e0000000000}\n{TAG:0e0028000300040000cd0000}And I get to spend time hanging\nout in {TAG:0e006e0009000000}'s pristine,{TAG:0e000a0001000000}\nweed-free landscape.",
+      "dst": ""
+    },
+    {
+      "label": "060",
+      "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}can I {TAG:0e000a0001000000}buy your weeds?",
+      "dst": ""
+    },
+    {
+      "label": "060_a",
+      "src": "You sure can!",
+      "dst": ""
+    },
+    {
+      "label": "060_b",
+      "src": "Not right now.",
+      "dst": ""
+    },
+    {
+      "label": "048",
+      "src": "{TAG:0e0028000000040000cd0000}Anyway{TAG:0e006e0000000000}{TAG:0e000a0002000000} Meeting you has been a\ntrue pleasure.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} I hope to see you\nagain soon, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e0028002400040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000},{TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000} have I ever told\nyou{TAG:0e000a0001000000} that you remind me of a\nradiant {TAG:0e0087000200020000cd}?\n{TAG:0e0028003100040000cd0000}Hmm{TAG:0e006e0000000000}{TAG:0e000a0002000000} Although, at this moment,\nI'm getting {TAG:0e00320002000000}{TAG:0e0087000200020001cd} vibe.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The point is,{TAG:0e000a0002000000} you're one of my very\nbest customers,{TAG:0e000a0002000000} and I have a little\nthank-you gift for you.\n{TAG:0e0028000700040000cd0000}It's a recipe for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}hedge{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028003200040000cd0000}I'd be so happy{TAG:0e000a0002000000} if you were to use\nit{TAG:0e000a0001000000} in your own gardening pursuits.",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028001b00040002cd0000}I almost forgot, {TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000300040000cd0000}I've been waiting to give you\nthis recipe for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}hedge{TAG:0e00000003000200ffff}.\n{TAG:0e0028000600040000cd0000}Now that you can make your own,{TAG:0e000a0002000000}\nI hope you'll use the Bells from your\nhedge fund{TAG:0e000a0001000000} to buy more flowers.",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "Oh!{TAG:0e000a0001000000}{TAG:0e0028002000040000cd0000} Your pockets are already full{TAG:0e000a0001000000} to\nthe brim, my friend.{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Let's chat again\nwhen you've got more space.",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "{TAG:0e0028002000040000cd0000}Oh no!{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000} It looks like the shop{TAG:0e000a0001000000} is\nalready closed for the day.{TAG:0e000a0003000000}\n{TAG:0e0028000e00040002cd0000}And after you came all this way{TAG:0e006e0000000000}\n{TAG:0e0028003400040000cd0000}Well,{TAG:0e000a0002000000} if you come back another time,{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}I'll be extra happy to help you!",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you!{TAG:0e000a0002000000}{TAG:0e0028003400040000cd0000} Oh my{TAG:0e006e0000000000}{TAG:0e000a00000002003c00} You don't{TAG:0e000a0001000000} have\nenough money right now.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}But I'm sure you will have spare Bells\nto spend soon.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} And I look forward\nto seeing you then.",
+      "dst": ""
+    },
+    {
+      "label": "056",
+      "src": "{TAG:0e0028002600040002cd0000}Is there anything else{TAG:0e000a0001000000} I can do for\nyou,{TAG:0e000a0001000000} my friend?{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "057",
+      "src": "Oh!{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} Hello!{TAG:0e000a00000002003c00} {TAG:0e0028000300040000cd0000}Isn't this the most\nperfect day to shop for flowers?",
+      "dst": ""
+    },
+    {
+      "label": "058",
+      "src": "{TAG:0e0028001b00040000cd0000}And shrubs too!{TAG:0e000a00000002003c00} {TAG:0e0028000600040000cd0000}You're so lucky,{TAG:0e000a0002000000}\nbecause today I'm selling the\n{TAG:0e0028000400040000cd0000}beloved{TAG:0e000a0001000000} {TAG:0e000000030002000100}{TAG:0e008c001400020000cd}{TAG:0e00000003000200ffff}.\n{TAG:0e0028000000040000cd0000}This is the time of year when it looks\nits very best,{TAG:0e000a0002000000} so plant this little\nfriend soon {TAG:0e000a0001000000}{TAG:0e0028000300040000cd0000}while it's in season.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh, yes! {TAG:0e000a0001000000}I have some happy news to\nshare with you.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Since October and Halloween are\nsuch close friends,{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}I decided to start\nselling {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pumpkin starts{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028003100040000cd0000}Just a few days after planting my\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pumpkin starts{TAG:0e00000003000200ffff},{TAG:0e000a0001000000} you'll have cheerful\npumpkins eager to be picked.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}And watering your pumpkins makes\nthem much happier.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Happy pumpkins\nmeans even more to harvest!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Pumpkins aren't like other produce.{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}Sometimes they get so excited about\ngrowing that their color changes!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}There are four colors—{TAG:0e000000030002000100}orange{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}green{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}yellow{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}white{TAG:0e00000003000200ffff}—and you won't\nknow which color it is until it grows.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000000040000cd0000}Pumpkins are so much fun.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}I sure\nhope you'll try raising some!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000200040000cd0000}I'm doing a {TAG:0e000000030002000100}special in October{TAG:0e00000003000200ffff}.{TAG:0e000a0001000000} For\n{TAG:0e000000030002000100}{TAG:0e005a00150002000000} each{TAG:0e00000003000200ffff}, you can grow your\nown {TAG:0e007d00000002000002}.",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028002500040000cd0000}I can sell them to you individually or\nin bulk.{TAG:0e000a0002000000} So,{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}would you like to care for\n{TAG:0e00320002000000}{TAG:0e007d00000002000002}?",
+      "dst": ""
+    },
+    {
+      "label": "106_a",
+      "src": "Just 1. ({TAG:0e000000030002000100}{TAG:0e005a000c0002000000}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "106_b",
+      "src": "I'll take 5! ({TAG:0e000000030002000100}{TAG:0e005a000d0002000100}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "106_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh, yes! {TAG:0e000a0001000000}I have some happy news\nto share with you.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Since October and Halloween are\nsuch close friends,{TAG:0e000a0001000000} {TAG:0e0028000700040000cd0000}{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pumpkin starts\n{TAG:0e00000003000200ffff}are on sale for half off!",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028000700040000cd0000}Oh, yes!{TAG:0e000a0002000000} I also brought some\nwonderful little {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pumpkin starts\n{TAG:0e00000003000200ffff}that I'd love to sell you.",
+      "dst": ""
+    },
+    {
+      "label": "108_01",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh!{TAG:0e000a0002000000} I also have something new with\nme.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}I brought a couple of wonderful\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}pumpkin starts {TAG:0e00000003000200ffff}I'd love to sell you.",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028000600040000cd0000}And since October and Halloween\nare such close friends, {TAG:0e000a0001000000}they're on\nsale for half off!",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028000000040000cd0000}Pumpkins are so much fun.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}I sure\nhope you'll try raising some!",
+      "dst": ""
+    },
+    {
+      "label": "155",
+      "src": "{TAG:0e0028002200040000cd0000}Well, hello!{TAG:0e000a0002000000} It sure is wonderful to\nsee you here on {TAG:0e006e0008000000},\n{TAG:0e006e0001000000}.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}How are you?",
+      "dst": ""
+    },
+    {
+      "label": "157",
+      "src": "{TAG:0e0028002500040000cd0000}I like to come here to sell flowers\nand plants from time to time.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}It's so\nlovely here.",
+      "dst": ""
+    },
+    {
+      "label": "158",
+      "src": "{TAG:0e0028002200040000cd0000}Well, hello!{TAG:0e000a0002000000} It sure was wonderful to\nsee you over on {TAG:0e000000030002000300}Harvey{TAG:0e00000003000200ffff}'s island.",
+      "dst": ""
+    },
+    {
+      "label": "159",
+      "src": "{TAG:0e0028000600040000cd0000}So as you saw, I set up a little shop\non {TAG:0e000000030002000300}Harvey{TAG:0e00000003000200ffff}'s island.{TAG:0e000a0001000000} But don't worry.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll still come here from time to time\nto sell my flowers and plants,{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}just\nlike I did before!",
+      "dst": ""
+    },
+    {
+      "label": "160",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, right, right. From now on,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} I'll be\noffering my weeding service when I\ncome to {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "161",
+      "src": "{TAG:0e0028002900040000cd0000}The price will depend on how many\nweeds are growing here.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Keep that in\nmind when asking for my services.",
+      "dst": ""
+    },
+    {
+      "label": "162",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, right, right. I should explain\nabout my weeding services when\nI'm here on {TAG:0e006e0008000000}.\n{TAG:0e0028002900040000cd0000}The cost of my services will change\nbased on how many weeds are\ngrowing at the time.\n{TAG:0e0028002400040000cd0000}So when you want me to get to work\non them, make sure to schedule me\nfor a time that'll save on costs.",
+      "dst": ""
+    },
+    {
+      "label": "163",
+      "src": "{TAG:0e0028002000040000cd0000}Y'know{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000} I do believe the weeds on\n{TAG:0e006e0008000000} got a bit wild{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "164",
+      "src": "{TAG:0e0028000d00040000cd0000}Do you think it might be tough taking\ncare of so many weeds all on your\nown, {TAG:0e006e0001000000}?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you want, I could pull them for\nyou. It would cost {TAG:0e000000030002000100}70,000 Bells{TAG:0e00000003000200ffff}.\n{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}What do you think?",
+      "dst": ""
+    },
+    {
+      "label": "164_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "164_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "165",
+      "src": "It'll be {TAG:0e005a00170002000000} for one time.",
+      "dst": ""
+    },
+    {
+      "label": "165_a",
+      "src": "{TAG:0e0028002500040000cd0000}Sounds good!",
+      "dst": ""
+    },
+    {
+      "label": "165_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "167",
+      "src": "{TAG:0e0028000200040000cd0000}I'll make everything clean and pretty\ntomorrow—{TAG:0e0028003500040000cd0000}just leave it to me!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}And best of all, every weed I pull will\ngo right into {TAG:0e006e0009000000}'s\nrecycle box.",
+      "dst": ""
+    },
+    {
+      "label": "168",
+      "src": "{TAG:0e0028000600040000cd0000}Oh, OK. If you change your mind,\njust give me a whistle!",
+      "dst": ""
+    },
+    {
+      "label": "169",
+      "src": "{TAG:0e0028000600040000cd0000}A request for my weeding services?",
+      "dst": ""
+    },
+    {
+      "label": "170",
+      "src": "{TAG:0e0028002000040000cd0000}I think things look pretty neat and\ntidy already{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} But if it bothers you,{TAG:0e000a00000002001e00}\nI'll gladly do it {TAG:0e000a0002000000}for {TAG:0e000000030002000100}30,000 Bells{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "170_a",
+      "src": "{TAG:0e0028002500040000cd0000}I'm sold! Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "170_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "171",
+      "src": "{TAG:0e0028000d00040000cd0000}I didn't see all too many weeds while\nwalking around, so{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Let's say I can\ndo it for {TAG:0e000000030002000100}40,000 Bells{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "171_a",
+      "src": "{TAG:0e0028002500040000cd0000}I'm sold! Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "171_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "172",
+      "src": "{TAG:0e0028000d00040000cd0000}Mmm-hmmm{TAG:0e006e0000000000} It looks like you\ndefinitely have some weeds growing\naround here.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} It'll cost {TAG:0e000000030002000100}50,000 Bells{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "172_a",
+      "src": "{TAG:0e0028002500040000cd0000}I'm sold! Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "172_b",
+      "src": "{TAG:0e0028002700040000cd0000}Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "173",
+      "src": "{TAG:0e0028000600040000cd0000}I'd be happy to know{TAG:0e000a0001000000} what I can do\n{TAG:0e000a0002000000}for you today.",
+      "dst": ""
+    },
+    {
+      "label": "173_a",
+      "src": "I'm here to shop!",
+      "dst": ""
+    },
+    {
+      "label": "173_b",
+      "src": "Let's talk weeds!",
+      "dst": ""
+    },
+    {
+      "label": "173_c",
+      "src": "Weeding service...",
+      "dst": ""
+    },
+    {
+      "label": "173_d",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "178",
+      "src": "{TAG:0e0028000200040002cd0000}I'm so happy to {TAG:0e000a0001000000}see you again!{TAG:0e000a0002000000}\n{TAG:0e0028002600040002cd0000}What can I do for you?",
+      "dst": ""
+    },
+    {
+      "label": "178_a",
+      "src": "I'm here to shop!",
+      "dst": ""
+    },
+    {
+      "label": "178_b",
+      "src": "Let's talk weeds!",
+      "dst": ""
+    },
+    {
+      "label": "178_c",
+      "src": "Weeding service...",
+      "dst": ""
+    },
+    {
+      "label": "178_d",
+      "src": "Nothing.",
+      "dst": ""
+    },
+    {
+      "label": "179",
+      "src": "Can I help{TAG:0e000a0001000000}{TAG:0e0028002600040002cd0000} with anything else?",
+      "dst": ""
+    },
+    {
+      "label": "179_a",
+      "src": "Show me your stock!",
+      "dst": ""
+    },
+    {
+      "label": "179_b",
+      "src": "Let's talk weeds!",
+      "dst": ""
+    },
+    {
+      "label": "179_c",
+      "src": "Weeding service...",
+      "dst": ""
+    },
+    {
+      "label": "179_d",
+      "src": "I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "180",
+      "src": "{TAG:0e0028002500040000cd0000}I've been buying weeds from folks\nup until now, but pulling them in the\nfirst place can be pretty tiring work.",
+      "dst": ""
+    },
+    {
+      "label": "180_a",
+      "src": "{TAG:0e0028002500040000cd0000}It can be a real pain.",
+      "dst": ""
+    },
+    {
+      "label": "180_b",
+      "src": "{TAG:0e0028002700040000cd0000}It's not so bad.",
+      "dst": ""
+    },
+    {
+      "label": "183",
+      "src": "{TAG:0e0028002600040000cd0000}Say, what do you do when you have\na lot of weeds on your island?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Even if you're going to sell them,\nyanking them all out of the ground\nis such hard work.",
+      "dst": ""
+    },
+    {
+      "label": "183_a",
+      "src": "{TAG:0e0028002500040000cd0000}It really is.",
+      "dst": ""
+    },
+    {
+      "label": "183_b",
+      "src": "{TAG:0e0028002700040000cd0000}I don't mind it.",
+      "dst": ""
+    },
+    {
+      "label": "186",
+      "src": "{TAG:0e0028000500040000cd0000}I'm so glad you agree{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "187",
+      "src": "{TAG:0e0028002600040000cd0000}Oh, really? But even so, there must\nbe those times when you're just too\nbusy.{TAG:0e000a0002000000}{TAG:0e0028002b00040000cd0000} And your aching back!",
+      "dst": ""
+    },
+    {
+      "label": "188",
+      "src": "{TAG:0e0028001600040000cd0000}That's why I've started a {TAG:0e000000030002000100}weeding\nservice{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000} What I do is I go and pick\nup all the weeds on the island.\nBut collecting them is tiring work{TAG:0e006e0000000000}\n{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}so the cost of this service is a bit\non the high side.",
+      "dst": ""
+    },
+    {
+      "label": "189",
+      "src": "{TAG:0e0028000200040000cd0000}But when you consider that it'll be\ncleaning up your island in one fell\nswoop, it's really worth the cost!\n{TAG:0e0028002900040000cd0000}Plus, every weed I pull goes right\ninto the recycle box, so you can do\nwhatever you want with them.\n{TAG:0e0028002800040000cd0000}After agreeing to my service, your\nisland will have zero weeds by the\nnext day, guaranteed!",
+      "dst": ""
+    },
+    {
+      "label": "193",
+      "src": "{TAG:0e0028002000040000cd0000}Huh? I didn't see many weeds on\nthe island today.{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} Ask again after\nsome more have grown, OK?",
+      "dst": ""
+    },
+    {
+      "label": "193_01",
+      "src": "{TAG:0e0028000200040000cd0000}OK, you got—{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000} Too little money{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} I'll\nbe glad to get to work once you\nhave enough to pay me.",
+      "dst": ""
+    },
+    {
+      "label": "193_02",
+      "src": "{TAG:0e0028002900040000cd0000}There aren't too many weeds on your\nisland right now, so you should save\nyour request for another time.\n{TAG:0e0028002500040000cd0000}But once those little fellas start\ngrowing out of control, give me\na visit, and I'll help you out!",
+      "dst": ""
+    },
+    {
+      "label": "194",
+      "src": "{TAG:0e0028001a00040000cd0000}Wait—what?{TAG:0e000a0002000000} My service has already\nbeen requested today.{TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000} It'll be nice\nand tidy tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "195",
+      "src": "{TAG:0e0028000200040000cd0000}You got it! {TAG:0e000a0003000000}You have a very neat and\ntidy island in your future, friend.",
+      "dst": ""
+    },
+    {
+      "label": "197",
+      "src": "{TAG:0e0028002900040000cd0000}{TAG:0e00320000000400000403cd}Pumpkins come in four colors—\n{TAG:0e000000030002000100}orange{TAG:0e00000003000200ffff},{TAG:0e000000030002000100} green{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}yellow{TAG:0e00000003000200ffff},{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}white{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}But you won't know what color you'll\nget until the {TAG:0e00320000000400000403cd}pumpkins grow.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} What\nan exciting little mystery, huh?",
+      "dst": ""
+    },
+    {
+      "label": "198",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, that's right! In addition to flower\nseeds and shrubs,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} I've started selling\n{TAG:0e000000030002000100}produce starts{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "199",
+      "src": "{TAG:0e0028002500040000cd0000}A few days after you plant some\n{TAG:0e000000030002000100}produce starts{TAG:0e00000003000200ffff}, you'll have produce\nready to be picked!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}They'll grow even if you leave them\nbe after planting, but daily watering\nwill get you more at harvest time.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002500040000cd0000}Similar to pumpkins, your {TAG:0e000000030002000100}produce\nstarts {TAG:0e00000003000200ffff}will grow even if you leave\nthem alone.\n{TAG:0e0028002900040000cd0000}But if you want a big, happy harvest,\ntry watering them daily!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000200040000cd0000}I sell {TAG:0e007d00000002000002}\nindividually or in bulk.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}What do you think?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Just 1. ({TAG:0e000000030002000100}{TAG:0e005a000c0002000000}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "I'll take 5! ({TAG:0e000000030002000100}{TAG:0e005a000d0002000100}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "201_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "In {TAG:0e000000030002000100}October{TAG:0e00000003000200ffff}, a {TAG:0e000000030002000100}special price{TAG:0e00000003000200ffff} is given to\n{TAG:0e007d00000002000002}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}They go on sale for {TAG:0e000000030002000100}{TAG:0e005a00150002000000} each{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000200040000cd0000}I sell {TAG:0e007d00000002000002}\nindividually or in bulk.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}What do you think?",
+      "dst": ""
+    },
+    {
+      "label": "203_a",
+      "src": "Just 1. ({TAG:0e000000030002000100}{TAG:0e005a000c0002000000}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "203_b",
+      "src": "I'll take 5! ({TAG:0e000000030002000100}{TAG:0e005a000d0002000100}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "203_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028002900040000cd0000}When you raise a {TAG:0e000000030002000100}shrub start{TAG:0e00000003000200ffff}, it'll\nflower once it's in season.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You could put a few starts around\nyour home and plant flowers\nby them.{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}Then you'd have a lovely garden.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "Right now, the {TAG:0e000000030002000100}{TAG:0e008c001400020000cd}{TAG:0e00000003000200ffff} is in\nseason,{TAG:0e000a0001000000} {TAG:0e0028002400040000cd0000}so it's a perfect time\nto plant some.",
+      "dst": ""
+    },
+    {
+      "label": "302_01",
+      "src": "Right now, both the {TAG:0e000000030002000100}{TAG:0e008c001400020000cd}{TAG:0e00000003000200ffff} and\nthe {TAG:0e000000030002000100}plumeria{TAG:0e00000003000200ffff} are in season,{TAG:0e000a0001000000} {TAG:0e0028002400040000cd0000}so\nit's a great time to plant some.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028000000040000cd0000}I sell {TAG:0e007d00000002000002} in\nbulk, by the way.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Would\nyou like to raise a few?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "Just 1. ({TAG:0e000000030002000100}{TAG:0e005a000c0002000000}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "I'll take 5! ({TAG:0e000000030002000100}{TAG:0e005a000d0002000100}{TAG:0e00000003000200ffff})",
+      "dst": ""
+    },
+    {
+      "label": "303_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "Today, {TAG:0e0028002500040000cd0000}I'd like to recommend the\nlovely {TAG:0e000000030002000100}{TAG:0e008c001400020000cd}{TAG:0e00000003000200ffff} and the {TAG:0e000000030002000100}plumeria{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Right now they're both in season,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so I hope you'll try raising a few.",
+      "dst": ""
+    },
+    {
+      "label": "400",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Ah, right, right.{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} About my weeding\nservice{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I lowered the price{TAG:0e0028000700040000cd0000} to make it more\naccessible for everyone.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I can take care of the weeds even if\nthere aren't that many sprouting up\naround the island.{TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000} Just ask.",
+      "dst": ""
+    }
+  ]
+}

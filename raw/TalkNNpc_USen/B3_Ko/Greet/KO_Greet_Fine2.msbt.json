@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Greet/KO_Greet_Fine2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0001000000}Hey!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Well now, {TAG:0e000a0001000000}how ya doin', kiddo?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000600040000cd0000}Hey, {TAG:0e000a0001000000}how's it goin', {TAG:0e006e0005000000}?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002000040000cd0000}Hey, how's it goin'?{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Lookin' sharp, kiddo.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000600040000cd0000}Always a pleasure to see ya.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

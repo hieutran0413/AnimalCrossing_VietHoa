@@ -1,0 +1,221 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "doc/SP_doc_53_Wherearen.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "101",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e00320004000000}{TAG:0e0087000500020000cd} is standing by.{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}\nWhat is your flight plan,\n{TAG:0e00320004000000}{TAG:0e0087000500020001cd}?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "I want to go back.",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "Nothing right now.",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e00320004000000}{TAG:0e0087000500020000cd} is standing by.{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}\nWhat is your flight plan,\n{TAG:0e00320004000000}{TAG:0e0087000500020001cd}?",
+      "dst": ""
+    },
+    {
+      "label": "101_01_a",
+      "src": "I want to go back.",
+      "dst": ""
+    },
+    {
+      "label": "101_01_b",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "101_01_c",
+      "src": "Nothing right now.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002400040000cd0000}You want to go back to\n{TAG:0e006e0009000000}? Is that right?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "That's right!",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028002800040000cd0000}{TAG:0e000a0002000000}Roger that.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Let's fly!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028003900040000cd0000}That's affirmative.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Just let me know\nwhen you're ready for liftoff.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002000040000cd0000}Dancing, huh?{TAG:0e000a0004000000}{TAG:0e0028003600040000cd0000} I believe I have\nclearance for that!{TAG:0e000a0001000000} Let's fly!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028002500040000cd0000}This is {TAG:0e000000030002000300}Wilbur{TAG:0e00000003000200ffff}, over!{TAG:0e000a0002000000} What's your\nflight plan?{TAG:0e00000004000000}Doing some roommate recon, huh?{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}Good hunting out there, eagle-eye!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e0028002500040000cd0000}Word is you're putting in plenty of\novertime on this little side project.\n{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Best of luck to you!",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "If you're looking for {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}'s shop,\nit's just north of here.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Careful out\nthere, OK?",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e00320004000000}{TAG:0e0087000500020000cd} is standing by.{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}\nWhat is your flight plan,\n{TAG:0e00320004000000}{TAG:0e0087000500020001cd}?",
+      "dst": ""
+    },
+    {
+      "label": "300_a",
+      "src": "I want to go back.",
+      "dst": ""
+    },
+    {
+      "label": "300_b",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "300_c",
+      "src": "Nothing right now.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e00320004000000}{TAG:0e0087000500020000cd} is standing by.{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}\nWhat is your flight plan,\n{TAG:0e00320004000000}{TAG:0e0087000500020001cd}?",
+      "dst": ""
+    },
+    {
+      "label": "301_a",
+      "src": "I want to go back.",
+      "dst": ""
+    },
+    {
+      "label": "301_b",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "301_c",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "301_d",
+      "src": "Nothing right now.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000600040000cd0000}Harv's Island?{TAG:0e000a00000002002800}\n{TAG:0e002d000300040000cd0000}{TAG:0e000a0002000000}Roger that, good buddy!{TAG:0e000a00000002003200}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "I can set you up right now, but are\nyou ready?{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} All packed and stuff?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "Time for takeoff!",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "Actually, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e0028002800040000cd0000}{TAG:0e000a0002000000}Roger!{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}Let's pack snacks\nand make tracks.",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "Sorry—{TAG:0e0028002700040000cd0000}that's a nega-ton negatory\nright now. {TAG:0e000a0002000000}Can't send flights that\nway because of{TAG:0e006e0000000000}{TAG:0e0028003a00040000cd0000}classified stuff.\n{TAG:0e0028002500040000cd0000}Regs say you'll need to pop back\nhome, then catch another flight\nfrom {TAG:0e00320004000000}{TAG:0e006e0009000000} Airport.",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, right!{TAG:0e000a0001000000} {TAG:0e0028003a00040000cd0000}I'm supposed to mention\nthat we've expanded our little\noperation.{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Now we've got direct flights to\n{TAG:0e000000030002000100}Harvey's Island{TAG:0e00000003000200ffff}, {TAG:0e0028000000040000cd0000}which should\nreduce your turbulence a bit.\nOh, and thanks for choosing Dodo\nAirlines{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000}where it, {TAG:0e000a0001000000}uh, {TAG:0e000a0001000000}doesn't take\nwings to take wing.",
+      "dst": ""
+    },
+    {
+      "label": "307",
+      "src": "{TAG:0e0028000000040000cd0000}Alright, so{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}what would you\nlike to do?",
+      "dst": ""
+    },
+    {
+      "label": "307_a",
+      "src": "I want to go back.",
+      "dst": ""
+    },
+    {
+      "label": "307_b",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "307_c",
+      "src": "Nothing right now.",
+      "dst": ""
+    },
+    {
+      "label": "308",
+      "src": "{TAG:0e0028000000040000cd0000}Alright, so{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}what would you\nlike to do?",
+      "dst": ""
+    },
+    {
+      "label": "308_a",
+      "src": "I want to go back.",
+      "dst": ""
+    },
+    {
+      "label": "308_b",
+      "src": "Visit Harv's Island.",
+      "dst": ""
+    },
+    {
+      "label": "308_c",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "308_d",
+      "src": "Nothing right now.",
+      "dst": ""
+    }
+  ]
+}

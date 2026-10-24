@@ -1,0 +1,411 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/Approach/OT_ApproachC_Sell.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Sorry to trouble you, my dear,{TAG:0e000a0002000000}\n{TAG:0e0028003700040000cd0000}but would you like to purchase my\n{TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e0028000000040000cd0000}How much is it?",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}, I don't suppose {TAG:0e000a0002000000}\n{TAG:0e0028003700040000cd0000}you'd like to buy my lovely\n{TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "{TAG:0e0028000000040000cd0000}How much?",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Not really.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh!{TAG:0e000a00000002000d00} Perfect timing!{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000} So, I've been\nreorganizing my place and selling\nthe things I no longer need{TAG:0e006e0000000000}\n{TAG:0e0028002700040000cd0000}But it's not going quite as planned.{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}\nI still have four things I need to\nfind a new home for.\n{TAG:0e0028003800040000cd0000}I wonder, might you be interested\nin helping me out?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028000000040000cd0000}How can I help?",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "I'm pretty busy.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002700040000cd0000}Oh, {TAG:0e006e0003000000}.{TAG:0e000a00000002000d00} I hope you\ncan help me.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I was reading this magazine about\n{TAG:0e0087000800020000cd} and decided to\nenter their monthly sweepstakes{TAG:0e006e0000000000}\n{TAG:0e0028000000040000cd0000}Well, the next thing I know, {TAG:0e0028001a00040000cd0000}I've won\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!{TAG:0e000a00000002002300}\n{TAG:0e0028001400040000cd0000}You can imagine my surprise!\n{TAG:0e0028000600040000cd0000}Anyhoo, I would be over the moon\nexcept{TAG:0e006e0000000000}{TAG:0e000a00000002000d00}{TAG:0e0028001200040000cd0000}I just bought the EXACT\nsame thing not long ago!\n{TAG:0e0028003200040000cd0000}Well, I'm sure you can see where\nI'm going with this{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Might you be\ninterested in buying it off me?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028000000040000cd0000}For how much?",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Er...sorry, but no.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028003900040000cd0000}Oh{TAG:0e006e0000000000}{TAG:0e000a00000002000d00} I see.{TAG:0e000a0002000000} Well then, I'll ask around.{TAG:0e000a0002000000}\n{TAG:0e0028003500040000cd0000}I'm sure someone else will want it,\n{TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh popcorn!{TAG:0e000a0002000000} That didn't work.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Well, perhaps I'll talk you into\nit later, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028002700040000cd0000}Too busy for a fabulous deal, eh?{TAG:0e000a00000002000d00}\nWell, you're missing out. {TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}No matter,{TAG:0e000a00000002000d00}\nsomeone else WILL be interested.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028001200040000cd0000}Oh, fine. I understand, {TAG:0e006e0006000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}I'll just have to keep looking for\nanother victim.{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000} Er{TAG:0e006e0000000000}customer.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000300040000cd0000}Ah yes,{TAG:0e000a0001000000} wonderful!{TAG:0e000a00000002002800} {TAG:0e0028003a00040000cd0000}Er,{TAG:0e000a0001000000} say,\ndarling{TAG:0e006e0000000000}{TAG:0e000a0002000000}you don't seem to\nhave enough Bells.\n{TAG:0e0028000c00040000cd0000}I'm sorry I pressed you when money\nis tight. {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}I've been there myself,\nyou know.\n{TAG:0e0028000600040000cd0000}Perhaps another time, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, wonderful!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}What would you say\nto {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}{TAG:0e005a00150002000200}?",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "I'd say yes!",
+      "dst": ""
+    },
+    {
+      "label": "100_b",
+      "src": "I'd say no.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028001500040000cd0000}You're delightful!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002500040000cd0000}Knowing you'll take good care of\nmy {TAG:0e007d00000002000000}{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}warms my heart, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000} In that case,{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} allow me to\ngive it to you for free.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} I really must\nget rid of a few things.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028002200040000cd0000}And if you can find a use for my\n{TAG:0e007d00000002000000},{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}well,\nthat's even better, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, I see{TAG:0e006e0000000000}{TAG:0e000a0002000000} Alright then, I'll ask\naround.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} I'm sure somebody will\nwant to make a deal, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002200040000cd0000}Oh!{TAG:0e000a0002000000} Perfect!{TAG:0e000a0003000000} How would you feel\nabout{TAG:0e006e0000000000}{TAG:0e005a00150002000400}?",
+      "dst": ""
+    },
+    {
+      "label": "200_a",
+      "src": "I'd feel ripped off.",
+      "dst": ""
+    },
+    {
+      "label": "200_b",
+      "src": "I'd feel pretty good.",
+      "dst": ""
+    },
+    {
+      "label": "200_c",
+      "src": "I'd feel...buh-bye.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028001400040000cd0000}Haha! {TAG:0e000a0001000000}I see, I see.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} You want to\nhaggle, eh?{TAG:0e000a0002000000} Well then, {TAG:0e005a00150002000200}!",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Deal!",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "Hmmmmmm...",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028001b00040000cd0000}Alright! We have a deal!{TAG:0e000a00000002002300} {TAG:0e0028000200040000cd0000}It's been a\npleasure doing business with you,\n{TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028002500040000cd0000}And I do hope your purchase of my\n{TAG:0e007d00000002000000} makes\nyou as happy as it makes me!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh dear{TAG:0e006e0000000000} I lost you, didn't I?{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Well, perhaps you'll change your\nmind later, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000d00040000cd0000}OK, OK{TAG:0e006e0000000000}{TAG:0e000a0003000000} Then,{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}{TAG:0e005a00150002000100}?{TAG:0e000a0002000000}\nThat's my final offer.",
+      "dst": ""
+    },
+    {
+      "label": "205_a",
+      "src": "Sold!",
+      "dst": ""
+    },
+    {
+      "label": "205_b",
+      "src": "FINAL final?",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028001300040000cd0000}Oh dear.{TAG:0e000a0002000000} I'm sorry,{TAG:0e000a00000002000d00}{TAG:0e0028002700040000cd0000} but that really is\nas low as I can go, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028003700040000cd0000}I had no idea you were such a savvy\nnegotiator, {TAG:0e006e0003000000}{TAG:0e006e0000000000}{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}OK, OK—{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}{TAG:0e005a00150002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "207_a",
+      "src": "We have a deal.",
+      "dst": ""
+    },
+    {
+      "label": "207_b",
+      "src": "I'd better not.",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028000200040000cd0000}Superb! I knew we'd come\nto an understanding.",
+      "dst": ""
+    },
+    {
+      "label": "209",
+      "src": "{TAG:0e0028003700040000cd0000}But goodness, {TAG:0e006e0003000000},\nyou DO drive a hard bargain,\n{TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "210",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh{TAG:0e006e0000000000} Well then, {TAG:0e006e0005000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}I suppose I'll just have to make\nthe sale some other time.",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028000200040000cd0000}Aren't you lovely!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well, {TAG:0e000a0001000000}you can start by buying\nmy {TAG:0e007d00000002000000} for\n{TAG:0e005a00150002000100}, {TAG:0e000a0002000000}if you don't mind{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "300_a",
+      "src": "Sure thing!",
+      "dst": ""
+    },
+    {
+      "label": "300_b",
+      "src": "I would mind.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028001500040000cd0000}Perfect! I knew I could count on you!",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028002500040000cd0000}Thanks to you, my home will be one\nstep closer to organized!{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Very much\nappreciated, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028002500040000cd0000}I see, I see.{TAG:0e000a0002000000} Well then, {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}how about\n{TAG:0e00320002000000}{TAG:0e007d00000002000000} for\n{TAG:0e005a00150002000100}?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} It's a bargain!",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "I'll take that bargain!",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "Try again.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e0028000d00040000cd0000}Well then,{TAG:0e000a0001000000} let's see{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}How about {TAG:0e000a0002000000}{TAG:0e005a00150002000100} for {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "304_a",
+      "src": "Sounds good.",
+      "dst": ""
+    },
+    {
+      "label": "304_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e0028003800040000cd0000}Oh my, {TAG:0e000a0002000000}well, this is my last offer{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e00320002000000}{TAG:0e0028000000040000cd0000}{TAG:0e007d00000002000000}{TAG:0e000a0002000000}\nfor {TAG:0e0028002600040000cd0000}{TAG:0e005a00150002000100}? Please?",
+      "dst": ""
+    },
+    {
+      "label": "305_a",
+      "src": "Now we're talking!",
+      "dst": ""
+    },
+    {
+      "label": "305_b",
+      "src": "Uh, sorry...",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e0028000b00040000cd0000}I see{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Well,{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000} I suppose I'll just have\nto see if anyone else is interested,\n{TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "400",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, I'm so glad you're interested!{TAG:0e000a0003000000}\n{TAG:0e0028000000040000cd0000}Alright then,{TAG:0e000a0002000000} how about {TAG:0e0028002600040000cd0000}{TAG:0e005a00150002000300}?",
+      "dst": ""
+    },
+    {
+      "label": "400_a",
+      "src": "Sounds good!",
+      "dst": ""
+    },
+    {
+      "label": "400_b",
+      "src": "{TAG:0e0028000000040000cd0000}A little lower.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028001500040000cd0000}Wonderful! Thank you!{TAG:0e000a00000002000d00} I'm just sure\nyou made a choice you won't regret!",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "And {TAG:0e006e0005000000}, {TAG:0e0028000200040000cd0000}I must say that\nwas a lovely way to make a bit of\nspending money.",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e0028000d00040000cd0000}OK{TAG:0e006e0000000000}{TAG:0e000a00000002000d00}how about {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}{TAG:0e005a00150002000200}?",
+      "dst": ""
+    },
+    {
+      "label": "403_a",
+      "src": "I can do that.",
+      "dst": ""
+    },
+    {
+      "label": "403_b",
+      "src": "{TAG:0e0028000000040000cd0000}Lower!",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0028000d00040000cd0000}Alright, alright{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028002600040000cd0000}Surely {TAG:0e005a00150002000100}\nis low enough?",
+      "dst": ""
+    },
+    {
+      "label": "404_a",
+      "src": "Yeah, that works.",
+      "dst": ""
+    },
+    {
+      "label": "404_b",
+      "src": "{TAG:0e0028000000040000cd0000}No! Lower!",
+      "dst": ""
+    },
+    {
+      "label": "405",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmmmmm{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028003900040000cd0000}Fine, but this is as\nlow as I can go{TAG:0e006e0000000000} {TAG:0e005a00150002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "405_a",
+      "src": "We have a deal!",
+      "dst": ""
+    },
+    {
+      "label": "405_b",
+      "src": "Not low enough...",
+      "dst": ""
+    },
+    {
+      "label": "406",
+      "src": "{TAG:0e0028000700040000cd0000}Whew! {TAG:0e000a00000002000d00}I was getting nervous there\nfor a moment.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} Thank goodness we\nwere able to come to an agreement.",
+      "dst": ""
+    },
+    {
+      "label": "407",
+      "src": "{TAG:0e0028001500040000cd0000}Though {TAG:0e006e0005000000}, it is rather\nfun wheeling and dealing like\nthat, isn't it?",
+      "dst": ""
+    },
+    {
+      "label": "408",
+      "src": "{TAG:0e0028000b00040000cd0000}That's a shame{TAG:0e006e0000000000}{TAG:0e000a00000002000d00} Perhaps I can get\nsomeone else to buy it.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} It's been\nfun haggling with you, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "409",
+      "src": "{TAG:0e0028003800040000cd0000}Mmm, I don't think{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e0028002700040000cd0000}no, sorry,\nthat's as low as I can go.{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Oh, well.{TAG:0e000a0001000000}\n{TAG:0e0028000600040000cd0000}Maybe next time, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "410",
+      "src": "{TAG:0e0028002700040000cd0000}No, I'm sorry.{TAG:0e000a00000002000d00} That's really the best\nI can do.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} I fear we've reached an\nimpasse, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "411",
+      "src": "{TAG:0e0028002700040000cd0000}Oh no no, {TAG:0e006e0005000000}.{TAG:0e000a00000002000d00} That's my\nlimit{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Perhaps I'll have better luck\nanother time.",
+      "dst": ""
+    }
+  ]
+}

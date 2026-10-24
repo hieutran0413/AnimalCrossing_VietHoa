@@ -1,0 +1,441 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Spot/KO_Spot_Camp_Invite.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}You serious, kiddo? {TAG:0e000a0004000000}{TAG:0e0028000d00040000cd0000}I mean{TAG:0e006e0000000000}maybe{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Alright, done deal. I'm there.\nOr here.{TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000} I'm home!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Just point me at {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}\nand I'll give 'em what for!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003700040000cd0000}I gotta say, it feels pretty good\ngettin' so many invites to move\nhere. {TAG:0e000a0002000000}Alright, you wore me down!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm movin' in!{TAG:0e000a0002000000} Er{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000}that is, {TAG:0e000a0002000000}just\nas soon as I get the OK from\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0028001a00040000cd0000}You serious, kiddo?{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000d00040000cd0000} I mean,\nthe thought of moving here\nreally does ruffle my truffles{TAG:0e006e0000000000}\nBut I gotta pass this time. I don't{TAG:0e0028002700040000cd0000}\nthink my buddies would understand\nif I just deserted 'em, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0006000000}!{TAG:0e000a00000002002800}{TAG:0e0028003200040000cd0000} The idea does make\nme think. But I'm not sure, kiddo.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Sorry, but my roots run too deep.\n{TAG:0e0028002700040000cd0000}I just can't move, so I'll have to\nrespectfully decline.",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "{TAG:0e0028001c00040000cd0000}Huh?! Me? Move to this island?{TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000} Well,\nthanks. But, sorry{TAG:0e006e0000000000}{TAG:0e0028000b00040000cd0000} I've got too\nmany loose ends to tie up.\n{TAG:0e0028002700040000cd0000}Sorry, kiddo. I've got too much going\non to move right now, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e0028001a00040000cd0000}You serious, kiddo?{TAG:0e000a00000002002800} {TAG:0e0028000d00040000cd0000}Hmm{TAG:0e000a0001000000}{TAG:0e006e0000000000}\nThis ain't the kinda move I can\njust rush into all willy-nilly{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028001e00040000cd0000}I know!{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Let's play a game for it!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}You win,{TAG:0e000a0002000000} I'll go ahead and move.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}C'mon,{TAG:0e000a0002000000} it'll be an easy game.{TAG:0e000a00000002002800}\n{TAG:0e0028003600040000cd0000}And it should be a fun way to\nhelp me decide,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201_01_a",
+      "src": "I'm game!",
+      "dst": ""
+    },
+    {
+      "label": "201_01_b",
+      "src": "Forget it.",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa! Didn't think I'd be makin'\na big life decision today{TAG:0e000a0001000000}{TAG:0e006e0000000000} {TAG:0e0028000d00040000cd0000}I gotta\nthink this over.{TAG:0e000a0002000000} Get mentally ready.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Movin' does interest me, but—{TAG:0e000a0002000000}\n{TAG:0e0028001e00040000cd0000}I know!{TAG:0e000a00000002002800} {TAG:0e0028003b00040000cd0000}How 'bout we play a game\nto decide things,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}You win, and I'll move.{TAG:0e000a00000002001e00} How's that?",
+      "dst": ""
+    },
+    {
+      "label": "201_02_a",
+      "src": "I won't lose!",
+      "dst": ""
+    },
+    {
+      "label": "201_02_b",
+      "src": "Nah, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "201_03",
+      "src": "{TAG:0e0028003400040000cd0000}Y'know, the idea of movin' kinda\nruffles my truffles,{TAG:0e000a0002000000} but I can't just\npick up stakes and skedaddle.\n{TAG:0e0028001e00040000cd0000}I got a great idea!{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Let's play a game\nto decide my fate,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e00000004000000}If you win,{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}I'll take it as a sign and\nmove.{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Whaddaya say?{TAG:0e000a0002000000} You in?",
+      "dst": ""
+    },
+    {
+      "label": "201_03_a",
+      "src": "I'm in!",
+      "dst": ""
+    },
+    {
+      "label": "201_03_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028002000040000cd0000}Kitchen gettin' too hot for ya, kiddo?{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}No game, no move, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0028002000040000cd0000}Really? {TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000}Oh well. Maybe some other\ntime, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! No good?{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Well, there's another\ngood idea gone by the wayside.{TAG:0e000a0003000000}\n{TAG:0e0028000000040000cd0000}Maybe another time,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028000200040000cd0000}Yes!{TAG:0e000a0001000000} That's the spirit!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}OK, this is just\na simple card game, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "204_01",
+      "src": "{TAG:0e0028001400040000cd0000}Too bad!{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Looks like that puts\na hold on my movin' here!",
+      "dst": ""
+    },
+    {
+      "label": "204_02",
+      "src": "{TAG:0e0028000200040000cd0000}I win this one!{TAG:0e000a00000002002800} {TAG:0e0028003800040000cd0000}Reckon I won't be\npackin' any boxes up just yet.",
+      "dst": ""
+    },
+    {
+      "label": "204_03",
+      "src": "{TAG:0e0028002500040000cd0000}Looks like you lost this one, huh?{TAG:0e000a00000002002800}\n{TAG:0e0028002900040000cd0000}We'll have to wait till next time{TAG:0e000a0002000000}\nto talk about my movin' here.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "205_01",
+      "src": "{TAG:0e0028002500040000cd0000}That was a real good time!{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Thanks for humorin' me.",
+      "dst": ""
+    },
+    {
+      "label": "205_02",
+      "src": "{TAG:0e0028000600040000cd0000}Turns out bettin' my fate on\na game was kinda thrillin'.{TAG:0e000a00000002002800}\n{TAG:0e0028002700040000cd0000}Won't soon forget this.",
+      "dst": ""
+    },
+    {
+      "label": "205_03",
+      "src": "{TAG:0e0028003400040000cd0000}Not gonna lie,{TAG:0e000a0002000000} I'm a bit disappointed\nthat my movin' here's off the table\nfor now.{TAG:0e000a00000002001e00} {TAG:0e0028002500040000cd0000}But this was a good time.",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "206_01",
+      "src": "{TAG:0e0028000500040000cd0000}Well, I lost.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} But a deal's a deal.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} I'll\ncheck with {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} and see\nif we can't get this move happenin'.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Here goes nothin', {TAG:0e006e0005000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "206_02",
+      "src": "{TAG:0e0028002700040000cd0000}I have no excuses.{TAG:0e000a0002000000} You're the better\nplayer.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Well, just the same, it was a\nlot of fun competin' against you.{TAG:0e000a00000002002800}\nSo{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}Guess my next step's talking\nto {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} about my big\nmove, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "206_03",
+      "src": "Whoa.{TAG:0e0028002700040000cd0000} That was a whuppin'.{TAG:0e0028000700040000cd0000} You're\nreally somethin' else, you know that?{TAG:0e0028000600040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well, nothing to do now but talk to\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} about movin' in.{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Wish me luck, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "207_01",
+      "src": "{TAG:0e0028003600040000cd0000}Not givin' up on me, eh? {TAG:0e000a0002000000}Gahaha!{TAG:0e000a0002000000}\n{TAG:0e0028003400040000cd0000}I appreciate it, kiddo. {TAG:0e000a0002000000}But I can't\nmake a decision on the fly like this.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}Let's leave it up to good old lady\nluck, hm? {TAG:0e000a0002000000}We'll play a game! {TAG:0e000a0002000000}{TAG:0e0028003b00040000cd0000}You\nwin and I'll pack my bags. {TAG:0e000a0002000000}Yeah?",
+      "dst": ""
+    },
+    {
+      "label": "207_01_a",
+      "src": "Let's play!",
+      "dst": ""
+    },
+    {
+      "label": "207_01_b",
+      "src": "Nah, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "207_02",
+      "src": "{TAG:0e0028002000040000cd0000}Hot diggity, I'm in high demand!{TAG:0e000a0002000000}\nDo I need to hire a publicist?{TAG:0e000a0004000000}\n{TAG:0e0028001400040000cd0000}Gahaha! {TAG:0e000a0002000000}I'm just foolin'.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Anyway, let's make it interestin'.{TAG:0e000a0002000000}\nWe'll play a game, and if you win,\nconsider me a new resident. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}OK?",
+      "dst": ""
+    },
+    {
+      "label": "207_02_a",
+      "src": "You're on!",
+      "dst": ""
+    },
+    {
+      "label": "207_02_b",
+      "src": "Nah, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "207_03",
+      "src": "{TAG:0e0028003700040000cd0000}I admire your gumption, kiddo.{TAG:0e000a0002000000}\nAnd your grit. {TAG:0e000a0002000000}And your go-getter\nattitude, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028001f00040000cd0000}But I can't make up my mind! {TAG:0e000a0002000000}We're\ngonna have to leave this to luck.{TAG:0e000a0002000000} {TAG:0e0028001e00040000cd0000}So\nlet's play a game.{TAG:0e000a0002000000} Win, and I'll move.",
+      "dst": ""
+    },
+    {
+      "label": "207_03_a",
+      "src": "Yes! I got this.",
+      "dst": ""
+    },
+    {
+      "label": "207_03_b",
+      "src": "Nah, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "208_01",
+      "src": "{TAG:0e0028002700040000cd0000}Not in the sportin' mood, huh?{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Well,\nsuit yourself. {TAG:0e000a0002000000}I'll be headin' back to\nmy home island, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "208_02",
+      "src": "{TAG:0e0028002000040000cd0000}Nah? {TAG:0e000a0002000000}Well, maybe another time.{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}Catch ya later, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "208_03",
+      "src": "{TAG:0e0028000c00040000cd0000}Not interested, huh? {TAG:0e000a0002000000}Well, it takes\ntwo to tango. {TAG:0e000a00000002002800}{TAG:0e0028002000040000cd0000}Not that we were\ngonna be dancin'! {TAG:0e000a0002000000}Gah, forget it.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000b00040000cd0000}So here's the lowdown, kiddo{TAG:0e006e0000000000}\nI checked in with your {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} folks to see about movin' in.\n{TAG:0e0028000000040000cd0000}And{TAG:0e006e0000000000}{TAG:0e0028002700040000cd0000}it's a no-go. {TAG:0e000a0002000000}There's no more\nspace for anyone to build a house!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Well, I ain't livin' on no beach again!{TAG:0e000a0001000000}\nBeen there, done that. {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Sorry, kiddo.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Now, if someone was thinkin' of\nmovin' out, I could work with that.\n{TAG:0e0028002600040000cd0000}Heard anything, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "302_a",
+      "src": "I have!",
+      "dst": ""
+    },
+    {
+      "label": "302_b",
+      "src": "I haven't.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028000b00040000cd0000}Well, that's that, then. Too bad,\nbut {TAG:0e0028002500040000cd0000}maybe I'll try again some\nother time, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?!{TAG:0e000a00000002001e00} Well, don't just stand there!{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Gimme a name and I'll go talk to\n'em right away,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!\n{TAG:0e0028002900040000cd0000}When I stopped by {TAG:0e000000030002000100}Resident Services\n{TAG:0e00000003000200ffff}earlier,{TAG:0e000a0002000000} it sounded like {TAG:0e0028000600040000cd0000}there might\nbe someone open to movin'{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e0028002600040000cd0000}{TAG:0e0073000100020000cd}, huh? Well, how\n'bout that, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "305_a",
+      "src": "Yep, you heard right.",
+      "dst": ""
+    },
+    {
+      "label": "305_b",
+      "src": "Nope, that's wrong.",
+      "dst": ""
+    },
+    {
+      "label": "305_c",
+      "src": "Actually, forget it.",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e0028002200040000cd0000}Thanks!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} I'll wander over for a chat.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}It'll be a nice chat, so don't worry,\n{TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "307",
+      "src": "{TAG:0e0028003700040000cd0000}Sorry, sorry.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Can you gimme that\nname one more time, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "308",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, really?{TAG:0e000a00000002001e00}{TAG:0e0028000000040000cd0000} I mean, if you say so.{TAG:0e000a00000002002800}\n{TAG:0e0028000500040000cd0000}Seems like a shame and a big waste\nof time, though, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "309",
+      "src": "{TAG:0e0028000600040000cd0000}Yee-haw!{TAG:0e000a00000002001e00} Happy to report success\nwith my {TAG:0e0073000100020000cd} chat!{TAG:0e000a00000002002800}\n{TAG:0e0028001500040000cd0000}Operation Move-In is a GO!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Seems {TAG:0e0073000100020000cd} was\nplannin' on sailin' for distant shores\nsoon anyway,{TAG:0e000a00000002002800} so I can move right in!{TAG:0e000a00000002002800}\n{TAG:0e0028003900040000cd0000}Welp,{TAG:0e000a0001000000} better introduce myself{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}They call me {TAG:0e006e000a000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}You're {TAG:0e006e0003000000}, aren't ya?{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Be seein' you around, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "309_01",
+      "src": "That'll make things easier.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Looks like\n{TAG:0e0073000100020000cd}'s place is empty!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Nothing to it but to move in, I guess.{TAG:0e000a0002000000}\n{TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0001000000}I did introduce myself, right?{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Just in case, {TAG:0e000a0001000000}I'm {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Now if I recollect, {TAG:0e000a0001000000}you like to go by{TAG:0e006e0000000000}\n{TAG:0e006e0003000000}.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}I say that right?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Well, it's a pleasure to be your future\nneighbor. {TAG:0e000a0002000000}I reckon we'll get along\njuuuust fine, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "310",
+      "src": "{TAG:0e0028002000040000cd0000}Hey, what gives?{TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000} You forget who\nyou were thinkin' of, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "310_a",
+      "src": "No, I got it.",
+      "dst": ""
+    },
+    {
+      "label": "310_b",
+      "src": "Yeah, sorry...",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "{TAG:0e0028000600040000cd0000}So, who'm I talkin' to, then,\n{TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "312",
+      "src": "{TAG:0e0028002500040000cd0000}I see. Well, if that's how it is, let's\nscrap it this time.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Maybe I'll ask\nyou another time, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "313",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Well! {TAG:0e000a0002000000}It wouldn't happen to be\n{TAG:0e0073000100020000cd}, would it?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} said I oughta talk\nto {TAG:0e003200070010000600680069006d000600680065007200}.{TAG:0e000a00000002002800} But how about you?{TAG:0e000a0002000000} Should\nI give {TAG:0e0073000100020000cd} a buzz?",
+      "dst": ""
+    },
+    {
+      "label": "313_a",
+      "src": "Go for it!",
+      "dst": ""
+    },
+    {
+      "label": "313_b",
+      "src": "I don't think so.",
+      "dst": ""
+    },
+    {
+      "label": "314",
+      "src": "I see. {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Well, if that's how it is, then\nthat's how it is.{TAG:0e000a0002000000} Maybe some other\ntime then, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0028000b00040000cd0000}So here's the lowdown, kiddo{TAG:0e006e0000000000}\nI talked to your {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}\nfolks to ask about movin' in.\n{TAG:0e0028000000040000cd0000}And{TAG:0e006e0000000000}{TAG:0e0028002700040000cd0000}it's a no-go. {TAG:0e000a0002000000}Sounds like the\nisland is chock-full already. {TAG:0e0028000f00040000cd0000}Any\nmore folks and it might just sink!\n{TAG:0e0028000d00040000cd0000}Wait{TAG:0e006e0000000000}can islands sink?{TAG:0e000a0004000000}\n{TAG:0e0028001200040000cd0000}Bah! {TAG:0e000a0002000000}Better not to risk it.",
+      "dst": ""
+    },
+    {
+      "label": "405",
+      "src": "{TAG:0e0028000b00040000cd0000}So here's the lowdown, kiddo{TAG:0e006e0000000000}\nI talked to your {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}\nfolks to ask about movin' in.\n{TAG:0e0028000000040000cd0000}And{TAG:0e006e0000000000}{TAG:0e0028002700040000cd0000}it's a no-go. There's no more\nland for sale! Not a square inch!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Well, I ain't livin' on no beach again!\nBeen there, done that. {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Sorry, kiddo.",
+      "dst": ""
+    },
+    {
+      "label": "406",
+      "src": "{TAG:0e0028000b00040000cd0000}So here's the lowdown, kiddo{TAG:0e006e0000000000}\nI talked to your {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}\nfolks to ask about movin' in.\nAnd{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002100040000cd0000}I can do it! {TAG:0e000a0002000000}So, write it down in\npermanent ink—I'm officially a\nresident of {TAG:0e006e0009000000}!\n{TAG:0e0028001a00040000cd0000}Oops! Better properly introduce\nmyself, then.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}I'm {TAG:0e006e000a000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}You're {TAG:0e006e0003000000}, was it?{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Guess you'll be seein' a whole lot\nmore of me! {TAG:0e000a0001000000}{TAG:0e0028001400040000cd0000}Gahaha!{TAG:0e000a0001000000}",
+      "dst": ""
+    },
+    {
+      "label": "407",
+      "src": "{TAG:0e0028000b00040000cd0000}So here's the lowdown, kiddo{TAG:0e006e0000000000}\nI talked to your {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}\nfolks to ask about movin' in.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Turns out someone left a perfectly\nfine spot sittin' vacant. {TAG:0e000a0001000000}Can you\nbelieve it?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I'm gonna make it mine!{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}Oops! {TAG:0e000a0001000000}Better properly introduce\nmyself.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}I'm {TAG:0e006e000a000000}!{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}And\nyou're {TAG:0e006e0003000000}, was it?{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Guess you'll be seein' a whole lot\nmore of me, {TAG:0e006e0006000000}! {TAG:0e000a0001000000}{TAG:0e0028001400040000cd0000}Gahaha!{TAG:0e000a0001000000}",
+      "dst": ""
+    },
+    {
+      "label": "410",
+      "src": "{TAG:0e0028000d00040000cd0000}Well now,{TAG:0e000a0002000000} hang on just a minute.{TAG:0e000a0003000000}\nMaybe I need to ask again,{TAG:0e000a0002000000} but with\na tad more gumption,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "410_a",
+      "src": "Yeah! More gumption!",
+      "dst": ""
+    },
+    {
+      "label": "410_b",
+      "src": "You've done enough.",
+      "dst": ""
+    },
+    {
+      "label": "411",
+      "src": "{TAG:0e0028000b00040000cd0000}Yeah, maybe you're right.{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} Wouldn't\nwant 'em to start calling me \"that\npushy guy,\" {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "423",
+      "src": "{TAG:0e0028002500040000cd0000}Your island's in demand, kiddo! Hard\nto believe there's no space for little\nold me.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Says something, though, that I got\ninvited to such a popular place. Hope\nwe stay in touch, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "424",
+      "src": "{TAG:0e0028000d00040000cd0000}No land for sale anywhere on your\nentire island{TAG:0e006e0000000000} Can you imagine?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Must be somethin' real special\nhappenin' here, huh? {TAG:0e000a0001000000}Shame I\ncan't be a part of it.\n{TAG:0e0028000200040000cd0000}Thanks for the invite anyway, kiddo.{TAG:0e000a0002000000}\nReally perked me up. Gave me\nsomethin' to think about.",
+      "dst": ""
+    },
+    {
+      "label": "504",
+      "src": "{TAG:0e0028000200040000cd0000}When I first got here,{TAG:0e000a0002000000} I felt like a\ntourist.{TAG:0e000a0003000000} {TAG:0e0028003600040000cd0000}But folks here are so\ngenerous and giving!\n{TAG:0e0028003900040000cd0000}I wish I could return every favor{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028000000040000cd0000}They've really made me feel at home.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}So much so that I think I'd like\nlivin' here,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "504_a",
+      "src": "Then live here!",
+      "dst": ""
+    },
+    {
+      "label": "504_b",
+      "src": "That's a nice dream.",
+      "dst": ""
+    },
+    {
+      "label": "505",
+      "src": "{TAG:0e0028000d00040000cd0000}Huh,{TAG:0e000a0002000000} interestin'{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e000a00000002001e00} {TAG:0e0028000000040000cd0000}That idea ain't\nhalf-bad,{TAG:0e000a0002000000} {TAG:0e0028002700040000cd0000}but I dunno if I can make\nup my mind just yet!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}I got it!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Invite me out to your camp\nagain!{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}I could use a little more time\nfeelin' out the island,{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}{TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "506",
+      "src": "{TAG:0e0028003700040000cd0000}You really feel the love from folks\nhere. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}It's a swell place, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "507",
+      "src": "{TAG:0e0028003700040000cd0000}Folks around here really know how to\nmake a camper feel welcome. I never\nexpected hospitality like this.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Things keep goin' this way, and I'm\nlikely to wind up a{TAG:0e0028001400040000cd0000} permanent island\nresident, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "507_a",
+      "src": "Then stay here!",
+      "dst": ""
+    },
+    {
+      "label": "507_b",
+      "src": "It's that good, huh?",
+      "dst": ""
+    },
+    {
+      "label": "508",
+      "src": "{TAG:0e0028001a00040000cd0000}Well shucks,{TAG:0e000a0002000000} if that ain't a nice invite!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}If that's a serious offer,{TAG:0e000a0002000000} it deserves\nsome serious consideration{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}That's somethin' to do on my next\nvisit!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}I'd have enough to go on then,{TAG:0e000a0002000000}\n{TAG:0e0028003600040000cd0000}so invite me back,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "509",
+      "src": "{TAG:0e0028002500040000cd0000}Heh, {TAG:0e000a0001000000}it's that kind of modesty that I\nlove about the folks on this island.\n{TAG:0e0028000700040000cd0000}I like it even more now!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    }
+  ]
+}

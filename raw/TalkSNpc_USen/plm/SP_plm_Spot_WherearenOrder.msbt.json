@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "plm/SP_plm_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028003900040000cd0000}So my fate is in your hands, huh?",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}I gotta decide that kind of stuff too?{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000400}Do I look like an architect? {TAG:0e00000003000200ffff}{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}I say you\ndo whatever you think is right.",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Go with one floor.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Go with two floors!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Sure.{TAG:0e000a0002000000} Sounds good enough.{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}A single-floor layout ought to be\neasy for all involved.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "OK.{TAG:0e000a0002000000} Sounds good.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Looking forward{TAG:0e000a0002000000} to\nhow you handle the two-floor thing.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028003a00040000cd0000}I'm here.{TAG:0e000a0002000000} Let's get this over with.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028002500040000cd0000}I guess that works.{TAG:0e000a0002000000} OK.",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028001200040000cd0000}I hope you know what you're doing.",
+      "dst": ""
+    }
+  ]
+}

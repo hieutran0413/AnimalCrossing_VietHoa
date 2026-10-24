@@ -1,0 +1,41 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Quest/FU_Quest_TreasureHunt_Talk.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000b00040000cd0000}Sorry, I'm playing a treasure-\nhunting game right now.\n{TAG:0e0028000600040000cd0000}Let's catch up in a bit, OK?",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000600040000cd0000}I'd love to do something with you,\n{TAG:0e0028003400040000cd0000}but I'm in the middle of playing a\ntreasure-hunting game right now.\n{TAG:0e0028000600040000cd0000}Can we talk a little later?",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000b00040000cd0000}I'm in the middle of a\ntreasure-hunting game\nright now, sorry{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'd love to talk when I'm free.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028000600040000cd0000}The treasure is buried somewhere \naround the island. {TAG:0e0028000200040000cd0000}Good hunting!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000600040000cd0000}I really did bury a treasure\nsomewhere on the island{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Hope you can find it!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000600040000cd0000}The treasure is buried out there,\nsomewhere around the island. \n{TAG:0e0028000200040000cd0000}I'm rooting for you to find it!",
+      "dst": ""
+    }
+  ]
+}

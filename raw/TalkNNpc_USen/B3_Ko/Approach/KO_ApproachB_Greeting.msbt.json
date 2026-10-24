@@ -1,0 +1,176 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/Approach/KO_ApproachB_Greeting.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002200040000cd0000}Hey, kiddo! {TAG:0e000a0002000000}Someone told me the\nother day that \"BFF\" means \"best\nfriends forever.\"\n{TAG:0e0028002700040000cd0000}Here I was thinkin' it was a sound\neffect. {TAG:0e000a0002000000}You know, like when you let\nthe air outta a tire. {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}Bffffff!\n{TAG:0e0028000d00040000cd0000}Anyway, we should have some\nkinda BFF greeting or something,\ndon'tcha think?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Sure!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002900040000cd0000}Hey,{TAG:0e000a0002000000} you know how we always say,\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Well,{TAG:0e000a0002000000} I was thinkin' maybe we should\nshake it up a little bit.{TAG:0e000a0002000000} Get something\nnew started,{TAG:0e000a0002000000} you know?\n{TAG:0e0028002600040000cd0000}Whaddaya think,{TAG:0e000a0002000000} {TAG:0e006e0003000000}?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "{TAG:0e0028000000040000cd0000}How about this?",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Nah, let's keep it.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003600040000cd0000}Say, I had kind of a weird\nmindstorm the other mornin'{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}What if we had a special thing we\nsaid every time we met up? {TAG:0e000a0002000000}{TAG:0e0028001b00040000cd0000}Almost\nlike a secret code or somethin'!",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028000000040000cd0000}How about this?",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Nah, not now.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}Oh, heya, {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I was thinkin' about that goofy thing\nwe say every time we meet up.{TAG:0e000a0002000000}\nYou know{TAG:0e006e0000000000}\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Well,{TAG:0e000a0002000000} I got this idea rattlin' around\nin my brainpan about changing it up.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Whaddaya say to that?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028000000040000cd0000}How about this?",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "It's fine as is!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001200040000cd0000}Bffffff!{TAG:0e000a0001000000} Guess I'll keep on using\nit as a sound effect, then.{TAG:0e000a0001000000}{TAG:0e0028001400040000cd0000} Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, OK{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I guess the upside is I won't have\nto remember anything new.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Not much space left in the attic\nanyway, to be honest. {TAG:0e000a0001000000}{TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000800040000cd0000}Oh, OK{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}You know what? The storm has\npassed anyway. {TAG:0e000a0001000000}My mind's a-sailing\nin clear waters now. {TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0002000000} Well, OK{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I probably can't remember anything\nnew anyway!{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000700040000cd0000}Ha! {TAG:0e000a0001000000}I knew this was a good idea.{TAG:0e000a0001000000}\n{TAG:0e0028000600040000cd0000}Alright, lay it on me, kiddo!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000d00040000cd0000}So, just checkin' here{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}That work for you?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "That's right.",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "No, wait!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "Wait{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Are you saying you\nwanna stick with the old one?{TAG:0e000a00000002002800}\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "Yup!",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "No, wait!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000f00040000cd0000}You got my head spinnin', kiddo.{TAG:0e000a0002000000}\n{TAG:0e0028000800040000cd0000}Do you wanna change this thing\nor not?! {TAG:0e000a0001000000}If so, let's hear it!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh?{TAG:0e000a0002000000} What's wrong?{TAG:0e000a00000002002800} {TAG:0e0028001400040000cd0000}Don't worry,{TAG:0e000a0002000000}\nI won't make fun of your idea!{TAG:0e000a00000002002800}\nGo on,{TAG:0e000a0002000000} try again, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028000200040000cd0000}Alright!{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}{TAG:0e000a00000002003c00}\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?\n{TAG:0e0028000500040000cd0000}I think I can remember that. {TAG:0e000a0002000000}And it's\ngot a nice ring to it, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002500040000cd0000}Hmm{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"?{TAG:0e000a0004000000}\n{TAG:0e0028000200040000cd0000}I like it!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028001500040000cd0000}This calls for a celebration!{TAG:0e000a0001000000} And by\na celebration, I mean a cold bath and\n{TAG:0e00320002000000}{TAG:0e0087000300020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028001500040000cd0000}And that settles it!{TAG:0e000a0001000000} I'm gonna use\nthat from now on, kiddo.{TAG:0e000a0001000000} Thanks\nfor humoring me.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028002800040000cd0000}Now we've got our own weird\nlittle saying, just like a couple\nof weirdos should. {TAG:0e000a0001000000}{TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028000200040000cd0000}You know what?{TAG:0e000a0001000000} You're right.{TAG:0e000a0002000000}\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"\nsounds good after all, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028001200040000cd0000}Hey, I get it. {TAG:0e000a0002000000}You don't like change.{TAG:0e000a0002000000}\nI don't like it either!{TAG:0e000a0002000000} {TAG:0e0028003600040000cd0000}Let's keep on\nkeepin' everything the same forever!\n{TAG:0e0028002500040000cd0000}Including our little saying.{TAG:0e000a0002000000}\n\"{TAG:0e00320003000000}{TAG:0e006e000e000000}What's the latest and greatest{TAG:0f006e000e00}\"!{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Still sounds as good as it did\nthe first time. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Gahaha!",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000200040000cd0000}Yep.{TAG:0e000a0001000000} I suppose you're right.{TAG:0e000a0001000000}\nWe should just stick with what\nwe're used to.{TAG:0e000a0001000000} {TAG:0e00320003000000}{TAG:0e006e0005000000}.",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/HotelGuest/OT_HotelGuest_NoRoom.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Maybe I should've booked a room\nfor the night?{TAG:0e000a0002000000} It seems a little sad to\narrive and leave on the same day{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028000d00040000cd0000}I should've known a day trip wasn't\ngoing to be enough.{TAG:0e000a0002000000} I wonder if there\nare any rooms at the hotel{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0028000d00040000cd0000}How disappointing{TAG:0e006e0000000000} I came all this\nway just to turn around and leave.{TAG:0e000a0002000000}\nWhy,{TAG:0e000a0001000000} oh why,{TAG:0e000a0001000000} didn't I book a room?",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000000040000cd0000}I've seen you before{TAG:0e006e0000000000} {TAG:0e0028002000040000cd0000}Aren't you\nfrom {TAG:0e006e0008000000}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Oh! I'm a guest here—where are my\nmanners!{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}I'm {TAG:0e006e000a000000}.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "Is it{TAG:0e006e0000000000} {TAG:0e0028001a00040000cd0000}It is!{TAG:0e000a0002000000} {TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}How wonderful it is to see you again.{TAG:0e000a0002000000}\nSurely you remember me, darling.{TAG:0e000a0002000000}\nI lived here.{TAG:0e000a0002000000} {TAG:0e006e000a000000}!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028002400040000cd0000}How nice to see you again!{TAG:0e000a00000002002800} We spoke\nwhen I came here before, remember?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I simply couldn't resist a return trip.{TAG:0e000a0001000000}\nIt's so lovely here.{TAG:0e000a0002000000} Oh, but that's not\na surprise to you—you live here.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028003400040000cd0000}Yes, yes{TAG:0e006e0000000000}{TAG:0e000a0002000000} I'm here again.{TAG:0e000a0002000000} How have\nyou been, {TAG:0e006e0001000000}?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}I've moved on, but I'm sure you know\nhow it can be.{TAG:0e000a0002000000} I must admit I'm still\nquite attached to this place.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000600040000cd0000}Why, if it isn't a fellow tourist!{TAG:0e000a0002000000}\nEnjoying yourself, darling? I know\nI am, {TAG:0e006e0005000000}!{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Well, take care!",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e0028002700040000cd0000}Sadly, I have nowhere to stay the\nnight,{TAG:0e000a0002000000} and it's such a waste spending\nso much of the day traveling.",
+      "dst": ""
+    },
+    {
+      "label": "021_01_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "021_01_b",
+      "src": "{TAG:0e0028000000040001cd0000}Safe travels.",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e0028003200040000cd0000}I spent so much energy planning\nwhere to go I didn't stop to consider\nwhether to stay the night.{TAG:0e00000004000000}{TAG:0e0028002800040000cd0000}But I won't let that put a damper on\na good time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "021_02_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "021_02_b",
+      "src": "{TAG:0e0028000000040001cd0000}Have fun.",
+      "dst": ""
+    },
+    {
+      "label": "021_03",
+      "src": "{TAG:0e0028000000040000cd0000}I booked this trip some time ago,\n{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}and I never circled back to get a\nhotel room, {TAG:0e006e0006000000}.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}It's a shame I'll have to head home\ntoday, but I've had the most lovely\ntime here.",
+      "dst": ""
+    },
+    {
+      "label": "021_03_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "021_03_b",
+      "src": "{TAG:0e0028000000040001cd0000}That's great.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0002000000}Oh my!{TAG:0e000a0002000000} What a generous offer!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}That's\nmore of a relief than you know.{TAG:0e000a0002000000} So{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}Shall we?",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, dear!{TAG:0e000a0002000000} That's such a kind offer!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}I genuinely appreciate it{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028002700040000cd0000}But I wouldn't want to intrude while\nyou've got a guest.{TAG:0e000a00000002002800} You needn't\nworry about me, darling.",
+      "dst": ""
+    },
+    {
+      "label": "042_01",
+      "src": "{TAG:0e0028002500040000cd0000}But if you've got company coming\nover, I wouldn't want to keep you.{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Just find me once you're free.",
+      "dst": ""
+    },
+    {
+      "label": "051_01",
+      "src": "{TAG:0e0028003100040000cd0000}My!{TAG:0e000a0002000000} I didn't expect there to be so\nmuch to see on {TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}It's a shame this is only a day trip.{TAG:0e000a0002000000}\nI've been rushing to see everything,\nand it'd be nice to be able to{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}relax.",
+      "dst": ""
+    },
+    {
+      "label": "051_01_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "051_01_b",
+      "src": "{TAG:0e0028000000040001cd0000}Then you'll be back.",
+      "dst": ""
+    },
+    {
+      "label": "051_02",
+      "src": "{TAG:0e0028002700040000cd0000}How sad{TAG:0e006e0000000000}{TAG:0e000a0001000000} I came here with a list of\nthings to do and see, but I don't\nthink I'll have enough time.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose I could plan another trip,{TAG:0e000a0002000000}\nbut with my schedule{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "051_02_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "051_02_b",
+      "src": "{TAG:0e0028000000040001cd0000}Good luck with that.",
+      "dst": ""
+    },
+    {
+      "label": "051_03",
+      "src": "{TAG:0e0028000400040000cd0000}Don't you just love travel?{TAG:0e000a00000002002800} One\nmoment you're at home, and the\nnext you're seeing the sights!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}If only I could savor it, but this is\njust a quick day trip.{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Silly me for not\nbooking a hotel room!",
+      "dst": ""
+    },
+    {
+      "label": "051_03_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "051_03_b",
+      "src": "{TAG:0e0028000000040001cd0000}Have a lovely time!",
+      "dst": ""
+    },
+    {
+      "label": "052_01",
+      "src": "{TAG:0e0028000000040000cd0000}So many memories{TAG:0e006e0000000000} {TAG:0e0028002500040000cd0000}I miss it here,\ndarling.{TAG:0e000a0002000000} I really do.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}If only I could stay longer.{TAG:0e000a00000002002800} I knew\nI should've booked a room.{TAG:0e000a0002000000} Why\ndidn't I listen to myself?",
+      "dst": ""
+    },
+    {
+      "label": "052_01_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "052_01_b",
+      "src": "{TAG:0e0028000000040001cd0000}I'm glad you visited.",
+      "dst": ""
+    },
+    {
+      "label": "052_02",
+      "src": "{TAG:0e0028002900040000cd0000}I appreciate you checking in on me,\ndarling.{TAG:0e000a0002000000} Everyone here was always so\ngood to me.{TAG:0e000a0002000000} I almost regret leaving!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And it's been so fun discovering\nwhat's changed.{TAG:0e000a00000002002800} {TAG:0e0028003100040000cd0000}I only wish I had\nmore time to see it all!",
+      "dst": ""
+    },
+    {
+      "label": "052_02_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "052_02_b",
+      "src": "{TAG:0e0028000000040001cd0000}Maybe next time.",
+      "dst": ""
+    },
+    {
+      "label": "052_03",
+      "src": "{TAG:0e0028000600040000cd0000}I've had the most delightful time\nwandering, darling.{TAG:0e000a0002000000} It feels nice to\nbe so lost in memory.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I only wish I had more time to\nexplore, but I completely forgot\nto book accommodations. Pity{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "052_03_a",
+      "src": "Follow me to the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "052_03_b",
+      "src": "{TAG:0e0028000000040001cd0000}Enjoy your trip.",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "053_01",
+      "src": "{TAG:0e0028002900040000cd0000}So, do you visit here often?{TAG:0e000a0002000000} I'm only\nhere for the day, and I'd love a few\npointers on what to see.{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Actually{TAG:0e006e0000000000} Never mind, darling.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}I think I'd rather make it up as I go.{TAG:0e000a0002000000}\nDiscovery is half the fun of travel!",
+      "dst": ""
+    },
+    {
+      "label": "053_02",
+      "src": "{TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}You never know who you'll run into\non your travels.{TAG:0e000a00000002002800} Will we ever see\neach other again?{TAG:0e000a0002000000} Who's to say!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}I'm sorry, darling.{TAG:0e000a00000002002800} I can get a bit\nphilosophical when I'm traveling.{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}Thank you for indulging me.",
+      "dst": ""
+    },
+    {
+      "label": "053_03",
+      "src": "{TAG:0e0028002600040000cd0000}May I ask how long you're staying?{TAG:0e000a00000002002800}\nI'm only here for the day, but I'm\nstarting to have second thoughts.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If I come here again, I'll certainly\nbook a room.{TAG:0e000a00000002002800} But for this trip?{TAG:0e000a0002000000} It may\nalready be too late, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0028003700040000cd0000}You wander up,{TAG:0e000a0002000000} hear my tale of woe,{TAG:0e000a0002000000}\nwalk me all the way here,{TAG:0e000a0002000000} AND book\nme a room?{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}Do you do house calls?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I haven't a clue how to thank you\nfor{TAG:0e006e0000000000}everything!{TAG:0e000a00000002002800} But thank you,\ndarling.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Truly.",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you so much!{TAG:0e000a0002000000} It's like you've\nlifted a weight from my shoulders\nand gently carried it here.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Well, I'm going to see what the\naccommodations are like.{TAG:0e000a0002000000} I'm sure\nthey're wonderful, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "{TAG:0e0028002500040000cd0000}You are far too kind and generous,\ndarling.{TAG:0e000a0002000000} I can't believe I almost didn't\ncome to {TAG:0e006e0008000000}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Now I can take my time and wander\nto my little heart's content.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}You've\nsaved my trip.{TAG:0e000a0002000000} Thank you!",
+      "dst": ""
+    },
+    {
+      "label": "1021_01",
+      "src": "{TAG:0e0028002700040000cd0000}Sadly, I have nowhere to stay the\nnight,{TAG:0e000a0002000000} and it's such a waste spending\nso much of the day traveling.",
+      "dst": ""
+    },
+    {
+      "label": "1021_02",
+      "src": "{TAG:0e0028003200040000cd0000}I spent so much energy planning\nwhere to go I didn't stop to consider\nwhether to stay the night.{TAG:0e00000004000000}{TAG:0e0028002800040000cd0000}But I won't let that put a damper on\na good time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "1021_03",
+      "src": "{TAG:0e0028000000040000cd0000}I booked this trip some time ago,\n{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}and I never circled back to get a\nhotel room, {TAG:0e006e0006000000}.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}It's a shame I'll have to head home\ntoday, but I've had the most lovely\ntime here.",
+      "dst": ""
+    },
+    {
+      "label": "1051_01",
+      "src": "{TAG:0e0028003100040000cd0000}My!{TAG:0e000a0002000000} I didn't expect there to be so\nmuch to see on {TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}It's a shame this is only a day trip.{TAG:0e000a0002000000}\nI've been rushing to see everything,\nand it'd be nice to be able to{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}relax.",
+      "dst": ""
+    },
+    {
+      "label": "1051_02",
+      "src": "{TAG:0e0028002700040000cd0000}How sad{TAG:0e006e0000000000}{TAG:0e000a0001000000} I came here with a list of\nthings to do and see, but I don't\nthink I'll have enough time.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose I could plan another trip,{TAG:0e000a0002000000}\nbut with my schedule{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "1051_03",
+      "src": "{TAG:0e0028000400040000cd0000}Don't you just love travel?{TAG:0e000a00000002002800} One\nmoment you're at home, and the\nnext you're seeing the sights!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}If only I could savor it, but this is\njust a quick day trip.{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}Silly me for not\nbooking a hotel room!",
+      "dst": ""
+    },
+    {
+      "label": "1052_01",
+      "src": "{TAG:0e0028000000040000cd0000}So many memories{TAG:0e006e0000000000} {TAG:0e0028002500040000cd0000}I miss it here,\ndarling.{TAG:0e000a0002000000} I really do.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}If only I could stay longer.{TAG:0e000a00000002002800} I knew\nI should've booked a room.{TAG:0e000a0002000000} Why\ndidn't I listen to myself?",
+      "dst": ""
+    },
+    {
+      "label": "1052_02",
+      "src": "{TAG:0e0028002900040000cd0000}I appreciate you checking in on me,\ndarling.{TAG:0e000a0002000000} Everyone here was always so\ngood to me.{TAG:0e000a0002000000} I almost regret leaving!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And it's been so fun discovering\nwhat's changed.{TAG:0e000a00000002002800} {TAG:0e0028003100040000cd0000}I only wish I had\nmore time to see it all!",
+      "dst": ""
+    },
+    {
+      "label": "1052_03",
+      "src": "{TAG:0e0028000600040000cd0000}I've had the most delightful time\nwandering, darling.{TAG:0e000a0002000000} It feels nice to\nbe so lost in memory.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I only wish I had more time to\nexplore, but I completely forgot\nto book accommodations. Pity{TAG:0e006e0000000000}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "archive": "TalkFtr_USen",
+  "file": "FTR_CrsSocksWall.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000",
+      "src": "Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nThere's something inside!",
+      "dst": ""
+    },
+    {
+      "label": "001_1",
+      "src": "Wow, {TAG:0e000a0001000000}could it be{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_2",
+      "src": "{TAG:0e000000030002000100}{TAG:0e00320000000400000000cd}Jingle's photo{TAG:0e00000003000200ffff} was inside!{TAG:0e000a00000002002800}\nHow sneaky of Santa{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Oh, but my pockets are full{TAG:0e006e0000000000}\nI'll come back and get it later.",
+      "dst": ""
+    }
+  ]
+}

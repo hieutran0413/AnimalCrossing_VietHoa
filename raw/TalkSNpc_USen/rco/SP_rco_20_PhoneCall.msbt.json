@@ -1,0 +1,266 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_20_PhoneCall.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "001",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}That you, {TAG:0e006e0001000000}?{TAG:0e000a0004000000}\nYes, yes, this is {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} How goes\nyour search for housing land?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "I've got some ideas.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "It's going great.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e00640005000000}Stupendous! I'm relieved to hear\nthat everything is going according\nto plan.{TAG:0e00000004000000}Be sure to check the {TAG:0e000000030002000100}box{TAG:0e00000003000200ffff} in front of\nthe plot for each home. It'll show the\nitems required for that plot.\nInterior items should be placed in the\n{TAG:0e000000030002000100}box{TAG:0e00000003000200ffff}, while exterior items should be\nplaced outside around the plot.\nWe want to make it look nice and\ndecorative, now, hm?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e00640005000000}{TAG:0e006e0000000000}Ah, yes!{TAG:0e000a0003000000} You're going to need a\nwreath made from {TAG:0e000000030002000100}flowers{TAG:0e00000003000200ffff} as well.{TAG:0e00000004000000}There are plenty of beautiful flowers\nblooming {TAG:0e000000030002000100}up on the cliffs{TAG:0e00000003000200ffff} of\n{TAG:0e006e0008000000}.{TAG:0e00000004000000}Climb up high and pluck what you\nneed. I've sent you the recipe for\nmaking a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}ladder{TAG:0e00000003000200ffff} to get up there.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "002_02_01",
+      "src": "{TAG:0e00640005000000}One other thing{TAG:0e006e0000000000}{TAG:0e000a00000002002800} You'll find the\nrecipes I gave you on the {TAG:0e000000030002000100}Requests\n{TAG:0e00000003000200ffff}page in the recipe app.{TAG:0e00000004000000}That should make it easier to check\nwhich {TAG:0e000000030002000100}furniture hasn't been readied\nyet{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}so use it to your advantage!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "002_03",
+      "src": "{TAG:0e00640005000000}Once you've set up the plots for all\n3 homes{TAG:0e000a0002000000} and placed the required\nitems, come report back to me!{TAG:0e00000004000000}I'll be waiting in {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nThanks again for your help!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e00640005000000}Er, {TAG:0e000a0002000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000} It's me again.\nSorry for the repeated calls.{TAG:0e000a00000002002800} I forgot\nto tell you something important!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "{TAG:0e00640005000000}You see, you'll need to get a wreath\nmade from {TAG:0e000000030002000100}flowers{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e00000004000000}There are plenty of pretty flowers\ngrowing up on the {TAG:0e000000030002000100}cliffs{TAG:0e00000003000200ffff} of the island,{TAG:0e000a0002000000}\nso tootle up there if you need to!{TAG:0e00000004000000}I've already sent you a recipe for a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}ladder{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} It's the ideal tool for when\nyou need to scale those cliffs!{TAG:0e00000004000000}Anyhoo, keep up the good work, hm?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000}\nThis is {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e00640005000000}Sorry for the sudden phone call, hm?{TAG:0e000a00000002002800}\nThere's an app I think you should\nknow about.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "{TAG:0e00640005000000}I know this must seem a little odd\nsince we were just speaking\nface-to-face a moment ago.{TAG:0e00000004000000}Yes, yes,{TAG:0e000a0001000000} I forgot to tell you about\nan app I think you should have.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e00640005000000}I'll send it to your phone now.{TAG:0e000a0002000000} Leave\nthe call going and take a look at the\nscreen for me, please.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e00640005000000}Wonderful! It finished downloading,\nhm?{TAG:0e000a0004000000} The app I've sent you is the\n{TAG:0e000000030002000100}Call Resident {TAG:0e00000003000200ffff}app.\nYou can use that app to get in touch\nwith other residents of this island so\nyou can spend time together.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e00640005000000}You'll get more details when you {TAG:0e000000030002000100}use\nthe app{TAG:0e00000003000200ffff} to play together. Try it out\nwhen you get a chance!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e00640005000000}Bye now!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "Oh!{TAG:0e000000030002000300}{TAG:0e000a0002000000} Tom Nook {TAG:0e00000003000200ffff}sent me a new app!{TAG:0e000a00000002002800}\nLet's see what he says about it{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "152",
+      "src": "\"I've sent the {TAG:0e000000030002000100}Call Resident {TAG:0e00000003000200ffff}app to all\nthe residents of {TAG:0e006e0009000000}!{TAG:0e00000004000000}You can use the app to get in touch\nwith other residents of this island so\nyou can spend time together.\nYou'll get more details when you {TAG:0e000000030002000100}use\nthe app{TAG:0e00000003000200ffff} to play together. Try it out\nwhen you get a chance!\"",
+      "dst": ""
+    },
+    {
+      "label": "153",
+      "src": "Huh.{TAG:0e000a00000002002800} I really need to try that!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000}\n{TAG:0e000000030002000300}Tom Nook {TAG:0e00000003000200ffff}here!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e00640005000000}Did you find a good spot for the\n{TAG:0e007d00000002000000}?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "203_a",
+      "src": "I found a great spot.",
+      "dst": ""
+    },
+    {
+      "label": "203_b",
+      "src": "Yeah, a perfect spot!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e00640005000000}Wonderful!{TAG:0e00000004000000}Now, as part of the kit you set up,{TAG:0e000a0002000000}\n{TAG:0e000000030002000300}Lloid {TAG:0e00000003000200ffff}will stay and collect donations\nfor the construction fees.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e00640005000000}Island residents can contribute little\nby little. Once we reach our goal,\nconstruction will begin!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e00640005000000}Of course, you can feel free to make\nwhatever hefty donations you want,\n{TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e000000020002004b00}And if you don't make any hefty donations, our\ngoal might never become a reality{TAG:0e006e0000000000}{TAG:0e000000020002006400}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e00640005000000}Anyhoo{TAG:0e006e0000000000} All construction donations\nshould go to {TAG:0e000000030002000300}Lloid{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} And we'll talk\nagain soon, hm?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000}\nThis is {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e00640005000000}Sorry for the sudden phone call, hm?{TAG:0e000a00000002002800}\nThere's an app I think you should\nknow about.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e00640005000000}I'll send it to your phone now.{TAG:0e000a0002000000} Leave\nthe call going and take a look at the\nscreen for me, please.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e00640005000000}I've just sent you an amazing little\napp called {TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Developed by {TAG:0e000000030002000100}Nook Inc.{TAG:0e00000003000200ffff}, it'll let you\nget a little more hands-on with the\n{TAG:0e000000030002000100}bolder side of island development{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}At first, you'll only have permission\nto create paths, but you can redeem\nyour {TAG:0e000000030002000100}miles{TAG:0e00000003000200ffff} for more{TAG:0e006e0000000000}robust options.\nYou can unlock different kinds of\npaths, sure. But you can also alter\nthe cliffs and rivers of the island.{TAG:0e00000004000000}Once you get a taste for island\ndesigning, I'm sure you'll want to\nget every permit available!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e00640005000000}Well then{TAG:0e006e0000000000}enjoy your new app, and\nhave fun creating your ideal island!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000}\nThis is {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "402_01",
+      "src": "{TAG:0e00640005000000}Ah, {TAG:0e006e0001000000}?{TAG:0e000a0002000000} It's me{TAG:0e006e0000000000}\nagain. There's something\nI forgot to tell you.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e00640005000000}Are you busy?{TAG:0e000a0002000000} I have a visitor here\nthat I'd love to introduce you to.{TAG:0e00000004000000}Sorry to barge in on your day,{TAG:0e000a0001000000}\nbut would you please come to the\n{TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff} so you can meet her?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000}\nThis is {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "503",
+      "src": "{TAG:0e00640005000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0002000000} It's me.{TAG:0e000a0002000000} Sorry to\nkeep bothering you.{TAG:0e000a00000002002800} I forgot\nto tell you something.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "504",
+      "src": "{TAG:0e00640005000000}I just got off the phone with {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}It sounds like that big music festival\n{TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff} sponsored went\noff without a hitch, hm?{TAG:0e00000004000000}I'm so happy for everyone there.{TAG:0e000a0002000000} Of\ncourse, I was rooting for all of you\nall the way!{TAG:0e000a0001000000} Yes, yes!{TAG:0e00000004000000}Oh, and she also said that you,{TAG:0e000a0002000000} in\nparticular,{TAG:0e000a0002000000} were invaluable in getting\nit off the ground.{TAG:0e000a0002000000} Well done!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "505",
+      "src": "{TAG:0e00640005000000}Anyhow,{TAG:0e000a0002000000} I have a bold idea I'd like to\nrun past an established professional\ndesigner like yourself.{TAG:0e00000004000000}It's easier to explain face-to-face\nthough.{TAG:0e000a0002000000} Do you think you could stop\nby {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}Whenever you have time, that is.{TAG:0e000a0002000000}\nI know you're busy.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "601",
+      "src": "{TAG:0e006e0000000000}My phone is ringing.",
+      "dst": ""
+    },
+    {
+      "label": "602",
+      "src": "{TAG:0e00640005000000}Hello? {TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0004000000}\nThis is {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "603",
+      "src": "{TAG:0e00640005000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}?{TAG:0e000a0002000000} It's me.{TAG:0e000a0002000000} Sorry to\nkeep bothering you.{TAG:0e000a00000002002800} I forgot\nto tell you something.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "604",
+      "src": "{TAG:0e00640005000000}In the spirit of May 1st—May Day—\nI've arranged a {TAG:0e000000030002000100}special tour{TAG:0e00000003000200ffff} as a way\nof saying thanks to everyone!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "605",
+      "src": "{TAG:0e00640005000000}Tour flights are taking off through\nthe end of the day, so don't forget to\nstop by the {TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Have fun, hm?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "605_01",
+      "src": "{TAG:0e00640005000000}Tour flights will be taking off through\nMay 7th, so stop by the {TAG:0e000000030002000100}airport\n{TAG:0e00000003000200ffff}whenever you're ready.{TAG:0e000a0002000000} Have fun!{TAG:0f0064000500}",
+      "dst": ""
+    }
+  ]
+}

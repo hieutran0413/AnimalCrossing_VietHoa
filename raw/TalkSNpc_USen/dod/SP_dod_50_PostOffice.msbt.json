@@ -1,0 +1,506 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "dod/SP_dod_50_PostOffice.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "010",
+      "src": "Oh, hey, {TAG:0e006e0001000000}!\nDidja know that you can now send\nletters to friends you've played with?",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028003900040000cd0000}Before you can use the service,{TAG:0e000a0002000000}\nthough, {TAG:0e000a0002000000}the legal eagles say I\ngotta show you the fine print.\n{TAG:0e0028002400040000cd0000}Would you read through this for\nme so I don't get in trouble?",
+      "dst": ""
+    },
+    {
+      "label": "040",
+      "src": "{TAG:0e0028000600040000cd0000}OK! {TAG:0e000a0002000000}Now that we got that over with,{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}you wanna send a letter?",
+      "dst": ""
+    },
+    {
+      "label": "040_a",
+      "src": "Send one!",
+      "dst": ""
+    },
+    {
+      "label": "040_b",
+      "src": "Cancel.",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, didja want to send a letter?{TAG:0e00000004000000}{TAG:0e006e0000000000}{TAG:0e0028003200040000cd0000}Uh, I mean, sure thing, but{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nI'm not great at multitasking.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}You mind if I close the gate for\nnow while we do this?",
+      "dst": ""
+    },
+    {
+      "label": "050_a",
+      "src": "Sure thing!",
+      "dst": ""
+    },
+    {
+      "label": "050_b",
+      "src": "Don't close it!",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028000600040000cd0000}Appreciate you understanding.{TAG:0e000a0002000000}\nAlright, here we go—closing\nthe gate!",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028000700040000cd0000}And we're ready!",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, didja want to send a letter?{TAG:0e00000004000000}{TAG:0e006e0000000000}{TAG:0e0028003200040000cd0000}Uh, I mean, sure thing, but{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nI'm not great at multitasking.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}You mind if I close down the\nconnection for now while we\ndo this?",
+      "dst": ""
+    },
+    {
+      "label": "053_a",
+      "src": "Sure thing!",
+      "dst": ""
+    },
+    {
+      "label": "053_b",
+      "src": "No, wait!",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "{TAG:0e0028000600040000cd0000}Appreciate you understanding.{TAG:0e000a0002000000}\nAlright, here we go—connection\nis{TAG:0e006e0000000000}{TAG:0e000a0002000000}closed.",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028000200040000cd0000}You're the boss! {TAG:0e0028002900040000cd0000}I'll keep things like\nthey are, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}but let me know if you\ndecide to use the postal service.",
+      "dst": ""
+    },
+    {
+      "label": "070",
+      "src": "{TAG:0e0028002600040000cd0000}Ready to send a letter?",
+      "dst": ""
+    },
+    {
+      "label": "070_a",
+      "src": "Send one!",
+      "dst": ""
+    },
+    {
+      "label": "070_b",
+      "src": "Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "080",
+      "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "080_a",
+      "src": "A resident here.",
+      "dst": ""
+    },
+    {
+      "label": "080_b",
+      "src": "My future self.",
+      "dst": ""
+    },
+    {
+      "label": "080_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "081",
+      "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "081_a",
+      "src": "A resident here.",
+      "dst": ""
+    },
+    {
+      "label": "081_b",
+      "src": "My future self.",
+      "dst": ""
+    },
+    {
+      "label": "081_c",
+      "src": "A friend.",
+      "dst": ""
+    },
+    {
+      "label": "081_e",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+      "dst": ""
+    },
+    {
+      "label": "210_01",
+      "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+      "dst": ""
+    },
+    {
+      "label": "210_02",
+      "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+      "dst": ""
+    },
+    {
+      "label": "210_03",
+      "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+      "dst": ""
+    },
+    {
+      "label": "220_01",
+      "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "220_02",
+      "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+      "dst": ""
+    },
+    {
+      "label": "290",
+      "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+      "dst": ""
+    },
+    {
+      "label": "311",
+      "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+      "dst": ""
+    },
+    {
+      "label": "312",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+      "dst": ""
+    },
+    {
+      "label": "320",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+      "dst": ""
+    },
+    {
+      "label": "321",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, we'll get your mail{TAG:0e006e0000000000}mailed.",
+      "dst": ""
+    },
+    {
+      "label": "350",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, first time sending a note to\nNintendo? Now, they're pretty busy,\n{TAG:0e0028002700040000cd0000}so you won't get an answer, but{TAG:0e006e0000000000}\n{TAG:0e0028002900040000cd0000}they MIGHT use your letter on their\nofficial website or social media, so\ndon't give any of your personal info.\n{TAG:0e0028000600040000cd0000}OK, I think that's all the legal\nmumbo jumbo. Get to writing!",
+      "dst": ""
+    },
+    {
+      "label": "351",
+      "src": "{TAG:0e0028000600040000cd0000}Oh, you're gonna send a letter to\nNintendo?{TAG:0e000a00000002002800} Okeydoke! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Go ahead\nand get started.",
+      "dst": ""
+    },
+    {
+      "label": "352",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, looks like you already sent two\nletters to Nintendo today, {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}and that's\nthe limit.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}You can mail 'em again when it's\ntomorrow. {TAG:0e000a0002000000}Can you wait a bit longer?",
+      "dst": ""
+    },
+    {
+      "label": "353",
+      "src": "Alright, lemme just fire up the ol'\nmachinery for contactin' Nintendo{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "380",
+      "src": "{TAG:0e0028002000040000cd0000}Huh.{TAG:0e000a00000002002800} Looks like it didn't take.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}You wanna try again right away,{TAG:0e000a0002000000}\nor just do it later?",
+      "dst": ""
+    },
+    {
+      "label": "380_a",
+      "src": "Let's try again now.",
+      "dst": ""
+    },
+    {
+      "label": "380_b",
+      "src": "Eh, I'll do it later.",
+      "dst": ""
+    },
+    {
+      "label": "381",
+      "src": "Alright,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} I'll refund your Bells, then.",
+      "dst": ""
+    },
+    {
+      "label": "382",
+      "src": "{TAG:0e0028000700040000cd0000}Oh, and let me give you back the\npresent you were gonna send too!",
+      "dst": ""
+    },
+    {
+      "label": "400",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028000600040000cd0000}So, how far into the future should I\nbe sending this thing?",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "You wanna send it to{TAG:0e0028002600040000cd0000}\n{TAG:0e000000030002000100}{TAG:0e005a002300020000cd} {TAG:0e005a002400020000cd}{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}{TAG:0e005a002200020000cd}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "402_a",
+      "src": "That's right.",
+      "dst": ""
+    },
+    {
+      "label": "402_b",
+      "src": "Let's change the date.",
+      "dst": ""
+    },
+    {
+      "label": "410",
+      "src": "Did I goof? Sorry. Couldja try again?",
+      "dst": ""
+    },
+    {
+      "label": "415",
+      "src": "{TAG:0e0028000000040000cd0000}Okeydoke!{TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000} Oh,{TAG:0e000a0001000000} wait a minute! Looks\nlike you've already got a letter in the\nhopper for future {TAG:0e006e0001000000}.\n{TAG:0e0028002900040000cd0000}If you wanna send another future\nletter, you gotta discard the old one.",
+      "dst": ""
+    },
+    {
+      "label": "416",
+      "src": "{TAG:0e0028001a00040000cd0000}I was gonna return the present to\nyou before we delete the letter,{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}\nbut it looks like you're all full up.\n{TAG:0e0028003700040000cd0000}Sorry, couldja come back again\nafter you make some room?{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "420",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, we deleted that letter.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Ready to write a new one?",
+      "dst": ""
+    },
+    {
+      "label": "420_01",
+      "src": "{TAG:0e0028002500040000cd0000}I'll go ahead and throw away the\nletter you were going to send to\nthe future you.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}So take this card and edit it. To send\nto yourself. In the future.",
+      "dst": ""
+    },
+    {
+      "label": "421",
+      "src": "{TAG:0e0028000000040000cd0000}Heard ya loud and clear.{TAG:0e000a0004000000}{TAG:0e0028002500040000cd0000} The card has\na present attached, so I'll give that\nback,{TAG:0e000a0002000000} and just toss the card itself.{TAG:0e0028000000040000cd0000}\n{TAG:0e0028000200040000cd0000}Go ahead {TAG:0e000a0002000000}and pick out a new card\nfor yourself.",
+      "dst": ""
+    },
+    {
+      "label": "421_01",
+      "src": "{TAG:0e0028000000040000cd0000}Heard ya loud and clear.{TAG:0e000a0004000000}{TAG:0e0028002500040000cd0000} The card has\na present attached, so I'll give that\nback,{TAG:0e000a0002000000} and just toss the card itself.{TAG:0e0028000000040000cd0000}\n{TAG:0e0028000200040000cd0000}Take this card and edit it to send to\nyourself in the future.",
+      "dst": ""
+    },
+    {
+      "label": "500",
+      "src": "Alright, {TAG:0e0028000600040000cd0000}delivery fee comes to\n{TAG:0e000000030002000100}200 Bells{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0028000600040000cd0000}Letter sent! Thanks for\nyour business!",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028000700040000cd0000}Thanks a bunch!{TAG:0e000a0002000000} I'll be sure to send\nyour letter on the day you requested!",
+      "dst": ""
+    },
+    {
+      "label": "510",
+      "src": "{TAG:0e0028001c00040000cd0000}Wuh-oh! {TAG:0e000a0002000000}You don't have quite\nenough Bells here. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}When you've\ngot {TAG:0e000000030002000100}200{TAG:0e00000003000200ffff}, come see me again!\nIn the meanwhile,{TAG:0e000a0002000000} I'll just hold on to\nthe letter for you.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} I promise not to\npeek at it!",
+      "dst": ""
+    },
+    {
+      "label": "520",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, you gotta quit? {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Well, I'll keep\nthe letter in case you wanna come\nback to it.",
+      "dst": ""
+    },
+    {
+      "label": "521",
+      "src": "{TAG:0e0028001a00040000cd0000}Wrapping it up for now, eh?{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} Well,\nlemme just save your work for later.",
+      "dst": ""
+    },
+    {
+      "label": "522",
+      "src": "{TAG:0e0028001a00040000cd0000}You're all done? {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Gotcha.{TAG:0e000a0002000000} Lemme\nknow if I can help again sometime.",
+      "dst": ""
+    },
+    {
+      "label": "523",
+      "src": "{TAG:0e0028002600040000cd0000}Quittin' time?{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}No problem.{TAG:0e000a0002000000} Lemme\nknow if you ever need my help again.",
+      "dst": ""
+    },
+    {
+      "label": "550",
+      "src": "{TAG:0e0028002400040000cd0000}Oh,{TAG:0e000a0002000000} and lemme just return the item\nyou had attached to the letter.",
+      "dst": ""
+    },
+    {
+      "label": "551",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0003000000}One little hitch—{TAG:0e0028000000040000cd0000}{TAG:0e0028003200040000cd0000}I don't have\nany space back here to store\npresents,{TAG:0e000a0002000000} so I'll return this to you.",
+      "dst": ""
+    },
+    {
+      "label": "552",
+      "src": "{TAG:0e0028000600040000cd0000}I'll be here whenever you need me!",
+      "dst": ""
+    },
+    {
+      "label": "600",
+      "src": "{TAG:0e0028001a00040000cd0000}Didja want to write a letter?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I've got one here that you were\nworking on for {TAG:0e0073000000020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "601",
+      "src": "{TAG:0e0028001a00040000cd0000}Didja want to write a letter?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I've got one here that you were\nworking on for {TAG:0e0073000100020000cd}.{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "602",
+      "src": "{TAG:0e0028001a00040000cd0000}Didja want to write a letter?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I've got one here that you were\nworking on for your future self.{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "604",
+      "src": "OK, {TAG:0e000a0002000000}let's talk letters again.{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Got a\nbeaut here that you were working\non before.",
+      "dst": ""
+    },
+    {
+      "label": "610",
+      "src": "{TAG:0e0028001a00040000cd0000}Sorry, we can't send anything to\n{TAG:0e0073000000020000cd} anymore.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}You wanna aim this letter at someone\nelse?{TAG:0e000a0002000000} Or just throw it away?",
+      "dst": ""
+    },
+    {
+      "label": "610_a",
+      "src": "Change addressee.",
+      "dst": ""
+    },
+    {
+      "label": "610_b",
+      "src": "Throw it away.",
+      "dst": ""
+    },
+    {
+      "label": "611",
+      "src": "{TAG:0e0028001a00040000cd0000}Sorry, we can't send anything to\n{TAG:0e0073000100020000cd} anymore.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}You wanna aim this letter at someone\nelse?{TAG:0e000a0002000000} Or just throw it away?",
+      "dst": ""
+    },
+    {
+      "label": "611_a",
+      "src": "Change addressee.",
+      "dst": ""
+    },
+    {
+      "label": "611_b",
+      "src": "Throw it away.",
+      "dst": ""
+    },
+    {
+      "label": "620",
+      "src": "Who do you wanna send it to?",
+      "dst": ""
+    },
+    {
+      "label": "620_a",
+      "src": "A resident here.",
+      "dst": ""
+    },
+    {
+      "label": "620_b",
+      "src": "My future self.",
+      "dst": ""
+    },
+    {
+      "label": "621",
+      "src": "Who do you wanna send it to?",
+      "dst": ""
+    },
+    {
+      "label": "621_a",
+      "src": "A resident here.",
+      "dst": ""
+    },
+    {
+      "label": "621_b",
+      "src": "My future self.",
+      "dst": ""
+    },
+    {
+      "label": "621_c",
+      "src": "A friend.",
+      "dst": ""
+    },
+    {
+      "label": "621_d",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "625",
+      "src": "Oh, looks like you already paid for\nthis delivery. Lemme refund you so\nyou can change who it's for.",
+      "dst": ""
+    },
+    {
+      "label": "630",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, I'll go ahead and throw away\nthis letter for you.",
+      "dst": ""
+    },
+    {
+      "label": "631",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, that letter's headed to the\nrecycle bin. {TAG:0e000a0004000000}And I'll just refund the\n200 Bells you already paid{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "800",
+      "src": "{TAG:0e0028000600040000cd0000}Thanks for your business!",
+      "dst": ""
+    },
+    {
+      "label": "801",
+      "src": "{TAG:0e0028002500040000cd0000}Gotcha. {TAG:0e000a0002000000}Just gimme a holler next\ntime you need to send somethin'.",
+      "dst": ""
+    },
+    {
+      "label": "802",
+      "src": "{TAG:0e0028002600040000cd0000}Oh, you're all set?{TAG:0e000a0002000000} Great!{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Just come\nback when you need somethin'!",
+      "dst": ""
+    },
+    {
+      "label": "803",
+      "src": "{TAG:0e0028000200040000cd0000}Read ya loud and clear!{TAG:0e000a0004000000} I'll just hold\non to your letter until the delivery\ndate.",
+      "dst": ""
+    },
+    {
+      "label": "804",
+      "src": "{TAG:0e0028000200040000cd0000}Roger!{TAG:0e00000004000000}I'll keep the gate open for now,{TAG:0e000a0001000000} but\nlet me know if you change your mind\nand want help with postal services.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000700040000cd0000}Oh, hey there!{TAG:0e000a00000002003c00} Now{TAG:0e006e0000000000}{TAG:0e0028000d00040000cd0000}correct me if\nI'm wrong, but you're from another\nisland, aren't ya?",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028002700040000cd0000}I'm afraid those cards are reserved\nfor local residents.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I'd love to help ya out, {TAG:0e000a0002000000}{TAG:0e0028002300040000cd0000}but you'll\nhave to head back to your own\nisland first.",
+      "dst": ""
+    }
+  ]
+}

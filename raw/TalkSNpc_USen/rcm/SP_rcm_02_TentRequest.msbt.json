@@ -1,0 +1,786 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rcm/SP_rcm_02_TentRequest.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Hello there, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "001_00",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, {TAG:0e006e0001000000}! By the way{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028001500040000cd0000}Congratulations on your new home!",
+      "dst": ""
+    },
+    {
+      "label": "001_01_01",
+      "src": "{TAG:0e0028002400040000cd0000}How is your home since the move?{TAG:0e000a0002000000} If\nyou ever need help, you can always\ntalk to {TAG:0e000000030002000300}President Nook{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}By the way{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_10",
+      "src": "I have something I would like to chat\nabout{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003400040000cd0000}if you have a moment, that is.{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}It is a bit of a proposal, so if now's\nnot a good time, I understand\ncompletely. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}No pressure!",
+      "dst": ""
+    },
+    {
+      "label": "001_10_a",
+      "src": "Sure!",
+      "dst": ""
+    },
+    {
+      "label": "001_10_b",
+      "src": "I'm a little busy...",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}Of course.{TAG:0e000a0002000000} Not a problem at all.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Just let me know when you have\na spare moment or two!{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028000600040000cd0000}Now then, {TAG:0e000a0001000000}how can I help you today?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_a",
+      "src": "I want to sell!",
+      "dst": ""
+    },
+    {
+      "label": "002_01_b",
+      "src": "What's for sale?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_c",
+      "src": "I'm ready to chat!",
+      "dst": ""
+    },
+    {
+      "label": "002_01_d",
+      "src": "See you later.",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028002500040000cd0000}Ah, certainly.{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Happy to talk about\nit when the time is right for you.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028001a00040000cd0000}Ah, good to see you again,\n{TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Before we get started, I did want to\ngive you the tiniest reminder about\nmy proposal{TAG:0e006e0000000000}\n{TAG:0e0028002500040000cd0000}Please let me know when it would\nbe convenient for you to discuss.",
+      "dst": ""
+    },
+    {
+      "label": "010_a",
+      "src": "Yeah, now's good!",
+      "dst": ""
+    },
+    {
+      "label": "010_b",
+      "src": "{TAG:0e0028000000040001cd0000}Some other time...",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000200040000cd0000}How can I help you?",
+      "dst": ""
+    },
+    {
+      "label": "011_a",
+      "src": "I want to sell!",
+      "dst": ""
+    },
+    {
+      "label": "011_b",
+      "src": "What's for sale?",
+      "dst": ""
+    },
+    {
+      "label": "011_c",
+      "src": "I'm ready to chat!",
+      "dst": ""
+    },
+    {
+      "label": "011_d",
+      "src": "See you later.",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e0028000700040000cd0000}Very good! {TAG:0e000a0002000000}I'll get right to the point.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}I'm hoping that you might be\ninterested in collaborating on a\nnew venture—{TAG:0e000a0002000000}{TAG:0e0028002100040000cd0000}building a new {TAG:0e000000030002000100}shop{TAG:0e00000003000200ffff}!\n{TAG:0e0028002900040000cd0000}After all, our little island community\nis growing, and our needs are\ngrowing too.\n{TAG:0e0028003100040000cd0000}I'd love to offer a much wider\ninventory of goods, but as you\ncan see, I am a bit limited in here.\n{TAG:0e0028003500040000cd0000}I've already spoken with our\nfearless leader, of course, and\nhe agrees that we have a need.",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "{TAG:0e0028001200040000cd0000}Ah, but here's the thing{TAG:0e006e0000000000}{TAG:0e000a0002000000} Building\nmaterials are hard to get. So can we\nset them aside for building a shop?\n{TAG:0e0028000d00040000cd0000}I really don't see it, since we'll need\nthose materials for residential\nprojects{TAG:0e006e0000000000} But I have an idea.\n{TAG:0e0028002500040000cd0000}Yes, yes! You could gather up\nmaterials from around the island,\nright? From the trees and rocks?\n{TAG:0e0028001e00040000cd0000}Our environmental review even\nsuggests that there will be zero\nimpact to native flora or fauna!\n{TAG:0e0028002300040000cd0000}Ah, but I'm getting offtrack{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}We'll need a lot of materials for a\nproper shop. And we will of course\noffer compensation for your efforts.",
+      "dst": ""
+    },
+    {
+      "label": "012_02_a",
+      "src": "{TAG:0e0028002800040001cd0000}OK.",
+      "dst": ""
+    },
+    {
+      "label": "012_02_b",
+      "src": "Sure, I'll help.",
+      "dst": ""
+    },
+    {
+      "label": "012_03",
+      "src": "{TAG:0e000a00000002002800}{TAG:0e0028000300040000cd0000}Thank you so much!",
+      "dst": ""
+    },
+    {
+      "label": "012_04",
+      "src": "{TAG:0e0028002900040000cd0000}Now, I know this is a lot, but I put\ntogether a list of the items I'd like\nyou to gather.\n{TAG:0e0028003100040000cd0000}We'll need {TAG:0e000000030002000100}30 {TAG:0e00000003000200ffff}pieces each of regular\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nAnd{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}{TAG:0e000000030002000100}30 {TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000}I'm not concerned about where these\nmaterials come from. {TAG:0e000a0002000000}They could\ncome from this island or any other!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}And you can gather these materials\nat your own pace.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Once you have\na set of something, come see me!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000200040000cd0000}Welcome, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}How can I help you today?",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "{TAG:0e000000030002000100}About building a shop{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "I want to sell!",
+      "dst": ""
+    },
+    {
+      "label": "013_c",
+      "src": "What's for sale?",
+      "dst": ""
+    },
+    {
+      "label": "013_d",
+      "src": "See you later.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000200040000cd0000}How can I help you?",
+      "dst": ""
+    },
+    {
+      "label": "014_a",
+      "src": "{TAG:0e000000030002000100}About building a shop{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "014_b",
+      "src": "I want to sell!",
+      "dst": ""
+    },
+    {
+      "label": "014_c",
+      "src": "What's for sale?",
+      "dst": ""
+    },
+    {
+      "label": "014_d",
+      "src": "See you later.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000200040000cd0000}Right now we're asking for donations\nto get the materials we need to build\na shop!",
+      "dst": ""
+    },
+    {
+      "label": "015_a",
+      "src": "I'd like to donate!",
+      "dst": ""
+    },
+    {
+      "label": "015_b",
+      "src": "What do you need?",
+      "dst": ""
+    },
+    {
+      "label": "015_c",
+      "src": "Got it.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028001500040000cd0000}I can't wait to see where you decide\nto put our new shop!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Remember, once you find a place,\nplease put up the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}shop construction kit{TAG:0e00000003000200ffff} I gave you.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}You put up the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}shop construction kit{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}We've got our work cut out for us if\nwe're going to open by tomorrow,\nbut I can't wait!",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028001500040000cd0000}Oh, you'll make a donation?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Thank\nyou so much for helping us!",
+      "dst": ""
+    },
+    {
+      "label": "052_01",
+      "src": "{TAG:0e0028000d00040000cd0000}We already received some donations,\nso{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000} right now we need {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} {TAG:0e0028000000040000cd0000}{TAG:0e0028002600040000cd0000}Can I ask you for that?",
+      "dst": ""
+    },
+    {
+      "label": "052_01_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "052_01_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "052_02",
+      "src": "{TAG:0e0028000d00040000cd0000}We already received some donations,\nso{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000} right now we need {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} {TAG:0e0028000000040000cd0000}{TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}Can you donate that?",
+      "dst": ""
+    },
+    {
+      "label": "052_02_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "052_02_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "052_03",
+      "src": "{TAG:0e0028000d00040000cd0000}We already received some donations,\nso{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000} right now we need {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} {TAG:0e0028000000040000cd0000}{TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}Can you donate that?",
+      "dst": ""
+    },
+    {
+      "label": "052_03_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "052_03_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "052_04",
+      "src": "{TAG:0e0028000d00040000cd0000}We already received some donations,\nso{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000} we need {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e0028000000040000cd0000}{TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000} Can\nyou handle that?",
+      "dst": ""
+    },
+    {
+      "label": "052_04_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "052_04_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "053_01",
+      "src": "{TAG:0e0028000000040000cd0000}We already received some of the\nnecessary donations, so we only\nneed{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} now!",
+      "dst": ""
+    },
+    {
+      "label": "053_02",
+      "src": "{TAG:0e0028000000040000cd0000}We already received some of the\nnecessary donations, so we only\nneed{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff} now!",
+      "dst": ""
+    },
+    {
+      "label": "053_03",
+      "src": "{TAG:0e0028000000040000cd0000}We already received some of the\nnecessary donations, so we only\nneed{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff} now!",
+      "dst": ""
+    },
+    {
+      "label": "053_04",
+      "src": "{TAG:0e0028000000040000cd0000}We already received some of the\nnecessary donations, so we only\nneed{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff} now!",
+      "dst": ""
+    },
+    {
+      "label": "053_05",
+      "src": "{TAG:0e0028002900040000cd0000}We'd like to receive donations in the\nexact amount needed, just to help\nkeep things organized.\n{TAG:0e0028000200040000cd0000}So when you've gathered up enough\nof something we need, please stop\nby to donate to our wonderful cause!",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "{TAG:0e0028002500040000cd0000}That's fine!{TAG:0e000a0002000000} There's no pressure. Just{TAG:0e0028000200040000cd0000}\nfeel free to donate whatever you can\nwhenever you want.",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028000200040000cd0000}Oh my goodness! {TAG:0e000a0003000000}{TAG:0e0028000300040000cd0000}This means we\nhave everything we need to get\nstarted on our shop!",
+      "dst": ""
+    },
+    {
+      "label": "056_01",
+      "src": "{TAG:0e0028000200040000cd0000}As a thank-you{TAG:0e006e0000000000}{TAG:0e000a0003000000}please take {TAG:0e00320002000000}\n{TAG:0e007d00000002000000},{TAG:0e000a0001000000} {TAG:0e00320002000000}\n{TAG:0e007d00000002000100}, and{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e00320002000000}{TAG:0e007d00000002000200}!",
+      "dst": ""
+    },
+    {
+      "label": "056_02",
+      "src": "{TAG:0e0028000200040000cd0000}As a thank-you{TAG:0e006e0000000000}please have {TAG:0e00320002000000}\n{TAG:0e007d00000002000000} and{TAG:0e000a0001000000}\n{TAG:0e00320002000000}{TAG:0e007d00000002000100}!",
+      "dst": ""
+    },
+    {
+      "label": "056_03",
+      "src": "{TAG:0e0028000200040000cd0000}As a thank-you{TAG:0e006e0000000000}{TAG:0e000a0003000000} Please have {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "056_04",
+      "src": "{TAG:0e0028003400040000cd0000}And because you helped gather what\nwe need to start construction on the\nshop, we want you to have the honor.\nWhat is this honor, you ask?",
+      "dst": ""
+    },
+    {
+      "label": "057",
+      "src": "{TAG:0e0028003400040000cd0000}One more thing{TAG:0e006e0000000000}{TAG:0e000a0003000000} Since we have all\nthe materials we need and can start\nconstruction on the shop{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "058_01",
+      "src": "{TAG:0e0028000700040000cd0000}We'd like you, a key figure in making\nthis happen, to pick out the perfect\nlocation for the new shop!",
+      "dst": ""
+    },
+    {
+      "label": "058_02",
+      "src": "{TAG:0e0028000200040000cd0000}Place that {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}shop construction kit\n{TAG:0e00000003000200ffff}wherever you like, and we'll get\nstarted on construction.{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}I'm so excited to see the location\nyou pick for us!",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028000d00040000cd0000}Let's see. You brought in{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028001b00040000cd0000} Oh my!\nYou brought in everything we need!\nAll at once!{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Are you really going to provide all\nfour kinds of materials right now?",
+      "dst": ""
+    },
+    {
+      "label": "061_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "061_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e0028000d00040000cd0000}OK, you brought in{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0003000000} My goodness!\nYou brought in the rest of what\nwe need!{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Are you really going to donate all the\nremaining materials?",
+      "dst": ""
+    },
+    {
+      "label": "062_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "062_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "071_01",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for three\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e000000030002000100}{TAG:0e0028002500040000cd0000}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}, and{TAG:0e0028002400040000cd0000} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "071_02",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for three\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e000000030002000100}{TAG:0e0028002500040000cd0000}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},\n{TAG:0e0028002400040000cd0000}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "071_03",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for three\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e000000030002000100}{TAG:0e0028002500040000cd0000}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff},\n{TAG:0e0028002400040000cd0000}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "071_04",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for three\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e000000030002000100}{TAG:0e0028002500040000cd0000}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}, {TAG:0e0028002400040000cd0000}and regular {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "072_01",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for two kinds\nof donations:{TAG:0e000a0001000000}{TAG:0e0028002400040000cd0000} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "072_02",
+      "src": "{TAG:0e0028000200040000cd0000}Right now we're asking for two kinds\nof donations:{TAG:0e000a0001000000}{TAG:0e0028002400040000cd0000} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "072_03",
+      "src": "{TAG:0e0028000200040000cd0000}Right now we're asking for two kinds\nof donations:{TAG:0e000a0001000000}{TAG:0e0028002400040000cd0000} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "072_04",
+      "src": "{TAG:0e0028000200040000cd0000}Right now we're asking for two\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e0028002400040000cd0000} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood\n{TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "072_05",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for two\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e0028002400040000cd0000} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood\n{TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "072_06",
+      "src": "{TAG:0e0028000600040000cd0000}Right now we're asking for two\nkinds of donations:{TAG:0e000a0001000000}{TAG:0e000000030002000100}{TAG:0e0028002400040000cd0000}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood\n{TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "081_01",
+      "src": "{TAG:0e0028000200040000cd0000}It seems {TAG:0e000a0002000000}you happen to be carrying\nsome {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to donate\n{TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces for the shop?",
+      "dst": ""
+    },
+    {
+      "label": "081_01_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "081_01_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "081_02",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you happen to be carrying\nsome {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to\ndonate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces for the shop?",
+      "dst": ""
+    },
+    {
+      "label": "081_02_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "081_02_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "081_03",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you happen to be carrying\nsome {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to\ndonate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces for the shop?",
+      "dst": ""
+    },
+    {
+      "label": "081_03_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "081_03_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "081_04",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you happen to be carrying\nsome {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to\ndonate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of those for the shop?",
+      "dst": ""
+    },
+    {
+      "label": "081_04_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "081_04_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "082_01",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you're carrying some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}\nand {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to\ndonate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of each?",
+      "dst": ""
+    },
+    {
+      "label": "082_01_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "082_01_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "082_02",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you're carrying some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}\nand {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to\ndonate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of each?",
+      "dst": ""
+    },
+    {
+      "label": "082_02_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "082_02_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "082_03",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you're carrying some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}\nand {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you want to\ndonate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each now?",
+      "dst": ""
+    },
+    {
+      "label": "082_03_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "082_03_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "082_04",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you're carrying some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you\nwant to donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of each?",
+      "dst": ""
+    },
+    {
+      "label": "082_04_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "082_04_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "082_05",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you're carrying some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you\nwant to donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each now?",
+      "dst": ""
+    },
+    {
+      "label": "082_05_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "082_05_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "082_06",
+      "src": "{TAG:0e0028000200040000cd0000}It seems you're carrying some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Did you\nwant to donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each now?",
+      "dst": ""
+    },
+    {
+      "label": "082_06_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "082_06_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "083_01",
+      "src": "{TAG:0e0028000200040000cd0000}Right now, you have some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Do you\nwant to donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each?",
+      "dst": ""
+    },
+    {
+      "label": "083_01_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "083_01_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "083_02",
+      "src": "{TAG:0e0028000200040000cd0000}Right now, you have some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Do you want\nto donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each?",
+      "dst": ""
+    },
+    {
+      "label": "083_02_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "083_02_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "083_03",
+      "src": "{TAG:0e0028000200040000cd0000}Right now, you have some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Do you\nwant to donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each?",
+      "dst": ""
+    },
+    {
+      "label": "083_03_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "083_03_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "083_04",
+      "src": "{TAG:0e0028000200040000cd0000}Right now, you have some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Do you want\nto donate {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} of each?",
+      "dst": ""
+    },
+    {
+      "label": "083_04_a",
+      "src": "These are for you!",
+      "dst": ""
+    },
+    {
+      "label": "083_04_b",
+      "src": "Not right now...",
+      "dst": ""
+    },
+    {
+      "label": "091",
+      "src": "Er{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Huh?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} You don't seem to have\nwhat I need at the moment.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}In order to organize donations, we\nneed the full amount of a material\nto be donated all at once.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I realize I shouldn't be so picky when\nasking for donations, but I hope you\nunderstand where I'm coming from!",
+      "dst": ""
+    },
+    {
+      "label": "092_01",
+      "src": "{TAG:0e0028001500040000cd0000}Thank you so much!{TAG:0e000a0002000000} This brings us\none step closer to building a shop.",
+      "dst": ""
+    },
+    {
+      "label": "092_02",
+      "src": "{TAG:0e0028001500040000cd0000}Thank you so much! Now we're\nhalfway to our donation goals!",
+      "dst": ""
+    },
+    {
+      "label": "092_03",
+      "src": "{TAG:0e0028001500040000cd0000}Thank you so much! We only need\none last bit to reach our donation\ngoals for building the shop.",
+      "dst": ""
+    },
+    {
+      "label": "093_01",
+      "src": "{TAG:0e0028000200040000cd0000}To thank you, {TAG:0e000a0002000000}I'd like to offer you\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "093_02",
+      "src": "{TAG:0e0028000200040000cd0000}To thank you, let me offer you {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff} and\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000100}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "093_03",
+      "src": "{TAG:0e0028000200040000cd0000}To thank you, let me offer you {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}, {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000100}{TAG:0e00000003000200ffff}, and{TAG:0e006e0000000000}\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000200}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "094_01",
+      "src": "{TAG:0e0028000200040000cd0000}We'd love your cooperation in\ndonating the remaining materials.",
+      "dst": ""
+    },
+    {
+      "label": "094_02",
+      "src": "{TAG:0e0028000200040000cd0000}We'd love your cooperation in\ndonating the last type of material\nwe need.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "We need {TAG:0e000000030002000100}{TAG:0e0028002900040000cd0000}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} as well as\n{TAG:0e000000030002000100}30 {TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff} to build the shop.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000200040000cd0000}You don't need to bring in everything\nat once.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Once you have {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of any of\nthe materials we need, I'd appreciate\nit if you could bring them in.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Well, some of the materials we need\nhave already been donated, so right\nnow we're looking for{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "103_02_01",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff} and\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},{TAG:0e000a0001000000} plus {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000}\nThank you in advance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_02_02",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff},{TAG:0e000a0001000000} plus {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000}\nThank you in advance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_02_03",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff},{TAG:0e000a0001000000} plus {TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000}\nThank you in advance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_02_04",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}, {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff},\nand {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in advance\nfor your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_03_01",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_03_02",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} and\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_03_03",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff} as well as {TAG:0e000000030002000100}30 {TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in advance for\nyour help!",
+      "dst": ""
+    },
+    {
+      "label": "103_03_04",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces each of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff} and\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in advance for\nyour help!",
+      "dst": ""
+    },
+    {
+      "label": "103_03_05",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff} as well as\n{TAG:0e000000030002000100}30 {TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_03_06",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff} as well as\n{TAG:0e000000030002000100}30 {TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_04_01",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}wood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_04_02",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}hardwood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_04_03",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} pieces of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}softwood{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    },
+    {
+      "label": "103_04_04",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}30{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}iron nuggets{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000} Thank you in\nadvance for your help!",
+      "dst": ""
+    }
+  ]
+}

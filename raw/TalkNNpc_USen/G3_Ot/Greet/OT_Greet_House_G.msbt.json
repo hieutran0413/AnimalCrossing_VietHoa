@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/Greet/OT_Greet_House_G.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}How funny, {TAG:0e006e0005000000}! {TAG:0e000a00000002000d00}You came\nby to see {TAG:0e0073000100020000cd} too.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}Well, isn't this a coincidence!{TAG:0e000a0003000000}\n{TAG:0e0028000200040000cd0000}What a pleasant surprise to see\nyou here, {TAG:0e006e0006000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Well, well, {TAG:0e006e0006000000}. {TAG:0e0028002200040000cd0000}You're here\nto see {TAG:0e0073000100020000cd} too, eh?{TAG:0e000a0003000000}\n{TAG:0e0028000200040000cd0000}Great minds think alike!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

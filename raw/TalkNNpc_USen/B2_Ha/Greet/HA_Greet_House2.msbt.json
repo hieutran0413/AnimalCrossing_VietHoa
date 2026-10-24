@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Greet/HA_Greet_House2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh? {TAG:0e00320003000000}{TAG:0e006e0003000000}?{TAG:0e000a0002000000} You're\nback, {TAG:0e006e0005000000}? {TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000}I mean,{TAG:0e000a0002000000} cool!{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Heh heh{TAG:0e006e0000000000}{TAG:0e000a0002000000} I guess my house is really\ncomfy, {TAG:0e006e0005000000}.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Yo!{TAG:0e000a0002000000} Make yourself at home,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} Again.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}You came back, {TAG:0e006e0003000000}!{TAG:0e000a0002000000}\nIt's just one surprise after another\nwith you, {TAG:0e006e0005000000}.{TAG:0e000a000f0002000101}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002000040000cd0000}What's up, {TAG:0e006e0005000000}? {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}You seem\nto really like my place.{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

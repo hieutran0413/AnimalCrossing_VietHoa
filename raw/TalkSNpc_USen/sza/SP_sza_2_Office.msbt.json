@@ -1,0 +1,71 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "sza/SP_sza_2_Office.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000300040000cd0000}Here you are already!",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000}Welcome, {TAG:0e000a0001000000}{TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000200040000cd0000}In case you don't remember,{TAG:0e000a0001000000}\n{TAG:0e0028000700040000cd0000}I'm {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}.\n{TAG:0e0028002500040000cd0000}I look forward to being of\nassistance with your life here\non {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002900040000cd0000}At this counter, {TAG:0e000a0002000000}I can help you\nwith both general issues and issues\nyou may face with other residents.\n{TAG:0e0028000200040000cd0000}We can delve into the details when\nspecific concerns arise.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} No need\nto worry about that right now!",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028000d00040000cd0000}But since you're here{TAG:0e000a0001000000}, I may as\nwell ask{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Do you have any specific\nconcerns at the moment?",
+      "dst": ""
+    },
+    {
+      "label": "002_02_a",
+      "src": "Indeed, I do.",
+      "dst": ""
+    },
+    {
+      "label": "002_02_b",
+      "src": "Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001600040000cd0000}Oh, this is so exciting!{TAG:0e000a0002000000}\n{TAG:0e0028001500040000cd0000}My first official request!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Ahem{TAG:0e006e0000000000}{TAG:0e000a0002000000} I'm sorry{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}That wasn't professional, {TAG:0e000a0001000000}was it?{TAG:0e000a0003000000}\n{TAG:0e0028003200040000cd0000}Now then{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "{TAG:0e0028000300040000cd0000}It's nice to meet you!{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}My name is\n{TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}and I work here at\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "021_02",
+      "src": "{TAG:0e0028003900040000cd0000}You must be tired from all your\ntravels, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}but I just want you to know\nthat I'm always here to help.",
+      "dst": ""
+    },
+    {
+      "label": "021_03",
+      "src": "{TAG:0e0028000d00040000cd0000}I've looked forward to meeting you!{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}I hope you know that I'm here to\nhelp you however I can!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}It's nice\nto see you again!{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0002000000}I don't think I've ever seen\nyou in here, though.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Let me give\nyou a quick overview.",
+      "dst": ""
+    }
+  ]
+}

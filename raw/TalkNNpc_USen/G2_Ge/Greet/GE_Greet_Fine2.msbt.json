@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/Greet/GE_Greet_Fine2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002400040000cd0000}Hi!{TAG:0e000a0003000000} Good to see you again,\n{TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Wow, {TAG:0e006e0003000000}!{TAG:0e000a0002000000}\nWe're seeing a lot of\none another today!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001500040000cd0000}Thanks for stopping to say hi!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001500040000cd0000}{TAG:0e000a0002000000}I have an idea{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Let's see how many\nmore times we can talk to each\nother today, {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000200040000cd0000}I so had a feeling I'd run into you\nagain today!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

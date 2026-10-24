@@ -1,0 +1,31 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tuk/SP_tuk_Spot_WherearenMainField.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}My compliments to the chef for\ncooking up that delicious vacation\nhome for me, gobble gob.{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}As a token of my gratitude, I've\npicked out something delicious\nfor you{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002_001",
+      "src": "{TAG:0e0028003500040000cd0000}This'll be a treat.{TAG:0e000a0002000000} I got you\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "002_002",
+      "src": "{TAG:0e0028002000040000cd0000}Aw, wait.{TAG:0e000a0002000000} Your pockets are full.{TAG:0e000a0002000000}\nI guess I can't give you your gift\nright now{TAG:0e006e0000000000}\n{TAG:0e0028000600040000cd0000}Please come back for it sometime,\nalright?",
+      "dst": ""
+    },
+    {
+      "label": "002_003",
+      "src": "{TAG:0e0028002400040000cd0000}Hey there,{TAG:0e000a0002000000} looks like you have some\nfree space now.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}I can give you the\nthing I couldn't give you before!",
+      "dst": ""
+    }
+  ]
+}

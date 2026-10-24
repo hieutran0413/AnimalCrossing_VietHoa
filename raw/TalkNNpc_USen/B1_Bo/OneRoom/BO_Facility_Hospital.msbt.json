@@ -1,0 +1,446 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/OneRoom/BO_Facility_Hospital.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002400040000cd0000}Is everyone all checked in?{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} If not,\ncome over to me and say hi!",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e001400020002000ecd}Hang in there!{TAG:0e0028002500040000cd0000} I've asked the doctor\nperson to see you as soon as they\npossibly can, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e001400020002000ecd}It's OK if you forgot your registration\ncard, 'cause I can never remember\nhow to use them!",
+      "dst": ""
+    },
+    {
+      "label": "001_04",
+      "src": "{TAG:0e001400020002000ecd}When your name's called, go on into\nthe examination station!{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} The doctor\nwill be waiting, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "001_05",
+      "src": "{TAG:0e001400020002000ecd}If ya go outside while you're waiting\nfor the doctor, please lemme know!\n{TAG:0e0028000f00040000cd0000}I don't wanna lose another patient!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Whose turn is it next? I oughta write\nthis stuff down, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028002500040000cd0000}OK, medical history looks good.\nWell, not all good, since you're here\nnow, but good enough{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002_03",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000600040000cd0000}Everyone'll get called once I sort out\nwhat order to call them in. So take a\nseat and hang out, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002_04",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002900040000cd0000}Don't quit taking the medicine the\ndoctor gives you halfway through.\nTake all of it, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "002_05",
+      "src": "{TAG:0e001400020002000ecd}I'm rootin' for everyone to get feelin'\nbetter real quick, 'cause being sick\nstinks, and stinkin' ain't no good.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e0096000300020000cd} is the\nbest excuse for medical care\nI've ever worked for!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003700040000cd0000}I hope they got something good to\nlook at. Maybe an issue of \"Yummy\nGuide\" from sometime this year?",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}Is it my turn yet? I'm tired of waiting.\n{TAG:0e000a0002000000}And I'm hungry. {TAG:0e0028000b00040000cd0000}And I'm tired of\nbeing hungry, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "{TAG:0e0028003100040000cd0000}Sniff, sniff{TAG:0e006e0000000000} Hospitals smell funny.\nThey're like the exact opposite of\nwhat it smells like under my bed.",
+      "dst": ""
+    },
+    {
+      "label": "101_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003800040000cd0000}I REALLY gotta go to the bathroom.\nBut I might get called soon!{TAG:0e00000004000000}I'm so close to learning a lesson{TAG:0e006e0000000000}\n{TAG:0e0028000f00040000cd0000}{TAG:0e000a0002000000}BUT I DON'T KNOW WHICH ONE!",
+      "dst": ""
+    },
+    {
+      "label": "101_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002900040000cd0000}Doctors make me anxious.{TAG:0e000a0002000000} And being\nanxious makes me tired.{TAG:0e000a0002000000} So I'm\npretty tired.{TAG:0e000a00000002002800} {TAG:0e0028000e00040000cd0000}And anxious.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0028000400040000cd0000}The medicine I got last time I was\nsick made me all better!",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0028000b00040000cd0000}Bitter medicine is gross. And I don't\nlike gross things. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}But it makes me\nall better if I'm sick, so I take it all.{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}And then I go, \"Blegh! Yuck! Blurf!\nUggghk! Glarrrg!\" until I feel better\n{TAG:0e0028003500040000cd0000}about how bad it tastes!",
+      "dst": ""
+    },
+    {
+      "label": "102_03",
+      "src": "{TAG:0e0014000200020006cd}The doctor at this hospital has a real\ngood reputation.{TAG:0e0028002500040000cd0000} I hear they do a\ngreat duck impersonation.",
+      "dst": ""
+    },
+    {
+      "label": "102_04",
+      "src": "{TAG:0e0028002700040000cd0000}Waiting around is such a drag.{TAG:0e000a00000002002800}\n{TAG:0e0028000c00040000cd0000}I wish I had brought one of my\npicture books, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102_05",
+      "src": "Waiting{TAG:0e000a0002000000}{TAG:0e0028002e00040000cd0000} makes me sleepy{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0002000000} No, no!{TAG:0e000a00000002002800}{TAG:0e0028003a00040000cd0000}\nGotta stay awake! I can't let the\ndoctor see me sleeping!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "{TAG:0e0028000300040000cd0000}I love food instruction books. They're\nfulla pictures that make me hungry.",
+      "dst": ""
+    },
+    {
+      "label": "103_02",
+      "src": "{TAG:0e0028001300040000cd0000}This book is busted. All the letters\nare upside down.",
+      "dst": ""
+    },
+    {
+      "label": "103_03",
+      "src": "{TAG:0e0028002000040000cd0000}Nutrients?!{TAG:0e000a0002000000} That's what food is for?{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}You learn the wildest stuff in\nmagazines, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "103_04",
+      "src": "{TAG:0e0028001400040000cd0000}A huh huh huh,{TAG:0e000a0002000000} this book is, a huh\nhuh, oh man, a huh huh huh, wow{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "103_05",
+      "src": "{TAG:0e0028002700040000cd0000}This book says the symptoms I\ngot are all in my head, and I'm a\nhypno-con-dra-ic. That's silly{TAG:0e006e0000000000}{TAG:0e00000004000000}I ain't never been hypnotized by\nnobody, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "104_01",
+      "src": "{TAG:0e0028000c00040000cd0000}Ugh{TAG:0e006e0000000000}{TAG:0e000a00000002002800} I still feel lousy even when I'm\nsitting down!{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_02",
+      "src": "{TAG:0e0028002b00040000cd0000}Oof{TAG:0e006e0000000000}{TAG:0e000a00000002001e00} I-I'm{TAG:0e000a0001000000} so cold{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}Maybe I\nshoulda dressed warmer.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_03",
+      "src": "{TAG:0e0028000b00040000cd0000}Ugh{TAG:0e006e0000000000}{TAG:0e000a0002000000} My body seems to hate me\ntoday. {TAG:0e0028001300040000cd0000}That's no good{TAG:0e006e0000000000} I need my\nbody to like me{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_04",
+      "src": "{TAG:0e0028002b00040000cd0000}My legs are dizzy, my tummy is all\nstuffy, and my nose is wobbly{TAG:0e006e0000000000}\nI'm a mess, {TAG:0e006e0006000000}{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_05",
+      "src": "{TAG:0e0028002c00040000cd0000}Ah-choo!{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000} Oh man.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}This place is a bad restaurant but a\ngood hospital.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002600040000cd0000}How did you say you were feeling,\n{TAG:0e0073000100020000cd}? I forgot to write\nit down.",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}If I walk around looking like I got\nstuff on my mind, I sorta look like\na real doctor.",
+      "dst": ""
+    },
+    {
+      "label": "201_03",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002500040000cd0000}\"Be sure to drink lots of water\" is\nprobably safe for me to say. {TAG:0e000a0002000000}\"But not\ntoo much!\" makes it safer, probably.",
+      "dst": ""
+    },
+    {
+      "label": "201_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002500040000cd0000}I don't know a lotta medicine, but I\nknow how to say, \"I'm a doctor.\"{TAG:0e000a0002000000}\nAnd that seems to be plenty.",
+      "dst": ""
+    },
+    {
+      "label": "201_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000f00040000cd0000}Help! {TAG:0e000a00000002002800}There's so many patients here\ntoday! {TAG:0e000a00000002002800}And most of 'em think I know\nwhat I'm doing!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002500040000cd0000}Hmm{TAG:0e006e0000000000}{TAG:0e000a0002000000}I see{TAG:0e006e0000000000}{TAG:0e000a0002000000}OK{TAG:0e006e0000000000}{TAG:0e000a0002000000} Of course{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028001c00040000cd0000} Huh?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}\nYeah, I'm gonna fix you up!{TAG:0e0028002200040000cd0000} I just had\nto do my serious doctor face first!",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000700040000cd0000}You'll be fine if you sleep a bunch\nand eat good foods. It's what I do,\nand I'm not the one who's a patient!",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002600040000cd0000}Have you tried not feeling lousy? {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}It's\nwhat I do, and I'm super healthy, as\nfar as I can tell!",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e001400020002000ecd}Well, you seem fine{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} But since\nyou're here,{TAG:0e0028003600040000cd0000} wanna use this occasion\nto get some shots, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "202_05",
+      "src": "{TAG:0e001400020002000ecd}OK, it's medicine time! I got two\nkinds: \"active\" and \"placebo.\" {TAG:0e0028003600040000cd0000}I like\nthe placebo stuff since it's sweeter!",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0014000200020006cd}Relax!{TAG:0e000a00000002002800}{TAG:0e0028003500040000cd0000} I'm basically a doctor, so I'll\nget you all patched up real quick!",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "205_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000700040000cd0000}You'll be fine if you sleep a bunch\nand eat good foods. It's what I do,\nand I'm not the one who's a patient!",
+      "dst": ""
+    },
+    {
+      "label": "205_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002600040000cd0000}Have you tried not feeling lousy? {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}It's\nwhat I do, and I'm super healthy, as\nfar as I can tell!",
+      "dst": ""
+    },
+    {
+      "label": "205_03",
+      "src": "{TAG:0e0014000200020006cd}Well, you seem fine{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} But since\nyou're here,{TAG:0e0028003600040000cd0000} wanna use this occasion\nto get some shots, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "301_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000e00040000cd0000}Ugh.{TAG:0e000a0001000000} Bleh{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000} My body feels so heavy.\nMy get-up-and-go got up, then sat\nback down again. {TAG:0e000a0002000000}{TAG:0e0028000e00040000cd0000}Ughhh{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "301_02",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000b00040000cd0000}Doctor {TAG:0e0073000100020001cd} scares me!{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}Has {TAG:0e0073000100020001cd} been to med\nschool?! I haven't! How do I know\nwhat the doctor doesn't know?!",
+      "dst": ""
+    },
+    {
+      "label": "301_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000c00040000cd0000}Ahh{TAG:0e006e0000000000}it's finally my turn.{TAG:0e000a00000002002800} {TAG:0e0028001200040000cd0000}I waited so\nlong, I thought I might be all better\nby the time I saw the doctor.",
+      "dst": ""
+    },
+    {
+      "label": "301_04",
+      "src": "{TAG:0e001400020002000ecd}Doctor {TAG:0e0073000100020001cd}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} looks\nworried. {TAG:0e0028000f00040000cd0000}Should I be looking\nworried too?!",
+      "dst": ""
+    },
+    {
+      "label": "301_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028001300040000cd0000}I've never lost my appetite before!\nI've always known right where it is.\n{TAG:0e0028000e00040000cd0000}{TAG:0e000a0002000000}My tummy. It's always in my tummy{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "302_01",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000b00040000cd0000}My tummy grumbled. {TAG:0e000a0002000000}I thought I was\nhungry, but when I ate, {TAG:0e0028000e00040000cd0000}my tummy\ntried to work in reverse.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_02",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000c00040000cd0000}Hey, Doctor {TAG:0e0073000100020001cd}{TAG:0e006e0000000000}\nI feel about as gross as\n{TAG:0e00320002000000}{TAG:0e006e000f00020000cd} can feel.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_03",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028003900040000cd0000}Doctor {TAG:0e0073000100020001cd}{TAG:0e006e0000000000}{TAG:0e0028003800040000cd0000}please\nmake my medicine real tasty?{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_04",
+      "src": "{TAG:0e001400020002000ecd}Doc, I just{TAG:0e006e0000000000}{TAG:0e0028000e00040000cd0000} I've lost all will to eat!{TAG:0e000a0002000000}\nYesterday? {TAG:0e000a0002000000}I ate 43 family-sized bags\nof chips. {TAG:0e000a0002000000}Today? {TAG:0e000a0002000000}Nothing. {TAG:0e000a0002000000}Help me{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_05",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000b00040000cd0000}Doctor {TAG:0e0073000100020001cd}{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}what\ncan I eat to get all better?!{TAG:0e000a00000002002800}\nI'll eat anything!{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}{TAG:0e00320003000000}{TAG:0e0096000300020000cd} has a\ndoctor who seems like they\nknow what they're doing!",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "401_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000200040000cd0000}I know I'm healthy now, 'cause my\ntummy is asking for all kindsa foods!{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}\nI'm gonna eat 'em all, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "401_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}Is it mealtime yet?{TAG:0e000a00000002003c00} My tummy clock{TAG:0e000a0002000000}\nis telling me it's about that time.",
+      "dst": ""
+    },
+    {
+      "label": "401_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002600040000cd0000}I'm feeling better now,{TAG:0e000a0002000000} so I wonder\nif I can go home soon. {TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}The bugs that\nlive in my floor must miss me.",
+      "dst": ""
+    },
+    {
+      "label": "401_04",
+      "src": "{TAG:0e0014000200020006cd}I'm gonna get an X-ray!{TAG:0e000a00000002002800} {TAG:0e0028003500040000cd0000}I'm pretty\nexcited to see what this gut bucket\nhas inside of it, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "401_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000c00040000cd0000}Hospital food's dull! They don't cook\nanything inside of anything else!\nNothing gets fried that shouldn't!{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}I can't take it! I'm gonna need to see\nanother doctor, 'cause my tummy is\nso bored, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_01",
+      "src": "Nummm{TAG:0e006e0000000000} Nummm{TAG:0e006e0000000000}{TAG:0e000a00000002002800}a huh huh huh{TAG:0e006e0000000000}\nNummm{TAG:0e006e0000000000} Sooo goood{TAG:0e006e0000000000} Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_02",
+      "src": "Uuuugh{TAG:0e006e0000000000}why ya gotta be like that,\nMr. Pizza{TAG:0e006e0000000000} Get off the ceiling{TAG:0e006e0000000000} Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_03",
+      "src": "Snooo{TAG:0e006e0000000000} Snooo{TAG:0e006e0000000000} What's that sound?{TAG:0e000a0002000000}\nSnooo{TAG:0e006e0000000000} Snooo{TAG:0e006e0000000000} There it is again{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nSnooo{TAG:0e006e0000000000} Sounds like \"snoo\"? Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_04",
+      "src": "Uuugh{TAG:0e006e0000000000}{TAG:0e000a00000002002800} Just a few more minutes{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nZzz{TAG:0e006e0000000000} Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_05",
+      "src": "Nummm{TAG:0e006e0000000000} Nummm{TAG:0e006e0000000000}{TAG:0e000a00000002002800} Nomnom{TAG:0e006e0000000000}nom.{TAG:0e000a00000002002800}\nA huh huh huh{TAG:0e006e0000000000} Nummm{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\nNomnom{TAG:0e006e0000000000} Zzz{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "403_01",
+      "src": "It's so boring in here.{TAG:0e000a00000002002800} Wake up. {TAG:0e000a00000002001e00}Eat.{TAG:0e000a00000002001e00}\nSleep. {TAG:0e000a00000002001e00}Repeat. {TAG:0e000a00000002001e00}I do all this stuff at\nhome! I'm bored outta my mind!",
+      "dst": ""
+    },
+    {
+      "label": "403_02",
+      "src": "I already slept a bunch today, so I'm\nbored with sleeping now. {TAG:0e000a00000002002800}Worse,\nbeing awake is boring too.",
+      "dst": ""
+    },
+    {
+      "label": "403_03",
+      "src": "Sigh{TAG:0e006e0000000000}{TAG:0e000a00000002002800} It's been keeping me awake,\nwondering what the bugs at home\nthink about me being gone.",
+      "dst": ""
+    },
+    {
+      "label": "403_04",
+      "src": "A huh huh{TAG:0e006e0000000000} I get out soon.{TAG:0e000a00000002002800} What\nshould I do first? Eat?{TAG:0e000a0002000000} Talk to bugs?{TAG:0e000a0002000000}\nWatch TV? {TAG:0e000a0002000000}Get lost in the woods?",
+      "dst": ""
+    },
+    {
+      "label": "403_05",
+      "src": "Gurrrglegurgle{TAG:0e006e0000000000}{TAG:0e000a00000002003c00} I think my tummy\nis on empty.{TAG:0e000a00000002002800} I can't sleep like\nthis, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000200040000cd0000}I tell ya, if I ever get sick again,\n{TAG:0e0096000300020000cd}'s my\ngo-to doctor place!",
+      "dst": ""
+    }
+  ]
+}

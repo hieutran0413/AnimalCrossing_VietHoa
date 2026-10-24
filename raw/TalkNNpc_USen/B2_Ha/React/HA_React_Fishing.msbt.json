@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/React/HA_React_Fishing.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Check me out!{TAG:0e000a0002000000} I'm gonna catch\nthe biggest, baddest fish on the\nisland, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000b00040000cd0000}Ugh!{TAG:0e000a0002000000} I can't catch anything{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000800040000cd0000}I think these scaredy fish are\njust afraid of my huge, bulging\nmuscles, {TAG:0e006e0006000000}.",
+      "dst": ""
+    }
+  ]
+}

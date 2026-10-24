@@ -1,0 +1,91 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "ForCafe/Normal_Takeout/SP_CafeTakeout_rcm.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Good morning, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nYou're up early!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Good morning, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Hello, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Hi, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000200040000cd0000}Good evening, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000200040000cd0000}Good evening, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nBurning the midnight oil?{TAG:0e000a0002000000}\nMe too!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0028000300040000cd0000}Once I get a whiff of that coffee, the\nwait gets so much harder.{TAG:0e000a0002000000} Mmm!",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "My brother and I are both big fans\nof {TAG:0e000000030002000300}Brewster{TAG:0e00000003000200ffff}'s coffee.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}It's delicious!",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "My brother and I both like our coffee\nthe same way,{TAG:0e000a0001000000} which makes ordering\nahead really easy.",
+      "dst": ""
+    },
+    {
+      "label": "101_04",
+      "src": "I've got my brother watching the\nshop.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}I know he'll do fine, but it still\nmakes me a little nervous.",
+      "dst": ""
+    },
+    {
+      "label": "101_05",
+      "src": "Coming here for some coffee {TAG:0e0028000200040000cd0000}was\njust what I needed!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e0028002200040000cd0000}Alright!{TAG:0e000a0002000000} See you later!",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "{TAG:0e0028000200040000cd0000}Time to head back!",
+      "dst": ""
+    },
+    {
+      "label": "201_03",
+      "src": "{TAG:0e0028000200040000cd0000}See you later, {TAG:0e006e0001000000}!",
+      "dst": ""
+    }
+  ]
+}

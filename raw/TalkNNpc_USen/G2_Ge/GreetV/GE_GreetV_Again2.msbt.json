@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/GreetV/GE_GreetV_Again2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}.{TAG:0e000a0003000000} You sure are\ntalking to me a lot today!{TAG:0e0028003200040000cd0000}{TAG:0e000a0002000000} Are you\ndrawn in by my pre-celebrity allure?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002200040000cd0000}Hey, {TAG:0e006e0003000000}!{TAG:0e000a0003000000} What's up?{TAG:0e000a0003000000}\nHow are you doing? {TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}Meet anyone\nfamous today? Besides me?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000300040000cd0000}We've talked a lot today!{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}{TAG:0e0028002600040000cd0000}Are you\nbuilding up the courage to ask\nfor an autograph?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "kpp/SP_kpp.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Hm?{TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000} Ye ready to take a tour?{TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000} Round-\ntrip fare'll cost ye {TAG:0e000000030002000100}{TAG:0e005a00040002000000} miles{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e0028002500040000cd0000}Aye! I'm ready to go!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "{TAG:0e0028002700040000cd0000}Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "001_00",
+      "src": "{TAG:0e0028002000040000cd0000}What?{TAG:0e000a0001000000} It's ye again?{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Hmm.{TAG:0e000a0002000000} Do ye\nwanna take another tour?",
+      "dst": ""
+    },
+    {
+      "label": "001_00_01",
+      "src": "Well now{TAG:0e006e0000000000}{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}Guess I don't have much\nchoice.{TAG:0e000a0002000000} Ye've done a lot for the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000200040000cd0000}I'll make an exception and take ye on\nanother tour fer {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "001_01_a",
+      "src": "{TAG:0e0028002500040000cd0000}Aye! I'm ready to go!",
+      "dst": ""
+    },
+    {
+      "label": "001_01_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e0028002600040000cd0000}Oh?{TAG:0e000a0002000000} Ye want to go on a tour again?{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}I'll take ye fer {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "001_02_a",
+      "src": "{TAG:0e0028002500040000cd0000}Aye! I'm ready to go!",
+      "dst": ""
+    },
+    {
+      "label": "001_02_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}Yar, that's {TAG:0e000a0001000000}{TAG:0e000000030002000100}{TAG:0e005a00040002000000} miles{TAG:0e00000003000200ffff}, then.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028002500040000cd0000}Alright. {TAG:0e000a0001000000}I'll take {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd}{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000700040000cd0000}Time to set sail!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Watch yer step as ye\nhop on board.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001a00040000cd0000}Avast!{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000} Ye don't got the miles!{TAG:0e000a00000002002800}\n{TAG:0e0028000500040000cd0000}No miles, no tour{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "004_01",
+      "src": "{TAG:0e0028001a00040000cd0000}I'm afraid ye don't have enough hotel\ntickets, matey!{TAG:0e000a00000002002800}{TAG:0e0028000500040000cd0000} Can't take ye{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002000040000cd0000}Well, shiver me timbers through and\nthrough.{TAG:0e0028000000040000cd0000} Talk to me later if ye change\nyer mind.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000d00040000cd0000}Aye, {TAG:0e000a0001000000}but{TAG:0e006e0000000000}the winds seem ta favor\nsome company, don't they? What\nwith yer airport gates open and all?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}It'd be an awful shame fer any\nvisitors to be left by their lonesome\nwhile ye're off on some tour.\n{TAG:0e0028000000040000cd0000}If ye want to go on the tour,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} stop by\nthe {TAG:0e000000030002000100}airport {TAG:0e00000003000200ffff}first and ask 'em to close\nthe gates for ye.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000d00040000cd0000}Aye, {TAG:0e000a0001000000}but now that I think on it{TAG:0e006e0000000000}\n{TAG:0e000a0001000000}There's other folks on the island\nright now.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}It'd be an awful shame fer anyone to\nbe left by their lonesome while ye're\noff on some tour.\n{TAG:0e0028000000040000cd0000}Besides, {TAG:0e000a0001000000}{TAG:0e0028002700040000cd0000}me boat's only seaworthy\nfer a single passenger.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} Any more\nswabbies, an' she's likely to sink!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028001a00040000cd0000}Avast! How can ye be ready{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} when ye\nbe playin' with others?{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Me boat's only seaworthy fer a single\npassenger.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} Any more swabbies, an'\nshe's likely to sink!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "Alas, thar be a limit on me boat\ntours. Ye get one per day.{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} Come back\n'round another time, matey.",
+      "dst": ""
+    },
+    {
+      "label": "009_01",
+      "src": "No more boat tours fer today, matey.\n{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Come back round another day.",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028001a00040000cd0000}Now, what have we here?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Yours be a\nface I've not seen before.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Name's {TAG:0e000000030002000300}Kapp'n{TAG:0e00000003000200ffff}.{TAG:0e000a00000002001e00}{TAG:0e0028000000040000cd0000} What's yours?\n{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}{TAG:0e006e0000000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}, is it?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Yar, that be a nice, fancy name, that.",
+      "dst": ""
+    },
+    {
+      "label": "010_01_01",
+      "src": "{TAG:0e0028002500040000cd0000}Well, I came here to ferry folks on\ntours to various wee islands in\nexchange fer miles.",
+      "dst": ""
+    },
+    {
+      "label": "010_01_02",
+      "src": "{TAG:0e0028002500040000cd0000}Well, I be a bit of a tour guide, see.\nI ferry folks to various wee islands in\nexchange fer miles.",
+      "dst": ""
+    },
+    {
+      "label": "010_02",
+      "src": "{TAG:0e0028000000040000cd0000}Might even take ye where thar be\nrare treasures.{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000} Me tours go to places\nye can only reach with me boat.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I can take ye almost anytime.{TAG:0e000a00000002001000}{TAG:0e0028002500040000cd0000} Let\nme know when ye're ready to sail.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001a00040000cd0000}Hold on tharrr.{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Are ye in the midst of\nusin' yer {TAG:0e000000030002000100}Island Designer {TAG:0e00000003000200ffff}gizmo?{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}I can't have ye runnin' into trouble\nwith it durin' the tour, {TAG:0e000a0002000000}so go ahead\nand shut 'er down.",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Har har!{TAG:0e000a00000002002800} That getup ye'er wearin'{TAG:0e006e0000000000}\n{TAG:0e0028000000040000cd0000}Ye {TAG:0e000000030002000100}borrowed {TAG:0e00000003000200ffff}it from the hotel, yar?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}It'd be a real shipwreck if it were ta\nget dirty durin' the tour.{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} Best return\nit afore we shove off.",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Yar har!{TAG:0e000a0002000000} Are ye in the midst\no' usin' {TAG:0e0028000000040000cd0000}that {TAG:0e000000030002000100}Island Designer\n{TAG:0e00000003000200ffff}thingamabobber?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Aaand{TAG:0e006e0000000000}ye're wearin' a {TAG:0e000000030002000100}borrowed\n{TAG:0e00000003000200ffff}getup from the hotel.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Ye're just invitin' trouble durin' a\ntour, ye know.{TAG:0e000a00000002002800} Shut {TAG:0e000000030002000100}Island Designer\n{TAG:0e00000003000200ffff}down,{TAG:0e0028002500040000cd0000} and return what ye're wearin'.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001a00040000cd0000}Wait one nautical minute{TAG:0e006e0000000000}{TAG:0e000a0002000000} I get the\ndistinct feelin'{TAG:0e000a0001000000}{TAG:0e0028000000040000cd0000} ye've never been on a\ntour before.{TAG:0e000a00000002002800}{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} So I can't take ya. {TAG:0e000a0001000000}Yet.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000800040000cd0000}Me tours is fer veterans 'cause we be\nridin' some wild waves.{TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000} Can't have an\nuntested swabbie aboard!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}At the very least,{TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000} ye'll need to get\nyer feet wet on one o' them tours\nthey offer at the {TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff} first.\n{TAG:0e0028003600040000cd0000}Come back and see me once ye've\ngot a little more sand between yer\ntoes!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028001a00040000cd0000}Avast!{TAG:0e000a0001000000} Be ye from the distant shores\no' another island?{TAG:0e000a00000002001e00} {TAG:0e0028002500040000cd0000}Well, enjoy yer\ntime here. {TAG:0e000a00000002001e00}And mind yer manners!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "Folks from other islands{TAG:0e0028002700040000cd0000} can't take\nadvantage o' me boat tours.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}This ain't some sightseein' trip, ya\nknow.{TAG:0e000a00000002001e00}{TAG:0e0028000800040000cd0000} This be a gruelin' journey over\nragin' waves and fearsome seas!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Besides, if anythin'{TAG:0e006e0000000000}unfortunate{TAG:0e006e0000000000}\nhappened to one o' me customers,{TAG:0e000a0002000000}\nthar'd be no end to the paperwork.{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028002700040000cd0000}Folks from other islands can't take\nme boat tours.{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm a fine enough captain fer any\ncrew, but{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}newbies tend to ask too\nmany navigation questions!",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "Ahoy, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "Yar, thanks fer all yer help with the\nhotel, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000600040000cd0000}Ye made what I'm gonna deliver, eh?{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Thank ye!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002800040000cd0000}I'll make sure yer handiwork gets\ndelivered safe and sound.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Just keep makin' more like this.{TAG:0e000a00000002002800}{TAG:0e000a0004000000}\n{TAG:0e0028002500040000cd0000}I'll be sure to tell ye all about the\n{TAG:0e006e0009000000} buzz ye're makin'.",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028002500040000cd0000}Looks like ye've brought tons o'\nDIY stuff, yar?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Now that makes me\ndelivery trips even more worthwhile.",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028003600040000cd0000}Here's a little gift from yours\ntruly, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm givin' ye {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd} {TAG:0e00000003000200ffff}ye\ncan use at the {TAG:0e000000030002000100}hotel{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028002000040000cd0000}What ye just put in the box,{TAG:0e000a0002000000} it's\ncustomized,{TAG:0e000a0002000000} yar?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Ar har har! Now\nthat be a classy move!",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "Yar, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}ye donated some customized\nwork, didn't ye?{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Yar har har! Ye're a\nsly one, aren't ye?",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "This be just a little somethin',{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} but I\nwant ye to have {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd}{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nThey're fer use at the {TAG:0e000000030002000100}hotel{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "Plus, ye put some customized work\nin the box, yar?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Ar har har har!{TAG:0e000a0002000000} Ye're\na sneaky one, ain't ye?",
+      "dst": ""
+    },
+    {
+      "label": "116",
+      "src": "Plus, ye put some customized work\nin the box, yar?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Ar har har har!{TAG:0e000a0002000000} Ye're\na sneaky one, ain't ye?",
+      "dst": ""
+    },
+    {
+      "label": "117",
+      "src": "Also, looks like ye brought {TAG:0e0028002500040000cd0000}tons o'\nDIY stuff!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} That makes me delivery\njob feel even more worthwhile.{TAG:0e000a0002000000} Yar!",
+      "dst": ""
+    },
+    {
+      "label": "120",
+      "src": "{TAG:0e0028000600040000cd0000}Lookin' forward to continuin'\nour work.",
+      "dst": ""
+    },
+    {
+      "label": "140",
+      "src": "Yer {TAG:0e007d00000002000000},{TAG:0e000a0001000000} that\nye made before?{TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000} Big hit!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ye're puttin' {TAG:0e0028001500040000cd0000}{TAG:0e006e0008000000} on\nall the good charts 'n' maps!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I gotta thank ye fer all yer hard work.\nHere's {TAG:0e000000030002000100}{TAG:0e005a002e00020000cd}{TAG:0e00000003000200ffff},{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000} a wee\ntoken o' me 'preciation.",
+      "dst": ""
+    },
+    {
+      "label": "141",
+      "src": "{TAG:0e0028001e00040000cd0000}Yar har!{TAG:0e000a0002000000} Speaking o' which, {TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}I got\nsome good news fer ye!",
+      "dst": ""
+    },
+    {
+      "label": "142",
+      "src": "Yar, {TAG:0e006e0001000000}!",
+      "dst": ""
+    }
+  ]
+}

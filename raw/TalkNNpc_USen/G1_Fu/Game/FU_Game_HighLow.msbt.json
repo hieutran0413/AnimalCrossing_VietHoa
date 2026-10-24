@@ -1,0 +1,121 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Game/FU_Game_HighLow.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Let's play High Card,{TAG:0e000a0002000000} Low Card!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}So this is how we play{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I have nine cards here that are\nnumbered from 1 through 9{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}OK,{TAG:0e000a0002000000} I drew the {TAG:0e005a00000002000000}!{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Now you need to guess if the card I\ndraw next will be higher or lower\nthan {TAG:0e005a00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000600040000cd0000}I'm pretty good at explaining the\nrules of this game. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Would you like\nto hear them, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "No, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000200040000cd0000}The first card is the {TAG:0e005a00000002000000}!{TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000} So now I draw\nanother card{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000700040000cd0000}Guess right, {TAG:0e000a0002000000}and I will reward you\nwith my {TAG:0e007d00040002000000}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK, {TAG:0e000a0001000000}time to draw the next card.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000200040000cd0000}OK. {TAG:0e000a0002000000}So if you guess right{TAG:0e000a0001000000}, you'll win\nmy {TAG:0e007d00040002000000}.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Now let's get started!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028003c00040000cd0000}I'll draw one of these cards to start\nthe game{TAG:0e006e0000000000}{TAG:0e000a000800040078000000}",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028003c00040000cd0000}First,{TAG:0e000a0001000000} I will draw one of these cards{TAG:0e006e0000000000}{TAG:0e000a00080004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000600040000cd0000}The card is drawn, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}So, {TAG:0e000a0001000000}do you think this card is higher\nor lower than {TAG:0e005a00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "Higher.",
+      "dst": ""
+    },
+    {
+      "label": "100_b",
+      "src": "Lower.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000600040000cd0000}Let's see if you're right{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000600040000cd0000}Since your pockets are full,{TAG:0e000a0001000000} I'll just\ngo ahead and send you your prize\nthrough the mail, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e000a000c000000}{TAG:0e000000020002009600}{TAG:0e0028001a00040000cd0000}Oh no—I drew the {TAG:0e005a00000002000100}!{TAG:0e000a00000002002800}{TAG:0e000000020002006400}\n{TAG:0e0028000b00040000cd0000}{TAG:0e000000020002006400}Aw,{TAG:0e000a0002000000} too bad.{TAG:0e000a00000002001e00} You guessed wrong.{TAG:0e000000020002006400}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000b00040000cd0000}Remember, no card is lower than {TAG:0e005a00000002000000}.{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}I'm sure you'll do better next time.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028000b00040000cd0000}Remember, no card is higher than {TAG:0e005a00000002000000}.{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}I'm sure you'll do better next time.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e000a000c000000}{TAG:0e000000020002009600}{TAG:0e0028001b00040000cd0000}{TAG:0e005a00000002000100}!{TAG:0e000a00000002002800}{TAG:0e0028000300040000cd0000} You guessed right!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028001600040000cd0000}I would expect no less from you.{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Alright! Time to receive your prize.{TAG:0e000a0002000000}\n{TAG:0e0028003600040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028000b00040000cd0000}You may not have won the prize this\ntime, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}but I hope you still had fun.{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Let's play again soon!",
+      "dst": ""
+    },
+    {
+      "label": "120",
+      "src": "{TAG:0e0028000200040000cd0000}Wow! {TAG:0e000a0001000000}Don't you just love that game?{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Thanks for playing, {TAG:0e006e0006000000}.",
+      "dst": ""
+    }
+  ]
+}

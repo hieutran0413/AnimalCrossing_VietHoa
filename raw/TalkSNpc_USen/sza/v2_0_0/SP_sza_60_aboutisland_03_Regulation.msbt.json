@@ -1,0 +1,451 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "sza/v2_0_0/SP_sza_60_aboutisland_03_Regulation.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "You want to talk about ordinances for\n{TAG:0e006e0008000000}?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Sure!",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028002900040000cd0000}At the moment,{TAG:0e000a0002000000} we have no\nordinances in effect on\n{TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028002900040000cd0000}The {TAG:0e000000030002000100}Beautiful Island ordinance\n{TAG:0e00000003000200ffff}is in effect right now.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It means we're asking folks to pitch\nin with weeding,{TAG:0e000a0001000000} watering flowers,{TAG:0e000a0001000000}\nand clearing trash from our waters.{TAG:0e00000004000000}With everyone's help,{TAG:0e000a0001000000} {TAG:0e0028000700040000cd0000}we can protect\n{TAG:0e006e0008000000}'s natural beauty!",
+      "dst": ""
+    },
+    {
+      "label": "002_03",
+      "src": "{TAG:0e0028002900040000cd0000}We have the {TAG:0e000000030002000100}Early Bird ordinance{TAG:0e00000003000200ffff} in\neffect on {TAG:0e006e0008000000} now.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It means we're promoting an early-\nmorning lifestyle by asking everyone\nto wake up just a little bit earlier.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Businesses across the island will\nopen earlier as well!",
+      "dst": ""
+    },
+    {
+      "label": "002_03_01",
+      "src": "{TAG:0e0028002900040000cd0000}We have the {TAG:0e000000030002000100}Early Bird ordinance{TAG:0e00000003000200ffff} in\neffect on {TAG:0e006e0008000000} now.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It means we're promoting an early-\nmorning lifestyle by asking everyone\nto wake up just a little bit earlier.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}The shop will be open earlier as well.",
+      "dst": ""
+    },
+    {
+      "label": "002_04",
+      "src": "{TAG:0e0028002900040000cd0000}Right now, the {TAG:0e000000030002000100}Night Owl ordinance\n{TAG:0e00000003000200ffff}is in effect on {TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It means we're asking businesses to\nstay open later so they can serve\nthose who are busy during the day.",
+      "dst": ""
+    },
+    {
+      "label": "002_04_01",
+      "src": "{TAG:0e0028002900040000cd0000}Right now, the {TAG:0e000000030002000100}Night Owl ordinance\n{TAG:0e00000003000200ffff}is in effect on {TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It means we've asked the shop to\nstay open later to serve those who\nare busy during the day.",
+      "dst": ""
+    },
+    {
+      "label": "002_05",
+      "src": "{TAG:0e0028002900040000cd0000}Currently, the {TAG:0e000000030002000100}Bell Boom ordinance{TAG:0e00000003000200ffff} is\nin effect here on {TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}This means the cost of goods has\ngone up a bit,{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}but so has the amount\nyou'll get when selling!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}It's a great way to give the local\neconomy a boost!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Enacting or changing ordinances\ncan only be done by our Resident\nRepresentative, {TAG:0e006e0027000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}So if you have any concerns about\nour ordinances,{TAG:0e000a0001000000} you'll need to talk\nto {TAG:0e006e0027000000}.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "To enact or change an ordinance,{TAG:0e000a0002000000}\nwe'll need to collect a collaboration\nand filing fee of {TAG:0e000000030002000100}20,000 Bells{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Whenever you'd like to start the\nprocess,{TAG:0e000a0002000000} have your Bells ready\nand come see me!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "You want to talk about ordinances for\n{TAG:0e006e0008000000}?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Sure!",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0028002900040000cd0000}At the moment,{TAG:0e000a0002000000} we don't have\nany ordinances in effect on\n{TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0028002900040000cd0000}The {TAG:0e000000030002000100}Beautiful Island ordinance {TAG:0e00000003000200ffff}is in\neffect on {TAG:0e006e0008000000} now.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_03",
+      "src": "{TAG:0e0028002900040000cd0000}We have the {TAG:0e000000030002000100}Early Bird ordinance{TAG:0e00000003000200ffff} in\neffect on {TAG:0e006e0008000000} now.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_04",
+      "src": "{TAG:0e0028002900040000cd0000}Right now, the {TAG:0e000000030002000100}Night Owl ordinance\n{TAG:0e00000003000200ffff}is in effect on {TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_05",
+      "src": "{TAG:0e0028002900040000cd0000}Currently, the {TAG:0e000000030002000100}Bell Boom ordinance{TAG:0e00000003000200ffff} is\nin effect here on {TAG:0e006e0008000000}.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "Enacting an ordinance means lots of\npaperwork.{TAG:0e000a0002000000} We'll need {TAG:0e000000030002000100}20,000 Bells{TAG:0e00000003000200ffff}\nas a collaboration and filing fee.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Do you want to get started and\nenact an ordinance?",
+      "dst": ""
+    },
+    {
+      "label": "103_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "103_b",
+      "src": "Nah, not right now.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "To change an ordinance,{TAG:0e000a0001000000} we'll need\nthe usual fee of {TAG:0e000000030002000100}20,000 Bells{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Are\nyou sure you want to change it?",
+      "dst": ""
+    },
+    {
+      "label": "104_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "104_b",
+      "src": "Nah, not right now.",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Are you sure?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0001000000} you know\nwhere to find me!",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} Which ordinance would you\nlike to enact?",
+      "dst": ""
+    },
+    {
+      "label": "111_a",
+      "src": "Beautiful Island ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "111_b",
+      "src": "Early Bird ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "111_c",
+      "src": "Night Owl ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "111_d",
+      "src": "Bell Boom ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "111_e",
+      "src": "I've changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} What do you think our new\ndirection should be?",
+      "dst": ""
+    },
+    {
+      "label": "112_a",
+      "src": "Early Bird ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "112_b",
+      "src": "Night Owl ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "112_c",
+      "src": "Bell Boom ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "112_d",
+      "src": "Drop our ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "112_e",
+      "src": "I've changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} What do you think our new\ndirection should be?",
+      "dst": ""
+    },
+    {
+      "label": "113_a",
+      "src": "Beautiful Island ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "113_b",
+      "src": "Night Owl ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "113_c",
+      "src": "Bell Boom ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "113_d",
+      "src": "Drop our ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "113_e",
+      "src": "I've changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} What do you think our new\ndirection should be?",
+      "dst": ""
+    },
+    {
+      "label": "114_a",
+      "src": "Beautiful Island ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "114_b",
+      "src": "Early Bird ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "114_c",
+      "src": "Bell Boom ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "114_d",
+      "src": "Drop our ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "114_e",
+      "src": "I've changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} What do you think our new\ndirection should be?",
+      "dst": ""
+    },
+    {
+      "label": "115_a",
+      "src": "Beautiful Island ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "115_b",
+      "src": "Early Bird ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "115_c",
+      "src": "Night Owl ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "115_d",
+      "src": "Drop our ordinance.",
+      "dst": ""
+    },
+    {
+      "label": "115_e",
+      "src": "I've changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000000040000cd0000}For this one,{TAG:0e000a0001000000} we'd ask folks to pitch\nin with weeding, watering flowers,\nand clearing trash from our waters.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Would you like to enact the\n{TAG:0e000000030002000100}Beautiful Island ordinance{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000000040000cd0000}With this, we'd ask our residents to\nbe more active in the morning and\nour businesses to open earlier.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Would you like to enact the\n{TAG:0e000000030002000100}Early Bird ordinance{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "202_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028000000040000cd0000}With this, we'd ask our residents to\nbe more active in the morning and\nthe shop to open earlier as well.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Would you like to enact the\n{TAG:0e000000030002000100}Early Bird ordinance{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "202_01_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "202_01_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000000040000cd0000}This would boost nightlife by asking\nfolks to stay up later.{TAG:0e000a0001000000} We'd also have\nisland businesses extend their hours.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Would you like to enact the\n{TAG:0e000000030002000100}Night Owl ordinance{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "203_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "203_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028000000040000cd0000}This would boost nightlife by asking\nfolks to stay up later.{TAG:0e000a0001000000} We'd also ask\nthe shop to extend its hours.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Would you like to enact the\n{TAG:0e000000030002000100}Night Owl ordinance{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "203_01_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "203_01_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028000000040000cd0000}This would cause the cost of goods\non the island to go up,{TAG:0e000a0001000000} but so would\nthe amount folks get from selling!{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Would you like to enact the\n{TAG:0e000000030002000100}Bell Boom ordinance{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "204_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "204_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000000040000cd0000}If we drop the ordinance, we'll all go\nback to our original,{TAG:0e000a0001000000} free-and-breezy\nisland lifestyle.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Are you sure you don't want to have\nan ordinance in effect?",
+      "dst": ""
+    },
+    {
+      "label": "205_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "205_b",
+      "src": "Let's do something else.",
+      "dst": ""
+    },
+    {
+      "label": "211",
+      "src": "{TAG:0e0028000200040000cd0000}Understood!{TAG:0e000a0002000000} I'll get everything ready.{TAG:0e000a0002000000}\nThe {TAG:0e000000030002000100}Beautiful Island ordinance {TAG:0e00000003000200ffff}will\ngo into effect tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "212",
+      "src": "{TAG:0e0028000200040000cd0000}Absolutely!{TAG:0e000a0002000000} I'll take it from here.{TAG:0e000a0002000000}\nThe {TAG:0e000000030002000100}Early Bird ordinance{TAG:0e00000003000200ffff} will go\ninto effect tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "213",
+      "src": "{TAG:0e0028000200040000cd0000}Alright!{TAG:0e000a0002000000} I'll get to work.{TAG:0e000a0002000000} The\n{TAG:0e000000030002000100}Night Owl ordinance{TAG:0e00000003000200ffff} will go\ninto effect tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "214",
+      "src": "{TAG:0e0028000200040000cd0000}You got it!{TAG:0e000a0002000000} In that case, I'd better get\nto work.{TAG:0e000a0002000000} The {TAG:0e000000030002000100}Bell Boom ordinance\n{TAG:0e00000003000200ffff}will go into effect tomorrow!",
+      "dst": ""
+    },
+    {
+      "label": "215",
+      "src": "{TAG:0e0028000200040000cd0000}OK!{TAG:0e000a0002000000} I'll begin the paperwork to drop\nthe ordinance.{TAG:0e000a0002000000} Starting tomorrow,\nwe'll be ordinance-free!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "We'll have everything ready to enact\nour new ordinance tomorrow.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}It'll be\nso fun to have a change of pace!",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "We're on track to drop our ordinance\ntomorrow.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I'll be sure to mention it\nin the island-wide broadcast too.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, yeah!",
+      "dst": ""
+    },
+    {
+      "label": "1001_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Ah, {TAG:0e000a0001000000}yes!",
+      "dst": ""
+    },
+    {
+      "label": "1001_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a0001000000} I almost forgot!",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028000600040000cd0000}You may have heard that we can now\nenact {TAG:0e000000030002000100}ordinances{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}special rules that\ncan change things about the island.",
+      "dst": ""
+    },
+    {
+      "label": "1002_01",
+      "src": "{TAG:0e0028000600040000cd0000}As I said in the broadcast,{TAG:0e000a0002000000} we can\nnow enact {TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}ordinances{TAG:0e00000003000200ffff}, special rules\nthat change things about the island.",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028003900040000cd0000}The others and I decided that,{TAG:0e000a0001000000} as our\nResident Representative,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}you should\nbe in charge of our ordinances.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}This means you can enact or dismiss\nany ordinance to try to {TAG:0e0028000200040000cd0000}make life here\non {TAG:0e006e0009000000} easier.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Whenever you want to talk about\nordinances,{TAG:0e000a0001000000} just let me know that\nyou want to {TAG:0e000000030002000100}review island features{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "1003_01",
+      "src": "Ordinances are pretty serious. We\nneed our Resident Representative,{TAG:0e000a0001000000}\n{TAG:0e0028002500040000cd0000}{TAG:0e006e0027000000},{TAG:0e000a0002000000} to handle them.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you have any thoughts about\nhaving an ordinance enacted or\ndismissed,{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}please speak with them.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}And if you're curious about our\ncurrent ordinance situation,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}we can\n{TAG:0e000000030002000100}review island features{TAG:0e00000003000200ffff} anytime.",
+      "dst": ""
+    }
+  ]
+}

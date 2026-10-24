@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/Greet/OT_Greet_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002600040000cd0000}Oh my.{TAG:0e000a00000002000d00} What is it, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}Do you need me for something,\n{TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}Well, hello!{TAG:0e000a00000002000d00} Is everything alright,\n{TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002400040000cd0000}Is there something else you need,\n{TAG:0e006e0006000000}?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000600040000cd0000}Why, is there something I can\nhelp you with, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

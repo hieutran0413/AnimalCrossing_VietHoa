@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Greet/FU_Greet_Again2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Glad you're still here,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}Did you need something else?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}I'm here for you whenever\nyou need me,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}What's up?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}It's great to keep bumping into you!{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}What's on your mind,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}Hey, you.{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Something else on your\nmind,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000700040000cd0000}I love seeing so much of you!{TAG:0e000a0003000000}\n{TAG:0e0028002400040000cd0000}What do you need,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

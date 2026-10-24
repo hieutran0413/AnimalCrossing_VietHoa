@@ -1,0 +1,291 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Quest/HA_Quest_VisitN_Trade.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}If you see any stuff you wanna carry\nhome, lemme know!{TAG:0e000a00000002002800} {TAG:0e0028003700040000cd0000}Well, not ANY\nstuff, {TAG:0e006e0005000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}Lemme know if you see anything\nyou want, 'cause I {TAG:0e000a0001000000}MIGHT{TAG:0e000a0001000000} be willing\nto part with it, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}Lemme know if you want any of\nmy stuff.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}It's all at least partially\nsweatproof, so don't worry!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002400040000cd0000}Whaddaya think of my place?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I kinda\nwant to sell some of this stuff{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}So let me know if there's anything\nyou like. {TAG:0e000a0002000000}Well, not ANY{TAG:0e000a0001000000}thing.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}But feel\nfree to ask!",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Sure! I'm interested.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}I think I wanna sell a few things, if\nyou're interested. {TAG:0e000a00000002002800}{TAG:0e0028001200040000cd0000}Not all my things\nthough.{TAG:0e000a0002000000} I need some stuff to lift!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Just let me know if there's something\nyou want to buy, OK?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "I see something I like.",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "Nah, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002600040000cd0000}See any stuff you like here? {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Lemme\nknow if you do. I'm looking to sell\nsome of it, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "006_a",
+      "src": "Yeah, I think so.",
+      "dst": ""
+    },
+    {
+      "label": "006_b",
+      "src": "Thanks, but no.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028002600040000cd0000}Really?{TAG:0e000a0002000000} Which one?{TAG:0e000a0001000000} Out with it!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a00000002002800} So something grabbed your\nattention?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Tell me what it is!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "Oh?{TAG:0e000a0002000000} What's got your eye?{TAG:0e000a0002000000} {TAG:0e0028003900040000cd0000}C'mon, no\nneed to hold back!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028002000040000cd0000}No? {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Suit yourself, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028002000040000cd0000}Really? {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Oh well.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002600040000cd0000}Nothing?{TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000} Guess my tastes are too\nmuscular for you, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028002000040000cd0000}Hmm?{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Don't see anything that\nyou're really pumped about?",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "Yeah, not really.",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "I'm still thinking.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028002500040000cd0000}No worries.{TAG:0e000a0002000000} You can keep on relaxing\nat my place{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}unless you need to\nhead out for a workout, of course.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028001f00040000cd0000}My bad! {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Take your time, and let me\nknow if you see anything that you\nreally like, OK?",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028001b00040000cd0000}Ah, checkin' out the ol'\n{TAG:0e007d00000002000000}, eh?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}You picked out one of my faves, but\nI could let something like that go\nfor{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}{TAG:0e005a00150002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "I'll buy it!",
+      "dst": ""
+    },
+    {
+      "label": "100_b",
+      "src": "No, that's OK.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000700040000cd0000}Ooh, strong eye. {TAG:0e000a0002000000}You're looking at\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}How about {TAG:0e005a00150002000000}? {TAG:0e000a0002000000}Sound fair?",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "Deal!",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "Nah.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002500040000cd0000}My {TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0005000000}, how does {TAG:0e005a00150002000000}\nsound to you?",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "I'll take it!",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028002000040000cd0000}Oh? {TAG:0e000a0002000000}That's too bad.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028002000040000cd0000}Wait, you don't have the Bells!{TAG:0e000a00000002002800}\n{TAG:0e0028002700040000cd0000}Sorry, but I can't let it go for\nfree, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, you've got your eye on\nmy {TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}That's kinda funny, isn't it?{TAG:0e000a00000002003200} {TAG:0e0028000d00040000cd0000}Or is it\nironic? {TAG:0e000a0002000000}My humerus muscle is\nstronger than my iron knee.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0005000000}, it doesn't matter.{TAG:0e000a0002000000}\nYou're walking outta here with my\n{TAG:0e007d00000002000000} for free!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028002000040000cd0000}Wait{TAG:0e006e0000000000}it looks like you're interested\nin my {TAG:0e007d00000002000000}.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Well, there are some things you just\ncan't let go.{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} What's the word for\nsomething that's essential? {TAG:0e000a0002000000}Core?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Yeah.{TAG:0e000a0002000000} It's like that.{TAG:0e000a0002000000} The item you\nwant is, like, the abs of my stuff.{TAG:0e000a0002000000}\n{TAG:0e0028002300040000cd0000}Sorry, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh?{TAG:0e000a0003000000} {TAG:0e0028002700040000cd0000}Wait.{TAG:0e000a0001000000} Hang on.{TAG:0e000a0002000000} You want\nmy {TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I'm, uh, pretty sure that was a gift\nfrom you, and kinda my favorite{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Are you SURE?",
+      "dst": ""
+    },
+    {
+      "label": "107_a",
+      "src": "Pretty please?",
+      "dst": ""
+    },
+    {
+      "label": "107_b",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028001400040000cd0000}OK, OK!{TAG:0e000a0001000000} I get it.{TAG:0e000a0003000000} {TAG:0e0028003700040000cd0000}This gift made me\nreally happy{TAG:0e006e0000000000}so {TAG:0e0028000200040000cd0000}I hope it makes you\nhappy to get it back, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028000c00040000cd0000}Phew!{TAG:0e000a0003000000} I would've given the gift back,\nbut {TAG:0e0028002700040000cd0000}not without a struggle.{TAG:0e000a0002000000} Yours\nare just too good, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028000200040000cd0000}Enjoy!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000200040000cd0000}Done deal!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028001500040000cd0000}Thanks! Nice doing business!",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000700040000cd0000}Take good care of your\nnew {TAG:0e007d00000002000000}!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oh, and if you find any sweat stains,\nuh{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}they didn't come from me.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028003600040000cd0000}Take care of your new purchase, eh?{TAG:0e000a0002000000}\nTreat it like you'd treat your favorite\ntreadmill, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000c00040000cd0000}That wasn't an easy sale for me.{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}But if you're happy, I'm happy!",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, but your pockets are full.{TAG:0e000a0002000000}\n{TAG:0e0028003600040000cd0000}That's right—every day is leg\nday with full pockets!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}No sweat. {TAG:0e000a0002000000}At least, no sweat about\nthis. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}I'll send your item in the mail,\nand then go sweat something else!",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028002500040000cd0000}That's all yours, startiiing{TAG:0e006e0000000000}now!{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Do whatever you want with it!",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028002000040000cd0000}Except, uh, your pockets are already\nstuffed to the max.{TAG:0e000a0002000000} {TAG:0e0028002700040000cd0000}I can't give this\nto you if you can't carry it!",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028001c00040000cd0000}My {TAG:0e007d000200020000cd}?!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Sorry, but my bug buddy is\noff-limits, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028001c00040000cd0000}My {TAG:0e007d000300020000cd}?!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}It taught me everything I know about\nswimming{TAG:0e006e0000000000}{TAG:0e000a00000002003c00}{TAG:0e0028002700040000cd0000} Sorry, it's not for sale.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028001a00040000cd0000}My {TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Pretty awesome, huh?{TAG:0e000a00000002002800} {TAG:0e0028002700040000cd0000}But also\nnot for sale. {TAG:0e000a0002000000}Sorry, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028002900040000cd0000}I wouldn't say that item defines me\nas {TAG:0e00320002000000}{TAG:0e006e000f00020000cd}, but{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001e00040000cd0000}Actually, it\nkinda does.{TAG:0e00000004000000}{TAG:0e0028002300040000cd0000}Sorry. {TAG:0e000a0002000000}No deal, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "{TAG:0e0028001400040000cd0000}Ha!{TAG:0e000a0002000000} You're a musclehead after my\nown, uh{TAG:0e006e0000000000}{TAG:0e000a0001000000}muscles.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}We're too alike!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Sorry, but no can do.{TAG:0e000a0002000000} We've been\nthrough way too many calories\ntogether, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "{TAG:0e0028001c00040000cd0000}My {TAG:0e007d000900020000cd}?!{TAG:0e000a00000002002800} {TAG:0e0028002700040000cd0000}Sorry,\nbut that's a big ol' nuh-uh from me.{TAG:0e00000004000000}You can't take my workout buddy!{TAG:0e000a0002000000}\n{TAG:0e0028003700040000cd0000}I need a reminder to dig deep during\nmy squats. {TAG:0e000a0003000000}{TAG:0e0028003900040000cd0000}Like, ocean-trench deep.",
+      "dst": ""
+    }
+  ]
+}

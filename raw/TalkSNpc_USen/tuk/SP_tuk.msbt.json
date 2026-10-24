@@ -1,0 +1,626 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "tuk/SP_tuk.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002600040000cd0000}Are you one of the locals here?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'm {TAG:0e000000030002000300}Franklin{TAG:0e00000003000200ffff}, professional chef\nextraordinaire. {TAG:0e000a0004000000}{TAG:0e0028002500040000cd0000}Nook Inc. hired me\nto come and cook for everyone.",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028002000040000cd0000}Hey! It's you again! {TAG:0e000a00000002001e00}{TAG:0e0028000200040000cd0000}You're just in\ntime for a Turkey Day feast.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}See, Turkey Day's about celebrating\nthe harvest by preparing a feast with\nall those fresh ingredients.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}And no one knows feasting like\nturkeys, which is why they called\nin a professional, gobble gob.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028000200040000cd0000}See, Turkey Day's about celebrating\nthe bounty of spring by cooking it.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}And no one knows how to cook a\nfeast like turkeys, which is why they\ncalled in a professional, gobble gob.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003900040000cd0000}Well{TAG:0e006e0000000000}I say that, but right now it's\nwhat those of us in my line of work\nwould call a{TAG:0e006e0000000000}{TAG:0e0028000500040000cd0000}conceptual feast.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028002900040000cd0000}I've gotten a bit of a start already,\nas you can see here, {TAG:0e0028001200040000cd0000}but I'm not as\nfar along as I'd like.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028003500040000cd0000}Make no mistake: I brought with\nme everything I need to whip up a\npositively gobblicious {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder{TAG:0e00000003000200ffff}.\n{TAG:0e0028000000040000cd0000}But today is about nature's bounty,\nnot my personal excellence. {TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}I want to\nuse local ingredients where possible.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000d00040000cd0000}Just {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}manila clams{TAG:0e00000003000200ffff} would be all I'd\nneed to adapt my award-winning\n{TAG:0e00320000000400000403cd}clam chowder recipe.{TAG:0e00000004000000}{TAG:0e0028000c00040000cd0000}But I typically have people to do my\nclam digging. {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}Where am I going to\nfind a digger on short notice?",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "Everyone must be salivating to get\na taste of my cooking. {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}I'd love to\nstart on some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000d00040000cd0000}And I would, if only I had a digger to\nfetch me {TAG:0e000000030002000100}3{TAG:0e00000003000200ffff} fresh {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}manila clams{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028003900040000cd0000}I'd do it myself, but these are chef's\nhands. {TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}Without an assistant digger,\nI despair of getting my ingredients.",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "{TAG:0e0028002500040001cd0000}You can have these!",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "That sounds rough...",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028001b00040000cd0000}What?! {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Did you bring me my\ningredients?!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000300040000cd0000}Well, what do you know! {TAG:0e000a00000002002800}Fresh\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}manila clams {TAG:0e00000003000200ffff}from this very island!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}These are some beauties. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}I'll make\nthe finest {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder {TAG:0e00000003000200ffff}you've ever\nhad with these magnificent mollusks!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks to me, and also you to\nsome extent, we've got delicious\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder {TAG:0e00000003000200ffff}ready to serve!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Folks tend to underrate soup, but\nthey should think twice. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Some nice,\nfresh {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}manila clams{TAG:0e00000003000200ffff} can really satisfy!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028000000040000cd0000}I'd like to show my appreciation for\nyour help. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}I present to you {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000300}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "I'll say this: {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}for an amateur, you've\ngot a real eye for ingredients!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Next on my menu, I plan to cook up\na {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I was going to hire a gopher to fetch\ningredients, but he didn't show, so\nhow would you like to be my gofer?",
+      "dst": ""
+    },
+    {
+      "label": "026_a",
+      "src": "{TAG:0e0028002500040001cd0000}Sure!",
+      "dst": ""
+    },
+    {
+      "label": "026_b",
+      "src": "Yeah, why not.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028001b00040000cd0000}Gobble gob! {TAG:0e000a00000002002800}{TAG:0e0028000300040000cd0000}I really appreciate this.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Even a brilliant chef is nothing\nwithout an eager assistant. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Let's\nmake this a red-letter Turkey Day!",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028000600040000cd0000}Let's talk turkey about what we'll\nneed to bake that {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'll need {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000000}{TAG:0e00000003000200ffff},{TAG:0e000a0002000000}\nplus {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000100}{TAG:0e00000003000200ffff}.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Once it's all stirred in, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}it'll make for\nthe best {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie {TAG:0e00000003000200ffff}this island has\never seen!",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "If you don't have what we need,{TAG:0e000a0002000000}\nsomeone else might.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}There's no shame in asking around\nfor help. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}It's how I recruited you,\nafter all.",
+      "dst": ""
+    },
+    {
+      "label": "041",
+      "src": "{TAG:0e0028001a00040000cd0000}Yikes! {TAG:0e000a00000002002800}{TAG:0e0028001300040000cd0000}I forgot an important rule of\nfine dining: never rope the customer\ninto cooking. My a-gobb-logies!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}That does leave the question of\nwhere I'll get the ingredients for\nthis Turkey Day feast though{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "041_01",
+      "src": "{TAG:0e0028000000040000cd0000}Let's table that rule for a second.{TAG:0e00000004000000}{TAG:0e0028003b00040000cd0000}Is there any chance at all I could\nsweet talk you into getting those\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}manila clams{TAG:0e00000003000200ffff} I need?{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}Maybe go stew on it for a bit?! {TAG:0e000a00000002002800}Don't\nmake me beg, gobble gob!",
+      "dst": ""
+    },
+    {
+      "label": "042",
+      "src": "{TAG:0e0028000600040000cd0000}If you don't have the ingredients yet,\nthat's fine. {TAG:0e000a0002000000}Just deliver them to me\nhere before I'm off the clock.",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e0028000d00040000cd0000}Ermm{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}I appreciate the gesture,{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}but this isn't what I was looking for.",
+      "dst": ""
+    },
+    {
+      "label": "043_01",
+      "src": "{TAG:0e0028002900040000cd0000}I need {TAG:0e000000030002000100}3 {TAG:0e00320000000400000103cd}manila clams{TAG:0e00000003000200ffff} to make\nworld-class {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder{TAG:0e00000003000200ffff}. {TAG:0e0028000000040000cd0000}{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Shouldn't\ntake too long, so off you go!",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028000200040000cd0000}Our next dish will be a {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie\n{TAG:0e00000003000200ffff}absolutely stuffed with pumpkin!",
+      "dst": ""
+    },
+    {
+      "label": "051_01",
+      "src": "Our next dish will be a {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}gratin{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}We'll\nbe working from my own recipe,\nfeaturing hearty ingredients!",
+      "dst": ""
+    },
+    {
+      "label": "051_02",
+      "src": "Last up is a dazzling presentation\nof fresh fish: {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}the one, the only,\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}meunière{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028002900040000cd0000}The main ingredients are simple:{TAG:0e000a0001000000}\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000000} {TAG:0e00000003000200ffff}and {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e008c001a0002000100}{TAG:0e00000003000200ffff}.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e0028002500040000cd0000}I'll get started prepping it here.{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}Once you get your hands on the\ningredients, {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}bring them back to me!",
+      "dst": ""
+    },
+    {
+      "label": "053_a",
+      "src": "{TAG:0e0028002500040001cd0000}I have them!",
+      "dst": ""
+    },
+    {
+      "label": "053_b",
+      "src": "{TAG:0e0028002500040001cd0000}Got it, Chef!",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "{TAG:0e0028000200040000cd0000}So soon?! That's great, gobble gob!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}Let's see what you found.",
+      "dst": ""
+    },
+    {
+      "label": "055",
+      "src": "{TAG:0e0028000700040000cd0000}Nice! {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Reliable assistants and high-\nquality ingredients make a master\nchef's work that much smoother.",
+      "dst": ""
+    },
+    {
+      "label": "056",
+      "src": "{TAG:0e0028000200040000cd0000}It's a real load off my mind to have\nsuch a hardworking assistant today.{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}Frees me up to do the real work!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}If you have trouble finding what we\nneed, {TAG:0e000a0001000000}{TAG:0e0028000000040000cd0000}don't think twice about asking\nyour neighbors if they have some.{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}If you run into any resistance, just\ndrop my name, and they should be\nthrilled to do their part.",
+      "dst": ""
+    },
+    {
+      "label": "057",
+      "src": "{TAG:0e0028000600040000cd0000}If you don't have the ingredients yet,\nthat's fine. {TAG:0e000a0002000000}Just deliver them to me\nhere before I'm off the clock.",
+      "dst": ""
+    },
+    {
+      "label": "058",
+      "src": "{TAG:0e0028000d00040000cd0000}Ermm{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}I appreciate the gesture,{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}but this isn't what I was looking for.",
+      "dst": ""
+    },
+    {
+      "label": "058_01",
+      "src": "{TAG:0e0028002900040000cd0000}We need {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000000}{TAG:0e00000003000200ffff}{TAG:0e000a0002000000}\nand {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000100}{TAG:0e00000003000200ffff}.{TAG:0e0028000000040000cd0000}{TAG:0e000a0004000000}\n{TAG:0e0028000200040000cd0000}Go get 'em, double time!",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028003900040000cd0000}Now then. {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}I've got everything\nI need, so{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "062",
+      "src": "{TAG:0e0028004000040002cd0000}{TAG:0e0028004000040001cd0000}{TAG:0e000a000c000000}{TAG:0e000a0006000000}{TAG:0e000000020002009600}Let's{TAG:0e000a00000002001400} get cooking!{TAG:0e000000020002006400}{TAG:0f000a000600}{TAG:0e000a000800040050000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "062_01",
+      "src": "{TAG:0e0028004000040002cd0000}{TAG:0e000a000c000000}{TAG:0e000a0006000000}{TAG:0e000000020002009600}Let's{TAG:0e000a00000002001400} get cooking!{TAG:0e000000020002006400}{TAG:0f000a000600}{TAG:0e000a000800040050000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "063",
+      "src": "{TAG:0e0028003900040000cd0000}Now then. {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}You've given me\neverything I need, so{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "071",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks to me, and also you to\nsome extent, we've got delicious\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder {TAG:0e00000003000200ffff}ready to serve!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Folks tend to underrate soup, but\nthey should think twice. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Some nice,\nfresh {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}manila clams{TAG:0e00000003000200ffff} can really satisfy!",
+      "dst": ""
+    },
+    {
+      "label": "071_01",
+      "src": "{TAG:0e0028000200040000cd0000}Mm-mm-MMM! {TAG:0e000a0002000000}That creamy roasted\npumpkin,{TAG:0e000a0001000000} pureed with spices, {TAG:0e000a0001000000}makes\nfor a quintessential {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Few chefs could have brought out\nthe flavor quite so well, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}but the raw\ningredients were all you!",
+      "dst": ""
+    },
+    {
+      "label": "071_02",
+      "src": "{TAG:0e0028000200040000cd0000}Masterful! {TAG:0e000a0002000000}My {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}gratin {TAG:0e00000003000200ffff}is filled with the\nheartiest of hearty ingredients. {TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}It'll\nbe the talk of the town!{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}You know, you're developing quite\na savory reputation as an assistant!",
+      "dst": ""
+    },
+    {
+      "label": "071_03",
+      "src": "{TAG:0e0028000200040000cd0000}We've done it! {TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}We've used two\nsplendid fish to create a {TAG:0e000000030002000100}meunière{TAG:0e00000003000200ffff}\nworthy of a main course!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I couldn't have worked my magic\nwithout the ingredients you found.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}We make a complementary pairing!",
+      "dst": ""
+    },
+    {
+      "label": "072",
+      "src": "{TAG:0e0028000200040000cd0000}Gobble gob! {TAG:0e000a0002000000}Your ingredients have\npushed my {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}clam chowder {TAG:0e00000003000200ffff}recipe to\npreviously undreamt-of heights!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}With the addition of a hearty scallop\nto the manila clams, it's no longer\nmerely soup{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}it's souper-douper!",
+      "dst": ""
+    },
+    {
+      "label": "073",
+      "src": "{TAG:0e0028000200040000cd0000}Wow! {TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}Your bounty of multicolored\npumpkins has revamped the palate,\nif not the palette, of my {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie{TAG:0e00000003000200ffff}!\n{TAG:0e0028000600040000cd0000}I don't think it would have occurred\nto me to harvest so many colors of\npumpkin for one pie. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Hats off to you!",
+      "dst": ""
+    },
+    {
+      "label": "074",
+      "src": "{TAG:0e0028000200040000cd0000}I'm gobsmacked! {TAG:0e000a0002000000}{TAG:0e0028003100040000cd0000}Those thick crab\nlegs really lent some depth to my\nstandard {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}gratin {TAG:0e00000003000200ffff}recipe.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Looking at the finished {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}gratin{TAG:0e00000003000200ffff} gives\nme goosebumps, {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}and I'm not even\na goose!",
+      "dst": ""
+    },
+    {
+      "label": "075",
+      "src": "{TAG:0e0028002500040000cd0000}My original request would have made\na fine {TAG:0e000000030002000100}meunière{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}but your barred\nknifejaw was an inspired choice.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Our main dish is now even more\nluxurious. {TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}There'll be lines around\nthe block for this one!",
+      "dst": ""
+    },
+    {
+      "label": "081",
+      "src": "{TAG:0e0028000000040000cd0000}I'd like to show my appreciation for\nyour help. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}I present to you {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000300}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "081_01",
+      "src": "This is for your help with another\ngreat dish. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Compliments of the chef,\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000300}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "081_02",
+      "src": "{TAG:0e0028000200040000cd0000}Gobble gob! {TAG:0e000a0001000000}We got through the\nentire four-course menu I planned\nfor today! {TAG:0e000a00000002001e00}{TAG:0e0028002500040000cd0000}I owe much of that to you.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}In all honesty, I'm deeply thankful\nfor your help today.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}In honor of that, as well as nature's\nbounty all around us, I hope you'll\naccept this {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cornucopia{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "081_03",
+      "src": "And I{TAG:0e006e0000000000}{TAG:0e0028000700040000cd0000}have another little present,\njust for you!",
+      "dst": ""
+    },
+    {
+      "label": "081_04",
+      "src": "{TAG:0e0028000200040000cd0000}It's recipes! With these, you can\nlearn how to {TAG:0e000000030002000100}make{TAG:0e00000003000200ffff} everything I\nprepared today.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}This book will be on sale at the shop\ntomorrow, but you deserve an\n{TAG:0e0028000700040000cd0000}advance copy for your help!",
+      "dst": ""
+    },
+    {
+      "label": "081_05",
+      "src": "{TAG:0e0028000200040000cd0000}The recipes should be in your\n{TAG:0e000000030002000100}NookPhone app{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} Be sure to\ncheck them out later!",
+      "dst": ""
+    },
+    {
+      "label": "082",
+      "src": "{TAG:0e0028000600040000cd0000}Ahh{TAG:0e006e0000000000} Few things are as rewarding\nas a job well done, don't you think?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}But the job IS done now, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}so you have\nmy blessing to go and enjoy this\nTurkey Day to the fullest!",
+      "dst": ""
+    },
+    {
+      "label": "083",
+      "src": "{TAG:0e0028000d00040000cd0000}So we didn't follow my tried-and-true\nrecipes to the letter. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Your choice of\ningredients was too ingenious not to!\n{TAG:0e0028003900040000cd0000}It's got me thinking{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000}I suspect all of\ntoday's dishes could be enhanced\nwith {TAG:0e000000030002000100}unconventional ingredients{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "083_01",
+      "src": "{TAG:0e0028000200040000cd0000}Gobble gob! {TAG:0e000a0002000000}With some help from\nyou, I made four wonderful courses\nfor our festival today.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}But as a professional chef, I should\nalways be striving to break the mold.\n{TAG:0e000000020002004b00}Not literally. Molds are expensive.{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}I wonder what would happen if we\nwent {TAG:0e000000030002000100}off-recipe with a few of the\ningredients{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "084",
+      "src": "{TAG:0e0028000200040000cd0000}It's your call, but if you'd like to go\nabove and beyond, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}bring me any\n{TAG:0e000000030002000100}ingredients you think might work{TAG:0e00000003000200ffff}.\n{TAG:0e0028000000040000cd0000}If they improve my recipes{TAG:0e006e0000000000}well,\nI won't credit you, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}but I will offer\nyou a small reward!",
+      "dst": ""
+    },
+    {
+      "label": "086",
+      "src": "{TAG:0e0028000200040000cd0000}Stowed some of your stuff, did you?{TAG:0e000a00000002002800}\n{TAG:0e0028002500040000cd0000}In that case, I present to you\nyour {TAG:0e000000030002000100}{TAG:0e007d00000002000300}{TAG:0e00000003000200ffff}!{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "087",
+      "src": "{TAG:0e0028000200040000cd0000}I still want to give you that reward\nI mentioned! {TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000}After you make some\npocket space, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}come remind me!",
+      "dst": ""
+    },
+    {
+      "label": "088",
+      "src": "That's that for this year's Turkey\nDay gala. {TAG:0e0028000200040000cd0000}Your help this year was\na lifesaver!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll keep honing my skills as a chef so\nI can get hired back next year. {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}I hope\nyou'll be around to help then too!",
+      "dst": ""
+    },
+    {
+      "label": "089",
+      "src": "{TAG:0e0028002000040000cd0000}Wait. {TAG:0e000a0003000000}{TAG:0e0028000b00040000cd0000}You wouldn't have enough\nroom in your pockets if I gave this to\nyou right now.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I don't want you to go home empty-\nhanded, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}so make some pocket space\nand come see me again.",
+      "dst": ""
+    },
+    {
+      "label": "091",
+      "src": "{TAG:0e0028000600040000cd0000}Let's talk turkey about what we'll\nneed to bake that {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'll need {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000000}{TAG:0e00000003000200ffff},{TAG:0e000a0002000000}\nplus {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000100}{TAG:0e00000003000200ffff}.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Once it's all stirred in, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}it'll make for\nthe best {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pumpkin pie {TAG:0e00000003000200ffff}this island has\never seen!",
+      "dst": ""
+    },
+    {
+      "label": "092",
+      "src": "Now then{TAG:0e006e0000000000}for our next dish, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}we'll\nuse lots of ingredients to make a\nhearty {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}gratin{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}For this, we need to procure {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e008c001a0002000000} {TAG:0e00000003000200ffff}{TAG:0e000a0002000000}as well as\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000100}{TAG:0e00000003000200ffff}.{TAG:0e0028000000040000cd0000}\n{TAG:0e0028002200040000cd0000}Come back once you've found what\nwe need!",
+      "dst": ""
+    },
+    {
+      "label": "093",
+      "src": "Let's see{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Yes, it's time to tackle\nthe final dish. {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}Only the best for our\nmain course!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}The final dish I have planned is none\nother than{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028003500040000cd0000}{TAG:0e000a0002000000}a grand {TAG:0e000000030002000100}meunière{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "093_01",
+      "src": "{TAG:0e0028002b00040000cd0000}I understand it's Turkey Day, but you\nwouldn't believe the way they choose\nto celebrate it in some places.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}But the less said there, the better.{TAG:0e000a00000002001e00}\n{TAG:0e0028002900040000cd0000}We'll need {TAG:0e000000030002000100}{TAG:0e008c001a0002000000} {TAG:0e00000003000200ffff}and\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e008c001a0002000100}{TAG:0e00000003000200ffff}, I think.{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002800040000cd0000}I'll prove that a {TAG:0e000000030002000100}meunière{TAG:0e00000003000200ffff} featuring\nboth of them is inarguably the proper\ndish for the occasion.{TAG:0e00000004000000}This is the final course. {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Stick with\nme, and we'll feast like kings!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028001a00040000cd0000}Ooooh! {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Your {TAG:0e000000030002000100}{TAG:0e008c001a0002000400}{TAG:0e00000003000200ffff}\nis a very interesting ingredient.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028001b00040000cd0000}Hang on{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Your {TAG:0e000000030002000100}{TAG:0e008c001a0002000400}{TAG:0e00000003000200ffff}\ncould be just what I need to spice\nup my {TAG:0e000000030002000100}{TAG:0e008c001900020002cd} {TAG:0e00000003000200ffff}recipe.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000800040000cd0000}Every professional chef worth their\nsalt knows when greatness is at\nhand! {TAG:0e000a00000002002800}{TAG:0e0028003500040000cd0000}I can taste it in the air!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028001300040000cd0000}I'm sorry, but I need you to give me\nyour {TAG:0e000000030002000100}{TAG:0e008c001a0002000400}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Trust me,\nit's all for the greater food.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000200040000cd0000}You're holding the key to a positively\ndelectable {TAG:0e000000030002000100}{TAG:0e008c001900020002cd}{TAG:0e00000003000200ffff}! Help me\nunlock its flavor potential!",
+      "dst": ""
+    },
+    {
+      "label": "105_a",
+      "src": "{TAG:0e0028002500040001cd0000}OK!",
+      "dst": ""
+    },
+    {
+      "label": "105_b",
+      "src": "I dunno about this...",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000700040000cd0000}You won't regret this! {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}I'm going to\ncook the most amazing {TAG:0e000000030002000100}{TAG:0e008c001900020002cd}\n{TAG:0e00000003000200ffff}you've ever had. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Just you wait!",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028000c00040000cd0000}So it's like that, huh? {TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}Disappointing,\nbut you're free to do as you will.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That said, I have a sense for these\nthings. {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}If you get any more you're\nwilling to part with, speak with me!",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "Anyway, back to the matter at hand{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}That {TAG:0e000000030002000100}{TAG:0e008c001a0002000400}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000} and\nthe {TAG:0e000000030002000100}{TAG:0e008c001a0002000500}{TAG:0e00000003000200ffff} have a\nscent to them that screams \"YUM\"!",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028001b00040000cd0000}Wait! {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}I'd bet those {TAG:0e000000030002000100}2 shades of\npumpkin {TAG:0e00000003000200ffff}could be used to make my\n{TAG:0e000000030002000100}{TAG:0e008c001900020002cd}{TAG:0e00000003000200ffff} recipe even better.",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028001300040000cd0000}I need your {TAG:0e000000030002000100}{TAG:0e008c001a0002000400} {TAG:0e00000003000200ffff}and\nyour {TAG:0e000000030002000100}{TAG:0e008c001a0002000500}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Trust me,\nit's all for the greater food.",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028000d00040000cd0000}I could use your {TAG:0e000000030002000100}{TAG:0e008c001a0002000400}\n{TAG:0e00000003000200ffff}to bring my {TAG:0e000000030002000100}{TAG:0e008c001900020002cd}{TAG:0e00000003000200ffff} recipe\nfrom five stars to six!",
+      "dst": ""
+    },
+    {
+      "label": "114_01",
+      "src": "{TAG:0e0028000d00040000cd0000}I could use your {TAG:0e000000030002000100}2 shades of\npumpkin{TAG:0e00000003000200ffff} to bring my {TAG:0e000000030002000100}{TAG:0e008c001900020002cd}\n{TAG:0e00000003000200ffff}recipe from five stars to six!",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028002b00040000cd0000}I'd do anything to get my hands on\na high-quality ingredient like your\n{TAG:0e000000030002000100}{TAG:0e008c001a0002000400}{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}I know you said no, but I must ask\nagain: {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}may I make {TAG:0e000000030002000100}{TAG:0e008c001900020002cd} {TAG:0e00000003000200ffff}with\nyour{TAG:0e000000030002000100} {TAG:0e008c001a0002000400}{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "115_a",
+      "src": "{TAG:0e0028002500040001cd0000}Sure!",
+      "dst": ""
+    },
+    {
+      "label": "115_b",
+      "src": "I'm sorry, but no.",
+      "dst": ""
+    },
+    {
+      "label": "115_01",
+      "src": "{TAG:0e0028002b00040000cd0000}I'd just love to cook with high-quality\ningredients like {TAG:0e000000030002000100}{TAG:0e008c001a0002000400}\n{TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}{TAG:0e008c001a0002000500}{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}I know you said no, but I must ask\nagain: {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}may I make {TAG:0e000000030002000100}{TAG:0e008c001900020002cd} {TAG:0e00000003000200ffff}with\n{TAG:0e000000030002000100}both your colors of pumpkin{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "115_01_a",
+      "src": "{TAG:0e0028002500040001cd0000}Sure!",
+      "dst": ""
+    },
+    {
+      "label": "115_01_b",
+      "src": "I'm sorry, but no.",
+      "dst": ""
+    },
+    {
+      "label": "121",
+      "src": "This is for your help with another\ngreat dish. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Compliments of the chef,\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000300}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "122",
+      "src": "{TAG:0e0028000200040000cd0000}I hope you'll keep helping me out\nwith ingredients for the next course!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You find the ingredients, and I'll cook\n'em. {TAG:0e000a00000002001e00}{TAG:0e0028002400040000cd0000}That's division of labor for you!",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e0028002500040000cd0000}Something tells me we could try even\nharder to find unique ingredients to\ngive my recipes a special kick.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}If you find anything delicious that\nfits the bill, bring it to me!",
+      "dst": ""
+    },
+    {
+      "label": "124",
+      "src": "{TAG:0e0028000700040000cd0000}Good gobble! {TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000}All four of the courses\nwe prepared today have surpassed\nmy original recipes!",
+      "dst": ""
+    },
+    {
+      "label": "125",
+      "src": "{TAG:0e0028000200040000cd0000}You've done so much for me. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}I need\nto think hard about the best way to\nthank you{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Oh, I've got it! {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}DIY{TAG:0e00000003000200ffff} is popular on this\nisland, right? {TAG:0e000a0001000000}You create a lot of what\nyou need? {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}Then how about this?",
+      "dst": ""
+    },
+    {
+      "label": "126",
+      "src": "{TAG:0e0028002900040000cd0000}It's a recipe collection that teaches\nyou how to make Turkey Day–themed\nfurniture, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}and other things besides!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}The shop should carry it starting\ntomorrow, but they gave me an\nadvance copy. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}And now it's yours!",
+      "dst": ""
+    },
+    {
+      "label": "127",
+      "src": "{TAG:0e0028000500040000cd0000}I may be a genius at the stove, but\nfurniture is beyond me. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}I think these\nplans belong with you instead.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}All the recipes will be added to your\n{TAG:0e000000030002000100}NookPhone app{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}including the ones\nfor items I've already given you.\n{TAG:0e0028000000040000cd0000}If you liked any of those, {TAG:0e000a0001000000}{TAG:0e0028002400040000cd0000}try making\nthem yourself!",
+      "dst": ""
+    },
+    {
+      "label": "128",
+      "src": "{TAG:0e0028003700040000cd0000}You know, at first I only thought of\nyou as an amateur ingredient gofer.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}But the ingredients you brought\nme led to all sorts of flavor\nbreakthroughs. {TAG:0e000a00000002001e00}{TAG:0e0028002500040000cd0000}I learned a lot!\n{TAG:0e0028003500040000cd0000}I think I'm ready to upgrade you to\nPROFESSIONAL ingredient gofer!",
+      "dst": ""
+    },
+    {
+      "label": "129",
+      "src": "{TAG:0e0028000200040000cd0000}But no, you've earned a break.{TAG:0e000a0001000000}\nGo take some time to really, {TAG:0e000a0001000000}truly\n{TAG:0e0028002200040000cd0000}enjoy the rest of Turkey Day!",
+      "dst": ""
+    },
+    {
+      "label": "150",
+      "src": "{TAG:0e0028003100040000cd0000}I bet there are still dishes that could\nbe improved even more with\n{TAG:0e000000030002000100}ingredients I hadn't considered{TAG:0e00000003000200ffff}.\n{TAG:0e0028000d00040000cd0000}If this island has secret ingredients\nup its sleeve, {TAG:0e000a00000002001e00}{TAG:0e0028000000040000cd0000}maybe its residents\nmight know something{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "150_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000} {TAG:0e000a0002000000}No. Nothing you're carrying\nis firing my imagination.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}But if you come across something\nyou think we could put to use, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}I'd\nappreciate you bringing it to me.",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "{TAG:0e0028000600040000cd0000}The feast was a smashing success,\nand more of it was your work than I\nexpected! {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}I'm extremely thankful.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Now go on, then! {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Enjoy the Turkey\nDay festival like a regular guest!",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0028002000040000cd0000}Hm? Who might you be? {TAG:0e000a0002000000}Oh, a visitor\nfrom another island. I see. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Here for\na good meal, are you?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You're in luck, because on Turkey\nDay we celebrate nature's bounty in\nfood. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}I hope you have a great time!",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028000700040000cd0000}Well, well! {TAG:0e000a0001000000}Look who's back! {TAG:0e000a00000002001e00}{TAG:0e0028002500040000cd0000}Our\nTurkey Day festivities are underway\nnow. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Bon appétit!",
+      "dst": ""
+    },
+    {
+      "label": "511",
+      "src": "You've come a long way! {TAG:0e000a00000002001e00}{TAG:0e0028000200040000cd0000}I hope you\nenjoy Turkey Day{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}the way they do it\non {TAG:0e006e0008000000}. I certainly do!",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028002600040000cd0000}Are you one of the locals here?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'm {TAG:0e000000030002000300}Franklin{TAG:0e00000003000200ffff}, professional chef\nextraordinaire. {TAG:0e000a0004000000}{TAG:0e0028002500040000cd0000}Nook Inc. hired me\nto come and cook for everyone.",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028000200040000cd0000}See, Turkey Day's about celebrating\nthe harvest by preparing a feast with\nall those fresh ingredients.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}And no one knows feasting like\nturkeys, which is why they called\nin a professional, gobble gob.",
+      "dst": ""
+    },
+    {
+      "label": "1002_01",
+      "src": "{TAG:0e0028000200040000cd0000}See, Turkey Day's about celebrating\nthe bounty of spring by cooking it.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}And no one knows how to cook a\nfeast like turkeys, which is why they\ncalled in a professional, gobble gob.",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028000b00040000cd0000}However, there's still some time\nbefore the festivities kick off.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm sure your taste buds are raring to\ngo, but I still have prep to do. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Come\nby once everything gets started!",
+      "dst": ""
+    },
+    {
+      "label": "1011",
+      "src": "{TAG:0e0028002000040000cd0000}Hm? Who might you be? {TAG:0e000a0002000000}Oh, a visitor\nfrom another island. I see. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Here for\na good meal, are you?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You're in luck, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}because on Turkey\nDay we celebrate nature's bounty\nthrough food.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm still setting up right now, {TAG:0e000a0001000000}but if\nyou come back later, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}we'll do our\nbest to show you a good time!",
+      "dst": ""
+    },
+    {
+      "label": "1021",
+      "src": "{TAG:0e0028002500040000cd0000}Our Turkey Day feast isn't ready to\nbe served quite yet. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}But come back\nonce everything gets underway!",
+      "dst": ""
+    },
+    {
+      "label": "2001",
+      "src": "{TAG:0e0028002600040000cd0000}Are you one of the locals here?",
+      "dst": ""
+    },
+    {
+      "label": "2002",
+      "src": "I'm {TAG:0e000000030002000300}Franklin{TAG:0e00000003000200ffff}. {TAG:0e000a0004000000}{TAG:0e0028002500040000cd0000}They brought me on\nspecial to cook for Turkey Day{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}But the feast is over, alas. {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Mark your\ncalendar now for next year's festival,\nI suppose.",
+      "dst": ""
+    },
+    {
+      "label": "2003",
+      "src": "The Turkey Day festivities have come\nto a close this year. {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}I hope to see you\nat next year's smorgasbord!",
+      "dst": ""
+    },
+    {
+      "label": "2011",
+      "src": "The Turkey Day festivities have come\nto a close this year. {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}I hope to see you\nat next year's smorgasbord!",
+      "dst": ""
+    },
+    {
+      "label": "2012",
+      "src": "{TAG:0e0028001500040000cd0000}Gobble gob gob! {TAG:0e000a0002000000}Today's Turkey Day\nfeast was everything I hoped for!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And it might not have been without\nyour help. {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}I hope I get an assistant\nas capable as you every year!",
+      "dst": ""
+    },
+    {
+      "label": "2101",
+      "src": "{TAG:0e0028002000040000cd0000}Hm? Who might you be? {TAG:0e000a0002000000}Oh, a visitor\nfrom another island. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Here to see\nwhat all the fuss is about, hm?",
+      "dst": ""
+    },
+    {
+      "label": "2102",
+      "src": "I'm {TAG:0e000000030002000300}Franklin{TAG:0e00000003000200ffff}. {TAG:0e000a0004000000}{TAG:0e0028002500040000cd0000}They brought me on\nspecial to cook for Turkey Day{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}But the feast is over, alas. {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Mark your\ncalendar now for next year's festival,\nI suppose.",
+      "dst": ""
+    },
+    {
+      "label": "2103",
+      "src": "The Turkey Day festivities have come\nto a close this year. {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}I hope to see you\nat next year's smorgasbord!",
+      "dst": ""
+    },
+    {
+      "label": "2111",
+      "src": "The Turkey Day festivities have come\nto a close this year. {TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000}I hope to see you\nat next year's smorgasbord!",
+      "dst": ""
+    },
+    {
+      "label": "2112",
+      "src": "{TAG:0e0028001500040000cd0000}Gobble gob gob! {TAG:0e000a0002000000}Today's Turkey Day\nfeast was everything I hoped for!",
+      "dst": ""
+    }
+  ]
+}

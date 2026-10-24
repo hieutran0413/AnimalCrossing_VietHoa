@@ -1,0 +1,671 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "pge/SP_pge.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Coffee's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} Care for\na cup?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Coffee{TAG:0e000a0002000000} is {TAG:0e000000030002000100}{TAG:0e005a00150002000000} {TAG:0e00000003000200ffff}a cup{TAG:0e006e0000000000} Coo.{TAG:0e000a0002000000}\nHow about it?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Coffee{TAG:0e000a0002000000} is {TAG:0e000000030002000100}{TAG:0e005a00150002000000} {TAG:0e00000003000200ffff}a cup{TAG:0e006e0000000000} Coo.{TAG:0e000a0002000000}\nWhat do you say?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028002500040000cd0000}I say yes!",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not right now.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Nice day for some coffee, hm?{TAG:0e000a00000002001e00}\nIt's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff} a cup, if you like{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, pleeeease!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not right now.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "Wondering when I'd see you today{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nI just ground some fresh beans{TAG:0e006e0000000000}{TAG:0e00000004000000}What do you say to a cup?{TAG:0e000a0002000000} You know\nthe drill: it's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "{TAG:0e0028002500040000cd0000}Sounds good!",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "{TAG:0e0028002700040000cd0000}I'm OK for now.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "Was hoping I'd see you today{TAG:0e006e0000000000} Care\nfor some coffee?{TAG:0e000a00000002001e00} It's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}\n{TAG:0e00000003000200ffff}a cup{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "006_a",
+      "src": "{TAG:0e0028002500040000cd0000}Absolutely!",
+      "dst": ""
+    },
+    {
+      "label": "006_b",
+      "src": "{TAG:0e0028002700040000cd0000}Maybe later.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "It's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff} for a cup{TAG:0e006e0000000000}{TAG:0e000a0001000000}\nHow about it?",
+      "dst": ""
+    },
+    {
+      "label": "007_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "007_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e006e0000000000}Well then.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "Coo{TAG:0e006e0000000000} Got it.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e006e0000000000}Some other time, then.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "Coo{TAG:0e006e0000000000} When you want coffee,{TAG:0e000a0002000000}\nyou know{TAG:0e000a0001000000} who to ask.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "Coo{TAG:0e006e0000000000} You want {TAG:0e000a0002000000}{TAG:0e000000030002000100}pigeon milk {TAG:0e00000003000200ffff}in that?",
+      "dst": ""
+    },
+    {
+      "label": "015_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "015_b",
+      "src": "{TAG:0e0028002700040000cd0000}Ew, no.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "Coo.{TAG:0e000a0001000000} Coming right up{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "Sure.",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028001b00040000cd0000}Coo!{TAG:0e000a0004000000} {TAG:0e0028000b00040000cd0000}You're a little short on cash{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}Sorry, but{TAG:0e006e0000000000}I don't run tabs{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028003900040000cd0000}If I recall{TAG:0e006e0000000000}{TAG:0e000a0002000000} You said you like your\ncoffee{TAG:0e000a0002000000} on the cooler side{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That sound about right?{TAG:0e000a0002000000} You want\nyour coffee at a lower temperature?",
+      "dst": ""
+    },
+    {
+      "label": "019_a",
+      "src": "{TAG:0e0028002500040000cd0000}Cooler, please.",
+      "dst": ""
+    },
+    {
+      "label": "019_b",
+      "src": "{TAG:0e0028002700040000cd0000}I like it hot!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "If{TAG:0e000a0001000000} that's how you want it{TAG:0e006e0000000000}I'll make\nyours at a lower temperature{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "Here you go{TAG:0e006e0000000000} One cup of the house\nspecial.{TAG:0e000a00000002002800} Drink up{TAG:0e006e0000000000}{TAG:0e000a0001000000}and enjoy.",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "It's best to drink it fresh, before\nit cools{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "I'll do just that!",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "It's way too hot.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "Here you go{TAG:0e006e0000000000} One fresh-brewed,\npiping-hot cup of coffee. {TAG:0e000a0002000000}Enjoy.",
+      "dst": ""
+    },
+    {
+      "label": "024_a",
+      "src": "I'll do just that!",
+      "dst": ""
+    },
+    {
+      "label": "024_b",
+      "src": "It's way too hot.",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "Here you go{TAG:0e006e0000000000} The finest beans,\nbrewed to perfection{TAG:0e006e0000000000} Even got\nyou a clean cup. Enjoy.",
+      "dst": ""
+    },
+    {
+      "label": "025_a",
+      "src": "I'll do just that!",
+      "dst": ""
+    },
+    {
+      "label": "025_b",
+      "src": "It's way too hot.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "Flavor's at its peak when the coffee's\nserved{TAG:0e000a0002000000} at 176.{TAG:0e005a0020000000} degrees{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nBetter drink it while it's fresh.",
+      "dst": ""
+    },
+    {
+      "label": "026_a",
+      "src": "I'll do just that!",
+      "dst": ""
+    },
+    {
+      "label": "026_b",
+      "src": "It's way too hot.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "I brewed this cup{TAG:0e006e0000000000}especially for\nyou{TAG:0e006e0000000000} Drink up. Coo{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "027_a",
+      "src": "I'll do just that!",
+      "dst": ""
+    },
+    {
+      "label": "027_b",
+      "src": "It's way too hot.",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "Temperature's just right{TAG:0e006e0000000000} Best to\ndrink up, before it cools down.",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "Just for today{TAG:0e006e0000000000}{TAG:0e000a00000002001e00}I brewed up\nsomething special for you{TAG:0e006e0000000000}{TAG:0e000a0001000000}\nDrink up, before it cools down.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "I made this so that{TAG:0e000a0002000000} even the most\nsensitive mouth{TAG:0e000a0001000000} could drink it\nwithout any delay{TAG:0e006e0000000000} Here you are.",
+      "dst": ""
+    },
+    {
+      "label": "031_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "031_b",
+      "src": "It's still too hot.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "Coo{TAG:0e006e0000000000} Thank you very much.",
+      "dst": ""
+    },
+    {
+      "label": "033",
+      "src": "Coo{TAG:0e006e0000000000}{TAG:0e000a0001000000} Happy birthday!",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "Have a happy New Year.",
+      "dst": ""
+    },
+    {
+      "label": "035",
+      "src": "Happy Toy Day.",
+      "dst": ""
+    },
+    {
+      "label": "036",
+      "src": "Happy Valentine's Day.",
+      "dst": ""
+    },
+    {
+      "label": "037",
+      "src": "Starting tomorrow, you're welcome\nto come around{TAG:0e006e0000000000}{TAG:0e000a0001000000}and order at {TAG:0e000000030002000100}the\ncounter to the right{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e00000004000000}You can order{TAG:0e000a0001000000} coffee to go from\nthere. Coo{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "043",
+      "src": "{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "043_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "043_b",
+      "src": "It's still too hot.",
+      "dst": ""
+    },
+    {
+      "label": "044",
+      "src": "{TAG:0e006e0000000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "044_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "044_b",
+      "src": "It's still too hot.",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e006e0000000000}Coffee's gonna get cold{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "045_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "045_b",
+      "src": "Let it cool.",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e006e0000000000}Has to be cool enough{TAG:0e000a0002000000} for your\ntastes by now,{TAG:0e000a0002000000} don't you think{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "046_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "046_b",
+      "src": "Let it cool.",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "You like your coffee{TAG:0e000a0002000000} on the lukewarm\nside, I take it{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "047_a",
+      "src": "{TAG:0e0028002500040000cd0000}That's right.",
+      "dst": ""
+    },
+    {
+      "label": "047_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, that's not it.",
+      "dst": ""
+    },
+    {
+      "label": "048",
+      "src": "I get the sense{TAG:0e000a0002000000} that you like your\ncoffee{TAG:0e006e0000000000}{TAG:0e000a0002000000}on the lukewarm side?",
+      "dst": ""
+    },
+    {
+      "label": "048_a",
+      "src": "{TAG:0e0028002500040000cd0000}I sure do.",
+      "dst": ""
+    },
+    {
+      "label": "048_b",
+      "src": "I'm not picky.",
+      "dst": ""
+    },
+    {
+      "label": "049",
+      "src": "You don't say{TAG:0e006e0000000000} Hm{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e006e0000000000}Hm.{TAG:0e000a0002000000} Well, enjoy{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e006e0000000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "051_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "051_b",
+      "src": "Let it cool.",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e006e0000000000}Still too hot?",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e006e0000000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "053_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "053_b",
+      "src": "I'll let it cool.",
+      "dst": ""
+    },
+    {
+      "label": "054",
+      "src": "{TAG:0e006e0000000000}Wait any longer,{TAG:0e000a0002000000} and it'll be\niced coffee{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "057",
+      "src": "Coffee{TAG:0e000a0001000000} is {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff} a cup{TAG:0e006e0000000000}\nWould you like one?",
+      "dst": ""
+    },
+    {
+      "label": "057_a",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "057_b",
+      "src": "{TAG:0e0028002700040000cd0000}Not really.",
+      "dst": ""
+    },
+    {
+      "label": "058",
+      "src": "{TAG:0e006e0000000000}Coo.",
+      "dst": ""
+    },
+    {
+      "label": "059",
+      "src": "Coming right up{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No matter where you're from, I'll\ngive you a cup of coffee you're\nsure to appreciate.",
+      "dst": ""
+    },
+    {
+      "label": "060",
+      "src": "I appreciate the patience{TAG:0e006e0000000000}{TAG:0e00000004000000}This is our local specialty,{TAG:0e000a0002000000} the\n{TAG:0e00320003000000}{TAG:0e006e0008000000} Blend{TAG:0e006e0000000000}{TAG:0e000a00000002001e00}\nEnjoy it while it's hot.",
+      "dst": ""
+    },
+    {
+      "label": "060_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "060_b",
+      "src": "It's still too hot.",
+      "dst": ""
+    },
+    {
+      "label": "061",
+      "src": "{TAG:0e0028001d00040000cd0000}{TAG:0e006e0000000000}{TAG:0e000a00000002001e00}{TAG:0e0028000b00040000cd0000}That's{TAG:0e000a0002000000} a little worrisome{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "061_a",
+      "src": "OK, coffee time.",
+      "dst": ""
+    },
+    {
+      "label": "061_b",
+      "src": "It's still too hot.",
+      "dst": ""
+    },
+    {
+      "label": "065",
+      "src": "{TAG:0e0028002500040000cd0000}{TAG:0e006e0000000000}Thanks{TAG:0e000a0002000000} for passing that message\non, back on that remote island{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You ever find yourself in need of a\ncup of coffee{TAG:0e006e0000000000}{TAG:0e0028000600040000cd0000}just swing on by{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "070",
+      "src": "You looking for another cup?{TAG:0e000a0002000000} It's still just {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "070_a",
+      "src": "{TAG:0e0028002500040000cd0000}I need my bean juice!",
+      "dst": ""
+    },
+    {
+      "label": "070_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "071",
+      "src": "Care for another cup?{TAG:0e000a0002000000}\nIt's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "071_a",
+      "src": "{TAG:0e0028002500040000cd0000}I sure would!",
+      "dst": ""
+    },
+    {
+      "label": "071_b",
+      "src": "{TAG:0e0028002700040000cd0000}No, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "072",
+      "src": "Pour you another cup?{TAG:0e000a0002000000}\nIt's {TAG:0e000000030002000100}{TAG:0e005a00150002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "072_a",
+      "src": "{TAG:0e0028002500040000cd0000}Please do!",
+      "dst": ""
+    },
+    {
+      "label": "072_b",
+      "src": "{TAG:0e0028002700040000cd0000}No need.",
+      "dst": ""
+    },
+    {
+      "label": "073",
+      "src": "Just be careful{TAG:0e006e0000000000}{TAG:0e000a0002000000} Too much coffee\ncan mess with you{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "080",
+      "src": "Relax,{TAG:0e000a0002000000} and enjoy your visit{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "150",
+      "src": "This just for you{TAG:0e006e0000000000}{TAG:0e000a0001000000}or are you\nordering together?",
+      "dst": ""
+    },
+    {
+      "label": "150_a",
+      "src": "{TAG:0e0028002500040000cd0000}Together, please!",
+      "dst": ""
+    },
+    {
+      "label": "150_b",
+      "src": "{TAG:0e0028002700040000cd0000}Just me, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "Why don't you{TAG:0e006e0000000000}{TAG:0e000a0002000000}go take your seats\nat a table{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "152",
+      "src": "Right.{TAG:0e000a0002000000} That's {TAG:0e005a00000002000000} cups of coffee,{TAG:0e000a0002000000} so\n{TAG:0e005a00150002000100} total{TAG:0e006e0000000000}{TAG:0e000a0002000000} How will you be\npaying?",
+      "dst": ""
+    },
+    {
+      "label": "152_a",
+      "src": "I'll cover it.",
+      "dst": ""
+    },
+    {
+      "label": "152_b",
+      "src": "Separate checks!",
+      "dst": ""
+    },
+    {
+      "label": "152_c",
+      "src": "Put it on my tab.",
+      "dst": ""
+    },
+    {
+      "label": "153",
+      "src": "{TAG:0e0028002000040000cd0000}Coo{TAG:0e006e0000000000}{TAG:0e000a0001000000} Sorry,{TAG:0e000a0002000000} but {TAG:0e0028000b00040000cd0000}that's not how I do\nthings around here.",
+      "dst": ""
+    },
+    {
+      "label": "154",
+      "src": "{TAG:0e0028003900040000cd0000}Tell you what{TAG:0e006e0000000000} I'll bring out as much\ncoffee as you can pay for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}and\nit's waters for the rest.",
+      "dst": ""
+    },
+    {
+      "label": "155",
+      "src": "{TAG:0e0028003900040000cd0000}If you don't have enough for the\ncoffee{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}I'll bring out some water{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "156",
+      "src": "Thanks for waiting{TAG:0e006e0000000000} Your\ndrinks are ready.{TAG:0e000a0002000000} Here you go{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "157",
+      "src": "Understood, {TAG:0e0073000000020000cd}{TAG:0e006e0000000000}{TAG:0e000a0001000000}\nYou'll be paying for everyone{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "158",
+      "src": "Understood{TAG:0e006e0000000000}{TAG:0e000a0001000000} You'll be paying for\nyour drinks separately{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "159",
+      "src": "I'll have those out in a moment{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "Sorry,{TAG:0e000a0002000000} but that's reserved seating{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "That seat{TAG:0e006e0000000000}{TAG:0e000a0001000000}is reserved, so{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "Sorry, but{TAG:0e006e0000000000}{TAG:0e000a0002000000}that seat is reserved{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "Please wait{TAG:0e000a0001000000} until everyone\nhas taken a seat{TAG:0e006e0000000000}",
+      "dst": ""
+    }
+  ]
+}

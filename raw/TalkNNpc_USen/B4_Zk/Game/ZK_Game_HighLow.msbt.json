@@ -1,0 +1,121 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Game/ZK_Game_HighLow.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000700040000cd0000}The game is High Card,{TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000} Low Card.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002900040000cd0000}OK, here's how it's gonna work.{TAG:0e000a0002000000}\nI've got 9 cards, numbered\n1 through 9{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}And we've got{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}the number {TAG:0e005a00000002000000}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Now, the big question is{TAG:0e006e0000000000} {TAG:0e0028002600040000cd0000}Will the\nnumber on my next card be higher\nor lower than {TAG:0e005a00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, wait! {TAG:0e000a0002000000}Maybe we should go\nthrough the rules. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Yeah?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "No need.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000d00040000cd0000}And we've got{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}the number {TAG:0e005a00000002000000}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}So the big question is{TAG:0e006e0000000000} {TAG:0e0028002600040000cd0000}Will the\nnumber on my next card be higher\nor lower than {TAG:0e005a00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000600040000cd0000}If you guess right, then you'll win{TAG:0e000a0002000000}\n{TAG:0e0028002100040000cd0000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}And I'll draw the next caaard{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} NOW!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000600040000cd0000}Cool.{TAG:0e000a0002000000} If you guess right, I'll give you\n{TAG:0e00320002000000}{TAG:0e007d00040002000000}.{TAG:0e00000004000000}Let the {TAG:0e0028001800040000cd0000}games begin, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028003c00040000cd0000}First things first,{TAG:0e000a0001000000} I draw a card{TAG:0e006e0000000000}{TAG:0e000a00080004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028003c00040000cd0000}I'll draw the first card{TAG:0e006e0000000000}{TAG:0e000a00080004005a000000}",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002100040000cd0000}The card is in-hand!{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Now, {TAG:0e000a0001000000}is the number on this card\nhigher or lower than the original {TAG:0e005a00000002000000}\nI drew?",
+      "dst": ""
+    },
+    {
+      "label": "100_a",
+      "src": "Higher!",
+      "dst": ""
+    },
+    {
+      "label": "100_b",
+      "src": "Lower!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000d00040000cd0000}Which will it be,{TAG:0e000a0001000000} which will it be{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028001600040000cd0000}This is so exciting!",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028003400040000cd0000}Well, {TAG:0e000a0002000000}seeing as the designer pockets\nin your designer clothes are full{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}I'll just send this to you later.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e000a000c000000}{TAG:0e0028000700040000cd0000}{TAG:0e000000020002009600}{TAG:0e005a00000002000100}! {TAG:0e000a0002000000}{TAG:0e0028001f00040000cd0000}{TAG:0e000a00000002002800}Oh, that's too bad!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000000020002006400}{TAG:0e0028000b00040000cd0000}I guess today's not your lucky day{TAG:0e006e0000000000}{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028003600040000cd0000}Lemme just give you a quick pro\ntip before we wrap things up here{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}In this game, {TAG:0e000a0001000000}there aren't any\nnumbers lower than {TAG:0e005a00000002000000}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}So keep that in mind for next time,\neh, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028003600040000cd0000}Lemme just give you a quick pro\ntip before we wrap things up here{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}In this game, {TAG:0e000a0001000000}there aren't any\nnumbers higher than {TAG:0e005a00000002000000}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}So keep that in mind for next time,\neh,{TAG:0e000a0002000000} {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e000a000c000000}{TAG:0e0028000700040000cd0000}{TAG:0e000000020002009600}IT'S {TAG:0e005a00000002000100}! {TAG:0e000a0002000000}{TAG:0e0028001600040000cd0000}YOU WIN!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}As promised, {TAG:0e000a0002000000}I will now hand over\nyour {TAG:0e007d00040002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028002700040000cd0000}But don't let one tiny, little loss\ndiscourage you.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} There's always next\ntime, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "120",
+      "src": "{TAG:0e0028002500040000cd0000}That was a blast, {TAG:0e006e0005000000}.{TAG:0e000a0002000000} Plus,\nit was great training for my future\ncareer as {TAG:0e000a0001000000}{TAG:0e0028003600040000cd0000}a game-show host.",
+      "dst": ""
+    }
+  ]
+}

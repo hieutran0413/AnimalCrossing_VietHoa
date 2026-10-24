@@ -1,0 +1,106 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_16_TradeBoxTutorial.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000} Could I please\nsee you for a moment?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000600040000cd0000}Apologies for the interruption.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}There's one other thing I'd like to get\nyour help with, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028003100040000cd0000}With the hotel here now, we want\neven more people to learn about this\nwonderful island.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Don't you agree?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}That means, well{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028002900040000cd0000}highlighting the\n{TAG:0e000000030002000100}goods {TAG:0e00000003000200ffff}{TAG:0e006e0009000000} offers.",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Goods?",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "What do you mean?",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001400040000cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0001000000} You kidder!{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}I mean DIY of course!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002900040000cd0000}We developed this island together\nthrough DIY{TAG:0e006e0000000000}{TAG:0e00000004000000}I believe if more folks knew about\nour DIY,{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}our brand recognition\nwould skyrocket!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028003700040000cd0000}That brings me back to my request{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}We'll decide which items we want to\nshare with the outside world,{TAG:0e000a0002000000} and{TAG:0e0028000200040000cd0000} I'd\nlike your help {TAG:0e000000030002000100}crafting them{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028003800040000cd0000}You'll need to procure the materials\nto fulfill the requests yourself, but\nthere is a bonus in it for you.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}In return for your efforts,{TAG:0e000a0002000000} you'll get\n{TAG:0e000000030002000100}hotel tickets{TAG:0e00000003000200ffff} good for {TAG:0e0028002200040000cd0000}obtaining\nitems from the hotel's souvenir shop.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}What do you say, hm?{TAG:0e000a0002000000} I don't mind if\nyou only help when you have time.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Can we count on your assistance?",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "{TAG:0e0028002500040000cd0000}Of course!",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "If I have time, sure.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000300040000cd0000}Thank you!{TAG:0e000a00000002002800} Yes, yes!{TAG:0e000a0001000000} I knew I could\nrely on you, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}So allow me to briefly explain how\nthis works.",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "In this box,{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}you'll find a list of\nrequests for the{TAG:0e000000030002000100} DIY items we'd like\nyou to craft{TAG:0e00000003000200ffff},{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}how many we need{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028002900040000cd0000}Simply craft the requested items and\ndeposit them into the box.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Once you're done, you'll immediately\n{TAG:0e0028000600040000cd0000}receive your {TAG:0e000000030002000100}hotel tickets{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "After that, {TAG:0e000000030002000300}Kapp'n{TAG:0e00000003000200ffff}, our courageous\nadvertising \"sails\" man, as it were{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}will distribute the goods, promoting\nto the outside world the wonders of\n{TAG:0e006e0022000000}!{TAG:0e000a0002000000} Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028002500040000cd0000}Yarrr, we got this!{TAG:0e000a00000002002800}{TAG:0e0028002800040000cd0000} Just leave all the\ntransportin' to me, ye landlubbers!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "What I've just explained to you, plus\nsome additional details, is {TAG:0e0028002500040000cd0000}written\non the sign next to the box.{TAG:0e00000004000000}Have a look if you forget any of the\ndetails, hm?",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000200040000cd0000}For your first step, you should check\nthe box to see which items we're\nrequesting.{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a00000002002800} You can also check the requests\n{TAG:0e0028002500040000cd0000}using the {TAG:0e000000030002000100}DIY Recipes app {TAG:0e00000003000200ffff}on your\ntrusty NookPhone.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}The information is shown on the new\n{TAG:0e000000030002000100}DIY Requests {TAG:0e00000003000200ffff}page.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Convenient, hm?{TAG:0e000a00000002002800}{TAG:0e0028002400040000cd0000} Check from\nanywhere, anytime.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That's everything from me.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} Thank\nyou for all your help!",
+      "dst": ""
+    }
+  ]
+}

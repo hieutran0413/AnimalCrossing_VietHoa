@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/GreetV/OT_GreetV_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002200040000cd0000}Ah, {TAG:0e006e0003000000}.{TAG:0e000a0002000000} What is it\ntoday, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Why, if it isn't {TAG:0e006e0003000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002500040000cd0000}What's on your mind, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}Why, hello, {TAG:0e006e0003000000}.{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}Is there something I can do\nfor you, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001500040000cd0000}Ah, {TAG:0e006e0003000000},{TAG:0e000a00000002000d00} wonderful to\nsee you! {TAG:0e000a0003000000}{TAG:0e0028002200040000cd0000}Is there something\nyou need, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000200040000cd0000}Why, {TAG:0e006e0003000000},{TAG:0e000a00000002000d00} it's always\ngood running into you.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Are you on\nsome errand or other, {TAG:0e006e0006000000}?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    }
+  ]
+}

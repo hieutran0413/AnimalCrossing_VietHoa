@@ -1,0 +1,656 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/OneRoom/GE_FacilityEvent_Hospital.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "001_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "001_01_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "001_01_b",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "002_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_b",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "003_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_01_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "003_01_b",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "OK!{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Can you tell me how you're\nfeeling?{TAG:0e000a0002000000} But don't, you know,{TAG:0e0028001200040000cd0000}\nbe gross or anything.",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "My head hurts.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "I have a runny nose.",
+      "dst": ""
+    },
+    {
+      "label": "004_c",
+      "src": "My knee hurts.",
+      "dst": ""
+    },
+    {
+      "label": "004_d",
+      "src": "Actually, I'm OK.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000b00040000cd0000}Ohmigosh!{TAG:0e000a0002000000} Oh. {TAG:0e000a0002000000}Wow. {TAG:0e000a0002000000}That sounds\nawful{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}We'll get you taken care of!",
+      "dst": ""
+    },
+    {
+      "label": "005_01",
+      "src": "It'll be your turn super soon. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Just\nhang in there, and don't forget\nto breathe!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e00320003000000}{TAG:0e00960006000000}! {TAG:0e000a0002000000}You're up!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}You can head into the examination\nroom now, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "006_01",
+      "src": "{TAG:0e0028000600040000cd0000}Sorry about the wait!{TAG:0e000a0003000000}{TAG:0e0028002900040000cd0000} Your name will\nbe called when it's your turn to\nstop waiting.{TAG:0e00000004000000}Until then, please feel free to keep\nwaiting in the waiting area. {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}That's\nwhat it's for!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "007_01",
+      "src": "{TAG:0e0028000b00040000cd0000}I'm totes sorry to make you wait\nwhen you're feeling less than glam.{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}Let's hurry up and get you taken\ncare of, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "007_02",
+      "src": "{TAG:0e0028002000040000cd0000}You know where the examination\nroom is, right?{TAG:0e000a0003000000} Well, get in there.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}The doctor's waiting!",
+      "dst": ""
+    },
+    {
+      "label": "007_03",
+      "src": "{TAG:0e0028000600040000cd0000}Once you see the doctor, you'll totes\nfeel better in no time!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "Oh, hey!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}You need something?",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "Ohmigosh, {TAG:0e0028000700040000cd0000}{TAG:0e00960006000000}!{TAG:0e000a00000002002800} What\na treat to see you here!{TAG:0e00000004000000}As you can see,{TAG:0e000a0001000000} {TAG:0e0028003500040000cd0000}I've landed the\nstarring role here at le front desk.{TAG:0e00000004000000}So,{TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000} did you come for an {TAG:0e000000030002000100}exam{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028001800040000cd0000}Our\nsuper doctors will hook you up with\nthe BEST treatment!{TAG:0e00000004000000}Here's the deal.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}Check in with moi,{TAG:0e000a0001000000} or\nwhoever is at reception,{TAG:0e000a0001000000} and wait for\nyour name to be called.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}That's your cue to head to the\n{TAG:0e000000030002000100}exam room{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Ta-da!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}Oh, oh!{TAG:0e000a0002000000} Before I forget,{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}we're also\ncollecting {TAG:0e000000030002000100}donations{TAG:0e00000003000200ffff} so we can build\na FAB new {TAG:0e000000030002000100}patient ward{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Helping out is totes in this season,{TAG:0e000a0002000000}\nso I hope that you'll consider\nchipping in,{TAG:0e000a0001000000} {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "011_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "011_b",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "011_c",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "011_d",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "011_01_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "011_01_b",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "011_01_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "012_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "012_b",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "012_c",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "012_d",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e0028000200040000cd0000}Hello!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}What brings you here to\nsee me today, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "012_01_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "012_01_b",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "012_01_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "013_c",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "013_d",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "013_01",
+      "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "013_01_a",
+      "src": "Can I see the doctor?",
+      "dst": ""
+    },
+    {
+      "label": "013_01_b",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "013_01_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "Hi there!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Do you need something?",
+      "dst": ""
+    },
+    {
+      "label": "014_a",
+      "src": "Can I donate?",
+      "dst": ""
+    },
+    {
+      "label": "014_b",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "014_c",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "014_01",
+      "src": "Hi there!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Do you need something?",
+      "dst": ""
+    },
+    {
+      "label": "014_01_a",
+      "src": "Let's go dancing!",
+      "dst": ""
+    },
+    {
+      "label": "014_01_b",
+      "src": "I'm fine, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000700040000cd0000}You'll make a donation?!{TAG:0e000a0001000000} Ohmigosh!{TAG:0e000a0003000000}\nThat's super generous!{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}How much\ncan I put you down for?",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "You're donating {TAG:0e005a002c0002000400}?\n{TAG:0e0028000600040000cd0000}Have I got that right?",
+      "dst": ""
+    },
+    {
+      "label": "018_a",
+      "src": "Yeah!",
+      "dst": ""
+    },
+    {
+      "label": "018_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "018_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh?!{TAG:0e000a0002000000} {TAG:0e005a002c0002000400}?!\nAre you sure?!",
+      "dst": ""
+    },
+    {
+      "label": "018_01_a",
+      "src": "Yeah!",
+      "dst": ""
+    },
+    {
+      "label": "018_01_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "018_02",
+      "src": "{TAG:0e0028001c00040000cd0000}Wha?!{TAG:0e000a0002000000} {TAG:0e005a002c0002000400}?!{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Are you sure?{TAG:0e000a0002000000} Seriously sure?",
+      "dst": ""
+    },
+    {
+      "label": "018_02_a",
+      "src": "Yeah!",
+      "dst": ""
+    },
+    {
+      "label": "018_02_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028003700040000cd0000}Uhhh{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}You know what? It's cool.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you ever feel up to donating,{TAG:0e000a0001000000}\n{TAG:0e0028002500040000cd0000}we'll be ready to accept it!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028002500040000cd0000}Oh, OK.{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}If you ever need anything,\n{TAG:0e0028002400040000cd0000}just let me know, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028001b00040000cd0000}Ohmigosh!{TAG:0e000a0001000000} This is totes amaaazing!{TAG:0e000a0003000000}\n{TAG:0e0028000000040000cd0000}With your donation, we've met our\n{TAG:0e0028001600040000cd0000}goal of {TAG:0e005a002c0002000500}!{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}We're going to build the most trendy\n{TAG:0e000000030002000100}patient ward {TAG:0e00000003000200ffff}with this!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'll let {TAG:0e000000030002000300}Lottie {TAG:0e00000003000200ffff}know. {TAG:0e0028002200040000cd0000}You'll probs hear\nmore about it from her tomorrow!\nThanks again, {TAG:0e006e0006000000}!{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000700040000cd0000}We totes appreciate your help!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Your\ndonation {TAG:0e0028002500040000cd0000}gets us one step closer to\nour goal,{TAG:0e000a0001000000} {TAG:0e00960006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000700040000cd0000}We appreciate your financial help so\nmuch! {TAG:0e0028000000040000cd0000}Your generous donations to\nle hospital{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}will totes help everyone.",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "{TAG:0e0028000600040000cd0000}Ohmigosh,{TAG:0e000a0001000000} I can't examine you while\n{TAG:0e0028000000040000cd0000}you're over there!{TAG:0e000a0003000000} Move {TAG:0e0028002200040000cd0000}in front\nwhere you belong, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028003900040000cd0000}I hear your brain is hurting. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Can you\ntell me what kind of headache it is?",
+      "dst": ""
+    },
+    {
+      "label": "031_a",
+      "src": "I feel dizzy.",
+      "dst": ""
+    },
+    {
+      "label": "031_b",
+      "src": "My head is pounding.",
+      "dst": ""
+    },
+    {
+      "label": "031_c",
+      "src": "Actually, I'm OK.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028003900040000cd0000}I've been {TAG:0e0028000000040000cd0000}told you have a runny nose.{TAG:0e000a0002000000}\nWithout grossing me out, {TAG:0e0028002600040000cd0000}could you\ntell me how runny it is?",
+      "dst": ""
+    },
+    {
+      "label": "032_a",
+      "src": "My nose is dripping.",
+      "dst": ""
+    },
+    {
+      "label": "032_b",
+      "src": "My nose is running.",
+      "dst": ""
+    },
+    {
+      "label": "032_c",
+      "src": "Actually, I'm OK.",
+      "dst": ""
+    },
+    {
+      "label": "034",
+      "src": "{TAG:0e0028003900040000cd0000}I've heard that your knee is being a\njerk and causing you pain. {TAG:0e0028002600040000cd0000}Can you\ntell me how it's hurting?",
+      "dst": ""
+    },
+    {
+      "label": "034_a",
+      "src": "It's a stinging pain.",
+      "dst": ""
+    },
+    {
+      "label": "034_b",
+      "src": "It's a dull pain.",
+      "dst": ""
+    },
+    {
+      "label": "034_c",
+      "src": "Actually, I'm OK.",
+      "dst": ""
+    },
+    {
+      "label": "041_01",
+      "src": "{TAG:0e0028002600040000cd0000}You're feeling dizzy{TAG:0e006e0000000000}{TAG:0e000a0002000000} That must be\nsuper freaky{TAG:0e006e0000000000} {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Yeah, we need to get\nthat sorted out.",
+      "dst": ""
+    },
+    {
+      "label": "041_02",
+      "src": "Ohhh{TAG:0e006e0000000000}a throbbing pain?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}That\nsounds totally rough.{TAG:0e000a0002000000} Let's see\nwhat I can do for you{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "042_01",
+      "src": "Ah, {TAG:0e000a0002000000}so you've got a drippy nose{TAG:0e006e0000000000}{TAG:0e000a0003000000}\n{TAG:0e0028002500040000cd0000}That's a two-for-one deal. It'll bug\nyou and gross everyone else out.",
+      "dst": ""
+    },
+    {
+      "label": "042_02",
+      "src": "{TAG:0e0028002500040000cd0000}Hmmm{TAG:0e006e0000000000} You can't get your nose to\nstop running{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Say, how far does it\nusually run before it gets tired?{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}That's doctor humor! Get it?",
+      "dst": ""
+    },
+    {
+      "label": "044_01",
+      "src": "{TAG:0e0028000b00040000cd0000}Stinging pain?{TAG:0e000a0003000000} Sting like wasps?\n{TAG:0e000a0002000000}Knee wasps? {TAG:0e000a0002000000}Is that a thing? {TAG:0e000a0002000000}Ugh.{TAG:0e0028000e00040000cd0000}\nI should've gone to med school.\n{TAG:0e0028000d00040000cd0000}Alright, let me think for a minute{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "044_02",
+      "src": "{TAG:0e0028000b00040000cd0000}A dull pain in the knee is super\nannoying!{TAG:0e000a0002000000} You can't dance with\nthat going on.{TAG:0e000a0002000000} {TAG:0e0028000d00040000cd0000}Hmm, alright{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "045",
+      "src": "{TAG:0e0028001c00040000cd0000}Huh?!{TAG:0e000a0002000000} Seriously?!{TAG:0e00000004000000}Well, as long as {TAG:0e0028002500040000cd0000}you're alright{TAG:0e006e0000000000}\n{TAG:0e0028002200040000cd0000}Come on by if you need anything\nat all, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "046",
+      "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}{TAG:0e0028002200040000cd0000}Let's get your treatment started.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Hold up a minute{TAG:0e006e0000000000}{TAG:0e000a0002000000} I've got a new\ndiagnosis! {TAG:0e000a0001000000}Your pockets are full!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I need to give you something for\nyour treatment, so can you free\nup some space, please?",
+      "dst": ""
+    },
+    {
+      "label": "047",
+      "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028002200040000cd0000} Let's get your treatment started!{TAG:0e000a0003000000}\n{TAG:0e0028000800040000cd0000}Alright, now don't move!",
+      "dst": ""
+    },
+    {
+      "label": "048_02",
+      "src": "{TAG:0e0028000d00040000cd0000}I don't want to make you carry too\nmuch stuff{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Oh, I know! {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}I've got just the thing!",
+      "dst": ""
+    },
+    {
+      "label": "048_03",
+      "src": "{TAG:0e0028003900040000cd0000}I def think the problem is coming{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028001800040000cd0000}from inside your nose!{TAG:0e000a0003000000} {TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}Behold my\nmedical genius!",
+      "dst": ""
+    },
+    {
+      "label": "049_02",
+      "src": "{TAG:0e0028000700040000cd0000}Alright then!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} I've slipped some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}knee bandages {TAG:0e00000003000200ffff}in your pocket!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Let's see how you do with those\nfor now, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "049_03",
+      "src": "{TAG:0e0028000200040000cd0000}I've put a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cast {TAG:0e00000003000200ffff}in your pockets!{TAG:0e000a0003000000} That\nshould take care things!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Once you\nput it on, I mean.{TAG:0e0028000600040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You'll figure it out.{TAG:0e000a0002000000} It's not hard.{TAG:0e000a0002000000}\nI just have other patients to see.",
+      "dst": ""
+    },
+    {
+      "label": "049_04",
+      "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}I've put a{TAG:0e000000030002000100} {TAG:0e00320000000400000103cd}nose tissue {TAG:0e00000003000200ffff}in your\npocket! {TAG:0e0028000600040000cd0000}That should sort the nose-\ngunk situation totes quick!",
+      "dst": ""
+    },
+    {
+      "label": "049_05",
+      "src": "{TAG:0e0028002400040000cd0000}This should do it!{TAG:0e000a0003000000} I've put some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}double nose tissues {TAG:0e00000003000200ffff}in your pockets!{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Let's give those a try, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "051_01",
+      "src": "{TAG:0e0028000700040000cd0000}OK.{TAG:0e000a0002000000} You're a good patient, and I'm a\ngreat doctor. {TAG:0e000a0002000000}We're all good here.{TAG:0e00000004000000}I put some glam {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}eye gauze {TAG:0e00000003000200ffff}in your\npocket.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}Wear it as much as you\ncan. {TAG:0e000a0002000000}Look good, and feel better!",
+      "dst": ""
+    },
+    {
+      "label": "051_02",
+      "src": "{TAG:0e0028000700040000cd0000}You've done really well with all this\ndoctoring!{TAG:0e000a0002000000} Seriously!{TAG:0e00000004000000}I put a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}post-op patch{TAG:0e00000003000200ffff} in your\npockets.{TAG:0e000a0002000000} Make sure to put it on\nlater, OK?{TAG:0e000a0003000000}\n{TAG:0e0028000600040000cd0000}Let's see how you do for now!",
+      "dst": ""
+    },
+    {
+      "label": "052_01",
+      "src": "{TAG:0e0028002500040000cd0000}You're doing good. And that's not\njust my medical opinion—{TAG:0e0028000700040000cd0000}it's a\nstraight-up fact.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I put a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bandage{TAG:0e00000003000200ffff} in your pockets.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Make sure you put it on!",
+      "dst": ""
+    },
+    {
+      "label": "052_02",
+      "src": "{TAG:0e0028002500040000cd0000}OK! You're doing good! {TAG:0e0028000000040000cd0000}I've put a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mummy mask{TAG:0e00000003000200ffff} in your pockets\nfor you.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Go rock that mummy-face look and\nstart a new fashion trend!{TAG:0e000a0004000000} {TAG:0e0028001e00040000cd0000}Le GASP!\n{TAG:0e000a0002000000}I'm a doctor AND{TAG:0e0028001800040000cd0000} a fashion designer! ",
+      "dst": ""
+    },
+    {
+      "label": "052_03",
+      "src": "{TAG:0e0028000700040000cd0000}You're all set!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}I've just put some\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}head bandages {TAG:0e00000003000200ffff}in your pockets.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}They're easy enough to use. Just\nwrap them around your head!",
+      "dst": ""
+    },
+    {
+      "label": "053_01",
+      "src": "{TAG:0e0028000700040000cd0000}OK!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}You've done great so far. {TAG:0e0028000000040000cd0000}I've put\na {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}nose tissue{TAG:0e00000003000200ffff} in your pockets, just in\ncase you need it.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Feel free to use that if your nose\ngunk is still bothering you.",
+      "dst": ""
+    },
+    {
+      "label": "054_01",
+      "src": "{TAG:0e0028000700040000cd0000}OK!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}We're all done!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've put some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}double nose tissues{TAG:0e00000003000200ffff}\nin your pockets.{TAG:0e000a0001000000} If your runny nose\nis still bothering you,{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000} try them out!",
+      "dst": ""
+    },
+    {
+      "label": "056_02",
+      "src": "{TAG:0e0028000700040000cd0000}You're all set! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}I've put a glam-tastic\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mummy outfit{TAG:0e00000003000200ffff} in your pockets. {TAG:0e000a0002000000}You\nshould wear as needed. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}And that's it!",
+      "dst": ""
+    },
+    {
+      "label": "057_01",
+      "src": "{TAG:0e0028000700040000cd0000}Alright!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}You've been an\namazing patient!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've put some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}knee bandages{TAG:0e00000003000200ffff} in your{TAG:0e000a0003000000}\npockets in case you need them!",
+      "dst": ""
+    },
+    {
+      "label": "058_01",
+      "src": "{TAG:0e0028000700040000cd0000}You've been a totally perfect patient!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I think you might need it,{TAG:0e000a0001000000} so I've put\na {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cast {TAG:0e00000003000200ffff}in your pockets.{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} And if you\ndon't need it? Free {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cast{TAG:0e00000003000200ffff}! Win-win!",
+      "dst": ""
+    },
+    {
+      "label": "060",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "060_01",
+      "src": "{TAG:0e0028002500040000cd0000}I'm glad you got that checked out.{TAG:0e000a0003000000}\nDon't ever go through life feeling\n{TAG:0e0028002400040000cd0000}lousy when a doctor could help!",
+      "dst": ""
+    },
+    {
+      "label": "060_02",
+      "src": "{TAG:0e0028000600040000cd0000}I think you'll be just fine!{TAG:0e000a0002000000} But if you\nfeel like something is wrong, {TAG:0e0028002200040000cd0000}come\nsee us, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "060_03",
+      "src": "{TAG:0e0028002900040000cd0000}Take it easy for the rest of the day,\nand you'll totes be feeling better {TAG:0e0028002400040000cd0000}by\ntomorrow, {TAG:0e006e0006000000}!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    }
+  ]
+}

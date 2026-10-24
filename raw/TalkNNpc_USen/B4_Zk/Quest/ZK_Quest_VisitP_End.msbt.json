@@ -1,0 +1,166 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B4_Zk/Quest/ZK_Quest_VisitP_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa! {TAG:0e000a0002000000}You got somewhere else to be\nright now?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Yeah, sorry.\nI'm afraid so.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Of course not.\nI'm staying here.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001d00040000cd0000}What?! {TAG:0e000a0002000000}You're going to leave me\nhere all by myself?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Yeah, sorry.\nI'm afraid so.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Of course not.\nI'm staying here.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}are you trying to sneak\nout of your own party?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Well...\nYeah, sorry.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Of course not.\nI'm staying here.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0002000000}Well, thanks for being upfront\nabout it. {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}Guess that's my cue to\nskedaddle.\n{TAG:0e0028003200040000cd0000}It was fun to get a peek behind\nthe enigma that is {TAG:0e006e0003000000}\ntoday, so thanks for having me over!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, well, in that case I'm outta here!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}I could have spent all day just\nchatting, but I have other super\nimportant things to do too!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah, I suppose it's about that time.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Although if you need someone to\nhang around here while you're gone\nand snoop through your stuff{TAG:0e006e0000000000}\n{TAG:0e0028001400040000cd0000}Just kidding!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000c00040000cd0000}Whew! {TAG:0e000a0002000000}Thought you were abandoning\nme for a second there.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, {TAG:0e006e0005000000}. {TAG:0e000a0002000000}I really didn't\nwant to be left alone here.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000500040000cd0000}Haha, very funny. {TAG:0e000a0002000000}I'll get you back\nfor that little prank, just you wait.{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}Now, where were we?",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000c00040000cd0000}Well, it's feeling like it's about\nthat time{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I feel like I got to know you a little\nbetter today. {TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}And I hope you got\nto know the real ME too!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000d00040000cd0000}I suppose I should head back to\nmy place now{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}Let's do this again\nsometime, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002500040000cd0000}Hey, that was fun, and I think we\nall learned a valuable lesson.{TAG:0e000a00000002002800}\n{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Didn't we?",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "200_01",
+      "src": "{TAG:0e0028000000040000cd0000}Well{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should probably hit the\nroad, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "200_01_a",
+      "src": "{TAG:0e0028000000040001cd0000}No, stay!",
+      "dst": ""
+    },
+    {
+      "label": "200_01_b",
+      "src": "{TAG:0e0028000000040001cd0000}Alright, see you later.",
+      "dst": ""
+    },
+    {
+      "label": "200_02",
+      "src": "{TAG:0e0028002400040000cd0000}I suppose I should probably get\ngoing now{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "200_02_a",
+      "src": "{TAG:0e0028000000040001cd0000}No, stay!",
+      "dst": ""
+    },
+    {
+      "label": "200_02_b",
+      "src": "{TAG:0e0028000000040001cd0000}Alright, see you later.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028002000040000cd0000}Really? {TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000}Well, if you're sure, I guess\nI can stay a bit longer.",
+      "dst": ""
+    },
+    {
+      "label": "203_02",
+      "src": "{TAG:0e0028001400040000cd0000}Ha HA! {TAG:0e000a0002000000}I was hoping you'd say\nthat. {TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}Thanks, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "204_01",
+      "src": "{TAG:0e0028001200040000cd0000}Yeah, time flies when you're having\nfun, doesn't it? {TAG:0e000a0002000000}Until next time{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}arrivederci, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "204_02",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, I had a lot of fun today.{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Thanks for the memories!",
+      "dst": ""
+    }
+  ]
+}

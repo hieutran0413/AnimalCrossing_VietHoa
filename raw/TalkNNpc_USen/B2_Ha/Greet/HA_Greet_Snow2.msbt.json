@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Greet/HA_Greet_Snow2.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002b00040000cd0000}Brr{TAG:0e006e0000000000}{TAG:0e000a0002000000} I feel the cold in my\nbones, {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028003800040000cd0000}You gotta dress right if you wanna\nwork out on a cold day like this.{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e000a000c000000}{TAG:0e0028002100040000cd0000}{TAG:0e000a00000002001e00}{TAG:0e000000020002009600}BRING IT ON!{TAG:0e000000020002006400}{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}When it's cold, just yell real loud.{TAG:0e000a0002000000}\nIt helps, {TAG:0e006e0005000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Yo, {TAG:0e006e0005000000}!{TAG:0e000a0002000000} Doing some\nsnow training?{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000600040000cd0000}Heya, {TAG:0e006e0005000000}! Keepin' warm?{TAG:0e000a0002000000}\n{TAG:0e0028002b00040000cd0000}{TAG:0e000000030002000400}I'm not cold{TAG:0e006e0000000000} I'm not cold{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

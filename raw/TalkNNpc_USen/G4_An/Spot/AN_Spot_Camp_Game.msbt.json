@@ -1,0 +1,166 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G4_An/Spot/AN_Spot_Camp_Game.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002400040000cd0000}What's up! {TAG:0e000a0002000000}You like games, right?{TAG:0e000a00000002002800}\n{TAG:0e0028002900040000cd0000}'Cause I got something I wanna\npitch to you, {TAG:0e006e0005000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}How'd you like to play a quick game\nfor my {TAG:0e007d00000002000000}?{TAG:0e000a0002000000}\nAll yours if you win!",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Really? OK!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028003600040000cd0000}Rock! {TAG:0e000a0002000000}Alright, {TAG:0e000a0002000000}let's do th—{TAG:0e0028002000040000cd0000} Oh! {TAG:0e000a0002000000}Wait.{TAG:0e000a00000002002800}\n{TAG:0e0028002900040000cd0000}Do you wanna hear the rules first?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Rules are good!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "{TAG:0e0028000000040000cd0000}Surprise me.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003800040000cd0000}Oh! {TAG:0e000a0002000000}Uh{TAG:0e006e0000000000}{TAG:0e000a0002000000}know anyone who'd be\ninterested?{TAG:0e000a00000002002800} {TAG:0e0028002700040000cd0000}Actually, never mind.{TAG:0e000a0002000000}\nI'll figure this out.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001400040000cd0000}Bwa ha ha! {TAG:0e000a0002000000}You got it!{TAG:0e000a00000002002800} {TAG:0e0028003c00040000cd0000}Hang on a\nsec while I shuffle{TAG:0e006e0000000000}{TAG:0e000a00000002002800}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028003900040000cd0000}Moment of truth{TAG:0e006e0000000000}{TAG:0e000a0002000000} Ready?",
+      "dst": ""
+    },
+    {
+      "label": "006_01",
+      "src": "{TAG:0e0028000700040000cd0000}Great guess! {TAG:0e000a0002000000}Well, that's that. {TAG:0e000a0002000000}My\n{TAG:0e007d00000002000000}? {TAG:0e000a0001000000}Yours.",
+      "dst": ""
+    },
+    {
+      "label": "006_02",
+      "src": "{TAG:0e0028000b00040000cd0000}Oof{TAG:0e006e0000000000}{TAG:0e000a0002000000} I kinda didn't wanna part with\nmy {TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000c00040000cd0000}but\nI promised.",
+      "dst": ""
+    },
+    {
+      "label": "006_03",
+      "src": "{TAG:0e0028003700040000cd0000}Well, that's how it goes. {TAG:0e000a0002000000}But hey, at\nleast you didn't lose anything!",
+      "dst": ""
+    },
+    {
+      "label": "007_01",
+      "src": "{TAG:0e0028000600040000cd0000}That was awesome.{TAG:0e000a0002000000} Hey, let's do a\nrematch sometime, alright?",
+      "dst": ""
+    },
+    {
+      "label": "007_03",
+      "src": "{TAG:0e0028002400040000cd0000}Anyway, better luck next time!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028003600040000cd0000}Rock! {TAG:0e000a0002000000}Alright, {TAG:0e000a0002000000}let's do th—{TAG:0e0028002000040000cd0000} Oh! {TAG:0e000a0002000000}Wait.{TAG:0e000a00000002002800}\nYour pockets are totally full.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}If we play, I'm committed. If I lose,\nyou're gettin' a prize, {TAG:0e000a0002000000}period.{TAG:0e000a00000002002800} {TAG:0e0028000100040000cd0000}Go\nclear some space and come back.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002200040000cd0000}You got it, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}OK, {TAG:0e000a0002000000}so all cards have suits, right?{TAG:0e000a0002000000}\nThose're the {TAG:0e000000030002000600}♥heart{TAG:0e00000003000200ffff}, {TAG:0e000000030002000600}♦diamond{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000700}♠spade{TAG:0e00000003000200ffff}, and {TAG:0e000000030002000700}♣club{TAG:0e00000003000200ffff} symbols.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}This is really easy. {TAG:0e000a0002000000}All you gotta do\nis guess the suit of the top card in\nthe deck.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Guess right, and you walk away\nwith my {TAG:0e007d00000002000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}And that's it!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}So!{TAG:0e000a0002000000} {TAG:0e0028003c00040000cd0000}Here goes{TAG:0e006e0000000000}{TAG:0e000a00000002002800}",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028003300040000cd0000}Alright, rock star, you're up. {TAG:0e000a0002000000}What\nsuit is the top card?{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "{TAG:0e000000030002000600}♥Heart{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "{TAG:0e000000030002000600}♦Diamond{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_c",
+      "src": "{TAG:0e000000030002000700}♠Spade{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "101_d",
+      "src": "{TAG:0e000000030002000700}♣Club{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0028003d00040000cd0000}{TAG:0e000a0002000000}Ha! {TAG:0e000a0002000000}Yep, that's a {TAG:0e008c000e00020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0028003d00040000cd0000}{TAG:0e000a0002000000}Aw! {TAG:0e000a0002000000}It's a {TAG:0e008c000e00020000cd}. {TAG:0e000a0002000000}Sorry.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002200040000cd0000}You got it, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}So, {TAG:0e000a0002000000}all cards have suits—the {TAG:0e000000030002000600}♥heart{TAG:0e00000003000200ffff},\n{TAG:0e000000030002000600}♦diamond{TAG:0e00000003000200ffff}, {TAG:0e000000030002000700}♠spade{TAG:0e00000003000200ffff}, or {TAG:0e000000030002000700}♣club{TAG:0e00000003000200ffff} marks.{TAG:0e000a0002000000}\nAnd all suits are either {TAG:0e000000030002000600}red{TAG:0e00000003000200ffff} or {TAG:0e000000030002000700}black{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}This is real easy. {TAG:0e000a0002000000}All you gotta do is\nguess the suit color of the top card\nin the deck.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Guess right, and you get to keep\nmy {TAG:0e007d00000002000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}And that's it!{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}Right!{TAG:0e000a0002000000} {TAG:0e0028003c00040000cd0000}Here goes{TAG:0e006e0000000000}{TAG:0e000a00000002002800}",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028003300040000cd0000}Alright, rock star, you're up. {TAG:0e000a0002000000}What\ncolor is the top card's suit?{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "{TAG:0e000000030002000600}Red{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "{TAG:0e000000030002000700}Black{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028003d00040000cd0000}{TAG:0e000a0002000000}Ha! {TAG:0e000a0002000000}Yep, that suit's definitely {TAG:0e000000030002000600}red{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nIt's a {TAG:0e008c000e00020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0028003d00040000cd0000}{TAG:0e000a0002000000}Aw! {TAG:0e000a0002000000}It's a {TAG:0e008c000e00020000cd}. {TAG:0e000a0002000000}The suit's\n{TAG:0e000000030002000700}black{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Sorry.",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0028003d00040000cd0000}{TAG:0e000a0002000000}Ha! {TAG:0e000a0002000000}Yep, that suit's definitely {TAG:0e000000030002000700}black{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nIt's a {TAG:0e008c000e00020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e0028003d00040000cd0000}{TAG:0e000a0002000000}Aw! {TAG:0e000a0002000000}It's a {TAG:0e008c000e00020000cd}. {TAG:0e000a0002000000}The suit's\n{TAG:0e000000030002000600}red{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Sorry.",
+      "dst": ""
+    }
+  ]
+}

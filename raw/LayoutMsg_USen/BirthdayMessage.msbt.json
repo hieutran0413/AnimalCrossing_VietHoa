@@ -1,0 +1,31 @@
+{
+  "archive": "LayoutMsg_USen",
+  "file": "BirthdayMessage.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "0000",
+      "src": "Dear {TAG:0e0073000000020000cd},",
+      "dst": ""
+    },
+    {
+      "label": "0100",
+      "src": "Happy birthday!",
+      "dst": ""
+    },
+    {
+      "label": "1000",
+      "src": "From {TAG:0e006e0001000000}",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "From {TAG:0e006e0001000000} on\n{TAG:0e006e0009000000}",
+      "dst": ""
+    }
+  ]
+}

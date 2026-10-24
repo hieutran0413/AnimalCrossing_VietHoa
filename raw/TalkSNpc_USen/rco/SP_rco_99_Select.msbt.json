@@ -1,0 +1,466 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_99_Select.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "OK.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Can I pay in miles?",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Actually, I'll pass.",
+      "dst": ""
+    },
+    {
+      "label": "004_01",
+      "src": "Yes, please.",
+      "dst": ""
+    },
+    {
+      "label": "004_02",
+      "src": "I'm fine.",
+      "dst": ""
+    },
+    {
+      "label": "005_01",
+      "src": "I set it up!",
+      "dst": ""
+    },
+    {
+      "label": "005_02",
+      "src": "It's ready to go!",
+      "dst": ""
+    },
+    {
+      "label": "006_01",
+      "src": "It's all going smoothly!",
+      "dst": ""
+    },
+    {
+      "label": "006_02",
+      "src": "I'm working hard.",
+      "dst": ""
+    },
+    {
+      "label": "007_01",
+      "src": "Everything's finished.",
+      "dst": ""
+    },
+    {
+      "label": "007_02",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "008_01",
+      "src": "I need your help!",
+      "dst": ""
+    },
+    {
+      "label": "008_02",
+      "src": "You wanted my help?",
+      "dst": ""
+    },
+    {
+      "label": "008_03",
+      "src": "Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "009_01",
+      "src": "Tell me more!",
+      "dst": ""
+    },
+    {
+      "label": "009_02",
+      "src": "Good luck with that.",
+      "dst": ""
+    },
+    {
+      "label": "010_01",
+      "src": "I'm his biggest fan!",
+      "dst": ""
+    },
+    {
+      "label": "010_02",
+      "src": "Not a clue.",
+      "dst": ""
+    },
+    {
+      "label": "011_01",
+      "src": "Of course!",
+      "dst": ""
+    },
+    {
+      "label": "011_02",
+      "src": "I found a place.",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "I did it!",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "He wants to live here!",
+      "dst": ""
+    },
+    {
+      "label": "013_01",
+      "src": "Leave it to me!",
+      "dst": ""
+    },
+    {
+      "label": "013_02",
+      "src": "I'm busy right now...",
+      "dst": ""
+    },
+    {
+      "label": "014_01",
+      "src": "Dreams do come true!",
+      "dst": ""
+    },
+    {
+      "label": "014_02",
+      "src": "I bet it'll all work out.",
+      "dst": ""
+    },
+    {
+      "label": "015_01",
+      "src": "Sure will!",
+      "dst": ""
+    },
+    {
+      "label": "015_02",
+      "src": "Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "016_01",
+      "src": "I sure am!",
+      "dst": ""
+    },
+    {
+      "label": "016_02",
+      "src": "No, thank you.",
+      "dst": ""
+    },
+    {
+      "label": "016_03",
+      "src": "I'll try another event.",
+      "dst": ""
+    },
+    {
+      "label": "017_01",
+      "src": "For Resident Services.",
+      "dst": ""
+    },
+    {
+      "label": "017_02",
+      "src": "For Nook's Cranny.",
+      "dst": ""
+    },
+    {
+      "label": "017_03",
+      "src": "For the museum.",
+      "dst": ""
+    },
+    {
+      "label": "017_04",
+      "src": "For the tailor shop.",
+      "dst": ""
+    },
+    {
+      "label": "017_05",
+      "src": "For the campsite.",
+      "dst": ""
+    },
+    {
+      "label": "017_06",
+      "src": "For a {TAG:0e00320000000400000103cd}bridge.",
+      "dst": ""
+    },
+    {
+      "label": "017_07",
+      "src": "For an {TAG:0e00320000000400000103cd}incline.",
+      "dst": ""
+    },
+    {
+      "label": "017_08",
+      "src": "For the hotel.",
+      "dst": ""
+    },
+    {
+      "label": "018_01",
+      "src": "Customization?",
+      "dst": ""
+    },
+    {
+      "label": "019_01",
+      "src": "Not now.",
+      "dst": ""
+    },
+    {
+      "label": "901_01",
+      "src": "Delete resident registration.",
+      "dst": ""
+    },
+    {
+      "label": "901_02",
+      "src": "Listen to explanation.",
+      "dst": ""
+    },
+    {
+      "label": "901_03",
+      "src": "I'm done talking.",
+      "dst": ""
+    },
+    {
+      "label": "901_04",
+      "src": "I don't want to do that.",
+      "dst": ""
+    },
+    {
+      "label": "901_05",
+      "src": "{TAG:0e000000030002000600}Delete resident registration.{TAG:0e00000003000200ffff}",
+      "dst": ""
+    },
+    {
+      "label": "901_06",
+      "src": "Delete my own data.",
+      "dst": ""
+    },
+    {
+      "label": "901_07",
+      "src": "Delete another's data.",
+      "dst": ""
+    },
+    {
+      "label": "901_08",
+      "src": "I understand.",
+      "dst": ""
+    },
+    {
+      "label": "901_09",
+      "src": "How do I delete my data?",
+      "dst": ""
+    },
+    {
+      "label": "901_10",
+      "src": "Explain that again.",
+      "dst": ""
+    },
+    {
+      "label": "901_11",
+      "src": "Delete Resident Rep.?",
+      "dst": ""
+    },
+    {
+      "label": "901_12",
+      "src": "Save data.",
+      "dst": ""
+    },
+    {
+      "label": "901_13",
+      "src": "NookLink.",
+      "dst": ""
+    },
+    {
+      "label": "901_14",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "901_15",
+      "src": "Try again.",
+      "dst": ""
+    },
+    {
+      "label": "901_16",
+      "src": "Some other time.",
+      "dst": ""
+    },
+    {
+      "label": "901_17",
+      "src": "Island backup.",
+      "dst": ""
+    },
+    {
+      "label": "901_18",
+      "src": "Move to a new island.",
+      "dst": ""
+    },
+    {
+      "label": "901_19",
+      "src": "Let's move my island.",
+      "dst": ""
+    },
+    {
+      "label": "901_20",
+      "src": "Well, alright...",
+      "dst": ""
+    },
+    {
+      "label": "901_21",
+      "src": "Yes, that is correct.",
+      "dst": ""
+    },
+    {
+      "label": "901_22",
+      "src": "Enable island backup.",
+      "dst": ""
+    },
+    {
+      "label": "901_23",
+      "src": "Disable island backup.",
+      "dst": ""
+    },
+    {
+      "label": "901_24",
+      "src": "What's island backup?",
+      "dst": ""
+    },
+    {
+      "label": "901_25",
+      "src": "When is data saved?",
+      "dst": ""
+    },
+    {
+      "label": "901_26",
+      "src": "What's required?",
+      "dst": ""
+    },
+    {
+      "label": "901_27",
+      "src": "How do I restore?",
+      "dst": ""
+    },
+    {
+      "label": "901_28",
+      "src": "I'm all good.",
+      "dst": ""
+    },
+    {
+      "label": "901_29",
+      "src": "Yes, I'm ready!",
+      "dst": ""
+    },
+    {
+      "label": "901_30",
+      "src": "Explain that again.",
+      "dst": ""
+    },
+    {
+      "label": "901_31",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "901_32",
+      "src": "Let's do it!",
+      "dst": ""
+    },
+    {
+      "label": "901_33",
+      "src": "Try searching again.",
+      "dst": ""
+    },
+    {
+      "label": "901_34",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "901_35",
+      "src": "I've changed my mind.",
+      "dst": ""
+    },
+    {
+      "label": "901_36",
+      "src": "Where can I do that?",
+      "dst": ""
+    },
+    {
+      "label": "901_37",
+      "src": "Move me off the island.",
+      "dst": ""
+    },
+    {
+      "label": "901_38",
+      "src": "Move another resident.",
+      "dst": ""
+    },
+    {
+      "label": "901_39",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "901_40",
+      "src": "How do I move my island?",
+      "dst": ""
+    },
+    {
+      "label": "901_41",
+      "src": "Yes, that is correct.",
+      "dst": ""
+    },
+    {
+      "label": "901_42",
+      "src": "Choose another resident.",
+      "dst": ""
+    },
+    {
+      "label": "901_43",
+      "src": "Stop the moving process.",
+      "dst": ""
+    },
+    {
+      "label": "901_44",
+      "src": "I want more info.",
+      "dst": ""
+    },
+    {
+      "label": "901_45",
+      "src": "Moving to a new island?",
+      "dst": ""
+    },
+    {
+      "label": "901_46",
+      "src": "What do I need to have?",
+      "dst": ""
+    },
+    {
+      "label": "901_47",
+      "src": "What are the conditions?",
+      "dst": ""
+    },
+    {
+      "label": "901_48",
+      "src": "Can I move my user account?",
+      "dst": ""
+    },
+    {
+      "label": "901_49",
+      "src": "I think I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "901_50",
+      "src": "Nothing else, I'm good!",
+      "dst": ""
+    }
+  ]
+}

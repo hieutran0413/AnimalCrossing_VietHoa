@@ -1,0 +1,261 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "mnc/SP_mnc_08_WherearenEvent_Lesson.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028003b00040000cd0000}Check it out{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028000300040000cd0000}I came up with some\nDIY recipes!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}All the different stuff you've shown\nme really inspired me.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} So thanks!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As promised, I want to teach you the\nrecipes.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} And the school's classroom\nseems like the perfect place for that!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}There's no time like the present, so\nlet's head over there right away.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028000200040000cd0000}Welcome, class!{TAG:0e000a0002000000} {TAG:0e0028003900040000cd0000}My name is {TAG:0e000000030002000300}Mr. Niko{TAG:0e00000003000200ffff}.{TAG:0e000a0004000000}\n{TAG:0e0028001400040000cd0000}Haha!{TAG:0e000a0001000000} I've always wanted to say that!{TAG:0e000a0001000000}\nYou can still call me {TAG:0e000000030002000300}Niko{TAG:0e00000003000200ffff}.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028002100040000cd0000}Good one, {TAG:0e000a0002000000}{TAG:0e000000030002000300}Mr.{TAG:0e00000003000200ffff} {TAG:0e000000030002000300}Niko{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002900040000cd0000}So,{TAG:0e000a0002000000} for today's lesson, I'll teach you\nthe recipes for {TAG:0e000000030002000100}pillars{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}island\ncounters{TAG:0e00000003000200ffff}, OK?{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I guess I should start by explaining\nwhat those are{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028003600040000cd0000}First, the {TAG:0e000000030002000100}pillar{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}By itself, it can\ndeeply affect a room with its solemn\npresence and gravity{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e000000030002000100}{TAG:0e0028000200040000cd0000}{TAG:0e00000003000200ffff}But when you connect it with\nsome {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}partition walls{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}you can do\namazing things.{TAG:0e00000004000000}Look at those right angles!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000700040000cd0000}Next, the {TAG:0e000000030002000100}island counter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Just like\nwith the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}partition wall{TAG:0e00000003000200ffff},{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} you can use it\nto divide up a room.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028002900040000cd0000}But unlike the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}partition wall{TAG:0e00000003000200ffff}, it's\nshort.{TAG:0e000a0002000000} So you can divide a room but\nkeep it feeling a little more open.{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000200040000cd0000}Since {TAG:0e000000030002000100}island counters{TAG:0e00000003000200ffff} come in two\nheights, you have lots of options.\nExperiment with different looks!",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028002500040000cd0000}So there we go!{TAG:0e000a0002000000} Do you get the idea?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}OK, class. Time for a pop quiz!{TAG:0e000a00000002002800}\n{TAG:0e0028003600040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}What can you make when you\nconnect a {TAG:0e000000030002000100}pillar{TAG:0e00000003000200ffff} to {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}partition walls{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "018_a",
+      "src": "A right-angled wall.",
+      "dst": ""
+    },
+    {
+      "label": "018_b",
+      "src": "A spacious room.",
+      "dst": ""
+    },
+    {
+      "label": "018_c",
+      "src": "Stairs.",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028002500040000cd0000}That's right!{TAG:0e000a00000002002800} Gold star for you! Looks\nlike you understood perfectly.{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028003700040000cd0000}Ummm, {TAG:0e000a0002000000}that's incorrect.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} The answer\nis {TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000}right-angled walls.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028003700040000cd0000}Uhhh{TAG:0e006e0000000000}{TAG:0e000a0002000000} Stairs would be a bit{TAG:0e006e0000000000}tricky.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}No, the correct answer {TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000}is right-angled walls.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028001600040000cd0000}Great job,{TAG:0e000a0001000000} {TAG:0e006e0001000000}!{TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh, {TAG:0e000a0002000000}what a shame.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "Next question!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How many different\nheights of {TAG:0e000000030002000100}island counter{TAG:0e00000003000200ffff} are there?",
+      "dst": ""
+    },
+    {
+      "label": "024_a",
+      "src": "One.",
+      "dst": ""
+    },
+    {
+      "label": "024_b",
+      "src": "Two.",
+      "dst": ""
+    },
+    {
+      "label": "024_c",
+      "src": "Sixty-four.",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028001f00040000cd0000}Ooh, so close!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}There are actually two\ndifferent heights.",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028000700040000cd0000}That's right!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}A perfect answer from\nour perfect {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028001c00040000cd0000}No, that's{TAG:0e006e0000000000}{TAG:0e000a0002000000}that's way too many!{TAG:0e000a00000002002800}\n{TAG:0e0028002900040000cd0000}The correct answer is two!{TAG:0e000a00000002001e00}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Wow{TAG:0e00960005000000}",
+      "dst": ""
+    },
+    {
+      "label": "029",
+      "src": "That{TAG:0e00960005000000}{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}wasn't quite right.",
+      "dst": ""
+    },
+    {
+      "label": "030",
+      "src": "{TAG:0e0028002500040000cd0000}OK, {TAG:0e000a0002000000}well, that's about it.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Time to\nfinally get the recipes!{TAG:0e000a00000002002800} Could you\nplease take out your NookPhone?",
+      "dst": ""
+    },
+    {
+      "label": "031",
+      "src": "{TAG:0e0028002400040000cd0000}Cool! That does it!{TAG:0e000a00000002002800} I hope you try\nmaking these items for yourself\nat a workbench sometime.",
+      "dst": ""
+    },
+    {
+      "label": "032",
+      "src": "{TAG:0e0028002500040000cd0000}I'll get {TAG:0e000000030002000100}pillars {TAG:0e00000003000200ffff}and {TAG:0e000000030002000100}island counters{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}\nready to go so you can use them at\nwork.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} It'll make my day if you do!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}OK, {TAG:0e000a0002000000}class dismissed!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "100_01",
+      "src": "{TAG:0e0028002200040000cd0000}There you are, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\nLet's show today who's boss!",
+      "dst": ""
+    },
+    {
+      "label": "100_02",
+      "src": "{TAG:0e0028002200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\nLet's show today who's boss!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028001500040000cd0000}Listen to this:{TAG:0e000a00000002002800} I invented DIY recipes\nfor some counters and a pillar!{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}I call them the {TAG:0e000000030002000100}simple island counters{TAG:0e00000003000200ffff}\nand the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}simple pillar{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I named them that because they're\nsimple to build and use. {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Get out your\nNookPhone, and I'll send 'em over!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002500040000cd0000}Cool! That does it.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} Try making them\nyourself sometime.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000d00040000cd0000}Speaking of which, it looks like\nsomebody put some DIY stuff in my\nmaterials box.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Actually,{TAG:0e000a0002000000} I know exactly who it was.{TAG:0e000a0004000000}\n{TAG:0e0028003a00040000cd0000}It's got to be{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}{TAG:0e000000030002000300}Wardell{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}He's so cool.{TAG:0e000a00000002002800} Supporting me from\nthe shadows like a ninja manatee{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003200040000cd0000}\nTotal {TAG:0e000000030002000300}Wardell{TAG:0e00000003000200ffff} move!{TAG:0e000a0002000000} Classic {TAG:0e000000030002000300}Wardell{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'll have to think of a good way to\nthank him.{TAG:0e00000004000000}Anyway, if I come up with any other\nDIY recipes,{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} I'll let you know!",
+      "dst": ""
+    },
+    {
+      "label": "111_01",
+      "src": "{TAG:0e0028002900040000cd0000}By the way, {TAG:0e000a0002000000}have you got a second?{TAG:0e000a00000002002800}\n{TAG:0e0028003500040000cd0000}I made more new DIY recipes!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'll send them to your NookPhone,\nso take a look.",
+      "dst": ""
+    },
+    {
+      "label": "111_02",
+      "src": "{TAG:0e0028001500040000cd0000}Oh, right!{TAG:0e000a0002000000} I perfected some new\nDIY recipes!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'll send them by NookPhone again.",
+      "dst": ""
+    },
+    {
+      "label": "111_03",
+      "src": "{TAG:0e0028003b00040000cd0000}Oh yeah,{TAG:0e000a0002000000} I had something to tell you.{TAG:0e000a00000002001e00}\n{TAG:0e0028000200040000cd0000}I invented more new DIY recipes!{TAG:0e000a00000002002800}\nCan I send them to your NookPhone?",
+      "dst": ""
+    },
+    {
+      "label": "111_04",
+      "src": "{TAG:0e0028002400040000cd0000}By the way, {TAG:0e000a0002000000}I finished my newest DIY\nrecipes,{TAG:0e000a0001000000} so here, enjoy!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I'll send 'em\nby NookPhone again!",
+      "dst": ""
+    },
+    {
+      "label": "112_01",
+      "src": "{TAG:0e0028000200040000cd0000}OK,{TAG:0e000a0001000000} there you go!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}There are my recipes for some\n{TAG:0e000000030002000100}concrete island counters{TAG:0e00000003000200ffff} and a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}concrete pillar{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Try making 'em sometime!",
+      "dst": ""
+    },
+    {
+      "label": "112_02",
+      "src": "{TAG:0e0028000200040000cd0000}Okeydokey!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}My recipes for some {TAG:0e000000030002000100}brick island counters {TAG:0e00000003000200ffff}and a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}brick pillar{TAG:0e00000003000200ffff} are yours!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Try 'em out sometime!",
+      "dst": ""
+    },
+    {
+      "label": "112_03",
+      "src": "{TAG:0e0028000200040000cd0000}OK,{TAG:0e000a0001000000} it worked!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Those recipes are for some {TAG:0e000000030002000100}steel\nisland counters{TAG:0e00000003000200ffff} and a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}steel pillar{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Go\n\"do it yourself\" and make some!",
+      "dst": ""
+    },
+    {
+      "label": "112_04",
+      "src": "{TAG:0e0028000200040000cd0000}That does it!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}These're recipes for some {TAG:0e000000030002000100}marble\nisland counters{TAG:0e00000003000200ffff} and a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}marble pillar{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Make them, or I'll cry!{TAG:0e000a00000002002800} {TAG:0e000000020002004b00}Not really.{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "113_01",
+      "src": "{TAG:0e0028003100040000cd0000}When I look through my materials\nbox,{TAG:0e000a0002000000} I get so many ideas!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} I'll make\nsome real good ones next time.",
+      "dst": ""
+    },
+    {
+      "label": "113_02",
+      "src": "{TAG:0e0028002800040000cd0000}When I line up different materials on\nmy workbench,{TAG:0e000a0002000000} ideas start coming to\nme like{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028001b00040000cd0000}boom!{TAG:0e000a0004000000} Bang!{TAG:0e000a0004000000} BAM!{TAG:0e000a0004000000}\n{TAG:0e0028000200040000cd0000}Just wait until you see what I come\nup with next!",
+      "dst": ""
+    },
+    {
+      "label": "113_03",
+      "src": "{TAG:0e0028000200040000cd0000}Lately, I can't wait to open up my\nmaterials box.{TAG:0e000a00000002002800}{TAG:0e0028003200040000cd0000} I think I'm seriously\nhooked on DIY.",
+      "dst": ""
+    },
+    {
+      "label": "113_04",
+      "src": "{TAG:0e0028000d00040000cd0000}I think I've got the hang of DIY now,\nso I believe I'll try making something\nreal cool and complicated next time.\n{TAG:0e0028003500040000cd0000}No, I WILL make something cool and\ncomplicated!",
+      "dst": ""
+    },
+    {
+      "label": "121",
+      "src": "{TAG:0e0028003900040000cd0000}So. Funny story.{TAG:0e000a0002000000} I talked to {TAG:0e000000030002000300}Wardell{TAG:0e00000003000200ffff},{TAG:0e000a0002000000}\nand he told me something veeery\ninteresting{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}The one putting those DIY materials\nin my box was actually you all along,\nwasn't it?{TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000} I didn't realize it at all{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Thank you, {TAG:0e0028000000040000cd0000}{TAG:0e006e0001000000}!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've been able to do a lot of fun DIY\nchallenges because of you.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I want to thank you,{TAG:0e000a0002000000} so I have some\nDIY recipes I want to give you.{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}I'll\nsend them by NookPhone, OK?",
+      "dst": ""
+    },
+    {
+      "label": "122",
+      "src": "{TAG:0e0028003600040000cd0000}Perfect!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Those are the recipes for two {TAG:0e000000030002000100}golden\nisland counters{TAG:0e00000003000200ffff} and a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}golden pillar{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}I know you'll enjoy making those!",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e0028003400040000cd0000}I really hope we keep growing closer\ntogether—not just as work friends,{TAG:0e000a0001000000}\nbut as DIY friends too!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}It's you and me, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}{TAG:0e006e0001000000}!{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "archive": "TalkObj_USen",
+  "file": "OBJ_Hotel_Mannequin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e000000030002000100}Borrowing Hotel Outfits{TAG:0e00000003000200ffff}\nAnyone can borrow these outfits!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Return borrowed hotel outfits here\nor by using {TAG:0e000000030002000100} {TAG:0e00000003000200ffff}in your pockets.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e000000030002000100}For Island Residents{TAG:0e00000003000200ffff}\nThe hotel invites you to share outfits\nthat match the vibe of the island.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Please consider exchanging the\nclothes on the mannequin with an\noutfit you want to recommend.",
+      "dst": ""
+    }
+  ]
+}

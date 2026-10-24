@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/GreetV/HA_GreetV_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002600040000cd0000}What's up?{TAG:0e000a0002000000} Do you need me for\nsomething, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Whaddaya need, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}Oh!{TAG:0e000a0002000000} Need something, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000600040000cd0000}Yo, {TAG:0e006e0005000000}! {TAG:0e000a0002000000}What's up?{TAG:0e000a000f0002000100}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, {TAG:0e006e0005000000}! {TAG:0e000a0002000000}What's goin' on?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

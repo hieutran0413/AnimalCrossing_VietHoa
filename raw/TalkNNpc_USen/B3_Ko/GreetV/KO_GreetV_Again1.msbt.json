@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B3_Ko/GreetV/KO_GreetV_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Heya, kiddo!{TAG:0e000a0002000000} {TAG:0e0028002000040000cd0000}Whaddaya want?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002000040000cd0000}What can I do ya for?{TAG:0e000a0002000000} Somethin' on\nyour mind, {TAG:0e006e0005000000}?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002000040000cd0000}So, {TAG:0e000a0001000000}whaddaya need?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "Oh, hey kiddo.{TAG:0e000a0002000000} {TAG:0e0028002000040000cd0000}You need somethin'?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "Oh, um{TAG:0e006e0000000000} {TAG:0e0028002000040000cd0000}Got somethin' you need\nto talk about?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

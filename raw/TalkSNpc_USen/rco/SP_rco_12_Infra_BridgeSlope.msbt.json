@@ -1,0 +1,396 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_12_Infra_BridgeSlope.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000700040000cd0000}Oho! Curious about bridges and\ninclines, eh?{TAG:0e000a0002000000} Excellent! Because{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}with the renovation of Resident\nServices, we have something new for\ngetaway-package participants.\n{TAG:0e0028000200040000cd0000}This new service makes it easy and\nfun to add major projects such as\nbridges and inclines to the island.\n{TAG:0e0028000500040000cd0000}Major projects don't come cheaply,\nthough, no, no!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}However, everyone who lives on the\nisland can freely contribute toward\nthe construction fees.\n{TAG:0e0028000200040000cd0000}We can discuss your island hopes\nand dreams even if you don't quite\nhave the funds together yet.\n{TAG:0e0028000b00040000cd0000}Be advised, you can only have\neither a bridge or an incline under\nconstruction at any given time.\n{TAG:0e0028000200040000cd0000}So consider your plans carefully\nbefore discussing them with me, hm?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Now{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} What would you like\nto discuss?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Let's build a bridge.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Let's make an incline.",
+      "dst": ""
+    },
+    {
+      "label": "002_c",
+      "src": "Demolish something.",
+      "dst": ""
+    },
+    {
+      "label": "002_d",
+      "src": "Nothing, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Bridges and inclines, hm?{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} How can I\nhelp you?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Let's build a bridge.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Let's make an incline.",
+      "dst": ""
+    },
+    {
+      "label": "003_c",
+      "src": "Demolish something.",
+      "dst": ""
+    },
+    {
+      "label": "003_d",
+      "src": "Not now.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Understood, understood.{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Do come\nback whenever you want to talk\nabout{TAG:0e0028002200040000cd0000} bridges or inclines.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000700040000cd0000}Oho, you'd like a new bridge, hm?{TAG:0e000a00000002002800}\nAh, yes.{TAG:0e0028000200040000cd0000} Bridges are a good way to\nconnect land separated by rivers.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000200040000cd0000}Go ahead and pick one from our\ncatalog, please.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00000002000000}!{TAG:0e000a0004000000}\nAnd you're sure about this? You\nwant to proceed with this bridge?",
+      "dst": ""
+    },
+    {
+      "label": "103_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "103_b",
+      "src": "Actually, scratch that.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028001500040000cd0000}Excellent!{TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000} In that case,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} let's settle on\na location next.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Use the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge marker kit{TAG:0e00000003000200ffff}{TAG:0e0028000200040000cd0000} I've placed\nwithin your pockets to set aside\nsome land for our bridge project.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000000040000cd0000}Use your kit near a river{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} and you'll\nbe able to imagine how a bridge\nwill look.",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000700040000cd0000}Excellent! {TAG:0e000a0002000000}Or{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}maybe not?{TAG:0e000a0002000000}\nYour pockets are quite full at\nthe moment, {TAG:0e006e0001000000}.\n{TAG:0e0028000000040000cd0000}I need to give you a special\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge marker kit{TAG:0e0028000200040000cd0000}{TAG:0e00000003000200ffff} so you can set\naside a place for the new bridge.\n{TAG:0e0028000000040000cd0000}If you would be so kind, make some\nroom in your pockets,{TAG:0e0028000200040000cd0000} and then come\nback to talk about this with me again.",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028001a00040000cd0000}My, my! Changed your mind?{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}It is a\nrather large project, after all.{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}It's a\ngood idea to think it through.",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh my{TAG:0e006e0000000000} It seems we already have\n{TAG:0e000000030002000100}8 bridges{TAG:0e00000003000200ffff} on this island.{TAG:0e000a0002000000} That's about{TAG:0e000a0001000000}\n{TAG:0e0028000b00040000cd0000}as many as our little isle can handle.\n{TAG:0e0028000000040000cd0000}If you really want a new bridge,{TAG:0e000a0002000000} we'll\n{TAG:0e0028000200040000cd0000}need to {TAG:0e000000030002000100}demolish{TAG:0e00000003000200ffff} one of the existing\nones first. Then we can talk!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000700040000cd0000}Oho, curious about setting up an\nincline?{TAG:0e0028000200040000cd0000} Ramps and stairs make it\neasier to ascend our cliffs! Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000200040000cd0000}Go ahead and pick one out of our\ncatalog, please.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00000002000000}!{TAG:0e000a0004000000}\nAnd you want to proceed with\nthe construction of this incline?",
+      "dst": ""
+    },
+    {
+      "label": "203_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "203_b",
+      "src": "Actually, scratch that.",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028001500040000cd0000}Excellent!{TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000} In that case,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} let's settle on\na location next.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Use the {TAG:0e000000030002000100}{TAG:0e00320000000400000203cd}incline marker kit{TAG:0e00000003000200ffff}{TAG:0e0028000200040000cd0000} I've placed\nwithin your pockets to set aside\nsome land for our incline project.",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028000000040000cd0000}You'll want a decent amount of space\nto use it. And make sure you're\nstanding near the {TAG:0e000000030002000100}base of the cliff{TAG:0e00000003000200ffff}.\n{TAG:0e0028000200040000cd0000}When you're ready, you'll be able to\nimagine what your new incline will\nlook like.",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028000700040000cd0000}Excellent! {TAG:0e000a0002000000}Or{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}maybe not?{TAG:0e000a0002000000}\nYour pockets are quite full at\nthe moment, {TAG:0e006e0001000000}.\n{TAG:0e0028000000040000cd0000}I need to give you a special\n{TAG:0e000000030002000100}{TAG:0e00320000000400000203cd}incline marker kit{TAG:0e0028000200040000cd0000}{TAG:0e00000003000200ffff} so you can set\naside a place for the new incline.\n{TAG:0e0028000000040000cd0000}If you would be so kind, make some\nroom in your pockets,{TAG:0e0028000200040000cd0000} and then come\nback to talk about this with me again.",
+      "dst": ""
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028001a00040000cd0000}My, my! Changed your mind?{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}It is a\nrather large project, after all.{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}It's a\ngood idea to think it through.",
+      "dst": ""
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh my{TAG:0e006e0000000000}{TAG:0e000a0002000000} It seems we already have\n{TAG:0e000000030002000100}8 inclines{TAG:0e00000003000200ffff} on this island.{TAG:0e000a00000002003c00} That's about{TAG:0e000a0001000000}\n{TAG:0e0028000b00040000cd0000}as many as our little isle can handle.\n{TAG:0e0028000000040000cd0000}If you really want a new one,{TAG:0e000a0002000000} we'll\n{TAG:0e0028000200040000cd0000}need to {TAG:0e000000030002000100}demolish{TAG:0e00000003000200ffff} one of the existing\ninclines first. Then we can talk!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028001a00040000cd0000}Hm?{TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000} You want to demolish\nsomething?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Well, I can certainly understand\nwanting to make the most of the\nspace we have on our lovely island.\n{TAG:0e0028000000040000cd0000}Of course, removing a bridge or\nincline does come with a small\ndemolition fee of {TAG:0e0028000200040000cd0000}{TAG:0e005a00160002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000b00040000cd0000}Our island doesn't have any bridges\nor inclines at the moment, {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}so there's\nnothing I can help demolish.\n{TAG:0e0028003a00040000cd0000}But for future reference, demolished\nbridges and inclines can't be\nrestored.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} So think carefully!",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028000b00040000cd0000}Demolished bridges and inclines\ncan't be restored!{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} So I implore you,\nmake such decisions very carefully.\nKnowing that,{TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000} are you still interested\nin demolishing something?",
+      "dst": ""
+    },
+    {
+      "label": "303_a",
+      "src": "You bet I am!",
+      "dst": ""
+    },
+    {
+      "label": "303_b",
+      "src": "Nope. No way.",
+      "dst": ""
+    },
+    {
+      "label": "304",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh?{TAG:0e0028000b00040000cd0000} Demolition?{TAG:0e000a0004000000}{TAG:0e0028000500040000cd0000} Well, I guess we do\nhave a number of structures on the\nisland.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} This was bound to happen.",
+      "dst": ""
+    },
+    {
+      "label": "305",
+      "src": "It comes down to bridges or inclines.\n{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}So, what are we going to demolish?",
+      "dst": ""
+    },
+    {
+      "label": "306",
+      "src": "You want to demolish \n{TAG:0e00320002000000}{TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}There will, of course, be a small\n{TAG:0e0028000200040000cd0000}demolition fee of {TAG:0e005a00160002000000}.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Are you sure about this?",
+      "dst": ""
+    },
+    {
+      "label": "306_a",
+      "src": "Well, now I don't know.",
+      "dst": ""
+    },
+    {
+      "label": "306_b",
+      "src": "Demolish! Demolish!",
+      "dst": ""
+    },
+    {
+      "label": "306_01",
+      "src": "You want to demolish \n{TAG:0e00320002000000}{TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}There will, of course, be a small\n{TAG:0e0028000200040000cd0000}demolition fee of {TAG:0e005a00160002000000}.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Are you sure about this?",
+      "dst": ""
+    },
+    {
+      "label": "306_01_a",
+      "src": "Well, now I don't know.",
+      "dst": ""
+    },
+    {
+      "label": "306_01_b",
+      "src": "Demolish! Demolish!",
+      "dst": ""
+    },
+    {
+      "label": "307",
+      "src": "{TAG:0e0028002500040000cd0000}Message received, loud and clear!{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}I'll start the necessary paperwork,\n{TAG:0e0028000200040000cd0000}and it should be gone by tomorrow.",
+      "dst": ""
+    },
+    {
+      "label": "308",
+      "src": "{TAG:0e0028002600040000cd0000}Changed your mind, hm?{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Well{TAG:0e006e0000000000}we\ndid go through all the trouble to\nbuild it in the first place.\n{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}But if you decide it really does need\nto go, I'm here to help you with that.",
+      "dst": ""
+    },
+    {
+      "label": "309",
+      "src": "{TAG:0e0028002600040000cd0000}Hm? {TAG:0e000a0002000000}What?{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Would you believe {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}there\nisn't a single bridge or incline\nto demolish right now?\n{TAG:0e0028000200040000cd0000}Still, demolition is a good thing to\nkeep in mind for when we do have\nsuch structures.{TAG:0e000a0002000000} It's all a cycle, hm?",
+      "dst": ""
+    },
+    {
+      "label": "310",
+      "src": "{TAG:0e0028002500040000cd0000}Message received, loud and{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000} Wait.{TAG:0e000a0001000000}\nIt looks like you don't have the Bells\nto cover demolition costs.{TAG:0e00000004000000}{TAG:0e0028000500040000cd0000}These things do have a price.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} So feel\nfree to come back when you have the\nneeded funds on you.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028000700040000cd0000}Ah, {TAG:0e006e0001000000},{TAG:0e000a0002000000} looking for a\nlocation to install our new\n{TAG:0e007d00000002000000}, yes?\n{TAG:0e0028002600040000cd0000}How can I help?",
+      "dst": ""
+    },
+    {
+      "label": "401_a",
+      "src": "Give me pointers!",
+      "dst": ""
+    },
+    {
+      "label": "401_b",
+      "src": "Let's not build it.",
+      "dst": ""
+    },
+    {
+      "label": "401_c",
+      "src": "Nothing, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e0028000000040000cd0000}There are a few things to think about\nwhen selecting a location for bridge\nconstruction.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} We want to get it right!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It's a lot like setting up a tent. Let's\nstart by talking a little bit about the\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}bridge marker kit {TAG:0e00000003000200ffff}I gave you.\n{TAG:0e0028002900040000cd0000}Just find a good spot, face the river,\n{TAG:0e0028000200040000cd0000}and deploy!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}However, {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}if the river is too wide or\ntoo narrow, or{TAG:0e0028000200040000cd0000} if the bank is uneven,\nit's not going to work.\n{TAG:0e0028000000040000cd0000}And that{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}is just about everything I\nknow about bridge construction.",
+      "dst": ""
+    },
+    {
+      "label": "402_01",
+      "src": "{TAG:0e0028000000040000cd0000}There are a few things to think about\nwhen selecting a location for incline\nconstruction. We want to get it right!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}It's a lot like setting up a tent. Let's\nstart by talking a little bit about the\n{TAG:0e000000030002000100}{TAG:0e00320000000400000203cd}incline marker kit {TAG:0e00000003000200ffff}I gave you.\n{TAG:0e0028002900040000cd0000}Just find a good spot at the {TAG:0e000000030002000100}base of a\ncliff{TAG:0e00000003000200ffff},{TAG:0e0028000200040000cd0000} and deploy!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Everything should go swimmingly as\nlong as {TAG:0e0028002200040000cd0000}you have a decent amount of\nspace to work with.\n{TAG:0e0028000000040000cd0000}And that{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}is just about everything I\nknow about incline construction.",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e0028000000040000cd0000}I'm excited to see where our new\n{TAG:0e0028000200040000cd0000}{TAG:0e007d00000002000000} will go!",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0028002600040000cd0000}Oh? You want to cancel the project?{TAG:0e000a0004000000}\n{TAG:0e0028000200040000cd0000}Well then, I'll take back the unused\n{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "405",
+      "src": "{TAG:0e0028000000040000cd0000}Well then,{TAG:0e0028000200040000cd0000} good luck on your\nlocation hunt for the\n{TAG:0e007d00000002000000}!",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0028000200040000cd0000}Ah {TAG:0e000a00000002002800}well, right now we are collecting\nfunds in order to build our new\n{TAG:0e007d00000002000000}.\nAs such, {TAG:0e000a0001000000}I'm not discussing other\nchanges,{TAG:0e000a0001000000} but {TAG:0e0028002600040000cd0000}what's on your mind?",
+      "dst": ""
+    },
+    {
+      "label": "501_a",
+      "src": "Let's not build it.",
+      "dst": ""
+    },
+    {
+      "label": "501_b",
+      "src": "Nothing, I'm good.",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028001a00040000cd0000}Come again?{TAG:0e000a00000002002800} You want to halt\nconstruction of our new\n{TAG:0e007d00000002000000}?\n{TAG:0e0028000f00040000cd0000}That means the donations made so\nfar will go to waste!{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Are you sure\nabout this? Really sure?",
+      "dst": ""
+    },
+    {
+      "label": "502_a",
+      "src": "Actually, let's keep it.",
+      "dst": ""
+    },
+    {
+      "label": "502_b",
+      "src": "Shut it down!",
+      "dst": ""
+    },
+    {
+      "label": "503",
+      "src": "Understood!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} I'll have the site cleaned\nup by tomorrow, then.",
+      "dst": ""
+    },
+    {
+      "label": "504",
+      "src": "{TAG:0e0028000200040000cd0000}Understood!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Donations for the\nproject can be made with {TAG:0e000000030002000300}Lloid{TAG:0e00000003000200ffff}, the\ngyroid on-site.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Help as you can.",
+      "dst": ""
+    },
+    {
+      "label": "603",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, you want to talk about bridges\nor inclines, hm?{TAG:0e000a0002000000} At the moment,\nI can't discuss any changes.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You see, my hands are full getting\nthings ready to build our new\n{TAG:0e007d00000002000000}.\n{TAG:0e0028000000040000cd0000}We met our donation goal, and\n{TAG:0e0028000200040000cd0000}construction should be done by\ntomorrow.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} Let's talk after that!",
+      "dst": ""
+    },
+    {
+      "label": "604",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, you want to talk about bridges\nor inclines, hm?{TAG:0e000a0002000000} At the moment,\nI can't discuss any changes.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}My hands are full since we're\ngetting ready to shut down the site\nfor the {TAG:0e007d00000002000000}.\n{TAG:0e0028000000040000cd0000}Everything should be taken care of\nby tomorrow,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} so let's talk after that!",
+      "dst": ""
+    },
+    {
+      "label": "605",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, you want to talk about bridges\nor inclines, hm?{TAG:0e000a0002000000} At the moment,\nI can't discuss any changes.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You see, my hands are full since\nwe're getting ready to tear down\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}.\n{TAG:0e0028000200040000cd0000}Demolition should be done by\ntomorrow, so{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} let's chat after that!",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028000d00040000cd0000}Ah, well, you see{TAG:0e006e0000000000}we already have\n{TAG:0e000000030002000100}8 bridges{TAG:0e00000003000200ffff} on this island.{TAG:0e000a0002000000} I don't feel\nwe could adequately maintain more.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1001_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Ah, well, you see{TAG:0e006e0000000000}we already have\n{TAG:0e000000030002000100}8 inclines{TAG:0e00000003000200ffff} on this island.{TAG:0e000a0002000000} I don't feel\nwe could adequately maintain more.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "Although{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Yes, yes!{TAG:0e000a0001000000} I believe we\nmay be able to squeeze in {TAG:0e000000030002000100}2 more{TAG:0e00000003000200ffff} if\nwe get a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Pro Construction License{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}And as our Resident Representative,\nyou could easily obtain it for us.",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028000600040000cd0000}The license can be purchased from\nthe {TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Let me know if {TAG:0e0028002400040000cd0000}you\ndecide to get it, hm?",
+      "dst": ""
+    },
+    {
+      "label": "1011",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh my{TAG:0e006e0000000000} It seems we already have\n{TAG:0e000000030002000100}10 bridges{TAG:0e00000003000200ffff} on this island.{TAG:0e000a0002000000} That's{TAG:0e000a0001000000} {TAG:0e0028000b00040000cd0000}as\nmany as our little isle can handle.\n{TAG:0e0028000000040000cd0000}If you really want a new bridge,{TAG:0e000a0002000000} we'll\n{TAG:0e0028000200040000cd0000}need to {TAG:0e000000030002000100}demolish{TAG:0e00000003000200ffff} one of the existing\nones first. Then we can talk!",
+      "dst": ""
+    },
+    {
+      "label": "1011_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh my{TAG:0e006e0000000000}{TAG:0e000a0002000000} It seems we already have\n{TAG:0e000000030002000100}10 inclines{TAG:0e00000003000200ffff} on this island.{TAG:0e000a00000002003c00} That's{TAG:0e000a0001000000} {TAG:0e0028000b00040000cd0000}as\nmany as our little isle can handle.\n{TAG:0e0028000000040000cd0000}If you really want a new one,{TAG:0e000a0002000000} we'll\n{TAG:0e0028000200040000cd0000}need to {TAG:0e000000030002000100}demolish{TAG:0e00000003000200ffff} one of the existing\ninclines first. Then we can talk!",
+      "dst": ""
+    },
+    {
+      "label": "1021",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oho, how exciting!{TAG:0e000a0002000000} I see you got a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Pro Construction License{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Now we're\nable to build two more bridges!",
+      "dst": ""
+    },
+    {
+      "label": "1021_01",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oho, how exciting!{TAG:0e000a0002000000} I see you got a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Pro Construction License{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Now we're\nable to build two more inclines!",
+      "dst": ""
+    }
+  ]
+}

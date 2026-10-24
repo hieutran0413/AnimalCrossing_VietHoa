@@ -1,0 +1,131 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Approach/HA_ApproachC_Trade.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}Don't tell me that's {TAG:0e00320002000000}\n{TAG:0e007d00000002000000} you've\ngot there!\n{TAG:0e0028000f00040000cd0000}I've been looking for that exact same\nthing forever!{TAG:0e000a0002000000} I'm so jelly donut!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}So, uh, {TAG:0e006e0003000000}, do me a\nhuge favor. Let me trade my\n{TAG:0e007d00000002000100} for that.",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "OK!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "No way!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000500040000cd0000}You wanna test your luck and put\nyour {TAG:0e007d00000002000000} on\nthe trading block?\n{TAG:0e0028002500040000cd0000}The rules of this game are simple.{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}I exchange a secret something of\nmine{TAG:0e0028000600040000cd0000} for your item.\n{TAG:0e0028003600040000cd0000}It'll be a fun surprise for you to see\nwhat you're getting{TAG:0e006e0000000000}after the trade.{TAG:0e000a0002000000}\nHow about it?{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Wanna play?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Game on!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "Too risky.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003100040000cd0000}I'm looking to pull off a mega-trade,\nlike one of those hotshot General\nManagers for a big team.\n{TAG:0e0028000d00040000cd0000}But I can't just trade with myself.\nI need someone else to trade with{TAG:0e006e0000000000}{TAG:0e000a0004000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Oh!{TAG:0e000a0002000000} I just had an idea!\n{TAG:0e0028000200040000cd0000}How about I trade my team's\n{TAG:0e007d00000002000100}{TAG:0e000a0002000000} for your\nteam's {TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Let's trade!",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "No trade.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028003100040000cd0000}I could really use {TAG:0e00320002000000}\n{TAG:0e007d00000002000000} for\nweight training.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}But no matter where I look{TAG:0e006e0000000000}no luck.{TAG:0e000a0004000000}\n{TAG:0e0028002000040000cd0000}TIME OUT!{TAG:0e00000004000000}{TAG:0e0028001d00040000cd0000}Are you holding out on me? Is that\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}\nyou have there?{TAG:0e00000004000000}{TAG:0e0028002300040000cd0000}Puh-LEASE{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028003800040000cd0000}trade me for\nmy {TAG:0e007d00000002000100}.",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "Sure!",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028001600040000cd0000}Yes! I knew you were a good pal,\n{TAG:0e006e0003000000}!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}It's a trade!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000b00040000cd0000}Really?{TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000} Aw, foul ball.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Oh well. I'll keep looking, then.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Sorry for asking you for stuff out of\nthe blue, {TAG:0e006e0003000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002200040000cd0000}Thank you, {TAG:0e006e0003000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Great assist, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028001400040000cd0000}Yeah! I knew you wouldn't be able to\nresist the thrill of extreme swapping!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}So, you'll be trading your\n{TAG:0e007d00000002000000} for\nmy{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028001500040000cd0000}{TAG:0e007d00000002000100}!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028001200040000cd0000}Aw, roasted peanuts.{TAG:0e000a0004000000}{TAG:0e0028000000040000cd0000} Well, some\nfolks just aren't risk takers.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} But it's\nfine. Maybe I'll talk you into it later.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000700040000cd0000}Hoo!{TAG:0e000a0002000000} I don't know about you, but I'm\nexhausted.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}This was a thrill, but it's a\n{TAG:0e0028000200040000cd0000}once-in-a-while thrill, y'know?",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028001500040000cd0000}Deal!{TAG:0e000a00000002002800} Thanks!{TAG:0e000a0002000000} Wow, I feel like so\nimportant now.{TAG:0e000a0002000000} This'll be a trade\nto remember!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028000700040000cd0000}Thank you, thank you, thank you.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}I'm so happy! Let's do this trade.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000300040000cd0000}If another chance like this comes up,\nI'll let you know, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028002200040000cd0000}If a trade opportunity like this comes\nup again, I'll be sure to holler at you.\nThanks again, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "400",
+      "src": "{TAG:0e0028000b00040000cd0000}Hmm{TAG:0e006e0000000000} Well, if you're not interested,\nthere's nothing I can do about it.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}But don't worry.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Just let me know if\nyou change your mind.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028000b00040000cd0000}Aw, dumbbells.{TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000} Well, I'm sure\nyou've got your reasons.{TAG:0e000a0002000000}\nNo sweat, {TAG:0e006e0005000000}.",
+      "dst": ""
+    }
+  ]
+}

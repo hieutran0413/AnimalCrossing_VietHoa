@@ -1,0 +1,656 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/OneRoom/GE_Spot_WherearenGarden.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000400040000cd0000}Ohmigosh! This is the perfect spot!{TAG:0e000a0003000000}\nMy vacay home will be right here!\n{TAG:0e0028001500040000cd0000}I'm super excited, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "Alright, {TAG:0e000a0001000000}{TAG:0e00960006000000},{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}I'm going\nto leave you to it!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}Is everything ready, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "It's ready!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "{TAG:0e0028000000040001cd0000}Not quite yet.",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028002400040000cd0000}Is everything ready, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_a",
+      "src": "It's ready!",
+      "dst": ""
+    },
+    {
+      "label": "002_01_b",
+      "src": "Let's add an upstairs.",
+      "dst": ""
+    },
+    {
+      "label": "002_01_c",
+      "src": "{TAG:0e0028000000040001cd0000}Not quite yet.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028003800040000cd0000}Hey, I only boxed up the absolute\nessentials! {TAG:0e0028001200040000cd0000}I need all of my things,\nyou know, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028001300040000cd0000}Hey, you! Did you even take a look{TAG:0e000a0003000000}\neverywhere, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmmm{TAG:0e006e0000000000}this room feels, like, either\nway too small or just right{TAG:0e006e0000000000}but with\ntoo much stuff in it.{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}I totally can't handle it{TAG:0e000a0001000000} the way it is!\n{TAG:0e0028003800040000cd0000}Can you tidy up a bit, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028000d00040000cd0000}Um{TAG:0e006e0000000000}with so much stuff in the house,\nit feels mega cramped.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Let's make the most of the space. By\nthat I mean, let's have you clear out\nsome space for me to move!",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028003800040000cd0000}Heeey, about the other room{TAG:0e006e0000000000}\nThere's so many things in there,\n{TAG:0e0028001200040000cd0000}{TAG:0e000a0002000000}I might trip on something!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Some extra space would be nice.\n{TAG:0e0028002900040000cd0000}Would you mind making me more\nwiggle room, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "003_05",
+      "src": "{TAG:0e0028002000040000cd0000}Huh? What about the boxed stuff?{TAG:0e000a0003000000}\n{TAG:0e0028003800040000cd0000}I picked it out especially so you'd\nuse it in the decor!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000300040000cd0000}Sweet!{TAG:0e000a0003000000} I've been waiting for\nthis, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}I'm legit perfectly fine doing the\nwaiting thing. {TAG:0e0028002200040000cd0000}{TAG:0e000a0002000000}You should totes\ntake your time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028001a00040000cd0000}Add on to my home?!{TAG:0e000a0003000000}{TAG:0e0028003800040000cd0000} I don't know\nhow to do that. {TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh! I misunderstood!\nYou'll do it?!{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}{TAG:0e000a0001000000} Yeah! Add on like crazy!",
+      "dst": ""
+    },
+    {
+      "label": "006_a",
+      "src": "Leave it all to me!",
+      "dst": ""
+    },
+    {
+      "label": "006_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000700040000cd0000}I feel like you can do anything I\ndesire! So, yeah, {TAG:0e0028001800040000cd0000}go for it!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002000040000cd0000}Huh?{TAG:0e000a0002000000} OK.{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}So no expansion this\ntime.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}I'll let you get back to what\nyou were doing, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028003200040000cd0000}You spent all this time building this\njust for me?! {TAG:0e0028001700040000cd0000}{TAG:0e000a0002000000}I am so happy! Aaah!\nYou did amazing, {TAG:0e00960006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028001a00040000cd0000}You're finished already? That was\nfast! {TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}I'm gonna tell everybody you're\na pro.{TAG:0e000a0002000000} 'Cause you're, like, a total pro!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "016_01",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks sooo much for today!",
+      "dst": ""
+    },
+    {
+      "label": "016_02",
+      "src": "{TAG:0e0028002200040000cd0000}You were such a huge help today!",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028001e00040000cd0000}Ah, since you're here, do you want to\nhang out for a bit, {TAG:0e006e0006000000}?{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "017_a",
+      "src": "{TAG:0e0028000000040001cd0000}May I take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos?",
+      "dst": ""
+    },
+    {
+      "label": "017_b",
+      "src": "{TAG:0e0028000000040001cd0000}I gotta head back.",
+      "dst": ""
+    },
+    {
+      "label": "017_01",
+      "src": "{TAG:0e0028002500040000cd0000}{TAG:0e000a0002000000}Hey, no worries, {TAG:0e00960006000000}.\nYou're always welcome here!\n{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Byyye, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "017_02",
+      "src": "{TAG:0e0028000700040000cd0000}That's totes both O and K!{TAG:0e000a0003000000} Just make\n{TAG:0e0028002200040000cd0000}sure to get my good side.{TAG:0e000a0003000000} And give a\n{TAG:0e0028000000040000cd0000}shout {TAG:0e0028000600040000cd0000}when you're done!",
+      "dst": ""
+    },
+    {
+      "label": "017_03",
+      "src": "{TAG:0e0028002500040000cd0000}OK! You're free to stop by anytime.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Me and {TAG:0e0073000100020000cd} will be\nhere waiting, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "017_04",
+      "src": "{TAG:0e0028003400040000cd0000}Say{TAG:0e006e0000000000}{TAG:0e000a0002000000}before you go, could you take\nsome snaps of my place?",
+      "dst": ""
+    },
+    {
+      "label": "017_04_a",
+      "src": "{TAG:0e0028000000040001cd0000}Yes, I'll take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos.",
+      "dst": ""
+    },
+    {
+      "label": "017_04_b",
+      "src": "{TAG:0e0028000000040001cd0000}I need to head back.",
+      "dst": ""
+    },
+    {
+      "label": "017_05",
+      "src": "{TAG:0e0028000700040000cd0000}Sweet! Make it look good!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Oh, and\n{TAG:0e0028000600040000cd0000}let me know when you're done.",
+      "dst": ""
+    },
+    {
+      "label": "017_06",
+      "src": "Awww. {TAG:0e0028002500040000cd0000}OK then!{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}Have a très safe\ntrip back.{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} And thanks for everything\ntoday, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "017_07",
+      "src": "Awww, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}OK.{TAG:0e000a0002000000} You're free to stop by\nanytime! Me and {TAG:0e0028002200040000cd0000}{TAG:0e0073000100020000cd}\nwill be right here, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, you!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}What's up, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "018_a",
+      "src": "{TAG:0e0028000000040001cd0000}I'm heading back.",
+      "dst": ""
+    },
+    {
+      "label": "018_b",
+      "src": "{TAG:0e0028000000040001cd0000}I'm all good!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028001400040000cd0000}Are you suuure?!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Wait{TAG:0e006e0000000000}{TAG:0e000a0002000000} You didn't just want my\n{TAG:0e0028003600040000cd0000}attention, did you, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028003800040000cd0000}Heeey, leaving already? {TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}Well, come\nvisit anytime, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "021_01",
+      "src": "Aw, leaving already?{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}You can come\nback anytime! {TAG:0e0028000000040000cd0000}{TAG:0e0073000100020000cd}\nand me will be here!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028002000040000cd0000}That reminds me—{TAG:0e0028002400040000cd0000}I haven't asked\nyou what the theme is, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028002600040000cd0000}Hey, did you want to change the\ntheme name for this fab vacay\npalace?{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}It's {TAG:0e000000030002000100}{TAG:0e0096000000020000cd}{TAG:0e00000003000200ffff}\nright now.",
+      "dst": ""
+    },
+    {
+      "label": "023_a",
+      "src": "{TAG:0e0028000000040001cd0000}I'll pick a new name.",
+      "dst": ""
+    },
+    {
+      "label": "023_b",
+      "src": "{TAG:0e0028000000040001cd0000}I like the name as is.",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028001b00040000cd0000}Tell me the new theme! Tell me!\n{TAG:0e0028000f00040000cd0000}Tell meee, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028002500040000cd0000}Keeping it as it is? {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}OK! I like how\nthat causes zero {TAG:0e0028000200040000cd0000}problems and\nrequires zero effort, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028002000040000cd0000}Huh?{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}Not going to change it\nafter all?",
+      "dst": ""
+    },
+    {
+      "label": "026_a",
+      "src": "Let's keep the name.",
+      "dst": ""
+    },
+    {
+      "label": "026_b",
+      "src": "Let's use a new name.",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028002400040000cd0000}So what's the new theme?",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e000000030002000100}{TAG:0e00320003000000}{TAG:0e0096000000020000cd}{TAG:0e00000003000200ffff}, huh?{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Perfect-o! It SCREAMS vacay palace!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000300040000cd0000}I'm living the vacay lifestyle! Do you\nneed me?{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}You look like you've got\nsomething on your mind.",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "How are things?",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "How's your home?",
+      "dst": ""
+    },
+    {
+      "label": "101_c",
+      "src": "I'm heading back.",
+      "dst": ""
+    },
+    {
+      "label": "101_d",
+      "src": "Just saying hi!",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "The vacation home's fab! {TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Why? Is\nsomething up, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "101_01_a",
+      "src": "Let's talk remodeling.",
+      "dst": ""
+    },
+    {
+      "label": "101_01_b",
+      "src": "Let's talk moving.",
+      "dst": ""
+    },
+    {
+      "label": "101_01_c",
+      "src": "Let's talk roommates.",
+      "dst": ""
+    },
+    {
+      "label": "101_01_d",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "The vacation home's fab! {TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Why? Is\nsomething up, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "101_02_a",
+      "src": "Let's talk remodeling.",
+      "dst": ""
+    },
+    {
+      "label": "101_02_b",
+      "src": "Let's talk moving.",
+      "dst": ""
+    },
+    {
+      "label": "101_02_c",
+      "src": "Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0028001b00040000cd0000}Remodeling?!{TAG:0e000a0003000000} {TAG:0e0028002500040000cd0000}That's a totes amazing\nidea!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Can you start, oh, I dunno,\nlike right now, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "102_01_a",
+      "src": "Leave it all to me!",
+      "dst": ""
+    },
+    {
+      "label": "102_01_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "104_01",
+      "src": "{TAG:0e0028000400040000cd0000}This is totes, as in TOTES, wild!\nAAAH, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028002000040000cd0000}That's too bad.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Maybe next time?",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028002600040000cd0000}Move to a vacation palace, huh?{TAG:0e000a0003000000}\n{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}What a great way to find a new me!{TAG:0e000a0003000000}\n{TAG:0e0028000400040000cd0000}Or to figure out who the old me is{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "108_a",
+      "src": "Leave it all to me!",
+      "dst": ""
+    },
+    {
+      "label": "108_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "108_01",
+      "src": "{TAG:0e0028003100040000cd0000}Ah, {TAG:0e000a0002000000}a vacay home in a new locale{TAG:0e006e0000000000}{TAG:0e000a0003000000}\n{TAG:0e0028000400040000cd0000}The perfect place to find inspo for\nmy next single!",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028001c00040000cd0000}What?! SHARE a vacation home?{TAG:0e000a0003000000}\n{TAG:0e0028003800040000cd0000}There's{TAG:0e006e0000000000}no way{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}{TAG:0e000a0002000000}I would ever turn down such a fab\noffer, {TAG:0e006e0006000000}! A new roomie?!{TAG:0e000a0002000000}\n{TAG:0e0028003500040000cd0000}More like a new captive audience!",
+      "dst": ""
+    },
+    {
+      "label": "109_a",
+      "src": "Leave it all to me!",
+      "dst": ""
+    },
+    {
+      "label": "109_b",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "109_01",
+      "src": "{TAG:0e0028003100040000cd0000}Sharing a vacay home with a\nroomie{TAG:0e006e0000000000} That is a solid path to\nsome fun times.{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Count me in!",
+      "dst": ""
+    },
+    {
+      "label": "110",
+      "src": "{TAG:0e0028002000040000cd0000}Oh yeah?{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Well, while you're here,{TAG:0e0028000600040000cd0000}\ncheck out my sweet vacation house!{TAG:0e00000004000000}It's like my regular house, {TAG:0e0028000700040000cd0000}but most\nof my stuff's somewhere else!",
+      "dst": ""
+    },
+    {
+      "label": "110_01",
+      "src": "{TAG:0e0028002200040000cd0000}Heya! Let's talk vacation palaces!{TAG:0e000a0002000000}\n{TAG:0e0028000400040000cd0000}Mine's pretty much the best in the\nworld, as far as I can tell.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}It's def the only one I'd feature in a\nmusic video. It's double-def the only\none I could get permission to use.",
+      "dst": ""
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "111_01",
+      "src": "{TAG:0e0028000600040000cd0000}Of course I love my reg home, but\nmy vacay home is way perfect for\na creative relax and recharge.",
+      "dst": ""
+    },
+    {
+      "label": "111_02",
+      "src": "Having a vacay palace is making me\nway happier than usual.{TAG:0e0028000400040000cd0000} I'm totes\nenjoying life!{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}I wish I'd thought of coming here\nwaaay sooner!",
+      "dst": ""
+    },
+    {
+      "label": "111_03",
+      "src": "{TAG:0e0028003700040000cd0000}I kind of want to live at my vacay\nhome all the time.{TAG:0e0028003200040000cd0000} I'm just so comfy\nhere, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "111_04",
+      "src": "Ask yourself{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}\"Do I need a vacation\nstation of my very own?\" {TAG:0e0028000400040000cd0000}The answer\nis yes. It's always{TAG:0e006e0000000000}yes.",
+      "dst": ""
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "112_01",
+      "src": "{TAG:0e0028002400040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! Thank you!\nYou're the best!{TAG:0e00000004000000}I am SO on the same wavelength as\n{TAG:0e0073000100020000cd} that it's creepy!{TAG:0e00000004000000}I'm all, \"I'm bored, what should we\ndo?\" And the answer is, \"I dunno,\nwhat do you wanna do?\"{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Squeee! It's so hard to find someone\nyou can be bored with but still like!\nThanks for having us be roomies!",
+      "dst": ""
+    },
+    {
+      "label": "112_02",
+      "src": "{TAG:0e0028000600040000cd0000}I never knew having somebody to\nshare vacation life with{TAG:0e0028000400040000cd0000} would\nbe this much fun, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "112_03",
+      "src": "Just now, me and {TAG:0e0073000100020000cd}\nwere talking about food.{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}We both love {TAG:0e0087000300020000cd} and\ndecided to make some together!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I've never made it before, but I bet\n{TAG:0e0028000300040000cd0000}my moral-support skills will carry\nthe day, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "112_04",
+      "src": "{TAG:0e0028003200040000cd0000}I have to admit, I am not the most\ndetail-oriented person. Or the tidiest\nor speediest or even sturdiest.{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}But I am the most loyal! And I'll totes\nbe there if my new best friend—and\nlive-in confidant—needs me!",
+      "dst": ""
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "113_01",
+      "src": "{TAG:0e0028002900040000cd0000}I was totes panicking because my\n{TAG:0e0087000500020000cd} was gone, and then\n{TAG:0e0028000000040000cd0000}{TAG:0e0073000100020000cd}{TAG:0e0028000700040000cd0000} found it for me!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Surprised, right? {TAG:0e00320003000000}{TAG:0e0087000500020000cd}?\n{TAG:0e006e000a000000} has whaaat?!{TAG:0e0028000000040000cd0000}\n{TAG:0e0028001800040000cd0000}I have so many.",
+      "dst": ""
+    },
+    {
+      "label": "113_02",
+      "src": "{TAG:0e0028000d00040000cd0000}When I debut as a pop star, I thought\nI'd be a solo act, but it'd be legit\n{TAG:0e0028002500040000cd0000}FAB to pair with {TAG:0e0073000100020000cd}!\n{TAG:0e0028003200040000cd0000}We just get along so well. I think\nI might be willing to share song\nroyalties AND the spotlight!",
+      "dst": ""
+    },
+    {
+      "label": "113_03",
+      "src": "{TAG:0e0028002500040000cd0000}Me and {TAG:0e0073000100020000cd} have\ntotes got the same sense\nof humor!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}We've also got the same taste in\nmusic, TV shows, magazines,\nwebsites, movies, and video games!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}And we share the same vacay home!\n{TAG:0e0028001500040000cd0000}It's almost like I'm hanging out with\nme all the time, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "113_04",
+      "src": "When I'm with {TAG:0e0073000100020000cd},{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}I'm totes inspired to create\nnew songs and dances.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Being alone is sweet, no argument.\nBut having a roomie around means\ninstant test audience!",
+      "dst": ""
+    },
+    {
+      "label": "114",
+      "src": "{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000} I admit, this whole roomie\nthing has been fab, glam, chic, and\nlegit \"ohmigosh!\" But{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm thinking about breaking up the\nband and going solo. Maybe I need\nmy own vacay house{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "114_a",
+      "src": "{TAG:0e0028000000040000cd0000}Rather go solo?",
+      "dst": ""
+    },
+    {
+      "label": "114_b",
+      "src": "{TAG:0e0028000000040000cd0000}I see...",
+      "dst": ""
+    },
+    {
+      "label": "114_01",
+      "src": "I'm {TAG:0e0028000700040000cd0000}super happy in the roommate\ndepartment!{TAG:0e000a00000002002800} We're totes besties,{TAG:0e000a0001000000} so\n{TAG:0e0028002400040000cd0000}I don't want to change things up.",
+      "dst": ""
+    },
+    {
+      "label": "115",
+      "src": "You know what? {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Yeah!{TAG:0e000a0002000000} Can you go\nahead and get me my {TAG:0e0028002400040000cd0000}own\nplace, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "115_a",
+      "src": "You got it.",
+      "dst": ""
+    },
+    {
+      "label": "115_b",
+      "src": "Let's rethink this.",
+      "dst": ""
+    },
+    {
+      "label": "116",
+      "src": "{TAG:0e0028000600040000cd0000}{TAG:0e00320003000000}{TAG:0e00960006000000}! Thanks so much!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'll head to the office after I have\na chat with {TAG:0e0073000100020000cd}{TAG:0e006e000d000000}.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}See\nyou then, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "117",
+      "src": "{TAG:0e0028001a00040000cd0000}Wha?!{TAG:0e000a0003000000} {TAG:0e0028000000040000cd0000}Oh, OK{TAG:0e006e0000000000} {TAG:0e0028000500040000cd0000}{TAG:0e000a0002000000}Well, it's not like I\ndon't enjoy it. So I guess I'm going\nto keep sharing, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "118",
+      "src": "{TAG:0e0028001300040000cd0000}Seriously,{TAG:0e000a0003000000} it's complicated. I can't\nmake up my mind, {TAG:0e006e0006000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "119",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "119_01",
+      "src": "{TAG:0e0028000600040000cd0000}The island I live on is totes my\nfavorite island I've ever lived on.{TAG:0e000a0002000000}\n{TAG:0e0028002900040000cd0000}But this place is great!{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}The air here's so refreshing.{TAG:0e000a0002000000} Does\nthe resort add air flavoring?{TAG:0e000a0002000000} Is that\na thing?{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000} If so, I want a bottle!",
+      "dst": ""
+    },
+    {
+      "label": "119_02",
+      "src": "{TAG:0e0028000400040000cd0000}Welcome to my private little space.{TAG:0e000a0002000000}\nI love to sit out here and meditate{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "119_03",
+      "src": "My yard and {TAG:0e0028003b00040000cd0000}my vacay home are the\nbest!{TAG:0e000a0003000000}{TAG:0e0028001500040000cd0000}{TAG:0e000a0002000000} I brag about it to anyone\nwho'll listen! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000}So far, that's just you.",
+      "dst": ""
+    },
+    {
+      "label": "119_04",
+      "src": "I thought taking care of a yard would\nbe an uber pain, but since it's for my\nown vacay palace,{TAG:0e0028001400040000cd0000} it's not so bad!",
+      "dst": ""
+    },
+    {
+      "label": "123",
+      "src": "{TAG:0e0028000700040000cd0000}Here we are!",
+      "dst": ""
+    },
+    {
+      "label": "123_01",
+      "src": "{TAG:0e0028000600040000cd0000}Welcome to my place{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Also known\nas {TAG:0e000a0002000000}{TAG:0e0028001800040000cd0000}Casa de la {TAG:0e006e000a000000}!",
+      "dst": ""
+    },
+    {
+      "label": "124",
+      "src": "{TAG:0e0028000400040000cd0000}Ohmigosh, I'm getting good vibes!{TAG:0e000a00000002002800}\nMaybe even GREAT vibes!",
+      "dst": ""
+    },
+    {
+      "label": "124_01",
+      "src": "{TAG:0e0028002500040000cd0000}I could stay here forever!",
+      "dst": ""
+    },
+    {
+      "label": "128_01",
+      "src": "{TAG:0e0028001600040000cd0000}Look at us! We! Have! Arriiived!{TAG:0e000a0003000000}\n{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e0073000100020000cd}, THIS is my{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}amaze-o{TAG:0e0028000700040000cd0000} vacay palace!",
+      "dst": ""
+    },
+    {
+      "label": "128_02",
+      "src": "My vacay roomie adventure begins{TAG:0e006e0000000000}\nNOW! {TAG:0e0028000300040000cd0000}{TAG:0e000a0002000000}I'm so excited, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "128_03",
+      "src": "{TAG:0e0028002900040000cd0000}It's your job to design our vacay\npalace so we'll always be happy.\n{TAG:0e0028002400040000cd0000}You can do it, {TAG:0e00960006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "129_01",
+      "src": "{TAG:0e0028002500040000cd0000}You can transform a room just by\nrearranging the furniture. {TAG:0e000a0003000000}{TAG:0e0028001500040000cd0000}I'm legit\nexcited just thinking about it!",
+      "dst": ""
+    },
+    {
+      "label": "129_01_01",
+      "src": "{TAG:0e0028002200040000cd0000}OK! {TAG:0e000a0001000000}It's all in your hands.{TAG:0e000a0003000000} I don't\nwant you to worry{TAG:0e006e0000000000}{TAG:0e0028001800040000cd0000}but I will be totes\nscrutinizing everything you do!",
+      "dst": ""
+    },
+    {
+      "label": "129_06",
+      "src": "{TAG:0e0028000400040000cd0000}AAAH!{TAG:0e000a0002000000} There really are two floors\nnow!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} You said there would be!\nAnd now there are! What a pro!",
+      "dst": ""
+    },
+    {
+      "label": "129_07",
+      "src": "{TAG:0e0028000600040000cd0000}I know {TAG:0e000a0002000000}you'll knock out a great\ndesign{TAG:0e0028002400040000cd0000} for this room too!",
+      "dst": ""
+    },
+    {
+      "label": "139",
+      "src": "Roomie life with a totes new\nvibe!{TAG:0e000a0002000000} {TAG:0e0028000400040000cd0000}It's going to be so\namazing, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "140",
+      "src": "{TAG:0e0028001b00040000cd0000}You're going to give my digs a\nmakeover?{TAG:0e0028001500040000cd0000}{TAG:0e000a0002000000} I'm so supes\nexcited, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "148",
+      "src": "{TAG:0e0028002500040000cd0000}Byyye! Thanks for coming today!{TAG:0e000a0003000000}\n{TAG:0e0028002200040000cd0000}Stop by again anytime, {TAG:0e006e0006000000}!",
+      "dst": ""
+    }
+  ]
+}

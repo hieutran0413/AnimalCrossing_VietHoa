@@ -1,0 +1,36 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G2_Ge/GreetV/GE_GreetV_Again1.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} Hey, {TAG:0e006e0003000000}!\n{TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}What are you up to today?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002200040000cd0000}Yaaaay!{TAG:0e000a0001000000} It's {TAG:0e006e0003000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002400040000cd0000}What do you need?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002400040000cd0000}Oh! {TAG:0e000a0002000000}Hey, {TAG:0e006e0003000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}What's up?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000200040000cd0000}Hi there, {TAG:0e000a0002000000}{TAG:0e006e0003000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002600040000cd0000}How are things?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028003400040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}! {TAG:0e000a0002000000}Good to see\nyou.{TAG:0e000a0003000000} {TAG:0e0028003200040000cd0000}What do you need?{TAG:0e000a000f0002000000}",
+      "dst": ""
+    }
+  ]
+}

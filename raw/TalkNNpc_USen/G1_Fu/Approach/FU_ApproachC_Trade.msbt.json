@@ -1,0 +1,131 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/Approach/FU_ApproachC_Trade.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}Is that{TAG:0e000a0001000000}{TAG:0e006e0000000000}? I think it is!{TAG:0e000a0003000000} {TAG:0e0028001500040000cd0000}You've got\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}You couldn't have known this,{TAG:0e000a0002000000}\nbut that's something I've been\nlooking everywhere for!\n{TAG:0e0028000000040000cd0000}Do you think you might {TAG:0e0028002400040000cd0000}part with it,{TAG:0e000a0002000000}\nfor me?{TAG:0e000a0003000000} {TAG:0e0028002700040000cd0000}Not for free!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}I'd trade you\nmy {TAG:0e007d00000002000100}{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Sure!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Sorry, I can't do that.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Could I convince you to trade me\nyour {TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll tell you what I'm willing to give{TAG:0e000a0002000000}\nafter {TAG:0e0028000600040000cd0000}you agree to a trade{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028000000040000cd0000}How about it?{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Interested?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Sure, I'll trade!",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "No, thanks.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000},{TAG:0e000a0002000000} guess what?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I finally won a prize from a magazine\ncontest,{TAG:0e000a0002000000} but it turned out that {TAG:0e0028001200040000cd0000}I won\nsomething I already owned{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00000002000100}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Can you believe my luck?{TAG:0e000a0002000000} {TAG:0e0028001e00040000cd0000}Wait!{TAG:0e000a0002000000} Would you trade for {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}?\n{TAG:0e0028003400040000cd0000}I'd really appreciate it{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "Sure thing!",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "Sorry, can't help you.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000},{TAG:0e000a0002000000} I did it again.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I went out and bought myself\n{TAG:0e00320002000000}{TAG:0e007d00000002000100}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Then I got home{TAG:0e000a0002000000} and {TAG:0e0028001f00040000cd0000}realized that I'd\nalready done that.{TAG:0e000a0003000000} I'd rather not sell\nback what I bought at a loss.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Not sure what to do{TAG:0e000a0001000000}{TAG:0e006e0000000000} {TAG:0e0028001e00040000cd0000}Wait—I know!\nMaybe you'd be willing to trade me\nfor something?\n{TAG:0e0028002600040000cd0000}Do you think I could trade you for\nyour {TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "OK, sure.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "Nah, I don't want that.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028001500040000cd0000}Wow,{TAG:0e000a0001000000} you're the best!{TAG:0e000a0002000000}\nLet's trade right away!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000b00040000cd0000}That's alright{TAG:0e000a0001000000}{TAG:0e006e0000000000} Guess it was kind\nof a selfish thing for me to ask.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Sorry about that,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028000200040000cd0000}Thanks,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!{TAG:0e00000004000000}I hope you're as happy with this\ntrade as I am,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028000700040000cd0000}Great!{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}Let's go ahead and trade{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}My {TAG:0e007d00000002000100} for{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028003400040000cd0000}Your {TAG:0e007d00000002000000}?",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000600040000cd0000}I understand.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}You don't feel like\ntesting your luck right now.{TAG:0e000a00000002002800} Still,{TAG:0e000a0002000000} I\nhope we can {TAG:0e0028002400040000cd0000}trade some other time.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000200040000cd0000}You know,{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}trading things like\nthis is kind of fun!{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Thanks for\nhumoring me,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028000600040000cd0000}Thanks!{TAG:0e000a0003000000} I knew you'd be\nkind enough to help me.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Let's trade right now!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028001500040000cd0000}Do you mean that?{TAG:0e000a0002000000} Thank you so\nmuch!{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Let's trade right now!",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000300040000cd0000}What a relief!{TAG:0e000a0003000000} I wasn't sure what to\ndo,{TAG:0e000a0002000000} but you saved me,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0028000300040000cd0000}I really appreciate you helping me\nout of a bind,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "400",
+      "src": "{TAG:0e0028000b00040000cd0000}That's alright.{TAG:0e000a0002000000} I'm sorry for asking\nthe impossible{TAG:0e000a0001000000}{TAG:0e006e0000000000} {TAG:0e0028003400040000cd0000}I hope I can still\nask for your help in the future.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028000b00040000cd0000}Oh,{TAG:0e000a0001000000} alright{TAG:0e000a0001000000}{TAG:0e006e0000000000} Sorry to impose on\nyou like this.{TAG:0e000a0004000000} {TAG:0e0028000600040000cd0000}I appreciate your\ntime,{TAG:0e000a0002000000} though.",
+      "dst": ""
+    }
+  ]
+}

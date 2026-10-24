@@ -1,0 +1,81 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "spn/SP_spn_80_PhoneCall.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e00640005000000}Hello{TAG:0e006e0000000000}?{TAG:0e000a0002000000} Oh, hey, it's {TAG:0e000000030002000300}Harvey{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800}\nI'm calling on the phone part\nof your phone.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e00640005000000}I forgot to tell you something when\nyou were at Photopia.{TAG:0e000a00000002002800} Go figure,\nright? Hahaha!\nWhat I wanted to tell you was about\nany models you invited to the studio.{TAG:0e00000004000000}After you introduced us,{TAG:0e000a0002000000} I thought\nI'd take a nice portrait and turn it\ninto a {TAG:0e000000030002000100}poster{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} Hope you like it!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e00640005000000}You used an {TAG:0e000000030002000100}amiibo {TAG:0e00000003000200ffff}for a model that\ncouldn't make it, but we'll just go\nahead and make a poster anyhow.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e00640005000000}I set it up with {TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}{TAG:0e000a00000002001e00}\nso you can order through them,{TAG:0e000a0002000000}\nso, {TAG:0e000a0002000000}uh,{TAG:0e000a0002000000} please order some!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e00640005000000}Alrighty then, I think that's about it.{TAG:0e000a00000002002800}\nHope you visit {TAG:0e000000030002000100}Harv's Island{TAG:0e00000003000200ffff} again\nsometime soon! {TAG:0e000a0002000000}Bye now.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e00640005000000}Hello{TAG:0e006e0000000000}{TAG:0e000a0002000000} Wait, did I call you?\nAh, this is {TAG:0e000000030002000300}Harvey{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} How did you\nlike {TAG:0e000000030002000100}Photopia{TAG:0e00000003000200ffff}?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e00640005000000}Over at {TAG:0e000000030002000100}Photopia{TAG:0e00000003000200ffff} I think you used\nan {TAG:0e000000030002000100}amiibo {TAG:0e00000003000200ffff}for a model that couldn't\nmake it{TAG:0e006e0000000000} {TAG:0e000a00000002002800}I sympathize, bud.\nBut I've made connections that can\nmake posters of folks too busy to\nvisit. {TAG:0e000000030002000400}Since no one visits me{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}{TAG:0e00000004000000}You can get ahold of 'em through\n{TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}, just like anyone\nelse's posters, so take a look!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e00640005000000}That's all I can remember wanting to\ntalk about, {TAG:0e000a0002000000}but feel free to visit\nHarv's Island anytime you feel like it!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e00640005000000}So, hey, {TAG:0e000a0001000000}I know this is out of the blue\nand everything, but I, like{TAG:0e006e0000000000}miiiiiiiight\nneed kind of a favor.{TAG:0e00000004000000}I've got some real sweet folks here\nwho want some special photos made.\n{TAG:0e000a0002000000}I could use an extra paw if that's OK.{TAG:0e00000004000000}Wait, you have hands, don't you?{TAG:0e000a0002000000}\nYou can bring those too.{TAG:0e00000004000000}Think you could ramble your way to\nPhotopia and help a shutterdog out?{TAG:0e000a0002000000}\nI'll fill you in when you get here.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e00640005000000}To get to Photopia, {TAG:0e000a0001000000}go to the {TAG:0e000000030002000100}airport\n{TAG:0e00000003000200ffff}and let 'em know you wanna go to\n{TAG:0e000000030002000100}H{TAG:0e000a0001000000}a{TAG:0e000a0001000000}r{TAG:0e000a0001000000}v{TAG:0e000a0001000000}'{TAG:0e000a0001000000}s{TAG:0e000a0001000000} I{TAG:0e000a0001000000}s{TAG:0e000a0001000000}l{TAG:0e000a0001000000}a{TAG:0e000a0001000000}n{TAG:0e000a0001000000}d{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} OK, I'll see you soon.{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e00640005000000}Alright, NOW{TAG:0e000a0001000000} that's everything.\n{TAG:0e000a0002000000}Except for{TAG:0e006e0000000000}no, wait, yeah. {TAG:0e000a0001000000}That's\ndefinitely everything.{TAG:0e000a00000002002800} Oh!{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e00640005000000}Oh, wait! {TAG:0e000a0001000000}Right! {TAG:0e000a0002000000}There's this\nother thing{TAG:0e006e0000000000}{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e00640005000000}{TAG:0e000000030002000300}Reese{TAG:0e00000003000200ffff} and {TAG:0e000000030002000300}Cyrus{TAG:0e00000003000200ffff} asked for help with\nsome more wedding photos,{TAG:0e000a00000002002800} so I'm\nasking YOU for help again!{TAG:0e00000004000000}Sorry to drop this on you like a{TAG:0e006e0000000000}\nthing dropped on{TAG:0e006e0000000000}another thing,{TAG:0e000a0002000000} but\ncould you come by my island soon?{TAG:0f0064000500}",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e00640005000000}Thanks! {TAG:0e000a0002000000}Hasta la later!{TAG:0f0064000500}",
+      "dst": ""
+    }
+  ]
+}

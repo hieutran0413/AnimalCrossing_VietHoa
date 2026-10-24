@@ -1,0 +1,81 @@
+{
+  "archive": "TalkFtr_USen",
+  "file": "FTR_MoneyBox.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Hmm, looks like there's about\n{TAG:0e000000030002000100}{TAG:0e005a00160002000000} {TAG:0e00000003000200ffff}inside{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Deposit {TAG:0e005a00160002000100}.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Withdraw Bells.",
+      "dst": ""
+    },
+    {
+      "label": "001_c",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "Should I deposit Bells?",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "Deposit {TAG:0e005a00160002000100}.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "All done!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "I don't have enough Bells{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "I can't withdraw Bells when my\nwallet is this full{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "I'll just be disappointed when I wake\nup if I deposit Bells during a dream{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "Whoa. Sure are a lot of Bells\nin there{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "Whoa. Sure are a lot of Bells\nin there{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "015_a",
+      "src": "Withdraw Bells.",
+      "dst": ""
+    },
+    {
+      "label": "015_b",
+      "src": "All done!",
+      "dst": ""
+    }
+  ]
+}

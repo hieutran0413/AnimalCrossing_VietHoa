@@ -1,0 +1,31 @@
+{
+  "archive": "TalkFtr_USen",
+  "file": "FTR_ATM.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Temporarily out of service\nfor maintenance.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e000000030002000000}Notice from the Bank of Nook{TAG:0e00000003000200ffff}\nThis ABD can only process deposits\nand withdrawals.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "You must be registered as a resident\nto use this service.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "This is a Bank of Nook ABD.",
+      "dst": ""
+    }
+  ]
+}

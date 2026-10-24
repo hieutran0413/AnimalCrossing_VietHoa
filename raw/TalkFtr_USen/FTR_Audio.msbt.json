@@ -1,0 +1,56 @@
+{
+  "archive": "TalkFtr_USen",
+  "file": "FTR_Audio.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Stop {TAG:0e0073000000020000cd}'s song,\n{TAG:0e007d00000002000100}, and\nregister a different song?",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "Register a new song.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Nah, it's fine.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "It's currently playing\n{TAG:0e007d00000002000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Nothing's playing.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "It seems someone else is selecting\na song{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "Someone put on\n{TAG:0e007d00000002000100}. Should\nI stop it so I can play another song?",
+      "dst": ""
+    },
+    {
+      "label": "005_a",
+      "src": "Change the song.",
+      "dst": ""
+    },
+    {
+      "label": "005_b",
+      "src": "Nah, it's fine.",
+      "dst": ""
+    }
+  ]
+}

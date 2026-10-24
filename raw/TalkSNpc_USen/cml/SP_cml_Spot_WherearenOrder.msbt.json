@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "cml/SP_cml_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}You will take care of everything,{TAG:0e000a0001000000} yes?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}This brings me happiness.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}I am finding either path acceptable in\nmy heart.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}What is the direction that\nyou recommend?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "I see,{TAG:0e000a0001000000} I see.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} If that is what you\nsuggest,{TAG:0e000a0001000000} then that is what it will\nbe.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I have decided on one floor.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "I see,{TAG:0e000a0001000000} I see.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} If that is what you\nsuggest,{TAG:0e000a0001000000} then that is what it will\nbe.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I have decided on two floors.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028002900040000cd0000}You are seeming to be very skilled\nas a professional.{TAG:0e000a00000002002800} I look forward to\nseeing your {TAG:0e0028000600040000cd0000}capable work.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028002500040000cd0000}If this is the place that you\nrecommend,{TAG:0e000a0002000000} then it is a good\nplace.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Probably.",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028002500040000cd0000}Again I am leaving everything in your\nhands.{TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000} I am not worrying about a\nsingle thing.",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "sza/SP_sza_0_common.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000_01",
+      "src": "{TAG:0e0028000200040002cd0000}Oh, {TAG:0e006e0001000000}!\nGood morning!",
+      "dst": ""
+    },
+    {
+      "label": "000_02",
+      "src": "{TAG:0e0028000200040002cd0000}Oh, {TAG:0e006e0001000000}!\nGood afternoon!",
+      "dst": ""
+    },
+    {
+      "label": "000_03",
+      "src": "{TAG:0e0028000200040002cd0000}Oh, {TAG:0e006e0001000000}!\nIt's great to see you!",
+      "dst": ""
+    },
+    {
+      "label": "000_04",
+      "src": "{TAG:0e0028000200040002cd0000}Oh, {TAG:0e006e0001000000}!\nGood evening!",
+      "dst": ""
+    },
+    {
+      "label": "000_05",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e0028000700040000cd0000}Happy New Year, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}I'm just so honored that you\nchose to spend even a tiny\nsliver of this special day with me.\n{TAG:0e0028000500040000cd0000}Let's{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}resolve to spend more time\ntogether in the year ahead!{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "000_06",
+      "src": "{TAG:0e0028000700040000cd0000}Happy New Birthday Year\nto you,{TAG:0e000a0001000000} {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e006e0000000000}{TAG:0e0028001f00040000cd0000}I was trying to be clever,\nbut that didn't quite work, did it?{TAG:0e000a0004000000}\n{TAG:0e0028000b00040000cd0000}Let me try that again{TAG:0e006e0000000000}\n{TAG:0e0028000700040000cd0000}Happy New Year, {TAG:0e006e0001000000},{TAG:0e000a0002000000}\n{TAG:0e0028001600040000cd0000}AND happy birthday!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}I feel so lucky to be spending a part\nof both these special days with you.{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}In fact,{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} why don't we resolve to\nspend even more time together in\nthe year ahead!",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028001600040000cd0000}And happy birthday!{TAG:0e000a0004000000}\n{TAG:0e0028002000040000cd0000}What? {TAG:0e000a0003000000}{TAG:0e0028003400040000cd0000}You didn't think I'd forget\nsuch a special occasion, did you?\n{TAG:0e0028000200040000cd0000}I've been hoping to run into you\nsince I woke up this morning!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Now then{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028002600040000cd0000}How can I help you today?",
+      "dst": ""
+    },
+    {
+      "label": "002_01_a",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island tune.",
+      "dst": ""
+    },
+    {
+      "label": "002_01_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island flag.",
+      "dst": ""
+    },
+    {
+      "label": "002_01_c",
+      "src": "{TAG:0e0028002900040000cd0000}Discuss a resident.",
+      "dst": ""
+    },
+    {
+      "label": "002_01_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good for now.",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028002600040000cd0000}How can I help you today?",
+      "dst": ""
+    },
+    {
+      "label": "002_02_a",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk island evals.",
+      "dst": ""
+    },
+    {
+      "label": "002_02_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island tune.",
+      "dst": ""
+    },
+    {
+      "label": "002_02_c",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island flag.",
+      "dst": ""
+    },
+    {
+      "label": "002_02_d",
+      "src": "{TAG:0e0028002900040000cd0000}Discuss a resident.",
+      "dst": ""
+    },
+    {
+      "label": "002_02_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good for now.",
+      "dst": ""
+    },
+    {
+      "label": "002_03",
+      "src": "{TAG:0e0028000200040000cd0000}Please don't hesitate to let me know\nif I can help with something!",
+      "dst": ""
+    },
+    {
+      "label": "002_03_a",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island tune.",
+      "dst": ""
+    },
+    {
+      "label": "002_03_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island flag.",
+      "dst": ""
+    },
+    {
+      "label": "002_03_c",
+      "src": "{TAG:0e0028002900040000cd0000}Discuss a resident.",
+      "dst": ""
+    },
+    {
+      "label": "002_03_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good for now.",
+      "dst": ""
+    },
+    {
+      "label": "002_04",
+      "src": "{TAG:0e0028000200040000cd0000}Please don't hesitate to let me know\nif I can help with something!",
+      "dst": ""
+    },
+    {
+      "label": "002_04_a",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk island evals.",
+      "dst": ""
+    },
+    {
+      "label": "002_04_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island tune.",
+      "dst": ""
+    },
+    {
+      "label": "002_04_c",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island flag.",
+      "dst": ""
+    },
+    {
+      "label": "002_04_d",
+      "src": "{TAG:0e0028002900040000cd0000}Discuss a resident.",
+      "dst": ""
+    },
+    {
+      "label": "002_04_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good for now.",
+      "dst": ""
+    },
+    {
+      "label": "002_05",
+      "src": "{TAG:0e0028002600040000cd0000}Can I help you with anything else?",
+      "dst": ""
+    },
+    {
+      "label": "002_05_a",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island tune.",
+      "dst": ""
+    },
+    {
+      "label": "002_05_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island flag.",
+      "dst": ""
+    },
+    {
+      "label": "002_05_c",
+      "src": "{TAG:0e0028002900040000cd0000}Discuss a resident.",
+      "dst": ""
+    },
+    {
+      "label": "002_05_d",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good for now.",
+      "dst": ""
+    },
+    {
+      "label": "002_06",
+      "src": "{TAG:0e0028002600040000cd0000}Can I help you with anything else?",
+      "dst": ""
+    },
+    {
+      "label": "002_06_a",
+      "src": "{TAG:0e0028002900040000cd0000}Let's talk island evals.",
+      "dst": ""
+    },
+    {
+      "label": "002_06_b",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island tune.",
+      "dst": ""
+    },
+    {
+      "label": "002_06_c",
+      "src": "{TAG:0e0028002900040000cd0000}Change the island flag.",
+      "dst": ""
+    },
+    {
+      "label": "002_06_d",
+      "src": "{TAG:0e0028002900040000cd0000}Discuss a resident.",
+      "dst": ""
+    },
+    {
+      "label": "002_06_e",
+      "src": "{TAG:0e0028002700040000cd0000}I'm good for now.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "Alright then.{TAG:0e000a0002000000} If there is anything\nI can assist you with in the future,{TAG:0e0028000200040000cd0000}\nplease don't hesitate to ask.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028002000040000cd0000}{TAG:0e006e0000000000}Oh! {TAG:0e000a0001000000}I almost forgot that there's\nsomething {TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff} would like to\ndiscuss with you.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}When you have a moment,{TAG:0e000a00000002001e00}\n{TAG:0e0028002500040000cd0000}please find him and ask,\n\"{TAG:0e000000030002000100}What should I do?{TAG:0e00000003000200ffff}\"{TAG:0e0028000200040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, did I hear that you needed to\nspeak with {TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}He's over\nat the island's {TAG:0e000000030002000100}hotel{TAG:0e00000003000200ffff} right now.{TAG:0e00000004000000}If it's something important,{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}it might\nbe best to go to the {TAG:0e000000030002000100}hotel at the pier\n{TAG:0e00000003000200ffff}and find him.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "I'm certain you've heard the current\n{TAG:0e006e0008000000} {TAG:0e000000030002000100}island tune{TAG:0e00000003000200ffff}!\nYou really can't miss it.\nIt plays in multiple locations across\nthe island, and it reminds us\nresidents of the time.\n{TAG:0e0028000200040000cd0000}I think the current anthem is a\nclassic, but there's always room\nfor change and improvement!\nYou don't have to be a musician to\ncompose a tune. So, if you have any\nideas for a new one, let me know!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "You'd like to compose a new tune\nfor {TAG:0e006e0008000000} right now?\n{TAG:0e0028000200040000cd0000}That's great news!\nI knew I could count on you,\nmaestro! Let's hear your\nlovely tune.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "Did you change your mind?{TAG:0e000a0004000000} Not a\nproblem. {TAG:0e0028000200040000cd0000}If there's anything else you\nneed, you can find me right here!",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028003200040000cd0000}Well, I do have a little musical\nknowledge{TAG:0e006e0000000000} {TAG:0e0028000200040000cd0000}Allow me to preview\nthe tune you created!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002000040000cd0000}This tune sounds very{TAG:0e006e0000000000}familiar.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Well, {TAG:0e0028000200040000cd0000}no sense fixing something that\nisn't broken! We'll keep it for now.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028000300040000cd0000}How inspiring! Your new island\ntune makes me so proud to call\n{TAG:0e006e0008000000} my home!\n{TAG:0e0028000700040000cd0000}Now then, we'll start using it right\naway! I hope you enjoy hearing it\nwhen you're out and about.",
+      "dst": ""
+    },
+    {
+      "label": "009_01",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh!{TAG:0e000a00000002002800} You want to compose a {TAG:0e0028000200040000cd0000}new\n{TAG:0e000000030002000100}island tune{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "009_01_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "009_01_b",
+      "src": "Have a suggestion?",
+      "dst": ""
+    },
+    {
+      "label": "009_01_c",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "009_02",
+      "src": "OK!{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} Give us a tune that captures the\nessence of {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "009_03",
+      "src": "{TAG:0e0028002600040000cd0000}You want to know what tune I'd\nsuggest?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Well, I do have one in mind.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} What do\nyou think of this?",
+      "dst": ""
+    },
+    {
+      "label": "009_04",
+      "src": "How about it?{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Would you like to use\nit as our new {TAG:0e000000030002000100}island tune{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "009_04_a",
+      "src": "Yes! It's great!",
+      "dst": ""
+    },
+    {
+      "label": "009_04_b",
+      "src": "Any other ideas?",
+      "dst": ""
+    },
+    {
+      "label": "009_04_c",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "009_05",
+      "src": "Hmm,{TAG:0e0028000600040000cd0000} what about this tune?",
+      "dst": ""
+    },
+    {
+      "label": "009_06",
+      "src": "{TAG:0e0028000600040000cd0000}What did you think of that one?",
+      "dst": ""
+    },
+    {
+      "label": "009_06_a",
+      "src": "Yes! It's great!",
+      "dst": ""
+    },
+    {
+      "label": "009_06_b",
+      "src": "Any other ideas?",
+      "dst": ""
+    },
+    {
+      "label": "009_06_c",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "009_07",
+      "src": "Um{TAG:0e006e0000000000} That was{TAG:0e0028003200040000cd0000} exactly the same as\nthe one I shared with you before.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}What do you think after hearing\nit again?",
+      "dst": ""
+    },
+    {
+      "label": "009_07_a",
+      "src": "Yes! It's great!",
+      "dst": ""
+    },
+    {
+      "label": "009_07_b",
+      "src": "Any other ideas?",
+      "dst": ""
+    },
+    {
+      "label": "009_07_c",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "009_08",
+      "src": "{TAG:0e0028000700040000cd0000}Alright!{TAG:0e000a00000002002800} I think we've got ourselves\na new {TAG:0e000000030002000100}island tune{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028002600040000cd0000}You want to change the flag in front\nof {TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}? And the one at\nthe {TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff} too? Fantastic!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Our flag is the physical embodiment\nof everything {TAG:0e006e0008000000}\nrepresents to folks on the island.\nIt's proudly displayed in front of\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} and outside\nthe {TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff}.\nI'll admit, the design is a little\ndated{TAG:0e006e0000000000} {TAG:0e0028002600040000cd0000}Do you happen to have\nsomething else in mind?",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000200040000cd0000}You'd like to submit a new design\nfor the flag? Great!{TAG:0e000a0004000000} {TAG:0e0028000000040000cd0000}Let's see\nwhat you came up with!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001d00040000cd0000}Oh my, {TAG:0e006e0001000000}!\nIt's perfect in every way!{TAG:0e00000004000000}It truly captures the essence\nof {TAG:0e006e0008000000}.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}From this point forward, your design\nwill be our new flag.{TAG:0e000a0004000000} Thank you for\nyour submission!",
+      "dst": ""
+    },
+    {
+      "label": "012_01",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0002000000}Oh!{TAG:0e000a00000002002800} You'd like to submit a {TAG:0e0028000200040000cd0000}new\ndesign for the {TAG:0e000000030002000100}flag{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "012_01_a",
+      "src": "Yes!",
+      "dst": ""
+    },
+    {
+      "label": "012_01_b",
+      "src": "Use the original one.",
+      "dst": ""
+    },
+    {
+      "label": "012_01_c",
+      "src": "Actually, never mind.",
+      "dst": ""
+    },
+    {
+      "label": "012_02",
+      "src": "{TAG:0e0028000200040000cd0000}Then can you please show me\nyour design?",
+      "dst": ""
+    },
+    {
+      "label": "012_03",
+      "src": "{TAG:0e0028002600040000cd0000}The original design?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Yes, we can use the design of the\n{TAG:0e000000030002000100}first flag{TAG:0e00000003000200ffff} we flew back when we built\n{TAG:0e0028000600040000cd0000}our Resident Services building.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Would you like me to pull down the\ncurrent design{TAG:0e0028002600040000cd0000} and go back to using\nthat {TAG:0e000000030002000100}first flag{TAG:0e00000003000200ffff}?",
+      "dst": ""
+    },
+    {
+      "label": "012_03_a",
+      "src": "Yes, use the first one!",
+      "dst": ""
+    },
+    {
+      "label": "012_03_b",
+      "src": "No, leave it as is.",
+      "dst": ""
+    },
+    {
+      "label": "012_04",
+      "src": "{TAG:0e0028000700040000cd0000}Alright, then I'll change the flag back\nto our original design.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you come up with a new flag\ndesign,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} please come by and share\nit with me!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000b00040000cd0000}What seems to be the problem,\n{TAG:0e006e0001000000}?{TAG:0e000a0002000000} Having\ntrouble with another resident?\n{TAG:0e0028002900040000cd0000}I believe communication is key to\nsolving any dispute.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} But, if you've\nalready tried talking with them{TAG:0e006e0000000000}\n{TAG:0e0028002800040000cd0000}I will certainly intervene!{TAG:0e0028002700040000cd0000}{TAG:0e000a0002000000} I have no\nproblem warning folks who use foul\nlanguage or dress inappropriately.\n{TAG:0e0028000200040000cd0000}I want this island to be a welcoming\nplace for all! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}So, {TAG:0e000a0003000000}{TAG:0e0028002600040000cd0000}do you still need\nmy help?",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "Yeah.",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0002000000}Is there a resident causing\nyou trouble?",
+      "dst": ""
+    },
+    {
+      "label": "014_a",
+      "src": "Yeah.",
+      "dst": ""
+    },
+    {
+      "label": "014_b",
+      "src": "Nope.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000c00040000cd0000}Phew!{TAG:0e000a0001000000} That's a relief.{TAG:0e000a0004000000}\n{TAG:0e0028002b00040000cd0000}{TAG:0e000000020002004b00}I don't like confrontation...{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028003900040000cd0000}Which resident has been\ntroubling you?{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028003900040000cd0000}What about {TAG:0e0073000100020000cd}'s\nbehavior is upsetting you?",
+      "dst": ""
+    },
+    {
+      "label": "017_a",
+      "src": "The way {TAG:0e003200110014000f0000cd04006800650006007300680065000000} talks.",
+      "dst": ""
+    },
+    {
+      "label": "017_b",
+      "src": "The way {TAG:0e003200110014000f0000cd04006800650006007300680065000000} dresses.",
+      "dst": ""
+    },
+    {
+      "label": "017_c",
+      "src": "It's fine. Never mind.",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028000c00040000cd0000}Oh my{TAG:0e006e0000000000} I'm sorry to hear that\n{TAG:0e0073000100020000cd} hasn't been\npolite when speaking with you.",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028001c00040000cd0000}Oh my{TAG:0e006e0000000000}{TAG:0e000a0002000000} I'm shocked to hear that\n{TAG:0e0073000100020000cd} has been\ndressing inappropriately lately.",
+      "dst": ""
+    },
+    {
+      "label": "019_01",
+      "src": "",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028002600040000cd0000}Would you like me to talk with\n{TAG:0e0073000100020000cd} and do what I\ncan to put a stop to this behavior?",
+      "dst": ""
+    },
+    {
+      "label": "020_a",
+      "src": "Yes, please!",
+      "dst": ""
+    },
+    {
+      "label": "020_b",
+      "src": "Nah, it's fine.",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028003400040000cd0000}If you're sure{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028003900040000cd0000}But remember that I\ntake it quite seriously when someone\nis breaking the rules.\n{TAG:0e0028000600040000cd0000}If it happens again, please let\nme know so I can have a talk\nwith that resident.",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028001b00040000cd0000}Say no more! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}I'll have a stern talk\nwith {TAG:0e0073000100020000cd} about\nappropriate language on the island.\n{TAG:0e0028003300040000cd0000}I've found that my cheery disposition\ncan be quite intimidating in\ncertain contexts.\n{TAG:0e0028000200040000cd0000}Please let me know if any other folks\nare giving you trouble!",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028001b00040000cd0000}Understood. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}I'll talk to\n{TAG:0e0073000100020000cd} about {TAG:0e0032000700100006006800690073000600680065007200} attire\nand make sure {TAG:0e00320007000e000400680065000600730068006500} changes clothes.\n{TAG:0e0028000200040000cd0000}Please let me know if any other folks\nare giving you trouble!",
+      "dst": ""
+    },
+    {
+      "label": "801",
+      "src": "Unfortunately, {TAG:0e0028000b00040000cd0000}I'm a bit overwhelmed\nat the moment, {TAG:0e006e0001000000}.{TAG:0e00000004000000}{TAG:0e0028001f00040000cd0000}That's the one drawback of being\nsuch a popular tourist destination!{TAG:0e00000004000000}{TAG:0e0028002300040000cd0000}Would you mind coming back later\nwhen things have slowed down a bit?",
+      "dst": ""
+    },
+    {
+      "label": "901",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e000a0001000000}Hello, hello, {TAG:0e006e0001000000}\nfrom the famous {TAG:0e006e0009000000}!",
+      "dst": ""
+    },
+    {
+      "label": "902",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "902_01",
+      "src": "{TAG:0e0028000300040000cd0000}Thank you for coming all this way{TAG:0e000a0001000000} to\nvisit our little slice of paradise\nhere on {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "902_02",
+      "src": "{TAG:0e0028000200040000cd0000}Welcome to the {TAG:0e006e0008000000}\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff} building!",
+      "dst": ""
+    },
+    {
+      "label": "902_03",
+      "src": "{TAG:0e0028000200040000cd0000}I believe I speak for all the residents\nof {TAG:0e006e0008000000} when I say,{TAG:0e000a0002000000}\n{TAG:0e0028000300040000cd0000}\"Welcome!\"",
+      "dst": ""
+    },
+    {
+      "label": "911",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "911_01",
+      "src": "{TAG:0e0028002200040000cd0000}I hope you're enjoying your visit\nto {TAG:0e006e0008000000}!",
+      "dst": ""
+    },
+    {
+      "label": "911_02",
+      "src": "{TAG:0e0028000500040000cd0000}If you're anything like me,{TAG:0e000a0002000000}\nyou might find that traveling\ncan be a bit exhausting!\n{TAG:0e0028000700040000cd0000}Feel free to rest here at {TAG:0e000000030002000100}Resident\nServices{TAG:0e00000003000200ffff} whenever you need a break.",
+      "dst": ""
+    },
+    {
+      "label": "911_03",
+      "src": "{TAG:0e0028000400040000cd0000}Meeting folks from other islands is\none of the best parts of my job.",
+      "dst": ""
+    },
+    {
+      "label": "1001",
+      "src": "{TAG:0e0028002000040000cd0000}Oh dear, are you on the hunt for\nornaments?{TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000} I might have a few left\nover from decorating{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028000600040000cd0000}Let me see!",
+      "dst": ""
+    },
+    {
+      "label": "1002",
+      "src": "{TAG:0e0028000700040000cd0000}Thanks for waiting!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} {TAG:0e0028002500040000cd0000}I found a few\nextras, so I hope you can make\ngood use of them.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}It's so nice to see you helping out\nwith the Toy Day festivities{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}you're\na real {TAG:0e006e0008000000} role model!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}I hope those ornaments can help in\nsome small way. {TAG:0e000a0002000000}Good luck, and keep\nup the great work! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Happy holidays!",
+      "dst": ""
+    },
+    {
+      "label": "1003",
+      "src": "{TAG:0e0028002000040000cd0000}Oh dear, are you on the hunt for\nornaments?{TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000} I might have a few left\nover{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}but you don't have any room!{TAG:0e00000004000000}{TAG:0e0028001f00040000cd0000}I always carry around too much stuff\ntoo. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}But I try to remember to leave\nspace for when opportunity knocks.",
+      "dst": ""
+    }
+  ]
+}

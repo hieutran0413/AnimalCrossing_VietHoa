@@ -1,0 +1,136 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Quest/HA_Quest_TreasureHunt_End.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001b00040000cd0000}You found it!{TAG:0e000a0002000000} Nice work,\n{TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Hand it over so I can bend it\nopen for you, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001600040000cd0000}That was quick!{TAG:0e000a0002000000} I knew it'd be easy\nfor you, {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I can muscle it open for you.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Hand it here, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001d00040000cd0000}You found it?!{TAG:0e000a00000002002800} Guess I have\nsome competition!{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I can bend it open for you if you\nwant.{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}Give it to me, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}Ready to see what's inside?",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000d00040000cd0000}Let's see what you found.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002500040000cd0000}Open, says me.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000300040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}!{TAG:0e00000004000000}Congrats, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028001600040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}!{TAG:0e00000004000000}Congratulations, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028001400040000cd0000}{TAG:0e00320003000000}{TAG:0e00320002000000}{TAG:0e007d00040002000000}!\n{TAG:0e000a0002000000}Check THAT out!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh? Are you sure?{TAG:0e000a00000002002800} {TAG:0e0028000f00040000cd0000}C'mon! Don't\nplay with me, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028000200040000cd0000}OK, I'll just{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028002600040000cd0000}Wait, what. No?",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002600040000cd0000}Those don't open easy, eh?{TAG:0e000a0002000000} Lucky for\nyou, these glorious muscles aren't\njust for show.{TAG:0e000a00000002002800} {TAG:0e0028003500040000cd0000}Hand it over.",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028002500040000cd0000}Way to go, {TAG:0e006e0003000000}!{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}That\nwas a blast! I can't wait for\nnext time, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000700040000cd0000}You won fair and square. {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}I can't\nwait for a rematch, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028003700040000cd0000}That was fun, {TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028001500040000cd0000}We should do it again!",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002000040000cd0000}And there's the buzzer. {TAG:0e000a00000002002800}{TAG:0e0028001200040000cd0000}Too bad!{TAG:0e000a0002000000}\nI really thought you had it.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Come back and try again\nanytime, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002000040000cd0000}Ding, ding! {TAG:0e000a00000002002800}{TAG:0e0028003500040000cd0000}The round goes to\nme, {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Let me know when you're ready\nfor a rematch, {TAG:0e006e0005000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028001200040000cd0000}Time's up, {TAG:0e006e0003000000}! {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}That\nwas a close one.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Great hustle though!{TAG:0e000a0002000000} Go hit the\nshowers, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "300",
+      "src": "{TAG:0e0028003600040000cd0000}That's game!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Nice try, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You really had me on the ropes for a\nsecond there.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} That was a lot of fun!",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028002100040000cd0000}Time's up, {TAG:0e006e0003000000}!{TAG:0e000a0002000000}\nSo close!{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}If you ever want a rematch, you know\nwhere to find me, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000} You were still looking?{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}I kinda got tired of waiting, so\nI started doing push-ups.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Better luck next time, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh, you found it! {TAG:0e000a0002000000}Good for you!{TAG:0e000a00000002002800}{TAG:0e0028003800040000cd0000} But\nthe buzzer already went off, so I win.{TAG:0e000a0002000000}\nI can't let you keep that.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e0028002500040000cd0000}But hey, it's all practice for next\ntime.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Get that search time down and\nyou've got this, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "501",
+      "src": "{TAG:0e0028001c00040000cd0000}What?!{TAG:0e000a0002000000} You found it?{TAG:0e000a0003000000} {TAG:0e0028001f00040000cd0000}Dang!{TAG:0e000a0002000000} Figures\nyou'd lock down a win just under the\nbuzzer. You're too good.{TAG:0e000a00000002001e00}\n{TAG:0e0028000000040000cd0000}OK, hand me the treasure. {TAG:0e000a0001000000}I'll use\nmy huge muscles to open it for you!{TAG:0e000a0002000000}\nJust stand clear of the shockwave{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "502",
+      "src": "{TAG:0e0028001400040000cd0000}Oooh! So close, {TAG:0e006e0003000000}!{TAG:0e000a0003000000}\n{TAG:0e0028002500040000cd0000}That means I win this round!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}That one really came down to the\nbuzzer!{TAG:0e000a0002000000} So brutal.{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} OK, I'll take that\ntreasure back now.",
+      "dst": ""
+    }
+  ]
+}

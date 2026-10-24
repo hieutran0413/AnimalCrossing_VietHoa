@@ -1,0 +1,26 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G3_Ot/Greet/OT_Greet_House_H.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002400040000cd0000}It seems I'm quite popular today.{TAG:0e000a0002000000}\n{TAG:0e00320003000000}{TAG:0e0073000100020000cd}{TAG:0e0028001500040000cd0000} came to pay me\na visit too, {TAG:0e006e0006000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002500040000cd0000}It looks like I need to step up my\nhosting game.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}{TAG:0e00320003000000}{TAG:0e0073000100020000cd}\nstopped by too, {TAG:0e006e0006000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}I'm so pleased you dropped by.{TAG:0e000a0003000000}\n{TAG:0e0028002200040000cd0000}Another friend is here today\ntoo, {TAG:0e006e0006000000}!{TAG:0e000a000f0002000001}",
+      "dst": ""
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "rco/SP_rco_81_WherearenIntroduction.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000600040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} You're here!",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff},{TAG:0e000a0002000000} allow me to introduce you\nto {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000200040000cd0000}Oh, hello!{TAG:0e000a0002000000} I'm{TAG:0e000000030002000300} Lottie{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028003700040000cd0000}I know you had me at your hotel\nbefore, but{TAG:0e006e0000000000}{TAG:0e000a0001000000}just in case,{TAG:0e000a0001000000} I'd like to\nintroduce myself again.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I'm {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002500040000cd0000}I used to work with {TAG:0e000000030002000300}Mr.{TAG:0e00000003000200ffff} {TAG:0e000000030002000300}Nook {TAG:0e00000003000200ffff}a long\ntime ago. {TAG:0e000a0002000000}Before this big island\nventure he started!",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002500040000cd0000}Yes, yes{TAG:0e006e0000000000}she's quite talented.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}{TAG:0e000000030002000300}Lottie {TAG:0e00000003000200ffff}can handle anything from\ninterior design to building layouts.{TAG:0e0028000100040003cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002900040000cd0000}And now she runs her very own\nvacation-home company!{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028003200040000cd0000}Well,{TAG:0e000a0001000000} I did have a very good teacher.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002500040000cd0000}It's really coming along though.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}We just got our new office set up,{TAG:0e000a0002000000}\nso we're finally ready to start taking\norders for custom vacation homes.",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028000000040000cd0000}Right now we need another team\nmember—a go-getter with vision\nand insight into our clients' needs.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}When I told {TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff} what I was\nlooking for, he said he knew exactly\nwho to ask.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}And here we are!",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "In other words{TAG:0e006e0000000000}{TAG:0e0028000700040000cd0000}she needs your\nhelp, {TAG:0e006e0001000000}!{TAG:0e0028000600040003cd0000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}When she came to me, you were\nthe first one I thought of.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}After all, you've done such a lovely\njob with your own home. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Surely you\ncould do the same for others!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001200040000cd0000}I'll leave it to you and {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}, of\ncourse, but my instinct has rarely\nsteered me wrong.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} Yes, yes!",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028003600040000cd0000}{TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff} is quite a reference!{TAG:0e000a0002000000} If you\nwant to join us,{TAG:0e000a0001000000} I won't say no!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}We're close by, so your commute\nwould be a breeze,{TAG:0e000a0001000000} and I offer a\ncompetitive salary.\n{TAG:0e0028002600040000cd0000}What do you think? {TAG:0e000a0002000000}Are you\ninterested, {TAG:0e006e0001000000}?",
+      "dst": ""
+    },
+    {
+      "label": "013_a",
+      "src": "{TAG:0e0028002500040000cd0000}I'll do it!",
+      "dst": ""
+    },
+    {
+      "label": "013_b",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000600040000cd0000}We could do a trial period, if you like.{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}We'd love your help, and I know the\nothers would enjoy meeting you!",
+      "dst": ""
+    },
+    {
+      "label": "014_a",
+      "src": "{TAG:0e0028002500040000cd0000}I'll do it!",
+      "dst": ""
+    },
+    {
+      "label": "014_b",
+      "src": "{TAG:0e0028002500040000cd0000}If you insist...",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028000600040000cd0000}I think designing vacation homes\nwould be an excellent opportunity\nfor you, {TAG:0e006e0001000000}.",
+      "dst": ""
+    },
+    {
+      "label": "015_a",
+      "src": "{TAG:0e0028002500040000cd0000}I'll do it!",
+      "dst": ""
+    },
+    {
+      "label": "015_b",
+      "src": "I'm not sure...",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028001500040000cd0000}Fantastic!{TAG:0e000a0002000000} That's wonderful!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'll need to get a few things ready\nbefore you join our team, so I'll go\non ahead.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I'll see you there!",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028000200040000cd0000}You certainly made her day, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}This {TAG:0e000000030002000100}airport{TAG:0e00000003000200ffff} has a flight standing by\nfor whenever you're ready to meet\nup with {TAG:0e000000030002000300}Lottie{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Just tell the staff at the front desk,{TAG:0e000a0001000000}\n\"{TAG:0e000000030002000100}I want to go to work.{TAG:0e00000003000200ffff}\"",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "Well then, I'll leave you be.{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}Take care, {TAG:0e006e0001000000}!",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "{TAG:0e0028002900040000cd0000}By the way,{TAG:0e000a0001000000} as you might have heard\non today's broadcast, I'm offering a\nnew workshop on {TAG:0e000000030002000100}customization{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}It's just a hunch,{TAG:0e000a0002000000} but I believe\ncustomization could be very\nimportant to your work.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'll be teaching the workshop in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Why not take\npart before you take off, hm?",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028002900040000cd0000}By the way,{TAG:0e000a0001000000} you haven't been to my\nworkshop on {TAG:0e000000030002000100}customization{TAG:0e00000003000200ffff} yet.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}It's just a hunch,{TAG:0e000a0002000000} but I believe\ncustomization could be very\nimportant to your work.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm teaching the workshop in\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Why not take\npart before you take off, hm?",
+      "dst": ""
+    },
+    {
+      "label": "028",
+      "src": "{TAG:0e0028002900040000cd0000}By the way,{TAG:0e000a0001000000} you haven't finished my\nworkshop on {TAG:0e000000030002000100}customization{TAG:0e00000003000200ffff} yet.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}It's just a hunch,{TAG:0e000a0002000000} but I believe\ncustomization could be very\nimportant to your work.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Come by {TAG:0e000000030002000100}Resident Services {TAG:0e00000003000200ffff}when\nyou're ready to wrap up that\nworkshop, hm?",
+      "dst": ""
+    }
+  ]
+}

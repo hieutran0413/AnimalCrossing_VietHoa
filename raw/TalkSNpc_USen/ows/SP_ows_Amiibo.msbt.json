@@ -1,0 +1,36 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "ows/SP_ows_Amiibo.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Hello, {TAG:0e000a0002000000}{TAG:0e006e000a000000} speaking.{TAG:0e000a00000002003c00}\n{TAG:0e0028002500040000cd0000}Oh, yes,{TAG:0e000a0002000000} {TAG:0e006e0001000000}, hello!{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Can I help you with something?",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, a visit to the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}?!{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}That sounds delightful! I so love\nsleeping under the sun{TAG:0e006e0000000000}\nSadly though,{TAG:0e000a0002000000} I'm quite busy with\nmy research, {TAG:0e000a0002000000}and I won't be able\nto go, {TAG:0e006e0001000000}.\n{TAG:0e0028000b00040000cd0000}I'm so sorry I can't make it!{TAG:0e000a00000002002800} But\nthanks awfully for inviting me.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "Hello, {TAG:0e000000030002000300}Celeste {TAG:0e00000003000200ffff}speaking. {TAG:0e000a0001000000}{TAG:0e0028002600040000cd0000}What can I\ndo for you?{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}A vacation home?! {TAG:0e000a0001000000}For me?{TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000} As lovely\nas that sounds, I know nothing of\narchitecture or decor.\n{TAG:0e0028002000040000cd0000}You'll arrange everything?{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} In that\ncase, how can I refuse?",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028000600040000cd0000}Hootie-toot!{TAG:0e000a0002000000} {TAG:0e000000030002000300}Celeste{TAG:0e00000003000200ffff} here.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}How can I help you?{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}What?{TAG:0e000a0002000000} A hotel?{TAG:0e000a0002000000} A VIP room?{TAG:0e000a0002000000}\nDesigned for me?!{TAG:0e000a00000002002800}{TAG:0e0028000400040000cd0000} Now that's a\nbrilliant idea!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Of course I'll gladly accept.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} I'll zip\nover now!",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e0028000600040000cd0000}Hootie-toot!{TAG:0e000a0002000000} {TAG:0e000000030002000300}Celeste{TAG:0e00000003000200ffff} here.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}How can I help you?{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}What?{TAG:0e000a0002000000} A hotel?{TAG:0e000a0002000000} A VIP room?{TAG:0e000a0002000000}\n{TAG:0e0028001a00040000cd0000}Designed for me?!{TAG:0e000a0004000000}{TAG:0e0028001300040000cd0000} Oh, but{TAG:0e006e0000000000}I'm so\nsorry. I can't accept that right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I've got some serious stargazing in\nmy near future, so I don't think I can\nsqueeze in any vacation time.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I wish I could take you up on your\noffer.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} Thank you for thinking of me.",
+      "dst": ""
+    }
+  ]
+}

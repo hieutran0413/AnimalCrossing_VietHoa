@@ -1,0 +1,446 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "G1_Fu/OneRoom/FU_Facility_Hospital.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000d00040000cd0000}According to this, the next patient\nis{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} I need to be careful I don't bring\nanyone in out of order, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "001_02",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028000b00040000cd0000}Sure are a lot of patients today{TAG:0e006e0000000000}\n{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}I wonder if there's a seasonal reason\nfor it, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "001_03",
+      "src": "{TAG:0e0028000d00040000cd0000}Life sure is complicated sometimes,\nhuh?{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Like, how great would it be if\nnobody ever got sick again?\n{TAG:0e0028000c00040000cd0000}But then, if my purpose in life is to\nhelp sick folks, what would I do?",
+      "dst": ""
+    },
+    {
+      "label": "001_04",
+      "src": "{TAG:0e0028003100040000cd0000}I wonder how I could make it more\npleasant for patients to wait their\nturn{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000} All I'd need is a book, myself.",
+      "dst": ""
+    },
+    {
+      "label": "001_05",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028000200040000cd0000}Please wait in the waiting room until\nyour name is called.{TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000} You won't hear\nit if you head outside, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028000600040000cd0000}Someone turned a handkerchief into\nour lost and found.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Let me know\nif you've lost yours!",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028001300040000cd0000}I can't make out the writing on this\nform{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003100040000cd0000} Probably best to check with\nthe patient rather than guess{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "002_03",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028002900040000cd0000}Patients are seen in the order they\narrive,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} but let me know if there's\nan emergency.",
+      "dst": ""
+    },
+    {
+      "label": "002_04",
+      "src": "{TAG:0e0028003800040000cd0000}OK, so the next patient up is{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Wait—is this right?",
+      "dst": ""
+    },
+    {
+      "label": "002_05",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028000700040000cd0000}This is the reception counter.{TAG:0e000a00000002003200}{TAG:0e0028000600040000cd0000} Check\nin here if you haven't yet.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028000600040000cd0000}We're here when you need us, taking\nin patients 24 hours a day at\n{TAG:0e0028002800040000cd0000}{TAG:0e0096000300020000cd}!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}I think I still have a little while before\nI'm called up, so it's probably fine to\nlose myself in a book for a bit{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "101_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003700040000cd0000}I haven't needed to come here too\noften, so this is all a little new to me.",
+      "dst": ""
+    },
+    {
+      "label": "101_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000d00040000cd0000}I should be up pretty soon, but\nemergencies take priority.",
+      "dst": ""
+    },
+    {
+      "label": "101_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002500040000cd0000}I think I'll be called up soon, so I'd\nbetter stay close by, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "101_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000e00040000cd0000}Hospitals make me a little nervous.\nI just can't help it, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "102_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000b00040000cd0000}Some folks here look like they're\nhaving a rough time, {TAG:0e006e0006000000}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e0028002500040000cd0000}I've been there myself, so I can\nrelate to how they feel.",
+      "dst": ""
+    },
+    {
+      "label": "102_02",
+      "src": "{TAG:0e0028000c00040000cd0000}Ohh{TAG:0e006e0000000000} Waiting for test results can\nbe so nerve-wracking, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}I think I'm doing much better after\nmy last visit.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If you aren't feeling well, you really\nshould stop in sooner rather than\nlater, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "102_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}I feel a lot better than I did during\nmy last examination.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} I hope I stay on\nthis course, {TAG:0e006e0006000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "102_05",
+      "src": "{TAG:0e0028002500040000cd0000}I hope they put me on bed rest.{TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000} I'd\nlove a reason to knock out that pile\nof books on my nightstand.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "103_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003200040000cd0000}Waiting isn't so hard when you have\na good book to pass the time.",
+      "dst": ""
+    },
+    {
+      "label": "103_02",
+      "src": "I thought I'd read something with a\nmedical theme to pass the time.{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}\nAll it's done is make me anxious.",
+      "dst": ""
+    },
+    {
+      "label": "103_03",
+      "src": "{TAG:0e0028000500040000cd0000}I'm almost done with this one{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e0028001f00040000cd0000}I should have brought a backup\nbook, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "103_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002000040000cd0000}It's easy to lose track of time when\nyour head is in a book{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} I haven't\nbeen called yet, have I?",
+      "dst": ""
+    },
+    {
+      "label": "103_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}Never think you've brought enough\nto read at the doctor's office. {TAG:0e000a0002000000}You'll\nalways wait longer than you expect.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "104_01",
+      "src": "{TAG:0e0028000b00040000cd0000}I've had a splitting headache ever\nsince I woke up.{TAG:0e000a0002000000}{TAG:0e0028000e00040000cd0000} Ugh, I hope I can\nget in soon.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_02",
+      "src": "{TAG:0e0028000c00040000cd0000}Ugh, I don't feel too well at all{TAG:0e006e0000000000}\n{TAG:0e000a00000002002800}{TAG:0e0028002b00040000cd0000}I hope this doesn't last too much\nlonger, {TAG:0e006e0006000000}.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_03",
+      "src": "{TAG:0e0028000e00040000cd0000}I'm feeling a little dizzy{TAG:0e006e0000000000} Maybe I\nshould have made more of an effort\nto hydrate, {TAG:0e006e0006000000}.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_04",
+      "src": "{TAG:0e0028000e00040000cd0000}I have a splitting headache, and I'm\nso exhausted.{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000} I hope all it takes to\nget better is a good night's rest.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "104_05",
+      "src": "{TAG:0e0028000e00040000cd0000}Ugh, is it my turn yet?{TAG:0e000a00000002002800} I feel a bit\nlight-headed, {TAG:0e006e0006000000}.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000700040000cd0000}This busy waiting room must mean\nthat folks trust the care you can\nget at {TAG:0e0096000300020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028002400040000cd0000}Is there anything you'd like me to\nlook at, {TAG:0e0073000100020000cd}?",
+      "dst": ""
+    },
+    {
+      "label": "201_02",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028003a00040000cd0000}You shouldn't push yourself during\ntimes like these, {TAG:0e006e0006000000}.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Go\nget some rest, {TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "201_03",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028000d00040000cd0000}If you're worried, it wouldn't hurt to\nrun some tests, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201_04",
+      "src": "{TAG:0e001400030002000ecd}If there's anything bothering you,\n{TAG:0e000a0001000000}even if it's something very minor,{TAG:0e000a0002000000}\n{TAG:0e0028002400040000cd0000}I want to know, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "201_05",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028000700040000cd0000}Having an appetite is a good sign.\n{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000}Eat a nutritious meal, and get a\ngood night's rest, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028002400040000cd0000}Got any questions for me? Go ahead\nand ask me anything you want,\n{TAG:0e0073000100020000cd}!{TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000} Really quiz me.",
+      "dst": ""
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e001400030002000ecd}{TAG:0e0028003900040000cd0000}You won't have to see me again if\nyour condition remains stable.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} That's\ngood news, {TAG:0e0073000100020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "202_03",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028000d00040000cd0000}Your blood pressure isn't too high.\n{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}In fact, it's perfectly normal.",
+      "dst": ""
+    },
+    {
+      "label": "202_04",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028002000040000cd0000}When did you last drink some water?\n{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Be sure to hydrate even if you're just\nrelaxing at home, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "202_05",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028002500040000cd0000}I'm recommending you avoid any\nstrenuous activity for the time\nbeing, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002500040000cd0000}I know it can be stressful coming\nto {TAG:0e0096000300020000cd}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well, no need to be nervous, really.\n{TAG:0e000a00000002002800}{TAG:0e0028002b00040000cd0000}{TAG:0e000000020002004b00}Especially since that'll just make me nervous.{TAG:0e000000020002006400}",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "205_01",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028000d00040000cd0000}Your blood pressure isn't too high.\n{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}In fact, it's perfectly normal.",
+      "dst": ""
+    },
+    {
+      "label": "205_02",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028002000040000cd0000}When did you last drink some water?\n{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Be sure to hydrate even if you're just\nrelaxing at home, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "205_03",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028002500040000cd0000}I'm recommending you avoid any\nstrenuous activity for the time\nbeing, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "301_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000500040000cd0000}The doctor seems pretty competent,\nso I bet I'll be fine, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "301_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000e00040000cd0000}I feel a little dizzy{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001200040000cd0000} I can't even tell\nif I'm walking straight right now.",
+      "dst": ""
+    },
+    {
+      "label": "301_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000c00040000cd0000}Whew{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Seeing the doctor makes\nme feel a little better, {TAG:0e006e0006000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "301_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000f00040000cd0000}Some treatments are way scarier\nthan others.{TAG:0e000a0002000000}{TAG:0e0028000e00040000cd0000} But if I want to get\nbetter, I need to get over my fears.",
+      "dst": ""
+    },
+    {
+      "label": "301_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000b00040000cd0000}I hope this exam will tell me why I've\nbeen so sore lately, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "302",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "302_01",
+      "src": "{TAG:0e0028000e00040000cd0000}My shoulder's been giving me some\ntrouble lately, {TAG:0e006e0006000000}.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_02",
+      "src": "{TAG:0e0028000f00040000cd0000}Give it to me straight, Doc. I can take\nit! Tell it like it is.{TAG:0e000a0002000000}{TAG:0e0028000e00040000cd0000} I can handle any\nnews you've got, {TAG:0e006e0006000000}!{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_03",
+      "src": "{TAG:0e0028003a00040000cd0000}I feel like I'm carrying a weight on my\nback from my shoulders down.{TAG:0e000a00000002002800}{TAG:0e0028000e00040000cd0000} When\ndo you think I may get better?{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_04",
+      "src": "{TAG:0e0028000e00040000cd0000}I've got a splitting headache.{TAG:0e000a00000002003200}{TAG:0e0028002b00040000cd0000} I'm\nstarting to worry there's something\nserious going on.{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "302_05",
+      "src": "{TAG:0e0028000d00040000cd0000}How can I get better right away?\n{TAG:0e000a0002000000}{TAG:0e0028003100040000cd0000}Maybe I can join an experimental\ntrial, {TAG:0e006e0006000000}{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "303",
+      "src": "{TAG:0e0014000300020006cd}{TAG:0e0028003800040000cd0000}I can't help but be nervous, despite\nhow nice everyone says the doctors\nare at {TAG:0e0096000300020000cd}.",
+      "dst": ""
+    },
+    {
+      "label": "401",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "401_01",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}I was going through a bit of a rough\npatch up until recently.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} But I feel\npretty good today, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "401_02",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000c00040000cd0000}I hope I'm discharged soon{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} I really\nneed to get home so I can start on\nall my laundry.",
+      "dst": ""
+    },
+    {
+      "label": "401_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003700040000cd0000}I start to get hungry when I'm feeling\nbetter.{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} I wonder when our next meal\nwill be, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "401_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028000600040000cd0000}I'm not feeling so weighed down\ntoday.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} I wonder if that means my\ntreatment is working, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "401_05",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028003800040000cd0000}I've been feeling kind of bored{TAG:0e006e0000000000} I\nalready read all the books I brought\nwith me, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "402",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_01",
+      "src": "Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} This rare book{TAG:0e006e0000000000} It feels\nlike a dream{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_02",
+      "src": "Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Thank you{TAG:0e006e0000000000}{TAG:0e000a0002000000} You do the\nsame{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_03",
+      "src": "Wow{TAG:0e006e0000000000} What a lovely field of flowers.{TAG:0e000a0002000000}\nZzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_04",
+      "src": "I've always wanted to fly{TAG:0e006e0000000000} Look at\nme goooo{TAG:0e006e0000000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "402_05",
+      "src": "Bet I can drink{TAG:0e006e0000000000}all this {TAG:0e0087000100020000cd}\nin one go{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000} Zzz{TAG:0e006e0000000000}{TAG:0e000a0002000000}",
+      "dst": ""
+    },
+    {
+      "label": "403",
+      "src": "{TAG:0e003c0014000000}",
+      "dst": ""
+    },
+    {
+      "label": "403_01",
+      "src": "It's hard to fall asleep when I'm\nlying down all day as it is{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "403_02",
+      "src": "If I knew I'd be lying here all day,\nI would have brought the book I'm\nreading with me{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "403_03",
+      "src": "Hmmm{TAG:0e006e0000000000} What's the first thing I\nshould cook when I'm discharged{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "403_04",
+      "src": "{TAG:0e00320003000000}{TAG:0e0087000700020000cd}{TAG:0e006e0000000000}\n{TAG:0e00320003000000}{TAG:0e0087000700020001cd}{TAG:0e006e0000000000}{TAG:0e00000004000000}All I can think about is desserts{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "403_05",
+      "src": "When I think about how dusty my\nhome must be getting while I'm in\nhere{TAG:0e006e0000000000}{TAG:0e000a0002000000} Ugh, I can't sleep!",
+      "dst": ""
+    },
+    {
+      "label": "404",
+      "src": "{TAG:0e0028000c00040000cd0000}I don't know where I'd be right now\nif I wasn't able to get treatment here\nat {TAG:0e0096000300020000cd}.",
+      "dst": ""
+    }
+  ]
+}

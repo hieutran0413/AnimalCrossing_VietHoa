@@ -1,0 +1,56 @@
+{
+  "archive": "TalkSNpc_USen",
+  "file": "ttl/SP_ttl_Spot_WherearenOrder.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "002",
+      "src": "{TAG:0e0028003600040000cd0000}Yepper!{TAG:0e000a0002000000} Just get me a place I can\nhang my shell for a good, long while,\nand I'll be happy.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028000d00040000cd0000}Well now{TAG:0e006e0000000000}{TAG:0e000a0002000000} I wonder which would be\nbest for an old tortoise like me.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} What\ndo you recommend, sprout?",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "A one-level home.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "A big two-level home.",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028001400040000cd0000}I see!{TAG:0e000a00000002003200} Then let's go with one floor.",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001400040000cd0000}I see!{TAG:0e000a00000002003200} Then let's go with two floors.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028002200040000cd0000}Thanks for taking this on, sprout.",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "{TAG:0e0028002500040000cd0000}This place is pretty as a picture.{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}I couldn't have picked better myself!",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "{TAG:0e0028001400040000cd0000}Whew!{TAG:0e000a0002000000} I was hoping you'd say that.",
+      "dst": ""
+    }
+  ]
+}

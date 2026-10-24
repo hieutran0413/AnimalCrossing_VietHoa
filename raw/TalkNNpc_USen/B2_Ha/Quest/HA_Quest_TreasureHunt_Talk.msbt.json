@@ -1,0 +1,41 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B2_Ha/Quest/HA_Quest_TreasureHunt_Talk.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "100",
+      "src": "{TAG:0e0028003700040000cd0000}Yo! I'm working my treasure-\nhunting muscles right now.{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}\nLet's chat later, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028001a00040000cd0000}Hey! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}I'm in the middle of a\ntreasure hunt right now.{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Gimme\na holler later, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002700040000cd0000}I'm in a serious treasure hunt right\nnow. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Can we chat later?",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028001500040000cd0000}Flex those finding muscles! It's\ngotta be buried around here\nsomewhere, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028000200040000cd0000}This treasure hunt is almost as\ntough as I am{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000} But don't give up,\n{TAG:0e006e0005000000}! {TAG:0e000a0002000000}I did say \"almost!\"",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028002500040000cd0000}Here's a hint—it's buried somewhere\non {TAG:0e006e0008000000}.{TAG:0e000a00000002002800} {TAG:0e0028001400040000cd0000}Hope that\nhelps! {TAG:0e000a0002000000}Good luck, {TAG:0e006e0005000000}!",
+      "dst": ""
+    }
+  ]
+}

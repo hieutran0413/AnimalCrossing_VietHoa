@@ -1,0 +1,311 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/Quest/BO_Quest_LostProperty_Begin.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "001",
+      "src": "Hey, {TAG:0e006e0003000000}, {TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}have you\nseen my shopping bag lying around?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I can't find mine, I'm afraid I've lost\nhim!{TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000}{TAG:0e000a0002000000} Oh man. He's the only one I\ntrust to hold my snacks!",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e0028000000040000cd0000}I'll help you find...him.",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "I'm busy. Sorry.",
+      "dst": ""
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000b00040000cd0000}I've lost the bag I use{TAG:0e000a0002000000} when\nI go shopping!{TAG:0e00000004000000}He's a pretty nice bag. Has a great\nsense of humor{TAG:0e006e0000000000}{TAG:0e000a0002000000} Man, I gotta find him. {TAG:0e000a0002000000}{TAG:0e0028001000040000cd0000}{TAG:0e000a0002000000}His shopping jokes are the best!",
+      "dst": ""
+    },
+    {
+      "label": "002_a",
+      "src": "{TAG:0e0028000000040000cd0000}I'll help you find...him.",
+      "dst": ""
+    },
+    {
+      "label": "002_b",
+      "src": "{TAG:0e0028000000040000cd0000}That's rough.",
+      "dst": ""
+    },
+    {
+      "label": "003",
+      "src": "{TAG:0e0028001300040000cd0000}I've lost my bag full of treasure!{TAG:0e000a0002000000}\nThat bag's a cool dude, and I'm\nworried about him!{TAG:0e00000004000000}{TAG:0e0028001c00040000cd0000}{TAG:0e000a0002000000}If somebody finds the secret\ntreasure he's holding{TAG:0e006e0000000000} {TAG:0e000a0002000000}Oh man!{TAG:0e0028000f00040000cd0000}{TAG:0e000a0002000000}\nI GOTTA FIND HIM FIRST!{TAG:0e000a0000000200a000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "003_a",
+      "src": "{TAG:0e0028000000040000cd0000}I'll help you find...him.",
+      "dst": ""
+    },
+    {
+      "label": "003_b",
+      "src": "{TAG:0e0028000000040000cd0000}Oh no!",
+      "dst": ""
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028000d00040000cd0000}Man, I've lost the bag I keep one\nof my treasures in.{TAG:0e000a0003000000} {TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}And he's the\nbest, most loyal bag ever.{TAG:0e00000004000000}I tore apart my house! I asked the\nbugs in the floor if they know where he is, {TAG:0e000a0002000000}but nobody's seen him in days!{TAG:0e000a00000002003c00}\n{TAG:0e0028001d00040000cd0000}Do you think maybe he got\nlost outside?!",
+      "dst": ""
+    },
+    {
+      "label": "004_a",
+      "src": "{TAG:0e0028000000040000cd0000}I'll help you find...him.",
+      "dst": ""
+    },
+    {
+      "label": "004_b",
+      "src": "{TAG:0e0028000000040000cd0000}That's a shame, man.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002600040000cd0000}I was gonna brush the crumbs off\nof my favorite picture book and\nenjoy some light reading{TAG:0e006e0000000000}{TAG:0e000a0002000000}\nBut I can't find it! {TAG:0e0028003800040000cd0000}{TAG:0e000a0002000000}Man, where'd\nit go?!",
+      "dst": ""
+    },
+    {
+      "label": "006_a",
+      "src": "{TAG:0e0028000000040000cd0000}I can help find it.",
+      "dst": ""
+    },
+    {
+      "label": "006_b",
+      "src": "{TAG:0e0028000000040000cd0000}I'm sure it'll turn up.",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000d00040000cd0000}Man, my favorite picture book\nis missing. {TAG:0e000a0002000000}I'm starting to\nget worried!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I checked all my favorite hide-and-\nseek spots. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}Is my book better at\nhide-and-seek than I am?!",
+      "dst": ""
+    },
+    {
+      "label": "007_a",
+      "src": "Let's look together.",
+      "dst": ""
+    },
+    {
+      "label": "007_b",
+      "src": "{TAG:0e0028000000040000cd0000}It's gotta be around.",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002700040000cd0000}Man, I lost my diary!{TAG:0e000a0004000000} {TAG:0e0028000000040000cd0000}The pages are\nmostly blank, {TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}but I REALLY dig the\nway it smells!",
+      "dst": ""
+    },
+    {
+      "label": "008_a",
+      "src": "I'll help look!",
+      "dst": ""
+    },
+    {
+      "label": "008_b",
+      "src": "{TAG:0e0028000000040000cd0000}That's a shame.",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028001300040000cd0000}Man, I think I left my diary in a place\nthat isn't a place where I should\nhave left it.{TAG:0e000a0000000200a000}{TAG:0e0028000000040000cd0000}{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}I drew a BUNCH of real personal\nstuff in there! {TAG:0e0028003200040000cd0000}{TAG:0e000a0002000000}I hope nobody sees it!{TAG:0e000a0000000200a000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "009_a",
+      "src": "Let's look together!",
+      "dst": ""
+    },
+    {
+      "label": "009_b",
+      "src": "{TAG:0e0028000000040000cd0000}I see.",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You wanna help? {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000}That's great.\nI gotta find him. He's the best\nshopping bag you could ever know!",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001a00040000cd0000}Thank you!{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000} Me and him have been\nthrough a lot together. {TAG:0e000a0002000000}He's carried\nhome so many snacks for me!{TAG:0e00000004000000}{TAG:0e0028001000040000cd0000}So.{TAG:0e000a00000002002800} Many.{TAG:0e000a00000002002800} Snaaaaaacks!{TAG:0e000a0000000200a000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}Whew! {TAG:0e000a0002000000}Thanks for helping me search\nfor him!{TAG:0e000a0002000000} He's the best bag!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Cool, cool!{TAG:0e000a00000002002800} I'm sure he'll turn up\nwith both of us looking!",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "No worries.{TAG:0e000a00000002003c00} He always turns\nup eventually.",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "I'm gonna go see if there's a star or\nsomething to wish on. {TAG:0e000a0002000000}Maybe that'll\nhelp him get home safe.",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028000b00040000cd0000}OK. I'm gonna go look for him again.{TAG:0e000a00000002003c00}",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "OK, cool. {TAG:0e000a0002000000}I'm{TAG:0e006e0000000000}gonna ask around.\n{TAG:0e0028000200040000cd0000}Maybe I'll be lucky, and someone's\nalready found him!",
+      "dst": ""
+    },
+    {
+      "label": "020",
+      "src": "{TAG:0e0028000200040000cd0000}Really?{TAG:0e000a00000002002800} Thank you!{TAG:0e000a00000002002800} I hope it turns\nup soon. It has a lot of my favorite\npictures in it, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000200040000cd0000}You're going to help?{TAG:0e000a00000002002800} That makes us\nboth \"it\"!{TAG:0e000a00000002003c00} {TAG:0e0028003500040000cd0000}Ready or not, book—here\nwe come!",
+      "dst": ""
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028001b00040000cd0000}Really?{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}Thanks SO much!{TAG:0e000a0002000000} I really\nlike looking at those blank pages\nand imagining a story!",
+      "dst": ""
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028000200040000cd0000}Wow, thank you!{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} When I get that\ndiary back, I'm gonna write nice\nthings about you in it!",
+      "dst": ""
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028001200040000cd0000}OK. {TAG:0e000a0002000000}I guess I'll just hope it turns up.{TAG:0e000a0002000000}\nI'd like to look at those pictures\nright now{TAG:0e006e0000000000} One of 'em is of a bug.",
+      "dst": ""
+    },
+    {
+      "label": "025",
+      "src": "{TAG:0e0028002500040000cd0000}Good call. {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}{TAG:0e000a0002000000}If we don't look for it,\nmaybe it'll get bored and come\nout of hiding!",
+      "dst": ""
+    },
+    {
+      "label": "026",
+      "src": "Hey, no worries. {TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}I'm gonna eat some\nsnacks and wait for it to turn\nup, {TAG:0e006e0005000000}!",
+      "dst": ""
+    },
+    {
+      "label": "027",
+      "src": "{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000} I wish I could write what I'm\nfeeling right now in that book.",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000200040000cd0000}I'm so glad I found you!{TAG:0e000a00000002002800} There's\nsomething I want to ask you.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I've lost my favorite bag{TAG:0e000a0002000000}\nsomewhere on the island!{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}And he has got NO survival skills.{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Can you please help me look for him?{TAG:0e000a0000000200a000}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "101_a",
+      "src": "I'll help you find...him.",
+      "dst": ""
+    },
+    {
+      "label": "101_b",
+      "src": "Sorry, not right now...",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028001300040000cd0000}I can't find my bag with all my\nfavorite snacks in it!{TAG:0e000a0002000000} He was here{TAG:0e006e0000000000}\nand now he's gone!{TAG:0e00000004000000}{TAG:0e0028000f00040000cd0000}{TAG:0e000a0002000000}Please help me find him? A dude\ncan't be expected to go all day\nwithout snacks!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "102_a",
+      "src": "I'll help you find...him.",
+      "dst": ""
+    },
+    {
+      "label": "102_b",
+      "src": "Sorry. Can't right now.",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Ahh, thank you, {TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}{TAG:0e000a0002000000}I knew you'd help me find him!",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000b00040000cd0000}No worries.{TAG:0e000a00000002003c00} {TAG:0e0028000600040000cd0000}I'm gonna keep looking.",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028001a00040000cd0000}Really?{TAG:0e000a00000002003c00}{TAG:0e0028000300040000cd0000} You're my hero! {TAG:0e0028003500040000cd0000}{TAG:0e000a0002000000}Hey, bag!{TAG:0e000a0001000000}{TAG:0e000a0001000000}\nCan you hear me?!{TAG:0e000a0002000000} Stay calm, man!{TAG:0e000a00000002002800}\n{TAG:0e00320003000000}{TAG:0e006e0003000000} is on the way!",
+      "dst": ""
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000600040000cd0000}I'm gonna keep looking for him.{TAG:0e000a00000002003c00} The\nsnacks he's got will taste {TAG:0e0028000400040000cd0000}even\nbetter if I'm the one who finds him!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! Hey, {TAG:0e006e0003000000}!{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}{TAG:0e000a0002000000}My\nsuper important diary has gone\nsomewhere that's not here!{TAG:0e00000004000000}{TAG:0e0028000c00040000cd0000}It's freaking me out not having it\nwith me{TAG:0e006e0000000000}can you help me look\nfor it, please?",
+      "dst": ""
+    },
+    {
+      "label": "201_a",
+      "src": "Sure.",
+      "dst": ""
+    },
+    {
+      "label": "201_b",
+      "src": "{TAG:0e0028000000040000cd0000}It'll turn up.",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000d00040000cd0000}Man{TAG:0e006e0000000000}{TAG:0e000a00000002002800} Where the heck can my\ndiary be?!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I had it with me when I went on\nmy walk yesterday{TAG:0e006e0000000000} {TAG:0e0028001c00040000cd0000}{TAG:0e000a0002000000}Did I leave\nit somewhere outdoors?",
+      "dst": ""
+    },
+    {
+      "label": "202_a",
+      "src": "{TAG:0e0028000000040000cd0000}Want me to look?",
+      "dst": ""
+    },
+    {
+      "label": "202_b",
+      "src": "{TAG:0e0028000000040000cd0000}It'll turn up.",
+      "dst": ""
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You'll find my diary? {TAG:0e000a0002000000}Oh man, thank\nyou! {TAG:0e0028000600040000cd0000}{TAG:0e000a0002000000}If you do find it, bring it to me,\nOK, {TAG:0e006e0005000000}?",
+      "dst": ""
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028002500040000cd0000}You're right. I bet it's waiting\nfor me somewhere.{TAG:0e000a0002000000} I'm gonna\nkeep looking, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028001a00040000cd0000}Huh, really?!{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}You're the best!{TAG:0e000a00000002002800}\nI'm sure that diary is somewhere\non the island!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}{TAG:0e000a0002000000}Unless it learned to swim{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028000600040000cd0000}Yeah, probably{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028001400040000cd0000}I'm sure I'll find\nit, {TAG:0e006e0006000000}.",
+      "dst": ""
+    }
+  ]
+}

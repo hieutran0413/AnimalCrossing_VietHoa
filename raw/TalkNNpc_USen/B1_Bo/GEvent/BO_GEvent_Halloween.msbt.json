@@ -1,0 +1,276 @@
+{
+  "archive": "TalkNNpc_USen",
+  "file": "B1_Bo/GEvent/BO_GEvent_Halloween.msbt",
+  "sec_order": [
+    "LBL1",
+    "ATR1",
+    "TXT2"
+  ],
+  "entries": [
+    {
+      "label": "000",
+      "src": "{TAG:0e0028000200040000cd0000}Nice night, huh?{TAG:0e000a00000002002800} Especially 'cause\nit's finally time!{TAG:0e000a0001000000} Halloween is here!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You gotta be careful though. {TAG:0e000a0002000000}If you\ndon't give {TAG:0e00320000000400000403cd}candy to someone in a\ncostume, you could get pranked!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Speaking of which{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "001",
+      "src": "{TAG:0e0028001700040000cd0000}{TAG:0e000a00000002002800}Trick or treat! {TAG:0e000a0002000000}Gimme some {TAG:0e00320000000400000403cd}candy!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}If you don't, {TAG:0e000a0001000000}{TAG:0e0028003b00040000cd0000}I'm gonna play a dirty\ntrick on you!",
+      "dst": ""
+    },
+    {
+      "label": "001_a",
+      "src": "{TAG:0e00320000000400000403cd}Candy for you!",
+      "dst": ""
+    },
+    {
+      "label": "001_b",
+      "src": "Do your worst.",
+      "dst": ""
+    },
+    {
+      "label": "001_01",
+      "src": "{TAG:0e0028001700040000cd0000}{TAG:0e000a00000002002800}Trick or treat! {TAG:0e000a0002000000}Gimme some {TAG:0e00320000000400000403cd}candy!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}If you don't, {TAG:0e000a0001000000}{TAG:0e0028003b00040000cd0000}I'm gonna play a dirty\ntrick on you!",
+      "dst": ""
+    },
+    {
+      "label": "002_01",
+      "src": "{TAG:0e0028000300040000cd0000}Yay! Hope this doesn't melt before\nI remember it's there. {TAG:0e000a0002000000}Anyway,\nthanks, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "002_02",
+      "src": "{TAG:0e0028001500040000cd0000}Yahoo! Thanks for the candy!{TAG:0e000a00000002002800} I'll put\nit with the rest of my haul for later.",
+      "dst": ""
+    },
+    {
+      "label": "003_01",
+      "src": "{TAG:0e0028000600040000cd0000}'Cause you were nice to me, I'm\ngonna be nice to you too! {TAG:0e000a00000002002800}Here's\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}That's a Halloween-y thing to give\nsomeone, right?",
+      "dst": ""
+    },
+    {
+      "label": "003_02",
+      "src": "Are you ready for something in\nreturn? It's{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001600040000cd0000}a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}lollipop{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}I guess you\n\"suckered\" me into giving you one!",
+      "dst": ""
+    },
+    {
+      "label": "003_03",
+      "src": "Just for that, I'm gonna give you\nsomething back—a {TAG:0e000000030002000100}recipe {TAG:0e00000003000200ffff}for\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}!{TAG:0e000000030002000100}{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}{TAG:0e00000003000200ffff}A treat's even sweeter when you\nmake it yourself!",
+      "dst": ""
+    },
+    {
+      "label": "003_04",
+      "src": "Hmm, what should I give you? {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Ooh!\nNothin' screams Halloween like\n{TAG:0e005a00010002000000}{TAG:0e000000030002000100} {TAG:0e007d00000002000002}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "004_01",
+      "src": "{TAG:0e0028000700040000cd0000}Happy Halloween, {TAG:0e006e0006000000}!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "004_02",
+      "src": "{TAG:0e0028000700040000cd0000}Halloween{TAG:0e000a0001000000} is my favoritest\nholiday, {TAG:0e006e0006000000}!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028002000040000cd0000}Huh? {TAG:0e000a00000002001e00}Someone didn't make room{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}It's OK! Just come talk to me again\nonce you're ready, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028002700040000cd0000}Oh, I guess you're not gonna carry\nit with pockets that full. {TAG:0e000a0002000000}Go dump\nsome stuff, I guess?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Come back as soon as you can!\nI'm itchin' to give it to ya! {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Or am\nI just itchin'? Hmm{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000200040000cd0000}Heya! You're here for that gift I\nwas gonna give you but couldn't\nbecause{TAG:0e006e0000000000}{TAG:0e0028000000040000cd0000} I forget why, actually.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well, here it is again!{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Your own\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "007_01",
+      "src": "{TAG:0e0028000200040000cd0000}Heya! You're here for that gift I\nwas gonna give you but couldn't\nbecause{TAG:0e006e0000000000}{TAG:0e0028000000040000cd0000} I forget why, actually.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well, here it is again!{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} It's {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff} {TAG:0e000000030002000100}recipe{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "007_pl",
+      "src": "{TAG:0e0028000200040000cd0000}Heya! You're here for that gift I\nwas gonna give you but couldn't\nbecause{TAG:0e006e0000000000}{TAG:0e0028000000040000cd0000} I forget why, actually.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well, here they are again!{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Your own\n{TAG:0e000000030002000100}{TAG:0e007d00000002000002}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028002600040000cd0000}Wha?{TAG:0e000a00000002002800} You don't have any {TAG:0e00320000000400000403cd}candy!{TAG:0e000a00000002002800}\nAww, beans. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Hey, if you find any,\ntell me first, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "009",
+      "src": "Hmm{TAG:0e006e0000000000}{TAG:0e000a0002000000}where's your {TAG:0e00320000000400000403cd}candy though?\nGuess you got me this time. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}But if\nyou get any later, I'll take it!",
+      "dst": ""
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028000b00040000cd0000}Aw, c'mon! I wanted that candy real\nbad. {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}Well, OK. You asked for this.\n{TAG:0e000a00000002003200}{TAG:0e0028002100040000cd0000}{TAG:0e000a0002000000}{TAG:0e000a000a000000}TAKE THE TRICK!{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028003900040000cd0000}That's not nice! {TAG:0e000a00000002002800}Y'know what I do to\nfolks who aren't nice on Halloween?\n{TAG:0e000a00000002003200}{TAG:0e0028002100040000cd0000}{TAG:0e000a0002000000}{TAG:0e000a000a000000}I TRICK 'EM!{TAG:0e000a00070004003c000000}",
+      "dst": ""
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028001600040000cd0000}A huh huh huh! It worked! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}You look\npretty different now. {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}And isn't that\nthe whole point of tonight?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Don't worry, the paint comes off\nat a mirror. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Not like the gum I got\nin my hair last week{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "013",
+      "src": "I can't remember if you already got\na mirror to wipe it off. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}If not, here's\n{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028003700040000cd0000}Oh, uh, there's an easy way to get\nrid of that {TAG:0e000000030002000100}face paint{TAG:0e00000003000200ffff}, if you wanna.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}It's just like takin' off some clothes\nfrom your pockets, {TAG:0e0028000600040000cd0000}{TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "015",
+      "src": "{TAG:0e0028001600040000cd0000}A huh huh! Gotcha! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Hey, y'know\nwhat? {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}You look pretty good like\nthat, {TAG:0e006e0003000000}!",
+      "dst": ""
+    },
+    {
+      "label": "016",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, since it's a real special night,{TAG:0e000a0001000000}\n{TAG:0e0028002200040000cd0000}I'm gonna teach you the perfect\n{TAG:0e000000030002000100}Reaction{TAG:0e00000003000200ffff} for Halloween!{TAG:0e00000004000000}{TAG:0e0028003e00040000cd0000}GRAAAAWWWWWWRRRRRRRR!{TAG:0e000a0002000000}\nGimme {TAG:0e00320000000400000403cd}candy or get pranked!{TAG:0e00000004000000}{TAG:0e0028003b00040000cd0000}Pretty neato, huh? {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}That's the\n{TAG:0e000000030002000100}Scare{TAG:0e00000003000200ffff} Reaction. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Try it out and\nsee how it feels, {TAG:0e006e0006000000}!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "017",
+      "src": "{TAG:0e0028002900040000cd0000}Oh, if you dunno how to try a\nReaction, {TAG:0e000a0001000000}you gotta press {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} to\nchoose one first.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}It's a real handy shortcut for that\nstuff, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "018",
+      "src": "{TAG:0e0028002000040000cd0000}Wait, you don't have any {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800}\n{TAG:0e0028000b00040000cd0000}But it's Halloween time! How're you\nsupposed to have any fun like that?{TAG:0e00000004000000}{TAG:0e0028002800040000cd0000}Looks like I gotta step up here. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Just\nthis once, I'll give you some {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}\nstraight from my own stash!",
+      "dst": ""
+    },
+    {
+      "label": "019",
+      "src": "{TAG:0e0028003500040000cd0000}Pretty nice of me to give away {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy\n{TAG:0e00000003000200ffff}for free, huh? {TAG:0e000a00000002003200}{TAG:0e0028000700040000cd0000}It's worth it if it means\nwe can both have fun, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "050",
+      "src": "{TAG:0e0028000300040000cd0000}Halloween is the best!{TAG:0e000a0002000000} I mean, when\nelse do folks just GIVE you {TAG:0e00320000000400000403cd}candy?{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}It's so made for me that they oughta\ncall it {TAG:0e006e000a000000} Day!",
+      "dst": ""
+    },
+    {
+      "label": "051",
+      "src": "{TAG:0e0028003100040000cd0000}There's a lot to like about Halloween.{TAG:0e000a0002000000}\nI get to dress up, scare folks, and\neat {TAG:0e00320000000400000403cd}candy.\n{TAG:0e0028001500040000cd0000}But I think my favorite part is that\nit happens at night, so I don't gotta\nwake up until noon, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "052",
+      "src": "{TAG:0e0028000d00040000cd0000}Does it feel kinda, I dunno, weird\naround here today? {TAG:0e000a0002000000}Maybe it's all\nthe costumes, {TAG:0e006e0006000000}{TAG:0e006e0000000000}",
+      "dst": ""
+    },
+    {
+      "label": "053",
+      "src": "{TAG:0e0028000d00040000cd0000}The whole island feels kinda creepy\nright now. Even the sky's a real\nweird color, {TAG:0e006e0006000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If I didn't know it was Halloween, I\nthink I'd be pretty dang freaked out.{TAG:0e000a0002000000}\n{TAG:0e0028000400040000cd0000}Good thing I do, a huh huh huh!",
+      "dst": ""
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000200040000cd0000}Hiya! Havin' a good Halloween,\n{TAG:0e006e0003000000}?",
+      "dst": ""
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000200040000cd0000}Hey, you're back!{TAG:0e000a00000002002800} Or maybe it's\nsomeone dressed as you. {TAG:0e000a00000002002800}Kinda\nhard to tell tonight.",
+      "dst": ""
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028002600040000cd0000}You want some {TAG:0e00320000000400000403cd}candy? {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Hmm{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}sorry,\nbut you gotta try harder.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Today is Halloween! You gotta get in\nthe spirit and dress up real {TAG:0e000000030002000100}scary {TAG:0e00000003000200ffff}if\nyou want any candy, {TAG:0e006e0006000000}!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028002000040000cd0000}Uh{TAG:0e006e0000000000}you want more {TAG:0e00320000000400000403cd}candy? {TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000}But I\njust gave you some. It's too soon\nfor more!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}If you could just ask me over and\nover, it'd be too easy to get. {TAG:0e000a00000002002800}And\nthat's no fun, {TAG:0e006e0006000000}!{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Go show some other folks your neat\ncostume and come back later.",
+      "dst": ""
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028002500040000cd0000}When I was picking up {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff} for\ntoday, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I made sure to set some\naside for you!",
+      "dst": ""
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028002600040000cd0000}Did I tell you already how neat you\nlook? {TAG:0e000a0004000000}{TAG:0e0028001a00040000cd0000}I did?{TAG:0e000a0002000000} Oh, OK.{TAG:0e000a0002000000}{TAG:0e0028001600040000cd0000} Then have\nanother piece of {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}!",
+      "dst": ""
+    },
+    {
+      "label": "106_01",
+      "src": "{TAG:0e0028000700040000cd0000}Happy Halloween! {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Go be a thing that\nbumps in the night, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "106_02",
+      "src": "{TAG:0e0028000700040000cd0000}Now, let's Halloween the heck out of\ntonight, {TAG:0e006e0006000000}!{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": ""
+    },
+    {
+      "label": "107",
+      "src": "Oh{TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}you gotta have room in your\ntummy AND your pockets for candy.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'll save this for now. {TAG:0e000a0002000000}Come back\nwhen you have room, {TAG:0e006e0006000000}.",
+      "dst": ""
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028001a00040000cd0000}Hold on,{TAG:0e000a0001000000} do you not have any {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800}\n{TAG:0e0028000d00040000cd0000}Well, that's not good{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002800040000cd0000}I got your back! {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Just this once, and\njust for you, I'll share some of my\n{TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}. There's plenty to go around!",
+      "dst": ""
+    },
+    {
+      "label": "109",
+      "src": "{TAG:0e0028000700040000cd0000}OK, {TAG:0e000a0002000000}you should be good to go!{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}That's one less thing to be afraid\nof this Halloween, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "150",
+      "src": "Y'know all the ghost pumpkins we\ndecorate with on Halloween? {TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000}Where\ndid their insides go, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "151",
+      "src": "{TAG:0e0028000600040000cd0000}I think I might go out later too!{TAG:0e000a00000002002800}\n{TAG:0e0028003600040000cd0000}I just gotta remind myself, costumes\naren't real and they can't hurt you.",
+      "dst": ""
+    },
+    {
+      "label": "152",
+      "src": "{TAG:0e0028002200040000cd0000}How's it going out there? {TAG:0e000a00000002001e00}Pretty fun?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}I sorta hope folks start coming over\nfor {TAG:0e00320000000400000403cd}candy soon.{TAG:0e00000004000000}{TAG:0e0028001400040000cd0000}But if they don't, then there'll be\nmore left for me, a huh huh huh!",
+      "dst": ""
+    },
+    {
+      "label": "153",
+      "src": "{TAG:0e0028000d00040000cd0000}I had more {TAG:0e00320000000400000403cd}candy to give out this\nafternoon, but I ate some. {TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}It was so\nyummy looking and so right there.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}But don't worry! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}I still got plenty to\ngo around, {TAG:0e006e0006000000}!",
+      "dst": ""
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028001a00040000cd0000}J-{TAG:0e000a0001000000}J-{TAG:0e000a0001000000}J-{TAG:0e000000030002000300}{TAG:0e000a0001000000}Jack{TAG:0e00000003000200ffff}?! {TAG:0e000a00000002002800}{TAG:0e0028000f00040000cd0000}I'm sorry! I didn't mean\nto hog all the {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}candy{TAG:0e00000003000200ffff}! See, I'll give\nyou some right now!",
+      "dst": ""
+    },
+    {
+      "label": "201",
+      "src": "There's your treat! {TAG:0e000a0001000000}No tricks, OK?!{TAG:0e000a00000002002800}\n{TAG:0e0028002000040000cd0000}Waaaaaaait a minute{TAG:0e006e0000000000} Is that you,\n{TAG:0e006e0003000000}?!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Dang, {TAG:0e000a0001000000}you scared me pretty good.{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}You look just like the real {TAG:0e000000030002000300}Jack{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028002a00040000cd0000}Uh{TAG:0e006e0000000000}does he know you're pretendin'\nto be him, {TAG:0e006e0006000000}?",
+      "dst": ""
+    },
+    {
+      "label": "201_01",
+      "src": "There's your treat! {TAG:0e000a0001000000}No tricks, OK?!{TAG:0e000a00000002002800}\n{TAG:0e0028002000040000cd0000}Waaaaait a minute{TAG:0e006e0000000000} You're not {TAG:0e000000030002000300}Jack{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Dang, {TAG:0e000a0001000000}you scared me pretty good.{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}You look just like the real {TAG:0e000000030002000300}Jack{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I guess you're {TAG:0e006e0003000000}?\n{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Hiya! I'm {TAG:0e006e000a000000}.{TAG:0e000a00000002001e00}\nWe're gonna be pals!",
+      "dst": ""
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028001a00040000cd0000}Your pockets are full?! {TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}Please don't\nprank me! It's not my fault! {TAG:0e000a00000002002800}{TAG:0e0028002300040000cd0000}{TAG:0e000000020002004b00}I didn't even\nknow a czar's pockets could BE full.{TAG:0e000000020002006400}",
+      "dst": ""
+    }
+  ]
+}
