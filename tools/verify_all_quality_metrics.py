@@ -610,3 +610,43 @@ def main():
 
 if __name__ == "__main__":
     main()
+# --- EXPANDED 50-PASS CRITERIA ---
+def test_50_pass_criteria():
+    ko_stand = 0
+    bo_catch = 0
+    ha_micro = 0
+    zk_hotcold = 0
+    nguoi_toi_cnt = 0
+    cuke_cnt = 0
+    
+    import glob
+    all_files = glob.glob(os.path.join(TRANSLATED_DIR, "**/*.msbt.json"), recursive=True)
+    for f in all_files:
+        with open(f, 'r', encoding="utf-8") as fp:
+            d = json.load(fp)
+        for e in d.get('entries', []):
+            dst = e.get('dst', '')
+            src = e.get('src', '')
+            if 'TalkNNpc_USen/B3_Ko' in f and 'Em đứng dậy đây' in dst:
+                ko_stand += 1
+            if 'TalkNNpc_USen/B1_Bo' in f and 'Anh sẽ bắt em' in dst:
+                bo_catch += 1
+            if 'TalkNNpc_USen/B2_Ha' in f and 'cho chúng tớ vào lò vi sóng' in dst:
+                ha_micro += 1
+            if 'TalkNNpc_USen/B4_Zk' in f and 'nóng bỏng và đôi khi lạnh lùng' in dst:
+                zk_hotcold += 1
+            if 'người tôi' in dst.lower() and 'one ' in src.lower():
+                nguoi_toi_cnt += 1
+            if 'dưa chuột' in dst.lower() and any(w in dst.lower() for w in ['ngầu', 'mát']) and 'cucumber' in src.lower():
+                cuke_cnt += 1
+
+    check(ko_stand == 0, f"B3_Ko Cranky: 'Em đứng dậy đây' = {ko_stand}")
+    check(bo_catch == 0, f"B1_Bo Lazy: 'Anh sẽ bắt em' = {bo_catch}")
+    check(ha_micro == 0, f"B2_Ha Jock: 'cho chúng tớ vào lò vi sóng' = {ha_micro}")
+    check(zk_hotcold == 0, f"B4_Zk Smug: 'nóng bỏng và đôi khi lạnh lùng' = {zk_hotcold}")
+    check(nguoi_toi_cnt == 0, f"Whole game: 'người tôi' from impersonal 'one' = {nguoi_toi_cnt}")
+    check(cuke_cnt == 0, f"Whole game: 'cool as a cucumber' = {cuke_cnt}")
+
+test_50_pass_criteria()
+
+
