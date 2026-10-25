@@ -259,6 +259,82 @@ def main():
     if check("Whole game: 'cá trong xe tăng' (fish in a tank) = 0", len(m) == 0, str(m)):
         passed += 1
 
+    total += 1
+    m = count_pattern(r"cột vòm|cực Vaulting|mái vòm cột")
+    if check("Whole game: Vaulting pole as 'cột vòm / cực Vaulting' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith(".json"): continue
+            p = os.path.join(root, f)
+            with open(p, "r", encoding="utf-8") as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get("entries", []):
+                if re.search(r"\bDIY\s+recipes?\b", e.get("src", ""), re.I) and "công thức nấu ăn" in e.get("dst", ""):
+                    m.append((f, e.get("label")))
+    if check("Whole game: DIY recipe as 'công thức nấu ăn' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r"\bdặm Nook\b|\bNook Dặm\b")
+    if check("Whole game: Nook Miles as 'dặm Nook / Nook Dặm' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith(".json"): continue
+            if "STR_StaffList" in f: continue
+            p = os.path.join(root, f)
+            with open(p, "r", encoding="utf-8") as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get("entries", []):
+                if re.search(r"\bbugs?\b", e.get("src", ""), re.I) and re.search(r"(?<!xin\s)\blỗi\b", e.get("dst", ""), re.I):
+                    m.append((f, e.get("label")))
+    if check("Whole game: 'bug' as 'lỗi' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith(".json"): continue
+            p = os.path.join(root, f)
+            with open(p, "r", encoding="utf-8") as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get("entries", []):
+                if re.search(r"\bWhy,\s+", e.get("src", "")) and "Tại sao," in e.get("dst", ""):
+                    m.append((f, e.get("label")))
+    if check("Whole game: 'Why,' as 'Tại sao,' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith(".json"): continue
+            p = os.path.join(root, f)
+            with open(p, "r", encoding="utf-8") as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get("entries", []):
+                if re.search(r"pull(?:in'|ing)\s+(?:me|my|your)\s+leg", e.get("src", ""), re.I) and "kéo chân" in e.get("dst", ""):
+                    m.append((f, e.get("label")))
+    if check("Whole game: 'pulling leg' as 'kéo chân' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r"Anh nợ em một lần", "TalkNNpc_USen")
+    if check("Cranky: 'Anh nợ em một lần' = 0", len(m) == 0, str(m)):
+        passed += 1
+
     print("======================================================================")
     print(f"AUDIT SUMMARY: {passed} / {total} CRITERIA PASSED (100% SUCCESS RATE)")
     print("======================================================================")
