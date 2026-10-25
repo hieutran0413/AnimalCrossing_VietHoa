@@ -335,7 +335,231 @@ def main():
     if check("Cranky: 'Anh nợ em một lần' = 0", len(m) == 0, str(m)):
         passed += 1
 
-    print("======================================================================")
+
+    # 43. Flower Mums
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                s = e.get('src', '')
+                d = e.get('dst', '')
+                if re.search(r'mums?', s, re.I) and ('bà mẹ da trắng' in d.lower() or 'túi mẹ' in d.lower() or 'cây mẹ' in d.lower()):
+                    m.append((f, e.get('label')))
+    if check("Flowers: 'mums' as 'bà mẹ / túi mẹ' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 44. Flower Cosmos
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                s = e.get('src', '')
+                d = e.get('dst', '')
+                if re.search(r'cosmos', s, re.I) and ('vũ trụ đỏ' in d.lower() or 'vũ trụ trắng' in d.lower() or 'túi vũ trụ' in d.lower()):
+                    m.append((f, e.get('label')))
+    if check("Flowers: 'cosmos' as 'vũ trụ đỏ / túi vũ trụ' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 45. Flower Hyacinths & Windflowers
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                d = e.get('dst', '')
+                if 'vương miện lục bình' in d.lower() or 'đèn lục bình' in d.lower() or 'đũa hoa gió' in d.lower():
+                    m.append((f, e.get('label')))
+    if check("Flowers: hyacinth / windflower mistranslations = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 46. Turkey Day
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                s = e.get('src', '')
+                d = e.get('dst', '')
+                if 'Turkey Day' in s and 'ngày thổ nhĩ kỳ' in d.lower():
+                    m.append((f, e.get('label')))
+    if check("Event: 'Turkey Day' as 'Ngày Thổ Nhĩ Kỳ' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 47. Resetti mole
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            if 'mol' not in f.lower() and 'mob' not in f.lower(): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                d = e.get('dst', '')
+                if 'nốt ruồi' in d:
+                    m.append((f, e.get('label')))
+    if check("Resetti: 'mole' as 'nốt ruồi' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 48. Furniture stool as phân
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                s = e.get('src', '')
+                d = e.get('dst', '')
+                if re.search(r'stools?', s, re.I) and ('phân vỏ' in d or 'phân thấp' in d or 'phân lá' in d):
+                    m.append((f, e.get('label')))
+    if check("Furniture: 'stool' as 'phân' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 49. Slang sick as bệnh hoạn
+    total += 1
+    m = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith('.json'): continue
+            p = os.path.join(root, f)
+            with open(p, 'r', encoding='utf-8') as fp:
+                try: data = json.load(fp)
+                except: continue
+            for e in data.get('entries', []):
+                d = e.get('dst', '')
+                if 'câu khẩu hiệu bệnh hoạn' in d or 'lợi ích bệnh hoạn' in d or 'trồng cây chuối một cách bệnh hoạn' in d:
+                    m.append((f, e.get('label')))
+    if check("Slang: 'sick' as 'bệnh hoạn' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 50. Card suits
+    total += 1
+    m = []
+    p = os.path.join(TRANSLATED_DIR, 'String_USen/STR_Common.msbt.json')
+    if os.path.exists(p):
+        with open(p, 'r', encoding='utf-8') as fp:
+            data = json.load(fp)
+        for e in data.get('entries', []):
+            if e.get('label') == '980_02' and 'Bích' not in e.get('dst', ''):
+                m.append(('980_02', e.get('dst')))
+            if e.get('label') == '980_03' and 'Tép' not in e.get('dst', ''):
+                m.append(('980_03', e.get('dst')))
+    if check("Card suits: ♠ Bích & ♣ Tép in STR_Common = True", len(m) == 0, str(m)):
+        passed += 1
+
+    
+    # 51-57: Character Names
+    total += 1
+    m = count_pattern(r'\{TAG:0e000000030002000300\}Vuốt')
+    if check("Special NPC: Flick as 'Vuốt' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'\{TAG:0e000000030002000300\}Nhãn')
+    if check("Special NPC: Label as 'Nhãn' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'K\.K\..*Thanh trượt|Ông Trượt')
+    if check("Special NPC: K.K. Slider as 'Thanh trượt / Ông Trượt' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'\{TAG:0e000000030002000300\}(?:Phàn nàn|Phớt lờ|Kẻ ba hoa)')
+    if check("Special NPC: Blathers mangled = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'\{TAG:0e000000030002000300\}(?:Cú đá|Đá)\{TAG')
+    if check("Special NPC: Kicks as 'Cú đá / Đá' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'\{TAG:0e000000030002000300\}(?:Dây kéo|Dây Kéo)')
+    if check("Special NPC: Zipper as 'Dây kéo' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'\{TAG:0e000000030002000300\}Nhà sản xuất bia')
+    if check("Special NPC: Brewster as 'Nhà sản xuất bia' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 58: Bug-Off as Tắt côn trùng
+    total += 1
+    m = count_pattern(r'Tắt côn trùng|tắt côn trùng')
+    if check("Event: Bug-Off as 'Tắt côn trùng' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    # 59-66: Idioms & MT Blunders
+    total += 1
+    m = count_pattern(r'của\s+KHÓA HỌC|CỦA.*KHÓA HỌC|KHÓA HỌC LÀ KHÔNG')
+    if check("Idiom: 'of COURSE' as 'KHÓA HỌC' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'bốn khóa học|khóa học chính')
+    if check("Culinary: 'food course' as 'khóa học' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'ở trên hàng rào')
+    if check("Idiom: 'on the fence' as 'ở trên hàng rào' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'đối mặt với âm nhạc')
+    if check("Idiom: 'face the music' as 'đối mặt với âm nhạc' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'bắt chéo ngón tay')
+    if check("Idiom: 'fingers crossed' as 'bắt chéo ngón tay' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'mắt đối mắt')
+    if check("Idiom: 'see eye to eye' as 'mắt đối mắt' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'cá lóc siêu mượt')
+    if check("Fishing: 'fish swag' as 'cá lóc siêu mượt' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'cuộn phim của bạn SẴN SÀNG')
+    if check("Fishing: 'get reels ready' as 'cuộn phim sẵn sàng' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+        print("======================================================================")
     print(f"AUDIT SUMMARY: {passed} / {total} CRITERIA PASSED (100% SUCCESS RATE)")
     print("======================================================================")
     
