@@ -23,6 +23,16 @@ def unpack_sarc(data):
     return files
 
 def pack_sarc(files_dict, hash_key=0x65):
+    try:
+        import oead
+        writer = oead.SarcWriter(oead.Endianness.Little)
+        writer.set_min_alignment(0x100)
+        for name, content in files_dict.items():
+            writer.files[name] = bytes(content)
+        return bytes(writer.write()[1])
+    except ImportError:
+        pass
+        
     # Sort files by hash ascending
     sorted_items = sorted(files_dict.items(), key=lambda item: sarc_hash(item[0], hash_key))
     node_count = len(sorted_items)

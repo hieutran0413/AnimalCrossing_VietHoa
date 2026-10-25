@@ -12,10 +12,14 @@ def decompress_zstd(path):
     return subprocess.check_output(['zstd', '-d', '-c', path])
 
 def compress_zstd(data, out_path):
-    p = subprocess.Popen(['zstd', '-19', '-f', '-o', out_path], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    stdout, stderr = p.communicate(input=data)
-    if p.returncode != 0:
-        raise RuntimeError(f"zstd compression failed: {stderr.decode()}")
+    tmp_path = out_path + ".tmp.bin"
+    with open(tmp_path, "wb") as f:
+        f.write(data)
+    try:
+        subprocess.check_call(["zstd", "-19", "--no-check", "-f", tmp_path, "-o", out_path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    finally:
+        if os.path.exists(tmp_path):
+            os.remove(tmp_path)
 
 def build_single_archive(arc_name):
     vanilla_path = os.path.join(ROMFS_MSG, f"{arc_name}.sarc.zs")
