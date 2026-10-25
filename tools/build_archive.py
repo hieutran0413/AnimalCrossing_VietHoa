@@ -54,7 +54,7 @@ def build_single_archive(arc_name):
                     jdata = json.load(f)
                     for item in jdata.get('entries', []):
                         lbl = item.get('label')
-                        dst = item.get('dst', '').strip()
+                        dst = item.get('dst', item.get('text', '')).strip()
                         if dst:
                             trans_map[lbl] = dst
             except Exception as e:
