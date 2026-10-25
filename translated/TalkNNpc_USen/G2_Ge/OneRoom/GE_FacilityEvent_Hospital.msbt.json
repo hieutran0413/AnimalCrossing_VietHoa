@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} Hôm nay cậu ghé\nkhám vì việc gì thế, {TAG:0e006e0006000000}?"
     },
     {
       "label": "001_a",
@@ -30,7 +30,7 @@
     {
       "label": "001_01",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} Hôm nay cậu ghé\nkhám vì việc gì thế, {TAG:0e006e0006000000}?"
     },
     {
       "label": "001_01_a",
@@ -80,7 +80,7 @@
     {
       "label": "003",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Tớ có thể giúp gì được\ncho cậu không, {TAG:0e006e0006000000}?"
     },
     {
       "label": "003_a",
@@ -100,7 +100,7 @@
     {
       "label": "003_01",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Tớ có thể giúp gì được\ncho cậu không, {TAG:0e006e0006000000}?"
     },
     {
       "label": "003_01_a",
@@ -195,12 +195,12 @@
     {
       "label": "009",
       "src": "Ohmigosh, {TAG:0e0028000700040000cd0000}{TAG:0e00960006000000}!{TAG:0e000a00000002002800} What\na treat to see you here!{TAG:0e00000004000000}As you can see,{TAG:0e000a0001000000} {TAG:0e0028003500040000cd0000}I've landed the\nstarring role here at le front desk.{TAG:0e00000004000000}So,{TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000} did you come for an {TAG:0e000000030002000100}exam{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028001800040000cd0000}Our\nsuper doctors will hook you up with\nthe BEST treatment!{TAG:0e00000004000000}Here's the deal.{TAG:0e000a00000002002800} {TAG:0e0028002900040000cd0000}Check in with moi,{TAG:0e000a0001000000} or\nwhoever is at reception,{TAG:0e000a0001000000} and wait for\nyour name to be called.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}That's your cue to head to the\n{TAG:0e000000030002000100}exam room{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Ta-da!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}Oh, oh!{TAG:0e000a0002000000} Before I forget,{TAG:0e000a0001000000} {TAG:0e0028002500040000cd0000}we're also\ncollecting {TAG:0e000000030002000100}donations{TAG:0e00000003000200ffff} so we can build\na FAB new {TAG:0e000000030002000100}patient ward{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Helping out is totes in this season,{TAG:0e000a0002000000}\nso I hope that you'll consider\nchipping in,{TAG:0e000a0001000000} {TAG:0e006e0006000000}.",
-      "dst": "Ôi trời, {TAG:0e0028000700040000cd0000}{TAG:0e00960006000000}! {TAG:0e000a00000002002800}Cái gì\nthật vui khi được gặp cậu ở đây! {TAG:0e00000004000000}Như các cậu thấy đấy, {TAG:0e000a0001000000}{TAG:0e0028003500040000cd0000}Tớ đã hạ cánh rồi\nđóng vai chính ở đây tại quầy lễ tân. {TAG:0e00000004000000}Thế {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}cậu đến thi {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} à? {TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}Của chúng tớ\nsiêu bác sĩ sẽ kết nối cậu với\nđiều trị TỐT NHẤT! {TAG:0e00000004000000}Đây là thỏa thuận. {TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000}Đăng ký bằng moi, {TAG:0e000a0001000000}hoặc\nai đang ở lễ tân thì {TAG:0e000a0001000000}và đợi\ntên của cậu sẽ được gọi. {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Đó là tín hiệu để cậu tiến tới\n {TAG:0e000000030002000100}phòng thi{TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Tớ-da! {TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}Ôi ôi! {TAG:0e000a0002000000}Trước khi cậu quên mất, {TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000}chúng tớ cũng vậy\nthu thập {TAG:0e000000030002000100}quyên góp{TAG:0e00000003000200ffff} để bọn tớ có thể xây dựng\nmột khu bệnh nhân {TAG:0e000000030002000100}mới của FAB{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Giúp đỡ là việc cần làm trong mùa này, {TAG:0e000a0002000000}vì vậy tớ hy vọng rằng cậu sẽ xem xét\nsứt mẻ, {TAG:0e000a0001000000}{TAG:0e006e0006000000}."
+      "dst": "Ôi trời, {TAG:0e0028000700040000cd0000}{TAG:0e00960006000000}! {TAG:0e000a00000002002800}Cái gì\nthật vui khi được gặp cậu ở đây! {TAG:0e00000004000000}Như các cậu thấy đấy, {TAG:0e000a0001000000}{TAG:0e0028003500040000cd0000}Tớ đã hạ cánh rồi\nđóng vai chính ở đây tại quầy lễ tân. {TAG:0e00000004000000}Thế {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}cậu đến thi {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} à? {TAG:0e000a00000002002800}{TAG:0e0028001800040000cd0000}Của chúng tớ\nsiêu bác sĩ sẽ kết nối cậu với\nđiều trị TỐT NHẤT! {TAG:0e00000004000000}Đây là thỏa thuận. {TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000}Đăng ký bằng moi, {TAG:0e000a0001000000}hoặc\nai đang ở lễ tân thì {TAG:0e000a0001000000}và đợi\ntên của cậu sẽ được gọi. {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Đó là tín hiệu để cậu tiến tới\n {TAG:0e000000030002000100}phòng thi{TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}Tớ-da! {TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}Ôi ôi! {TAG:0e000a0002000000}Trước khi cậu quên mất, {TAG:0e000a0001000000}{TAG:0e0028002500040000cd0000}chúng tớ cũng vậy\nthu thập {TAG:0e000000030002000100}quyên góp{TAG:0e00000003000200ffff} để bọn tớ có thể xây dựng\nmột khu bệnh nhân {TAG:0e000000030002000100}tuyệt vời mới{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Giúp đỡ là việc cần làm trong mùa này, {TAG:0e000a0002000000}vì vậy tớ hy vọng rằng cậu sẽ xem xét\nsứt mẻ, {TAG:0e000a0001000000}{TAG:0e006e0006000000}."
     },
     {
       "label": "011",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} Hôm nay cậu ghé\nkhám vì việc gì thế, {TAG:0e006e0006000000}?"
     },
     {
       "label": "011_a",
@@ -225,7 +225,7 @@
     {
       "label": "011_01",
       "src": "{TAG:0e0028000300040000cd0000}♪ Good morning! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} What are you in\nfor today, {TAG:0e006e0006000000}?",
-      "dst": "{TAG:0e0028000300040000cd0000} Chào buổi sáng! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}What are you in\nfor today, {TAG:0e006e0006000000}?"
+      "dst": "{TAG:0e0028000300040000cd0000}♪ Chào buổi sáng! ♪{TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000} Hôm nay cậu ghé\nkhám vì việc gì thế, {TAG:0e006e0006000000}?"
     },
     {
       "label": "011_01_a",
@@ -290,7 +290,7 @@
     {
       "label": "013",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Tớ có thể giúp gì được\ncho cậu không, {TAG:0e006e0006000000}?"
     },
     {
       "label": "013_a",
@@ -315,7 +315,7 @@
     {
       "label": "013_01",
       "src": "Good evening!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?",
-      "dst": "Chào buổi tối! {TAG:0e000a0003000000}{TAG:0e0028002400040000cd0000}How can I help you\nout, {TAG:0e006e0006000000}?"
+      "dst": "Chào buổi tối!{TAG:0e000a0003000000} {TAG:0e0028002400040000cd0000}Tớ có thể giúp gì được\ncho cậu không, {TAG:0e006e0006000000}?"
     },
     {
       "label": "013_01_a",
@@ -575,7 +575,7 @@
     {
       "label": "049_04",
       "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}I've put a{TAG:0e000000030002000100} {TAG:0e00320000000400000103cd}nose tissue {TAG:0e00000003000200ffff}in your\npocket! {TAG:0e0028000600040000cd0000}That should sort the nose-\ngunk situation totes quick!",
-      "dst": "{TAG:0e0028000600040000cd0000}Được rồi! {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000100}{TAG:0e00000003000200ffff} Tớ đã đặt một chiếc khăn giấy mũi {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}{TAG:0e00000003000200ffff} vào trong cơ thể cậu\nbỏ túi! {TAG:0e0028000600040000cd0000}Thế thì nên sắp xếp cái mũi-\ntình hình gunk totes nhanh chóng!"
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi!{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}{TAG:0e000000030002000100} {TAG:0e00000003000200ffff}Tớ đã nhét một cái{TAG:0e000000030002000100} {TAG:0e00320000000400000103cd}khăn giấy bịt mũi {TAG:0e00000003000200ffff}vào trong\ntúi đồ của cậu rồi đó! {TAG:0e0028000600040000cd0000}Món đó sẽ giải quyết mớ gỉ mũi\nnghẹt thở siêu nhanh gọn lẹ luôn!"
     },
     {
       "label": "049_05",

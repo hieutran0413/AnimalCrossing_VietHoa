@@ -15,7 +15,7 @@
     {
       "label": "000_01",
       "src": "{TAG:0e0028000200040000cd0000}Hello, hello! This is the {TAG:0e000000030002000100}construction\nconsultation counter{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} How can I help\nyou, hm?",
-      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào! This is the {TAG:0e000000030002000100}construction\nconsultation counter{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000}How can I help\nyou, hm?"
+      "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào! Đây là {TAG:0e000000030002000100}quầy\ntư vấn xây dựng{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Tôi có thể giúp gì\ncho cậu nào, hm?"
     },
     {
       "label": "000_02",
@@ -55,7 +55,7 @@
     {
       "label": "005",
       "src": "{TAG:0e0028003700040000cd0000}Er{TAG:0e006e0000000000} Nook Inc. policy is to collect our\ncustomization fees at the beginning\nof the transaction.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}It seems as though you don't have\nenough Bells on hand, so{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} please\ncome back when you do!",
-      "dst": "{TAG:0e0028003700040000cd0000}Er {TAG:0e006e0000000000} Chính sách của Nook Inc. là thu thập\nphí tùy chỉnh lúc đầu\ncủa giao dịch. {TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Có vẻ như anh không có\nCó đủ Bells trong tay rồi nên {TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000}nhé\nhãy quay lại khi cậu làm vậy!"
+      "dst": "{TAG:0e0028003700040000cd0000}À{TAG:0e006e0000000000} Quy định của Nook Inc. là thu phí tùy biến ngay từ đầu giao dịch.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Có vẻ như cậu không mang đủ Bells trong người rồi, nên{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} khi nào có đủ thì hãy quay lại nhé!"
     },
     {
       "label": "006",
@@ -100,7 +100,7 @@
     {
       "label": "013",
       "src": "{TAG:0e0028000700040000cd0000}Ah, you want to move your home?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Once you pick out a new place, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}I'll\nhave it moved by the following\nmorning.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}The cost for all that is {TAG:0e000000030002000100}8,000 Bells{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Are you ready to start the process?",
-      "dst": "{TAG:0e0028000700040000cd0000}Ah, cậu muốn chuyển nhà à? {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000} Khi tôi đã chọn được địa điểm mới, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}Anh sẽ\nchuyển nó đi bằng cách sau\nbuổi sáng. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Chi phí cho tất cả những điều đó là {TAG:0e000000030002000100}8.000 Bells{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Cậu đã sẵn sàng bắt đầu quá trình chưa?"
+      "dst": "{TAG:0e0028000700040000cd0000}À, cậu muốn dời nhà đi nơi khác à?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Khi cậu chọn được vị trí mới, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}tôi sẽ cho chuyển nhà đến đó vào sáng hôm sau.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Chi phí trọn gói là {TAG:0e000000030002000100}8.000 Bells{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\n{TAG:0e0028002600040000cd0000}Cậu đã sẵn sàng bắt đầu chưa?"
     },
     {
       "label": "013_a",
@@ -590,7 +590,7 @@
     {
       "label": "209_02",
       "src": "{TAG:0e0028000000040000cd0000}Just give me one moment, hm{TAG:0e006e0000000000}",
-      "dst": "{TAG:0e0028000000040000cd0000}Cho anh một chút thôi, hm {TAG:0e006e0000000000}"
+      "dst": "{TAG:0e0028000000040000cd0000}Chờ tôi một chút nhé, hm...{TAG:0e006e0000000000}"
     },
     {
       "label": "209_03",
@@ -680,7 +680,7 @@
     {
       "label": "216",
       "src": "{TAG:0e0028001a00040000cd0000}Oho! Are you interested{TAG:0e0028002600040000cd0000} in having\nyour very own basement?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Now, you've weathered some serious\nsticker shock before, so I'm sure you\ncan handle it,{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} but this'll be spendy.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}All told, we'll be looking at a grand\ntotal of {TAG:0e000000030002000100}2,498,000 Bells{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Are you\nstill interested?",
-      "dst": "{TAG:0e0028001a00040000cd0000}Ôi! Cậu có quan tâm {TAG:0e0028002600040000cd0000}đến việc có\ntầng hầm của riêng cậu? {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Bây giờ, cậu đã vượt qua được một số vấn đề nghiêm trọng\nnhãn dán sốc trước đó, vì vậy tôi chắc chắn rằng cậu\ncó thể xử lý được, {TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000}nhưng việc này sẽ tốn kém lắm. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Như đã nói, chúng tôi sẽ nhìn vào một trận đấu hoành tráng\ntổng cộng {TAG:0e000000030002000100}2.498.000 Bells{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Anh có phải không\nvẫn còn quan tâm?"
+      "dst": "{TAG:0e0028001a00040000cd0000}Ồ! Cậu có hứng thú{TAG:0e0028002600040000cd0000} sở hữu một tầng hầm cho riêng mình không?{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Cậu từng trải qua cảm giác choáng váng vì giá cả rồi nên tôi tin cậu sẽ chuẩn bị tâm lý được,{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} nhưng lần này tốn kém lắm đấy.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tính tổng cộng tất cả, chúng ta sẽ cần khoản tiền là {TAG:0e000000030002000100}2.498.000 Bells{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Cậu vẫn muốn làm chứ?"
     },
     {
       "label": "216_a",
@@ -705,7 +705,7 @@
     {
       "label": "261",
       "src": "{TAG:0e0028000200040000cd0000}Hm, I think the construction you\nrequested{TAG:0e000a0002000000} will be coming along.{TAG:0e000a0004000000}\n{TAG:0e0028002200040000cd0000}Yes, yes, {TAG:0e000a0002000000}I know you're excited!",
-      "dst": "{TAG:0e0028000200040000cd0000}Hm, tôi nghĩ cậu xây dựng\nđã yêu cầu {TAG:0e000a0002000000}sẽ đi cùng. {TAG:0e000a0004000000}{TAG:0e0028002200040000cd0000}Vâng, vâng!, {TAG:0e000a0002000000}Anh biết tôi đang phấn khích mà!"
+      "dst": "{TAG:0e0028000200040000cd0000}Hm, tôi nghĩ công trình mà cậu yêu cầu{TAG:0e000a0002000000} sắp hoàn thành rồi đấy.{TAG:0e000a0004000000}\n{TAG:0e0028002200040000cd0000}Vâng, vâng! {TAG:0e000a0002000000}Tôi biết là cậu đang rất hào hứng mà!"
     },
     {
       "label": "261_01",
@@ -785,7 +785,7 @@
     {
       "label": "1101",
       "src": "{TAG:0e0028002200040000cd0000}Hello, hello!{TAG:0e000a0002000000} I'm guessing you didn't\nmiss my missive, then!",
-      "dst": "{TAG:0e0028002200040000cd0000}Xin chào, xin chào! {TAG:0e000a0002000000}I'm guessing you didn't\nmiss my missive, then!"
+      "dst": "{TAG:0e0028002200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Tôi đoán là cậu không bỏ lỡ bản tin nửa đêm của tôi chứ, vâng, vâng?"
     },
     {
       "label": "1101_01",
@@ -805,7 +805,7 @@
     {
       "label": "1101_03",
       "src": "{TAG:0e0028003600040000cd0000}Now, I imagine that,{TAG:0e000a0001000000} as your house\nhas grown,{TAG:0e000a0001000000} you've placed quite a few\nthings into storage, hm?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}But then, before you know it,{TAG:0e000a0002000000} your\nstorage is full!{TAG:0e000a0001000000} And where does your\nold couch go then?{TAG:0e000a0002000000} {TAG:0e0028000d00040000cd0000}Where indeed{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That's what expanded storage would\naim to solve.{TAG:0e000a0002000000} So,{TAG:0e000a0001000000} {TAG:0e0028002200040000cd0000}think it over, and\ntell me if you'd like to know more!",
-      "dst": "{TAG:0e0028003600040000cd0000}Bây giờ anh tưởng tượng rằng {TAG:0e000a0001000000}như ngôi nhà của tôi\nđã phát triển, {TAG:0e000a0001000000}cậu đã đặt khá nhiều\nmọi thứ vào kho, hm? {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000} Nhưng rồi, trước khi cậu kịp nhận ra, {TAG:0e000a0002000000}của cậu\nkho đã đầy! {TAG:0e000a0001000000} Và cậu ở đâu\nchiếc ghế cũ đi rồi à? {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Thực ra thì {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó chính là điều mà việc mở rộng bộ nhớ sẽ làm\nnhằm mục đích giải quyết. {TAG:0e000a0002000000} Vì vậy, {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}hãy suy nghĩ kỹ đi, và\nhãy cho tôi biết nếu cậu muốn biết thêm!"
+      "dst": "{TAG:0e0028003600040000cd0000}Bây giờ, tôi hình dung là{TAG:0e000a0001000000} khi nhà rộng hơn,{TAG:0e000a0001000000} cậu đã cất kha khá đồ vào kho chứa rồi, đúng không?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Thế nhưng, thoắt một cái,{TAG:0e000a0002000000} kho của cậu lại đầy ắp!{TAG:0e000a0001000000} Lúc đó chiếc ghế sofa cũ biết để vào đâu đây?{TAG:0e000a0002000000} {TAG:0e0028000d00040000cd0000}Biết để đâu bây giờ...{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó chính là vấn đề mà việc nâng cấp mở rộng kho chứa hướng tới.{TAG:0e000a0002000000} Vì vậy,{TAG:0e000a0001000000} {TAG:0e0028002200040000cd0000}cứ suy nghĩ kỹ nhé, rồi cho tôi biết nếu cậu muốn tìm hiểu thêm!"
     },
     {
       "label": "1111",
@@ -990,7 +990,7 @@
     {
       "label": "1313",
       "src": "{TAG:0e0028000600040000cd0000}Ready to expand your home storage\nyet again?{TAG:0e000a0002000000} Yes, yes.{TAG:0e000a0001000000} Of course.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}It should be said again:{TAG:0e000a0002000000} the greater\nthe expansion, the greater the\ncomplexity{TAG:0e006e0000000000}{TAG:0e0028002500040000cd0000}the greater the cost.{TAG:0e00000004000000}Like last time, {TAG:0e0028002900040000cd0000}you cannot take a loan\nto cover the fee,{TAG:0e000a0002000000} so you'll need to\npay {TAG:0e000000030002000100}{TAG:0e005a00170002000000} {TAG:0e00000003000200ffff}in advance.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Do you want to pay {TAG:0e000000030002000100}{TAG:0e005a00170002000000}\n{TAG:0e00000003000200ffff}now and begin your latest\nhome-storage expansion?",
-      "dst": "{TAG:0e0028000600040000cd0000}Sẵn sàng mở rộng bộ nhớ trong nhà của cậu\nmột lần nữa? {TAG:0e000a0002000000}Vâng, vâng. {TAG:0e000a0001000000}​​Tất nhiên. {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Cần phải nói lại: {TAG:0e000a0002000000}càng lớn\nsự mở rộng thì càng lớn\nđộ phức tạp {TAG:0e006e0000000000}{TAG:0e0028002500040000cd0000}chi phí càng lớn. {TAG:0e00000004000000}Như lần trước, {TAG:0e0028002900040000cd0000}anh không thể vay được\nđể trả phí, {TAG:0e000a0002000000}vì vậy cậu sẽ cần phải\ntrả trước {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có muốn trả không {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff} ngay bây giờ và bắt đầu phần mới nhất của cậu\nmở rộng lưu trữ tại nhà?"
+      "dst": "{TAG:0e0028000600040000cd0000}Cậu đã sẵn sàng mở rộng kho chứa tại nhà thêm một lần nữa chưa?{TAG:0e000a0002000000} Vâng, vâng!{TAG:0e000a0001000000} Dĩ nhiên rồi.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Vẫn phải nhắc lại điều này:{TAG:0e000a0002000000} kho càng rộng thì thi công càng phức tạp{TAG:0e006e0000000000}{TAG:0e0028002500040000cd0000} và chi phí cũng càng cao.{TAG:0e00000004000000}Giống như lần trước, {TAG:0e0028002900040000cd0000}cậu không thể vay nợ để trả khoản phí này,{TAG:0e000a0002000000} nên cậu sẽ cần thanh toán trước {TAG:0e000000030002000100}{TAG:0e005a00170002000000} {TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có muốn thanh toán {TAG:0e000000030002000100}{TAG:0e005a00170002000000}\n{TAG:0e00000003000200ffff}ngay bây giờ và bắt đầu đợt nâng cấp kho mới nhất không?"
     },
     {
       "label": "1313_a",
