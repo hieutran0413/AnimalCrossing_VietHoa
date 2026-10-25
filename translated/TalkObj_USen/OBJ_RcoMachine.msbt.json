@@ -20,7 +20,7 @@
     {
       "label": "001_03",
       "src": "Only registered residents of\n{TAG:0e000000030002000100}{TAG:0e006e0008000000}{TAG:0e00000003000200ffff} can use\nthis terminal.",
-      "dst": "Chỉ những cư dân đã đăng ký của\n{TAG:0e000000030002000100}{TAG:0e006e0008000000}{TAG:0e00000003000200ffff} có thể sử dụng\nthiết bị đầu cuối này."
+      "dst": "Chỉ những cư dân đã đăng ký của\n{TAG:0e000000030002000100}{TAG:0e006e0008000000}{TAG:0e00000003000200ffff} có thể sử dụng\nthiết bị này."
     },
     {
       "label": "002",
@@ -40,7 +40,7 @@
     {
       "label": "002_c",
       "src": "ABD",
-      "dst": "ABD"
+      "dst": "Máy rút tiền ABD"
     },
     {
       "label": "002_d",
@@ -60,7 +60,7 @@
     {
       "label": "002_01_b",
       "src": "ABD",
-      "dst": "ABD"
+      "dst": "Máy rút tiền ABD"
     },
     {
       "label": "002_01_c",
@@ -75,7 +75,7 @@
     {
       "label": "005",
       "src": "Please select from the\nfollowing services:",
-      "dst": "Please select from the\nfollowing services:"
+      "dst": "Vui lòng chọn dịch vụ bạn muốn:"
     },
     {
       "label": "005_a",
@@ -90,7 +90,7 @@
     {
       "label": "005_c",
       "src": "ABD",
-      "dst": "ABD"
+      "dst": "Máy rút tiền ABD"
     },
     {
       "label": "005_d",
@@ -120,12 +120,12 @@
     {
       "label": "007_c",
       "src": "ABD",
-      "dst": "ABD"
+      "dst": "Máy rút tiền ABD"
     },
     {
       "label": "007_d",
       "src": "Invite  Camper",
-      "dst": "Invite Camper"
+      "dst": "Mời người cắm trại"
     },
     {
       "label": "007_e",
@@ -135,7 +135,7 @@
     {
       "label": "008",
       "src": "Please select from the\nfollowing services:",
-      "dst": "Please select from the\nfollowing services:"
+      "dst": "Vui lòng chọn dịch vụ bạn muốn:"
     },
     {
       "label": "008_a",
@@ -145,12 +145,12 @@
     {
       "label": "008_b",
       "src": "ABD",
-      "dst": "ABD"
+      "dst": "Máy rút tiền ABD"
     },
     {
       "label": "008_c",
       "src": "Invite  Camper",
-      "dst": "Invite Camper"
+      "dst": "Mời người cắm trại"
     },
     {
       "label": "008_d",
@@ -175,12 +175,12 @@
     {
       "label": "013",
       "src": "This {TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000} is\nan add-on construction permit\nfor the {TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff} app.{TAG:0e00000004000000}The price is {TAG:0e005a002800020000cd}.{TAG:0e000a0001000000}\nWould you like to redeem\nmiles for this permit?",
-      "dst": "This {TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}is\nan add-on construction permit\nfor the {TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff} app. {TAG:0e00000004000000}The price is {TAG:0e005a002800020000cd}. {TAG:0e000a0001000000}Would you like to redeem\nmiles for this permit?"
+      "dst": "{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}này là\ngiấy phép xây dựng bổ sung\ncho ứng dụng {TAG:0e000000030002000100}Island Designer{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}Giá là {TAG:0e005a002800020000cd}. {TAG:0e000a0001000000}Bạn có muốn đổi quà không\ndặm cho giấy phép này?"
     },
     {
       "label": "013_a",
       "src": "Redeem",
-      "dst": "Redeem"
+      "dst": "Đổi thưởng"
     },
     {
       "label": "013_b",
@@ -190,12 +190,12 @@
     {
       "label": "014",
       "src": "Your redemption request has been\nprocessed. Your selection will be\nmailed to your home.",
-      "dst": "Your redemption request has been\nprocessed. Your selection will be\nmailed to your home."
+      "dst": "Yêu cầu đổi quà của bạn đã được xử lý xong!\nMón đồ sẽ được gửi qua bưu điện về hòm thư nhà bạn."
     },
     {
       "label": "015",
       "src": "Would you like to make another\nselection?",
-      "dst": "Would you like to make another\nselection?"
+      "dst": "Bạn có muốn chọn thêm món đồ nào khác không?"
     },
     {
       "label": "015_a",
@@ -210,32 +210,32 @@
     {
       "label": "016",
       "src": "{TAG:0e000000030002000000}System Notification:{TAG:0e00000004000000}Your account is now registered for\nmiles-redemption services.{TAG:0e00000004000000}We hope you continue to enjoy the\nmany benefits of the Nook Mileage Program. Thank you.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}System Notification:{TAG:0e00000004000000}Your account is now registered for\nmiles-redemption services. {TAG:0e00000004000000}We hope you continue to enjoy the\nmany benefits of the Nook Mileage Program. Thank you.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Thông báo hệ thống: {TAG:0e00000004000000}Tài khoản của bạn hiện đã được đăng ký\ndịch vụ đổi dặm. {TAG:0e00000004000000}Chúng tôi hy vọng bạn tiếp tục thích thú với\nnhiều lợi ích của Chương trình Nook Mileage. Cảm ơn.{TAG:0e00000003000200ffff}"
     },
     {
       "label": "016_01",
       "src": "{TAG:0e000000030002000000}System Notification:{TAG:0e00000004000000}Congratulations on upgrading to the\nNook Miles+ program!{TAG:0e00000004000000}With this upgrade, you'll have access\nto even more redemption options.{TAG:0e00000004000000}We hope you continue to enjoy the\nmany benefits of the Nook Mileage Program. Thank you.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}System Notification:{TAG:0e00000004000000}Congratulations on upgrading to the\nNook Miles+ program! {TAG:0e00000004000000}With this upgrade, you'll have access\nto even more redemption options. {TAG:0e00000004000000}We hope you continue to enjoy the\nmany benefits of the Nook Mileage Program. Thank you.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Thông báo hệ thống: {TAG:0e00000004000000}Chúc mừng bạn đã nâng cấp lên\nChương trình Nook Miles+! {TAG:0e00000004000000}Với bản nâng cấp này, bạn sẽ có quyền truy cập\nđể có nhiều lựa chọn đổi quà hơn. {TAG:0e00000004000000}Chúng tôi hy vọng bạn tiếp tục thích thú với\nnhiều lợi ích của Chương trình Nook Mileage. Cảm ơn.{TAG:0e00000003000200ffff}"
     },
     {
       "label": "021",
       "src": "Nook Miles+ members can get\nspecial travel tickets called {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}Nook Miles Tickets{TAG:0e00000003000200ffff}.\nPlease stop by the counter at the\nairport for details.",
-      "dst": "Nook Miles+ members can get\nspecial travel tickets called {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}Nook Miles Tickets{TAG:0e00000003000200ffff}.\nPlease stop by the counter at the\nairport for details."
+      "dst": "Hội viên Nook Miles+ có thể đổi vé du lịch đặc biệt gọi là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}Vé Nook Miles{TAG:0e00000003000200ffff}.\nVui lòng ghé quầy dịch vụ tại sân bay để biết thêm chi tiết."
     },
     {
       "label": "024",
       "src": "You cannot receive your redemption\nitem because your pockets are full.{TAG:0e00000004000000}Please organize your belongings, and\ntry again later.",
-      "dst": "You cannot receive your redemption\nitem because your pockets are full. {TAG:0e00000004000000}Please organize your belongings, and\ntry again later."
+      "dst": "Bạn không thể nhận được sự cứu chuộc của mình\nmón đồ vì túi của bạn đã đầy. {TAG:0e00000004000000}Hãy sắp xếp đồ đạc của bạn và\nthử lại sau."
     },
     {
       "label": "025",
       "src": "Now generating {TAG:0e00320002000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e000a000800040037000000}",
-      "dst": "Now generating {TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e000a000800040037000000}"
+      "dst": "Hiện đang tạo{TAG:0e00320002000000}{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e000a000800040037000000}"
     },
     {
       "label": "026_01",
       "src": "Your {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket {TAG:0e00000003000200ffff}has\nbeen printed.{TAG:0e00000004000000}Please bring it with you to the\n{TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e006e0009000000} Airport{TAG:0e00000003000200ffff} when\nyou want to redeem it.",
-      "dst": "Your {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket {TAG:0e00000003000200ffff} has\nbeen printed. {TAG:0e00000004000000}Please bring it with you to the\n{TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e006e0009000000} Airport{TAG:0e00000003000200ffff} when\nyou want to redeem it."
+      "dst": "Vé Nook Miles {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}của bạn{TAG:0e00000003000200ffff} có\nđã được in. {TAG:0e00000004000000}Vui lòng mang nó theo đến\n{TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e006e0009000000} Sân bay{TAG:0e00000003000200ffff} khi nào\nbạn muốn chuộc nó."
     },
     {
       "label": "026_02",
@@ -250,7 +250,7 @@
     {
       "label": "027_a",
       "src": "Redeem",
-      "dst": "Redeem"
+      "dst": "Đổi thưởng"
     },
     {
       "label": "027_b",
@@ -265,7 +265,7 @@
     {
       "label": "028_a",
       "src": "Redeem",
-      "dst": "Redeem"
+      "dst": "Đổi thưởng"
     },
     {
       "label": "028_b",
@@ -285,87 +285,87 @@
     {
       "label": "031",
       "src": "Your order has been printed.",
-      "dst": "Your order has been printed."
+      "dst": "Đơn đặt hàng của bạn đã được in xong."
     },
     {
       "label": "061",
       "src": "Your order has been processed.{TAG:0e000a0004000000}\nPlease place your NookPhone near\nthe terminal to receive the app data.",
-      "dst": "Your order has been processed. {TAG:0e000a0004000000}Please place your NookPhone near\nthe terminal to receive the app data."
+      "dst": "Đơn đặt hàng của bạn đã được xử lý. {TAG:0e000a0004000000}Hãy đặt NookPhone của bạn ở gần\nthiết bị đầu cuối để nhận dữ liệu ứng dụng."
     },
     {
       "label": "062",
       "src": "Your app has been updated.{TAG:0e000a0002000000} Thank\nyou for using the Nook Stop.",
-      "dst": "Your app has been updated. {TAG:0e000a0002000000}Thank\nyou for using the Nook Stop."
+      "dst": "Ứng dụng của bạn đã được cập nhật. {TAG:0e000a0002000000}Cảm ơn\nbạn vì đã sử dụng Nook Stop."
     },
     {
       "label": "063",
       "src": "The recipe data is now stored in your\napp.{TAG:0e000a0002000000} Thanks for using the Nook Stop.",
-      "dst": "The recipe data is now stored in your\napp. {TAG:0e000a0002000000}Thanks for using the Nook Stop."
+      "dst": "Dữ liệu công thức hiện được lưu trữ trong\nứng dụng. {TAG:0e000a0002000000}Cảm ơn bạn đã sử dụng Nook Stop."
     },
     {
       "label": "064",
       "src": "Your app has been installed.{TAG:0e000a0002000000} Thank\nyou for using the Nook Stop.",
-      "dst": "Your app has been installed. {TAG:0e000a0002000000}Thank\nyou for using the Nook Stop."
+      "dst": "Ứng dụng của bạn đã được cài đặt. {TAG:0e000a0002000000}Cảm ơn\nbạn vì đã sử dụng Nook Stop."
     },
     {
       "label": "071",
       "src": "{TAG:0e000000030002000000}Nook Shopping Notification:{TAG:0e00000004000000}{TAG:0e00000003000200ffff}Thank you for using Nook Shopping.\nYou have placed 100 orders through\nthis service.\nTo mark this occasion, we're giving\nyou the Nook Shopping {TAG:0e000000030002000100}app{TAG:0e00000003000200ffff} so you\ncan shop anytime, anywhere.\nPlease place your NookPhone near\nthe terminal to begin app installation.",
-      "dst": "{TAG:0e000000030002000000}Nook Shopping Notification:{TAG:0e00000004000000}{TAG:0e00000003000200ffff} Thank you for using Nook Shopping.\nYou have placed 100 orders through\nthis service.\nTo mark this occasion, we're giving\nyou the Nook Shopping {TAG:0e000000030002000100}app{TAG:0e00000003000200ffff} so you\ncan shop anytime, anywhere.\nPlease place your NookPhone near\nthe terminal to begin app installation."
+      "dst": "{TAG:0e000000030002000000}Thông báo của Nook Mua sắm:{TAG:0e00000004000000}{TAG:0e00000003000200ffff} Cảm ơn bạn đã sử dụng Nook Mua sắm.\nBạn đã đặt 100 đơn hàng qua\ndịch vụ này.\nĐể đánh dấu dịp này, chúng tôi sẽ tặng\nbạn là ứng dụng Nook Mua sắm {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} vậy bạn\ncó thể mua sắm mọi lúc, mọi nơi.\nHãy đặt NookPhone của bạn ở gần\nthiết bị đầu cuối để bắt đầu cài đặt ứng dụng."
     },
     {
       "label": "072",
       "src": "The app has been installed. We hope\nyou continue to enjoy using the\nNook Shopping service.",
-      "dst": "The app has been installed. We hope\nyou continue to enjoy using the\nNook Shopping service."
+      "dst": "Ứng dụng đã được cài đặt vào máy! Chúc bạn có những trải nghiệm tuyệt vời cùng dịch vụ Nook Shopping."
     },
     {
       "label": "101",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Mỗi ngày ghé Nook Stop, bạn sẽ được nhận thêm Nook Miles thưởng điểm danh.{TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_01",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(Day 1: 50 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(Day 1: 50 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(Ngày 1: 50 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_02",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(2 days in a row: 80 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(2 days in a row: 80 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(2 ngày liên tiếp: 80 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_03",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(3 days in a row: 100 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(3 days in a row: 100 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(3 ngày liên tiếp: 100 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_04",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(4 days in a row: 150 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(4 days in a row: 150 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(4 ngày liên tiếp: 150 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_05",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(5 days in a row: 200 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(5 days in a row: 200 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(5 ngày liên tiếp: 200 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_06",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(6 days in a row: 250 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(6 days in a row: 250 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(6 ngày liên tiếp: 250 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "101_07",
       "src": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000000}(7+ days in a row: 300 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Once per day, accessing the Nook Stop will award you bonus daily miles.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(7+ days in a row: 300 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Một lần mỗi ngày, việc truy cập Nook Stop sẽ mang lại cho bạn số dặm thưởng hàng ngày.{TAG:0e00000003000200ffff}{TAG:0e000000030002000000}(hơn 7 ngày liên tiếp: 300 dặm thưởng){TAG:0e00000003000200ffff}"
     },
     {
       "label": "102_01",
       "src": "{TAG:0e000000030002000000}A notice from the\nNook Mileage Program:{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}A notice from the\nNook Mileage Program:{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Thông báo từ Chương trình Tích lũy Nook Miles:{TAG:0e00000003000200ffff}"
     },
     {
       "label": "102_02",
       "src": "{TAG:0e000000030002000000}A New Year's greeting from the\nNook Mileage Program:{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}A New Year's greeting from the\nNook Mileage Program:{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Lời chúc mừng năm mới từ Chương trình Nook Miles:{TAG:0e00000003000200ffff}"
     },
     {
       "label": "103_01",
@@ -380,37 +380,37 @@
     {
       "label": "104",
       "src": "{TAG:0e000000030002000000}To make up for that, we're giving any\ncustomers who access the Nook\nStop today 500 miles.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}To make up for that, we're giving any\ncustomers who access the Nook\nStop today 500 miles.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Để bù đắp cho sự gián đoạn này, chúng tôi xin tặng 500 Nook Miles cho tất cả cư dân ghé Nook Stop hôm nay.{TAG:0e00000003000200ffff}"
     },
     {
       "label": "105",
       "src": "{TAG:0e000000030002000000}Also, regardless of your access\nhistory, your daily access bonus will\nbe set at 7+ days tomorrow.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}Also, regardless of your access\nhistory, your daily access bonus will\nbe set at 7+ days tomorrow.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Đồng thời, mốc điểm danh ngày mai của bạn sẽ tự động được tính là 7+ ngày liên tiếp.{TAG:0e00000003000200ffff}"
     },
     {
       "label": "106_01",
       "src": "{TAG:0e000000030002000000}We hope you'll continue to use this\nNook Stop and the Nook Mileage Program in the future.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}We hope you'll continue to use this\nNook Stop and the Nook Mileage Program in the future.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Rất mong bạn sẽ tiếp tục đồng hành cùng Nook Stop và chương trình Nook Miles trong thời gian tới!{TAG:0e00000003000200ffff}"
     },
     {
       "label": "106_02",
       "src": "{TAG:0e000000030002000000}We hope you'll continue to use this\nNook Stop and the Nook Mileage Program in the new year.{TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}We hope you'll continue to use this\nNook Stop and the Nook Mileage Program in the new year.{TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}Kính chúc bạn năm mới ngập tràn niềm vui và tiếp tục gắn bó cùng Nook Stop!{TAG:0e00000003000200ffff}"
     },
     {
       "label": "501",
       "src": "With this option, you can invite\nanimals to the campsite using an\n{TAG:0e000000030002000100}Animal Crossing character's amiibo{TAG:0e00000003000200ffff}.",
-      "dst": "With this option, you can invite\nanimals to the campsite using an\n{TAG:0e000000030002000100}Animal Crossing character's amiibo{TAG:0e00000003000200ffff}."
+      "dst": "Với tính năng này, bạn có thể mời dân làng ghé khu cắm trại bằng {TAG:0e000000030002000100}thẻ amiibo Animal Crossing{TAG:0e00000003000200ffff}."
     },
     {
       "label": "512",
       "src": "Do you want to use an amiibo to\ninvite an animal to the campsite?",
-      "dst": "Do you want to use an amiibo to\ninvite an animal to the campsite?"
+      "dst": "Bạn có muốn dùng thẻ amiibo để mời khách tới khu cắm trại không?"
     },
     {
       "label": "512_a",
       "src": "Yes, I do!",
-      "dst": "Yes, I do!"
+      "dst": "Có, mình muốn!"
     },
     {
       "label": "512_b",
@@ -420,27 +420,27 @@
     {
       "label": "514",
       "src": "There is a guest currently visiting\nthe campsite.{TAG:0e00000004000000}If you invite a camper with amiibo,\nthe current guest will leave.",
-      "dst": "There is a guest currently visiting\nthe campsite. {TAG:0e00000004000000}If you invite a camper with amiibo,\nthe current guest will leave."
+      "dst": "Hiện đang có một vị khách đang ghé thăm\nkhu cắm trại. {TAG:0e00000004000000}Nếu bạn mời một người cắm trại cùng với amiibo,\nvị khách hiện tại sẽ rời đi."
     },
     {
       "label": "515",
       "src": "We hope to see you again soon!",
-      "dst": "We hope to see you again soon!"
+      "dst": "Hẹn sớm gặp lại bạn nhé!"
     },
     {
       "label": "516",
       "src": "Thank you for your patronage.",
-      "dst": "Thank you for your patronage."
+      "dst": "Cảm ơn bạn đã luôn tin tưởng và sử dụng dịch vụ."
     },
     {
       "label": "521",
       "src": "Please prepare the amiibo for\nthe animal you want to invite to\nthe campsite.",
-      "dst": "Please prepare the amiibo for\nthe animal you want to invite to\nthe campsite."
+      "dst": "Vui lòng chuẩn bị thẻ amiibo của nhân vật bạn muốn mời tới khu cắm trại."
     },
     {
       "label": "522",
       "src": "That's {TAG:0e0073000100020000cd}'s amiibo!{TAG:0e000a00000002002800}\nWould you like to invite {TAG:0e003200070010000600680069006d000600680065007200}\nto the campsite?",
-      "dst": "That's {TAG:0e0073000100020000cd}'s amiibo! {TAG:0e000a00000002002800}Would you like to invite {TAG:0e003200070010000600680069006d000600680065007200}to the campsite?"
+      "dst": "Đó là amiibo của {TAG:0e0073000100020000cd}! {TAG:0e000a00000002002800}Bạn có muốn mời {TAG:0e003200070010000600680069006d000600680065007200}đến khu cắm trại không?"
     },
     {
       "label": "522_a",
@@ -455,37 +455,37 @@
     {
       "label": "524",
       "src": "It seems we're getting an answering-\nmachine message{TAG:0e006e0000000000}",
-      "dst": "It seems we're getting an answering-\nmachine message {TAG:0e006e0000000000}"
+      "dst": "Có vẻ như chúng ta đang nhận được câu trả lời-\ntin nhắn máy {TAG:0e006e0000000000}"
     },
     {
       "label": "525",
       "src": "That's {TAG:0e0073000100020000cd}'s amiibo!{TAG:0e000a0002000000}\nBut {TAG:0e00320007001600080068006500270073000a0073006800650027007300} already at the campsite.",
-      "dst": "That's {TAG:0e0073000100020000cd}'s amiibo! {TAG:0e000a0002000000}But {TAG:0e00320007001600080068006500270073000a0073006800650027007300}already at the campsite."
+      "dst": "Đó là amiibo của {TAG:0e0073000100020000cd}! {TAG:0e000a0002000000}Nhưng {TAG:0e00320007001600080068006500270073000a0073006800650027007300}đã có mặt tại khu cắm trại."
     },
     {
       "label": "526",
       "src": "{TAG:0e006e0000000000}It seems you can't chat with\n{TAG:0e0073000100020000cd} right now.",
-      "dst": "{TAG:0e006e0000000000} It seems you can't chat with\n{TAG:0e0073000100020000cd}right now."
+      "dst": "{TAG:0e006e0000000000} Có vẻ như bạn không thể trò chuyện với\n{TAG:0e0073000100020000cd} ngay bây giờ."
     },
     {
       "label": "529",
       "src": "Canceled reading amiibo.{TAG:0e000a00000002002800} Do you\nwish to stop using this service?",
-      "dst": "Canceled reading amiibo. {TAG:0e000a00000002002800}Do you\nwish to stop using this service?"
+      "dst": "Đã hủy đọc amiibo. {TAG:0e000a00000002002800}Bạn có\nmuốn ngừng sử dụng dịch vụ này?"
     },
     {
       "label": "529_a",
       "src": "Stop.",
-      "dst": "Stop."
+      "dst": "Dừng lại."
     },
     {
       "label": "529_b",
       "src": "Read again.",
-      "dst": "Read again."
+      "dst": "Quét lại."
     },
     {
       "label": "530",
       "src": "That's {TAG:0e0073000100020000cd}'s amiibo!{TAG:0e000a00000002002800}\nWould you like to invite {TAG:0e003200070010000600680069006d000600680065007200}\nto the campsite?",
-      "dst": "That's {TAG:0e0073000100020000cd}'s amiibo! {TAG:0e000a00000002002800}Would you like to invite {TAG:0e003200070010000600680069006d000600680065007200}to the campsite?"
+      "dst": "Đó là amiibo của {TAG:0e0073000100020000cd}! {TAG:0e000a00000002002800}Bạn có muốn mời {TAG:0e003200070010000600680069006d000600680065007200}đến khu cắm trại không?"
     },
     {
       "label": "530_a",
@@ -500,12 +500,12 @@
     {
       "label": "531",
       "src": "{TAG:0e006e0000000000}It seems you can't chat with\n{TAG:0e0073000100020000cd} right now.",
-      "dst": "{TAG:0e006e0000000000} It seems you can't chat with\n{TAG:0e0073000100020000cd}right now."
+      "dst": "{TAG:0e006e0000000000} Có vẻ như bạn không thể trò chuyện với\n{TAG:0e0073000100020000cd} ngay bây giờ."
     },
     {
       "label": "532",
       "src": "This amiibo can be used to invite\n{TAG:0e0073000100020000cd}. Would you like\nto invite them to the campsite?",
-      "dst": "This amiibo can be used to invite\n{TAG:0e0073000100020000cd}. Would you like\nto invite them to the campsite?"
+      "dst": "Thẻ amiibo này dùng để mời {TAG:0e0073000100020000cd}. Bạn có muốn mời bạn ấy tới khu cắm trại không?"
     },
     {
       "label": "532_a",
@@ -520,7 +520,7 @@
     {
       "label": "533",
       "src": "This amiibo can be used to invite\n{TAG:0e0073000100020000cd}, but they are\nalready staying at the campsite.",
-      "dst": "This amiibo can be used to invite\n{TAG:0e0073000100020000cd}, but they are\nalready staying at the campsite."
+      "dst": "Thẻ amiibo này dùng để mời {TAG:0e0073000100020000cd}, nhưng bạn ấy hiện đã có mặt tại khu cắm trại rồi."
     },
     {
       "label": "534",
@@ -545,37 +545,37 @@
     {
       "label": "535",
       "src": "They are already staying at\nthe campsite.",
-      "dst": "They are already staying at\nthe campsite."
+      "dst": "Họ hiện đã có mặt ở khu cắm trại rồi."
     },
     {
       "label": "541",
       "src": "You can only invite one camper to\nthe campsite per day. Please come\nback again tomorrow.",
-      "dst": "You can only invite one camper to\nthe campsite per day. Please come\nback again tomorrow."
+      "dst": "Mỗi ngày bạn chỉ có thể mời một khách tới khu cắm trại thôi. Hãy quay lại vào ngày mai nhé."
     },
     {
       "label": "542",
       "src": "You can't use amiibo while you have\ncompany on the island.{TAG:0e00000004000000}Please try again later after you are\ndone using networked play.",
-      "dst": "You can't use amiibo while you have\ncompany on the island. {TAG:0e00000004000000}Please try again later after you are\ndone using networked play."
+      "dst": "Bạn không thể sử dụng amiibo khi bạn có\ncông ty trên đảo. {TAG:0e00000004000000}Vui lòng thử lại sau khi bạn đã hoàn tất\nđược thực hiện bằng cách sử dụng trò chơi nối mạng."
     },
     {
       "label": "543",
       "src": "You can't use amiibo when the gate\nin the airport is open for visitors.{TAG:0e00000004000000}Please try again when the gate in\nthe airport is closed.",
-      "dst": "You can't use amiibo when the gate\nin the airport is open for visitors. {TAG:0e00000004000000}Please try again when the gate in\nthe airport is closed."
+      "dst": "Bạn không thể sử dụng amiibo khi cổng\ntrong sân bay mở cửa cho du khách. {TAG:0e00000004000000}Vui lòng thử lại khi vào cổng\nsân bay đóng cửa."
     },
     {
       "label": "543_01",
       "src": "You can't read amiibo while network\ncommunications are active.{TAG:0e00000004000000}Please shut down communications\nfrom the airport counter, and then\ntry again.",
-      "dst": "You can't read amiibo while network\ncommunications are active. {TAG:0e00000004000000}Please shut down communications\nfrom the airport counter, and then\ntry again."
+      "dst": "Bạn không thể đọc amiibo khi đang kết nối mạng\nthông tin liên lạc đang hoạt động. {TAG:0e00000004000000}Vui lòng tắt liên lạc\ntừ quầy sân bay, và sau đó\nthử lại."
     },
     {
       "label": "550",
       "src": "Do you want to use a different\namiibo to invite someone else to\nthe campsite?",
-      "dst": "Do you want to use a different\namiibo to invite someone else to\nthe campsite?"
+      "dst": "Bạn có muốn dùng thẻ amiibo khác để mời ai đó tới khu cắm trại không?"
     },
     {
       "label": "550_a",
       "src": "Yes, I do!",
-      "dst": "Yes, I do!"
+      "dst": "Có, mình muốn!"
     },
     {
       "label": "550_b",
@@ -585,22 +585,22 @@
     {
       "label": "581",
       "src": "{TAG:0e000000030002000000}System Notification{TAG:0e00000003000200ffff}{TAG:0e00000004000000}You can now order posters of models\nyou've called to Photopia via\n{TAG:0e000000030002000100}Special Goods{TAG:0e00000003000200ffff} in {TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}.\nWe hope you continue to enjoy using\n{TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}.",
-      "dst": "{TAG:0e000000030002000000}System Notification {TAG:0e00000003000200ffff}{TAG:0e00000004000000}You can now order posters of models\nyou've called to Photopia via\n{TAG:0e000000030002000100}Special Goods{TAG:0e00000003000200ffff} in {TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}.\nWe hope you continue to enjoy using\n{TAG:0e000000030002000100}Nook Shopping{TAG:0e00000003000200ffff}."
+      "dst": "{TAG:0e000000030002000000}Thông báo hệ thống {TAG:0e00000003000200ffff}{TAG:0e00000004000000}Bây giờ bạn có thể đặt hàng áp phích của các người mẫu\nbạn đã gọi tới Photopia qua\n{TAG:0e000000030002000100}Hàng hóa đặc biệt{TAG:0e00000003000200ffff} trong {TAG:0e000000030002000100}Nook Mua sắm{TAG:0e00000003000200ffff}.\nChúng tôi hy vọng bạn tiếp tục thích thú khi sử dụng\n{TAG:0e000000030002000100}Góc mua sắm{TAG:0e00000003000200ffff}."
     },
     {
       "label": "582",
       "src": "{TAG:0e000000030002000000}System Notification{TAG:0e00000003000200ffff}{TAG:0e00000004000000}You can now redeem Nook Miles\nto expand the features of your\nCustom Design Pro Editor app.",
-      "dst": "{TAG:0e000000030002000000}System Notification {TAG:0e00000003000200ffff}{TAG:0e00000004000000}You can now redeem Nook Miles\nto expand the features of your\nCustom Design Pro Editor app."
+      "dst": "{TAG:0e000000030002000000}Thông báo hệ thống {TAG:0e00000003000200ffff}{TAG:0e00000004000000}Bây giờ bạn có thể đổi Nook Miles\nđể mở rộng các tính năng của bạn\nỨng dụng Custom Design Pro Editor."
     },
     {
       "label": "590",
       "src": "This adds {TAG:0e000000030002000100}Custom Designs Portal\n{TAG:0e00000003000200ffff}access to the NookPhone's\n{TAG:0e000000030002000100}Custom Designs {TAG:0e00000003000200ffff}app.{TAG:0e00000004000000}An active {TAG:0e000000030002000000}Nintendo Switch Online{TAG:0e00000003000200ffff}\nmembership is required to use the\n{TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}Are you sure you want to redeem\n{TAG:0e000000030002000100}{TAG:0e005a002800020000cd}{TAG:0e00000003000200ffff} {TAG:0e000a0001000000}for this feature?",
-      "dst": "This adds {TAG:0e000000030002000100}Custom Designs Portal\n{TAG:0e00000003000200ffff} access to the NookPhone's\n{TAG:0e000000030002000100}Custom Designs{TAG:0e00000003000200ffff} app. {TAG:0e00000004000000}An active {TAG:0e000000030002000000}Nintendo Switch Online{TAG:0e00000003000200ffff} membership is required to use the\n{TAG:0e000000030002000100}Custom Designs Portal{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}Are you sure you want to redeem\n{TAG:0e000000030002000100}{TAG:0e005a002800020000cd}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}for this feature?"
+      "dst": "Điều này bổ sung thêm {TAG:0e000000030002000100}Cổng thông tin thiết kế tùy chỉnh\n{TAG:0e00000003000200ffff} quyền truy cập vào NookPhone\n{TAG:0e000000030002000100}Thiết kế tùy chỉnh{TAG:0e00000003000200ffff} ứng dụng. {TAG:0e00000004000000}Cần có tư cách thành viên {TAG:0e000000030002000000}Nintendo Switch Online{TAG:0e00000003000200ffff} đang hoạt động để sử dụng\n{TAG:0e000000030002000100}Cổng thông tin thiết kế tùy chỉnh{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}Bạn có chắc chắn muốn đổi quà không\n{TAG:0e000000030002000100}{TAG:0e005a002800020000cd}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}cho tính năng này?"
     },
     {
       "label": "590_a",
       "src": "Redeem",
-      "dst": "Redeem"
+      "dst": "Đổi thưởng"
     },
     {
       "label": "590_b",
@@ -610,37 +610,37 @@
     {
       "label": "901",
       "src": "{TAG:0e000000030002000000}(Day 1: 50 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(Day 1: 50 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(Ngày 1: Thưởng 50 miles){TAG:0e00000003000200ffff}"
     },
     {
       "label": "902",
       "src": "{TAG:0e000000030002000000}(2 days in a row: 80 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(2 days in a row: 80 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(2 ngày liên tiếp: Thưởng 80 miles){TAG:0e00000003000200ffff}"
     },
     {
       "label": "903",
       "src": "{TAG:0e000000030002000000}(3 days in a row: 100 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(3 days in a row: 100 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(3 ngày liên tiếp: Thưởng 100 miles){TAG:0e00000003000200ffff}"
     },
     {
       "label": "904",
       "src": "{TAG:0e000000030002000000}(4 days in a row: 150 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(4 days in a row: 150 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(4 ngày liên tiếp: Thưởng 150 miles){TAG:0e00000003000200ffff}"
     },
     {
       "label": "905",
       "src": "{TAG:0e000000030002000000}(5 days in a row: 200 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(5 days in a row: 200 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(5 ngày liên tiếp: Thưởng 200 miles){TAG:0e00000003000200ffff}"
     },
     {
       "label": "906",
       "src": "{TAG:0e000000030002000000}(6 days in a row: 250 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(6 days in a row: 250 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(6 ngày liên tiếp: Thưởng 250 miles){TAG:0e00000003000200ffff}"
     },
     {
       "label": "907",
       "src": "{TAG:0e000000030002000000}(7+ days in a row: 300 bonus miles){TAG:0e00000003000200ffff}",
-      "dst": "{TAG:0e000000030002000000}(7+ days in a row: 300 bonus miles){TAG:0e00000003000200ffff}"
+      "dst": "{TAG:0e000000030002000000}(7+ ngày liên tiếp: Thưởng 300 miles){TAG:0e00000003000200ffff}"
     }
   ]
 }

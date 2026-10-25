@@ -15,7 +15,7 @@
     {
       "label": "001_01",
       "src": "{TAG:0e00640005000000}{TAG:0e000000030002000100}You've reached {TAG:0e0073000100020000cd},\ndarling!{TAG:0e000a00000002002800} I'm SO busy packing, I can't\npossibly chitchat.{TAG:0e000a0002000000} Do try again later!{TAG:0e00000003000200ffff}{TAG:0f0064000500}",
-      "dst": "{TAG:0e00640005000000}{TAG:0e000000030002000100}Bạn đã đạt đến {TAG:0e0073000100020000cd},\nem yêu! {TAG:0e000a00000002002800}Tôi bận đóng gói quá nên không thể\ncó thể là tán gẫu. {TAG:0e000a0002000000}Hãy thử lại sau! {TAG:0e00000003000200ffff}{TAG:0f0064000500}"
+      "dst": "{TAG:0e00640005000000}{TAG:0e000000030002000100}{TAG:0e0073000100020000cd},\nem yêu! {TAG:0e000a00000002002800} xin nghe đây ạ!Tôi bận đóng gói quá nên không thể\ncó thể là tán gẫu. {TAG:0e000a0002000000}Hãy thử lại sau! {TAG:0e00000003000200ffff}{TAG:0f0064000500}"
     },
     {
       "label": "001_02",
@@ -30,7 +30,7 @@
     {
       "label": "001_04",
       "src": "{TAG:0e00640005000000}{TAG:0e000000030002000100}Hellooo, darlings! {TAG:0e000a00000002000d00}{TAG:0e0073000100020000cd}\nhere!{TAG:0e000a0002000000} I'm terribly busy preparing to\nmove,{TAG:0e000a00000002000d00} so you'll have to try me later.{TAG:0e00000003000200ffff}{TAG:0f0064000500}",
-      "dst": "{TAG:0e00640005000000}{TAG:0e000000030002000100}Xin chào các tình yêu! {TAG:0e000a00000002000d00}{TAG:0e0073000100020000cd}đây! {TAG:0e000a0002000000}Tôi bận rộn chuẩn bị quá\ndi chuyển đi, {TAG:0e000a00000002000d00}nên sau này bạn sẽ phải thử tôi. {TAG:0e00000003000200ffff}{TAG:0f0064000500}"
+      "dst": "{TAG:0e00640005000000}{TAG:0e000000030002000100}Xin chào các tình yêu! {TAG:0e000a00000002000d00}{TAG:0e0073000100020000cd} đây! {TAG:0e000a0002000000}Tôi bận rộn chuẩn bị quá\ndi chuyển đi, {TAG:0e000a00000002000d00}nên sau này bạn sẽ phải thử tôi. {TAG:0e00000003000200ffff}{TAG:0f0064000500}"
     },
     {
       "label": "102",
@@ -125,7 +125,7 @@
     {
       "label": "302_03",
       "src": "{TAG:0e0028001a00040000cd0000}Eh{TAG:0e006e0000000000}{TAG:0e000a00000002000d00}you'd like me to go camping{TAG:0e006e0000000000}{TAG:0e000a00000002000d00}\nat our own {TAG:0e006e0009000000}\n{TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}?{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000} Me{TAG:0e006e0000000000}camp{TAG:0e006e0000000000}HERE?!\nWhy on earth would I go camping{TAG:0e000a00000002000d00}\n{TAG:0e0028001200040000cd0000}when my very comfy and incredibly\nstylish home is right here?\n{TAG:0e0028002400040000cd0000}I, too, love spending time in the\ngreat outdoors{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002700040000cd0000}But no.{TAG:0e000a0002000000} Just no.",
-      "dst": "{TAG:0e0028001a00040000cd0000}Ơ {TAG:0e006e0000000000}{TAG:0e000a00000002000d00}bạn muốn tôi đi cắm trại {TAG:0e006e0000000000}{TAG:0e000a00000002000d00}tại chính chúng ta {TAG:0e006e0009000000}{TAG:0e000000030002000100}khu cắm trại{TAG:0e00000003000200ffff} ? {TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}Tôi {TAG:0e006e0000000000} trại {TAG:0e006e0000000000} ĐÂY?!\nTại sao tôi lại đi cắm trại {TAG:0e000a00000002000d00}{TAG:0e0028001200040000cd0000}Khi tôi rất thoải mái và vô cùng\nngôi nhà đầy phong cách ở ngay đây phải không?\n {TAG:0e0028002400040000cd0000}Tôi cũng thích dành thời gian ở\nngoài trời tuyệt vời {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000}Nhưng không. {TAG:0e000a0002000000}Chỉ là không."
+      "dst": "{TAG:0e0028001a00040000cd0000}Ơ {TAG:0e006e0000000000}{TAG:0e000a00000002000d00}bạn muốn tôi đi cắm trại {TAG:0e006e0000000000}{TAG:0e000a00000002000d00}tại chính chúng ta {TAG:0e006e0009000000}{TAG:0e000000030002000100}khu cắm trại{TAG:0e00000003000200ffff}? {TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000}Tôi {TAG:0e006e0000000000} trại {TAG:0e006e0000000000} ĐÂY?!\nTại sao tôi lại đi cắm trại {TAG:0e000a00000002000d00}{TAG:0e0028001200040000cd0000}Khi tôi rất thoải mái và vô cùng\nngôi nhà đầy phong cách ở ngay đây phải không?\n {TAG:0e0028002400040000cd0000}Tôi cũng thích dành thời gian ở\nngoài trời tuyệt vời {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000}Nhưng không. {TAG:0e000a0002000000}Chỉ là không."
     },
     {
       "label": "302_04",
