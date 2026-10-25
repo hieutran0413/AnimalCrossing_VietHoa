@@ -6,6 +6,10 @@ TRANSLATED_DIR = os.path.join(REPO_ROOT, "translated")
 
 TAG_RE = re.compile(r"\{TAG:[0-9a-fA-F]+\}")
 
+# Dynamic tags representing words/names/numbers at runtime
+DYN_FOLLOW_RE = re.compile(r'(\{TAG:(?:0e006e000[12]000000|0e006e0008000000|0e0073[0-9a-fA-F]+|0e007d[0-9a-fA-F]+|0e005a[0-9a-fA-F]+)\}(?:\{TAG:(?:0e0000000[0-9a-fA-F]{8}|0e000a[0-9a-fA-F]{10}|0e0028[0-9a-fA-F]{16}|0f00[0-9a-fA-F]{4,8})\})*)([a-zA-ZÀ-ỹ])')
+DYN_PRE_RE = re.compile(r'([a-zA-ZÀ-ỹ])((?:\{TAG:(?:0e0000000[0-9a-fA-F]{8}|0e000a[0-9a-fA-F]{10}|0e0028[0-9a-fA-F]{16}|0f00[0-9a-fA-F]{4,8})\})*\{TAG:(?:0e006e000[12]000000|0e006e0008000000|0e0073[0-9a-fA-F]+|0e007d[0-9a-fA-F]+|0e005a[0-9a-fA-F]+)\})')
+
 def fix_spacing(text):
     if not text:
         return text
@@ -48,6 +52,10 @@ def fix_spacing(text):
     # Rule 6: Fix comma immediately followed by a letter (not digits):
     # e.g. "đơn giản,được chứ" -> "đơn giản, được chứ"
     s = re.sub(r'(,)([a-zA-ZÀ-ỹ])', r'\1 \2', s)
+
+    # Rule 7: Dynamic text variable tags (player name, villager, item, number) touching letters
+    s = DYN_FOLLOW_RE.sub(r'\1 \2', s)
+    s = DYN_PRE_RE.sub(r'\1 \2', s)
 
     # Clean double spaces created by overlapping rules (while preserving single newlines)
     s = re.sub(r'[ ]{2,}', ' ', s)
