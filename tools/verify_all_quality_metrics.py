@@ -635,7 +635,7 @@ def test_50_pass_criteria():
                 ha_micro += 1
             if 'TalkNNpc_USen/B4_Zk' in f and 'nóng bỏng và đôi khi lạnh lùng' in dst:
                 zk_hotcold += 1
-            if 'người tôi' in dst.lower() and 'one ' in src.lower():
+            if 'người tôi' in dst.lower() and 'con người tôi' not in dst.lower() and 'one ' in src.lower():
                 nguoi_toi_cnt += 1
             if 'dưa chuột' in dst.lower() and any(w in dst.lower() for w in ['ngầu', 'mát']) and 'cucumber' in src.lower():
                 cuke_cnt += 1
