@@ -16,11 +16,12 @@ Open [Feature Status](engineering/IMPLEMENTATION_STATUS.md) to see what works, w
 
 1. `AGENTS.md` — repository safety and agent rules.
 2. `product/PRODUCT_BRIEF.md` — users, problem, outcomes, scope.
-3. `design/DESIGN_SYSTEM.md` and `design/FLOW_AND_SCREEN_SPEC.md` — experience and state acceptance.
-4. `engineering/ARCHITECTURE.md` and `engineering/IMPLEMENTATION_PLAN.md` — technical decisions and delivery.
-5. Active feature packet — current scoped handoff.
-6. `engineering/IMPLEMENTATION_STATUS.md` — one concise feature overview with verified facts and links to detail.
-7. `operations/HANDOFF.md` — current operational context.
+3. `design/TRANSLATION_STYLE_CONTRACT.md` — finalized translation style, persona matrix, and anti-regression rules.
+4. `design/DESIGN_SYSTEM.md` and `design/FLOW_AND_SCREEN_SPEC.md` — experience and state acceptance.
+5. `engineering/ARCHITECTURE.md` and `engineering/IMPLEMENTATION_PLAN.md` — technical decisions and delivery.
+6. Active feature packet — current scoped handoff.
+7. `engineering/IMPLEMENTATION_STATUS.md` — one concise feature overview with verified facts and links to detail.
+8. `operations/HANDOFF.md` — current operational context.
 
 ## Workflow
 
