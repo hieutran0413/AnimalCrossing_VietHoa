@@ -23,6 +23,7 @@ The canonical style contract is established at `docs/design/TRANSLATION_STYLE_CO
 | `TalkSys_USen/SYS_Get_DiveFish.msbt.json`: 40 labels | Corrected clearly literal/wrong-context aquatic-creature lines (barnacle, sea pig, mussel, kelp, shell puns, etc.), matched canonical item names, restored jokes in natural Vietnamese, and used `mình` for player self-reference; all source tags retained in order. |
 | `TalkSys_USen/SYS_Get_DiveFish.msbt.json`, `SYS_Get_ShellFish.msbt.json`, `SYS_Get_Insect_Fish_Fes.msbt.json`: 12 additional labels | Used the adjacent completion dialogue for the diving collection; corrected completion/pun copy and standardized these system/player collection lines to `mình`, with source tags preserved. |
 | `TalkSys_USen/SYS_Door.msbt.json`: `Sleep_*` and `Out_*` for all eight personality groups (16 labels) | Rewrote door status messages in each group voice (`tớ`, `bác`, `tôi`, `mình`, `chị` as applicable), matched each English line, retained the trailing villager-name tag, and verified exact tag order. |
+| `TalkSys_USen/SYS_CloseMenu.msbt.json`: `007`, `027`; `SYS_Common_AmiiboError.msbt.json`: `100_01`–`100_04` | Aligned player internal thoughts with `mình`; clarified four Amiibo restrictions by character and destination (The Roost, campsite, hotel), translated the tagged Villager name consistently, and verified source tag order. |
 
 ## Verification
 
