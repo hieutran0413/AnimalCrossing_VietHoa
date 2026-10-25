@@ -11,7 +11,6 @@ AUDIT_REPLACEMENTS = [
     (r'\bCông thức tự chế\b', 'Công thức DIY'),
     (r'\bĐảo hẻo lánh\b', 'Đảo hoang'),
     (r'\bĐiện thoại Nook\b', 'NookPhone'),
-    (r'\bBells?\b', 'Chuông'),
     (r'\bNook miles\b', 'Nook Miles'),
     (r'\bNook phone\b', 'NookPhone'),
     (r'\bResident Services\b', 'Văn phòng Dân cư'),

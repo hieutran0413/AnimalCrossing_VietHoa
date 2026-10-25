@@ -21,7 +21,6 @@ USER_AGENTS = [
 ]
 
 TERM_REPLACEMENTS = [
-    (r'\bBells?\b', 'Chuông'),
     (r'\bNook miles\b', 'Nook Miles'),
     (r'\bNook phone\b', 'NookPhone'),
     (r'\bResident Services\b', 'Văn phòng Dân cư'),
