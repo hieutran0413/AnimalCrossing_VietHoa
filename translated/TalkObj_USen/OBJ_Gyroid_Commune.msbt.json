@@ -15,12 +15,12 @@
     {
       "label": "001_01",
       "src": "Hello,{TAG:0e000a00000002000500} good friend!",
-      "dst": "Xin chào,{TAG:0e000a00000002000500}bạn tốt!"
+      "dst": "Xin chào, {TAG:0e000a00000002000500}bạn tốt!"
     },
     {
       "label": "001_02",
       "src": "Good evening,{TAG:0e000a00000002000500} buddy!",
-      "dst": "Chào buổi tối,{TAG:0e000a00000002000500}bạn ơi!"
+      "dst": "Chào buổi tối, {TAG:0e000a00000002000500}bạn ơi!"
     },
     {
       "label": "001_03",
@@ -35,7 +35,7 @@
     {
       "label": "003",
       "src": "Our goal is {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}.{TAG:0e000a00000002000a00} Currently\nwe have {TAG:0e000a00000002000a00}{TAG:0e000000030002000100}{TAG:0e005a00170002000200} {TAG:0e00000003000200ffff}in donations,\nwhich is just lovely, isn't it?{TAG:0e00000004000000}We still need {TAG:0e000000030002000100}{TAG:0e005a00170002000100}{TAG:0e00000003000200ffff}. If you\ncan spare even a single Bell, great!\nWe appreciate your support, friend.",
-      "dst": "Mục tiêu của chúng tôi là {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}.{TAG:0e000a00000002000a00}Hiện tại\nchúng tôi có {TAG:0e000a00000002000a00}{TAG:0e000000030002000100}{TAG:0e005a00170002000200}{TAG:0e00000003000200ffff}trong các khoản quyên góp,\nđiều này thật đáng yêu phải không?{TAG:0e00000004000000}Chúng ta vẫn cần {TAG:0e000000030002000100}{TAG:0e005a00170002000100}{TAG:0e00000003000200ffff}. Nếu bạn\ncó thể dành dù chỉ một chiếc Bell, thật tuyệt!\nChúng tôi đánh giá cao sự hỗ trợ của bạn, bạn bè."
+      "dst": "Mục tiêu của chúng tôi là {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}. {TAG:0e000a00000002000a00}Hiện tại\nchúng tôi có {TAG:0e000a00000002000a00}{TAG:0e000000030002000100}{TAG:0e005a00170002000200}{TAG:0e00000003000200ffff} trong các khoản quyên góp,\nđiều này thật đáng yêu phải không? {TAG:0e00000004000000}Chúng ta vẫn cần {TAG:0e000000030002000100}{TAG:0e005a00170002000100}{TAG:0e00000003000200ffff}. Nếu bạn\ncó thể dành dù chỉ một chiếc Bell, thật tuyệt!\nChúng tôi đánh giá cao sự hỗ trợ của bạn, bạn bè."
     },
     {
       "label": "003_a",
@@ -50,7 +50,7 @@
     {
       "label": "004",
       "src": "I see.{TAG:0e000a0004000000} Well, I look forward to your\nsupport in the future, pal!",
-      "dst": "Tôi hiểu rồi.{TAG:0e000a0004000000}Tôi rất mong chờ phản hồi của bạn\nhỗ trợ trong tương lai, bạn nhé!"
+      "dst": "Tôi hiểu rồi. {TAG:0e000a0004000000}Tôi rất mong chờ phản hồi của bạn\nhỗ trợ trong tương lai, bạn nhé!"
     },
     {
       "label": "005",
@@ -60,7 +60,7 @@
     {
       "label": "006",
       "src": "May I have {TAG:0e000000030002000100}{TAG:0e005a00170002000300} {TAG:0e00000003000200ffff}as a\ndonation, friend?",
-      "dst": "Tôi có thể có {TAG:0e000000030002000100}{TAG:0e005a00170002000300}{TAG:0e00000003000200ffff}làm\nquyên góp hả bạn?"
+      "dst": "Tôi có thể có {TAG:0e000000030002000100}{TAG:0e005a00170002000300}{TAG:0e00000003000200ffff} làm\nquyên góp hả bạn?"
     },
     {
       "label": "006_a",
@@ -75,12 +75,12 @@
     {
       "label": "007",
       "src": "Because of you, we've reached our\ngoal of {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}!{TAG:0e000a00000002000a00}{TAG:0e00000004000000}Next step, project completion.\nGreat work, buddy!",
-      "dst": "Vì bạn, chúng tôi đã đạt được mục tiêu của mình\nmục tiêu của {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}!{TAG:0e000a00000002000a00}{TAG:0e00000004000000}Bước tiếp theo, hoàn thành dự án.\nLàm tốt lắm, anh bạn!"
+      "dst": "Vì bạn, chúng tôi đã đạt được mục tiêu của mình\nmục tiêu của {TAG:0e000000030002000100}{TAG:0e005a00170002000000}{TAG:0e00000003000200ffff}! {TAG:0e000a00000002000a00}{TAG:0e00000004000000}Bước tiếp theo, hoàn thành dự án.\nLàm tốt lắm, anh bạn!"
     },
     {
       "label": "012",
       "src": "We are no longer accepting\ndonations.{TAG:0e000a00000002002800} Come back another\nday, pal!",
-      "dst": "Chúng tôi không còn chấp nhận\nquyên góp.{TAG:0e000a00000002002800}Hãy quay lại lần nữa\nngày nào, anh bạn!"
+      "dst": "Chúng tôi không còn chấp nhận\nquyên góp. {TAG:0e000a00000002002800}Hãy quay lại lần nữa\nngày nào, anh bạn!"
     },
     {
       "label": "013",
@@ -125,7 +125,7 @@
     {
       "label": "021",
       "src": "We are accepting donations to fund\na {TAG:0e000000030002000100}botany expert with the greenest of\nthumbs{TAG:0e00000003000200ffff},{TAG:0e000000030002000300} {TAG:0e00000003000200ffff}friend!",
-      "dst": "Chúng tôi đang chấp nhận quyên góp để tài trợ\n{TAG:0e000000030002000100}chuyên gia thực vật học có năng lực xanh nhất\nkhông thích{TAG:0e00000003000200ffff},{TAG:0e000000030002000300}{TAG:0e00000003000200ffff}bạn ơi!"
+      "dst": "Chúng tôi đang chấp nhận quyên góp để tài trợ\n{TAG:0e000000030002000100}chuyên gia thực vật học có năng lực xanh nhất\nkhông thích{TAG:0e00000003000200ffff},{TAG:0e000000030002000300}{TAG:0e00000003000200ffff} bạn ơi!"
     },
     {
       "label": "022",
@@ -160,7 +160,7 @@
     {
       "label": "027",
       "src": "We just reached our goal of\n{TAG:0e005a00180002000000}.{TAG:0e000a0001000000} Isn't that great?{TAG:0e000a00000002002800}\nThe new co-op will open soon!",
-      "dst": "Chúng tôi vừa đạt được mục tiêu của mình\n{TAG:0e005a00180002000000}.{TAG:0e000a0001000000}Điều đó thật tuyệt phải không?{TAG:0e000a00000002002800}Hợp tác xã mới sẽ sớm mở cửa!"
+      "dst": "Chúng tôi vừa đạt được mục tiêu của mình\n{TAG:0e005a00180002000000}. {TAG:0e000a0001000000}Điều đó thật tuyệt phải không? {TAG:0e000a00000002002800}Hợp tác xã mới sẽ sớm mở cửa!"
     }
   ]
 }

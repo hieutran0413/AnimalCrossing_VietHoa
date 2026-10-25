@@ -10,12 +10,12 @@
     {
       "label": "001",
       "src": "Hello there! {TAG:0e000a0002000000}It's just me,{TAG:0e000a0001000000} your friend\n{TAG:0e006e000a000000}. {TAG:0e000a0002000000}Are you home?{TAG:0e000a000700040078000000}",
-      "dst": "Xin chào!  {TAG:0e000a0002000000}Chỉ có tôi thôi, {TAG:0e000a0001000000}bạn của bạn\n {TAG:0e006e000a000000}.  {TAG:0e000a0002000000}Bạn có ở nhà không? {TAG:0e000a000700040078000000}"
+      "dst": "Xin chào! {TAG:0e000a0002000000}Chỉ có tôi thôi, {TAG:0e000a0001000000}bạn của bạn\n {TAG:0e006e000a000000}. {TAG:0e000a0002000000}Bạn có ở nhà không? {TAG:0e000a000700040078000000}"
     },
     {
       "label": "002",
       "src": "Knock knock! {TAG:0e000a0002000000}It's {TAG:0e006e000a000000}.{TAG:0e000a0002000000}\nIs now a good time for a visit?{TAG:0e000a000700040078000000}",
-      "dst": "Gõ gõ!  {TAG:0e000a0002000000}Là {TAG:0e006e000a000000}. {TAG:0e000a0002000000}Bây giờ có phải là thời điểm tốt để ghé thăm không? {TAG:0e000a000700040078000000}"
+      "dst": "Gõ gõ! {TAG:0e000a0002000000}Là {TAG:0e006e000a000000}. {TAG:0e000a0002000000}Bây giờ có phải là thời điểm tốt để ghé thăm không? {TAG:0e000a000700040078000000}"
     },
     {
       "label": "003",
@@ -30,7 +30,7 @@
     {
       "label": "005",
       "src": "Hmmm{TAG:0e006e0000000000} No answer. {TAG:0e000a0002000000}I guess they're\nnot home, {TAG:0e006e0005000000}.{TAG:0e000a000700040078000000}",
-      "dst": "Ừm {TAG:0e006e0000000000} Không có câu trả lời.  {TAG:0e000a0002000000}Tôi đoán là họ\nkhông có nhà, {TAG:0e006e0005000000}. {TAG:0e000a000700040078000000}"
+      "dst": "Ừm {TAG:0e006e0000000000} Không có câu trả lời. {TAG:0e000a0002000000}Tôi đoán là họ\nkhông có nhà, {TAG:0e006e0005000000}. {TAG:0e000a000700040078000000}"
     },
     {
       "label": "006",
@@ -50,7 +50,7 @@
     {
       "label": "010",
       "src": "{TAG:0e0028003200040000cd0000}Sorry for dropping by without{TAG:0e006e0000000000}{TAG:0e000a000800040014000000}{TAG:0e00000004000000}{TAG:0e000a000a000000}{TAG:0e0028001d00040000cd0000}AHHHHH!{TAG:0e000a0001000000} COCKROACH!{TAG:0e000a0009000000}{TAG:0e0028002b00040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Please, um{TAG:0e006e0000000000}{TAG:0e000a0001000000}forgive me for that.{TAG:0e000a0002000000}\nI know I just arrived, but I must be\ngoing now. {TAG:0e000a0002000000}Sorry! {TAG:0e000a0001000000}Goodbye!",
-      "dst": "{TAG:0e0028003200040000cd0000}Xin lỗi vì đã ghé qua mà không có {TAG:0e006e0000000000}{TAG:0e000a000800040014000000}{TAG:0e00000004000000}{TAG:0e000a000a000000}{TAG:0e0028001d00040000cd0000}AHHHH! {TAG:0e000a0001000000}GIÁN! {TAG:0e000a0009000000}{TAG:0e0028002b00040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Làm ơn, ừm {TAG:0e006e0000000000}{TAG:0e000a0001000000}hãy tha thứ cho tôi vì điều đó. {TAG:0e000a0002000000}Tôi biết tôi vừa mới đến, nhưng tôi phải\nđi bây giờ.  {TAG:0e000a0002000000}Xin lỗi!  {TAG:0e000a0001000000}Tạm biệt!"
+      "dst": "{TAG:0e0028003200040000cd0000}Xin lỗi vì đã ghé qua mà không có {TAG:0e006e0000000000}{TAG:0e000a000800040014000000}{TAG:0e00000004000000}{TAG:0e000a000a000000}{TAG:0e0028001d00040000cd0000}AHHHH! {TAG:0e000a0001000000}GIÁN! {TAG:0e000a0009000000}{TAG:0e0028002b00040000cd0000}{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Làm ơn, ừm {TAG:0e006e0000000000}{TAG:0e000a0001000000}hãy tha thứ cho tôi vì điều đó. {TAG:0e000a0002000000}Tôi biết tôi vừa mới đến, nhưng tôi phải\nđi bây giờ. {TAG:0e000a0002000000}Xin lỗi! {TAG:0e000a0001000000}Tạm biệt!"
     },
     {
       "label": "100",
@@ -115,7 +115,7 @@
     {
       "label": "209",
       "src": "{TAG:0e0028000600040000cd0000}It's nice to see you!{TAG:0e000a0002000000} I'm so glad I\nworked up the courage to stop by.{TAG:0e00000004000000}This place has a lovely aura. {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}Just\nwalking through the front door put\nme in a good mood.",
-      "dst": "{TAG:0e0028000600040000cd0000}Rất vui được gặp bạn! {TAG:0e000a0002000000}Tôi rất vui vì đã\nlấy hết can đảm để ghé qua. {TAG:0e00000004000000}​​Nơi này có một bầu không khí đáng yêu.  {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}Chỉ\nđi qua cửa trước đặt\ntôi đang có tâm trạng tốt."
+      "dst": "{TAG:0e0028000600040000cd0000}Rất vui được gặp bạn! {TAG:0e000a0002000000}Tôi rất vui vì đã\nlấy hết can đảm để ghé qua. {TAG:0e00000004000000}​​Nơi này có một bầu không khí đáng yêu. {TAG:0e000a0002000000}{TAG:0e0028000300040000cd0000}Chỉ\nđi qua cửa trước đặt\ntôi đang có tâm trạng tốt."
     },
     {
       "label": "210",

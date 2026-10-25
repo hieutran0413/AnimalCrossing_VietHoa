@@ -55,7 +55,7 @@
     {
       "label": "003_01",
       "src": "{TAG:0e0028000d00040000cd0000}I'd get WAY better at bug-catching\nif I practiced in here{TAG:0e006e0000000000}{TAG:0e000a00000002002800} But {TAG:0e000000030002000300}Blathers\n{TAG:0e00000003000200ffff}wouldn't like that!",
-      "dst": "{TAG:0e0028000d00040000cd0000}Tôi sẽ bắt lỗi tốt hơn nhiều\nnếu tôi tập luyện ở đây {TAG:0e006e0000000000}{TAG:0e000a00000002002800}Nhưng {TAG:0e000000030002000300}Blathers\n {TAG:0e00000003000200ffff}sẽ không thích điều đó đâu!"
+      "dst": "{TAG:0e0028000d00040000cd0000}Tôi sẽ bắt lỗi tốt hơn nhiều\nnếu tôi tập luyện ở đây {TAG:0e006e0000000000}{TAG:0e000a00000002002800}Nhưng {TAG:0e000000030002000300}Blathers\n{TAG:0e00000003000200ffff} sẽ không thích điều đó đâu!"
     },
     {
       "label": "003_02",
@@ -75,7 +75,7 @@
     {
       "label": "100_01",
       "src": "Didja know? {TAG:0e0028000200040000cd0000}All the bugs\nhere are official citizens\nof {TAG:0e006e0021000000}!",
-      "dst": "Bạn có biết không?  {TAG:0e0028000200040000cd0000}Tất cả lỗi\nđây là những công dân chính thức\ncủa {TAG:0e006e0021000000}!"
+      "dst": "Bạn có biết không? {TAG:0e0028000200040000cd0000}Tất cả lỗi\nđây là những công dân chính thức\ncủa {TAG:0e006e0021000000}!"
     },
     {
       "label": "100_02",
@@ -95,17 +95,17 @@
     {
       "label": "200_01",
       "src": "{TAG:0e0028000300040000cd0000}This {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff} is great! I'm gonna\ncome here every day to meet the\nnew bugs, {TAG:0e006e0005000000}.",
-      "dst": "{TAG:0e0028000300040000cd0000}Bảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}này tuyệt quá! tôi sẽ\nđến đây mỗi ngày để gặp gỡ\nlỗi mới, {TAG:0e006e0005000000}."
+      "dst": "{TAG:0e0028000300040000cd0000}Bảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} này tuyệt quá! tôi sẽ\nđến đây mỗi ngày để gặp gỡ\nlỗi mới, {TAG:0e006e0005000000}."
     },
     {
       "label": "200_02",
       "src": "{TAG:0e0028000600040000cd0000}I heard the {TAG:0e000000030002000100}museum {TAG:0e00000003000200ffff}was finished, so\nI came over to check it out and see\nany bugs on display!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I brought some bugs from home too.\nThey could do with a little culture.\n{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}And they like going for pocket rides.",
-      "dst": "{TAG:0e0028000600040000cd0000}Nghe nói bảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}đã xong rồi nên\nMình đã đến kiểm tra và xem\nbất kỳ lỗi nào được hiển thị! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi cũng mang theo vài con bọ từ nhà về.\nHọ có thể làm với một chút văn hóa.\n {TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Và họ thích đi du lịch bỏ túi."
+      "dst": "{TAG:0e0028000600040000cd0000}Nghe nói bảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} đã xong rồi nên\nMình đã đến kiểm tra và xem\nbất kỳ lỗi nào được hiển thị! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi cũng mang theo vài con bọ từ nhà về.\nHọ có thể làm với một chút văn hóa.\n {TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Và họ thích đi du lịch bỏ túi."
     },
     {
       "label": "200_03",
       "src": "{TAG:0e0028001600040000cd0000}{TAG:0e000a0002000000}The {TAG:0e000a000d000000}{TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e006e0008000000}{TAG:0e00000003000200ffff}{TAG:0f000a000d00} {TAG:0e000000030002000100}Museum{TAG:0e00000003000200ffff}\nis open!{TAG:0e000a00000002003c00} {TAG:0e0028000000040000cd0000}It's so big, and has so many\nrooms, and{TAG:0e006e0000000000}{TAG:0e0028003400040000cd0000}{TAG:0e000a0002000000}I hope I don't get lost.",
-      "dst": "{TAG:0e0028001600040000cd0000}{TAG:0e000a0002000000}Bảo tàng {TAG:0e000a000d000000}{TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e006e0008000000}{TAG:0e00000003000200ffff}{TAG:0f000a000d00}{TAG:0e000000030002000100}Bảo tàng {TAG:0e00000003000200ffff}đang mở! {TAG:0e000a00000002003c00}{TAG:0e0028000000040000cd0000}Nó to quá và có rất nhiều\nphòng, và {TAG:0e006e0000000000}{TAG:0e0028003400040000cd0000}{TAG:0e000a0002000000}Mong là mình không bị lạc."
+      "dst": "{TAG:0e0028001600040000cd0000}{TAG:0e000a0002000000}Bảo tàng {TAG:0e000a000d000000}{TAG:0e000000030002000100}{TAG:0e00320004000000}{TAG:0e006e0008000000}{TAG:0e00000003000200ffff}{TAG:0f000a000d00}{TAG:0e000000030002000100}Bảo tàng{TAG:0e00000003000200ffff} đang mở! {TAG:0e000a00000002003c00}{TAG:0e0028000000040000cd0000}Nó to quá và có rất nhiều\nphòng, và {TAG:0e006e0000000000}{TAG:0e0028003400040000cd0000}{TAG:0e000a0002000000}Mong là mình không bị lạc."
     }
   ]
 }
