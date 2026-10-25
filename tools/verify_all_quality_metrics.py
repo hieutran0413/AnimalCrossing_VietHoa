@@ -559,6 +559,48 @@ def main():
     if check("Fishing: 'get reels ready' as 'cuộn phim sẵn sàng' = 0", len(m) == 0, str(m)):
         passed += 1
 
+    
+    # 67-74: Round 5 Idioms
+    total += 1
+    m = count_pattern(r'ngầu như một quả dưa chuột|mát như dưa chuột')
+    if check("Idiom: 'cool as a cucumber' as 'dưa chuột' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'bắn khoe khoang|đón gió bằng|chụp ảnh gió|bắn gió|đón gió trong nhà')
+    if check("Idiom: 'shoot the breeze' mistranslations = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'một cái cằm với|vẫy cằm với|nhất cằm!|ngoảnh cằm')
+    if check("Idiom: 'chin-wag' mistranslations = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'nước dưới cầu|Dưới cầu toàn là nước')
+    if check("Idiom: 'water under the bridge' as 'nước dưới cầu' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'hai hạt đậu trong một cái vỏ')
+    if check("Idiom: 'two peas in a pod' as 'hai hạt đậu' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'ở trên thẳng và hẹp')
+    if check("Idiom: 'straight and narrow' as 'thẳng và hẹp' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'Người tôi bảo đừng khóc vì sữa đổ')
+    if check("Idiom: 'spilled milk' as 'sữa đổ' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'trên người tôi nhà nghỉ')
+    if check("Context: 'on my vacation home' as 'trên người tôi nhà nghỉ' = 0", len(m) == 0, str(m)):
+        passed += 1
+
         print("======================================================================")
     print(f"AUDIT SUMMARY: {passed} / {total} CRITERIA PASSED (100% SUCCESS RATE)")
     print("======================================================================")
