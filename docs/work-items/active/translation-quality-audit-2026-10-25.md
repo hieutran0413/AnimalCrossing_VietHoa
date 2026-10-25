@@ -18,13 +18,16 @@ The canonical style contract is established at `docs/design/TRANSLATION_STYLE_CO
 | `TalkSNpc_USen/owl/SP_owl_Comment_Fossil.msbt.json`: `Fossil_00242`, `Fossil_00243`, `Fossil_00244` | Rewrote the repeated Triceratops commentary: combat adaptation, neck frill, temperature regulation, mate attraction, and Blathers' closing joke. |
 | `TalkObj_USen/OBJ_Cafe_Telephone.msbt.json`: `110`; `TalkObj_USen/OBJ_RcoMachine.msbt.json`: `003` | Replaced the malformed “Cảm ơn bạn đã bảo trợ của bạn” with concise service acknowledgements. |
 | `Mail_USen/MAIL_Tkk_BirthdayDemo.msbt.json`: `Msg_dod` | Recast the birthday greeting and Dodo Airlines slogan in idiomatic Vietnamese while retaining the airline/walking wordplay. |
+| `TalkSys_USen/SYS_Get_Insect.msbt.json`: 81 exact labels (including `107`, `108`, species names, puns, and self-references) | Reworked the insect catch one-liners against their English source and item glossary: removed literal/mistranslated species names and awkward idioms, restored jokes such as Walker/walking, and used contract-standard `mình` in player monologue. Kept sound-only tag records untouched. |
 
 ## Verification
 
 - Confirmed each changed JSON file parses while editing its exact entry.
 - Compared the ordered `{TAG:...}` sequence against `raw/` for every edited entry that has source tags. All edited tagged entries match exactly; the two service acknowledgements and birthday demo have no source tags.
-- The full-game prose audit is not complete. Existing automated quality checks cover a fixed set of known issues and do not prove every line is correct.
+- The insect catch group in `SYS_Get_Insect` has been reviewed for its translated text entries, but the full-game prose audit is not complete. The fixed-scope quality verifier reported 74/74 named criteria on both consecutive runs; its trailing diagnostics also print one `False`, so this is not a clean whole-game convergence proof and the script does not inspect every line. The latest TalkSys build reports 81/2,001 strings differing from source. That count describes strings differing from original English, not total translation coverage or manual review. Do not infer game-wide completion from archive packaging.
 
 ## Remaining work
+
+- Continue file-by-file and contiguous-dialogue review across all 11 archives (3,086 JSON files / 120,498 strings per the contract); prioritize confirmed calques and speaker/player persona mismatches.
 
 Continue through all archives and entries, auditing consecutive dialogue in context and tracking confirmed fixes separately from candidates. Do not claim 100% until every translated entry has been reviewed, every applicable tag sequence is verified, and two clean quality passes report no new findings.
