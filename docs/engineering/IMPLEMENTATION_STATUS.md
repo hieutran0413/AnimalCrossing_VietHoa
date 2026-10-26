@@ -31,3 +31,10 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 | Quy chuẩn xưng hô (Personas) | in progress — cần rà theo ngữ cảnh | Ma trận persona và lệnh cấm thay đại từ hàng loạt được ghi trong `AGENTS.md` và [hợp đồng phong cách](../design/TRANSLATION_STYLE_CONTRACT.md); audit đang rà lại lời thoại theo câu trước/sau và quan hệ nhân vật. |
 | Toàn vẹn thẻ Game (Tags) | verified per edited entry only | Tag đã được so khớp theo đúng thứ tự với `raw/` cho các nhãn đã biên tập trong milestone này. Chưa có bằng chứng xác nhận 100% toàn game. |
 | Triển khai thiết bị (iPhone) | accepted | Đồng bộ hoàn tất, game khởi chạy mượt mà không crash. |
+
+
+## Tool kiểm soát hiệu đính — 2026-10-26
+
+- Thêm `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ bằng chứng mới chưa nhập các lần duyệt trước.
+- `tools/build_archive.py` chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
+- Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`; đã chạy prepare, scan và coverage trên dữ liệu hiện tại. Chưa chạy build thực / deploy iPhone cho milestone chỉ sửa tool này.
