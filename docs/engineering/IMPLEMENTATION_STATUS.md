@@ -35,9 +35,49 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **354 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11 + 90 nhãn từ Milestone 12) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **366 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11 + 90 nhãn từ Milestone 12 + 11 nhãn mới khắc phục Audit Round 2 & 3) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/. Tỷ lệ kiểm duyệt ngữ cảnh sâu có lưu chứng chỉ: **366 / 120.498 (~0,304%)**.
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Remediation: Khắc phục Toàn diện 14 Nhóm Lỗi Audit Vòng 2 & Vòng 3 (2026-10-26)
+
+- **Phạm vi xử lý:** 23 nhãn thoại & thư từ được phản hồi trong 2 báo cáo `recent-commits-audit-2026-10-26-round2.md` và `round3.md`:
+  - **Kapp'n:**
+    + `SP_kpp:005`: Sửa thành ngữ cảm thán "Shiver me timbers" thành "Chà chà, trời đất ơi." (loại bỏ việc dịch sát chữ "rung chuyển cả mạn thuyền").
+    + `SP_kpp:013`: Sửa thành ngữ "get your feet wet" thành "thử một chuyến tour ở sân bay để lấy kinh nghiệm" (loại bỏ "tập làm quen chân").
+    + `SP_kpp:111`, `SP_kpp_02_TourIsland:013`, `SP_kpp_Amiibo:101`: Khép kín triệt để persona "lão già này / lão già Kapp'n" -> chuyển 100% sang `chú / chú Kapp'n`.
+  - **K.K. Slider:**
+    + `SP_tkk_Spot_WherearenMainField:002_003`: Sửa "take it from the top" thành "ta bắt đầu lại nhé" (loại bỏ chỉ dẫn máy móc "cứ quay lại từ đầu nhé").
+    + `SP_tkk_HotelGuest:201_04`: Sửa "noodle out the next gig" thành "so dây ngẫu hứng cho buổi diễn kế tiếp" (loại bỏ "dạo phím").
+    + `SP_tkk_HotelGuest:201_05`: Sửa "swaying to my strings" thành "đung đưa theo từng tiếng đàn của tôi" (loại bỏ "phím đàn").
+    + `SP_tkk:021`: Sửa "phiêu hết mình trên phím đàn" thành "phiêu hết mình cùng cây đàn".
+    + `SP_tkk:027`: Sửa "deep cut" thành "một bản nhạc hiếm ít người biết" (loại bỏ "bản nhạc ruột"), bỏ tag thừa ở đầu chuỗi.
+  - **Niko (chuột vượn lemur thợ mộc DLC HHP):**
+    + `SP_mnc_03_WherearenOrder:601`: Sửa lỗi dịch máy "đồ ngốc" (`Okey dokey`) thành câu mời lịch sự "xin vui lòng đợi một chút nhé".
+    + `SP_mnc_03_WherearenOrder:602`: Hiệu đính câu cú lủng củng thành lời dặn dò thân mật giữa đồng nghiệp.
+    + `SP_mnc_03_WherearenOrder:603`: Khôi phục chuẩn persona `tớ/tụi tớ – cậu` đúng quan hệ đồng nghiệp (loại bỏ "tôi/tụi tôi").
+  - **Sisterly trong thư từ:**
+    + `MAIL_Tkk_BirthdayDemo:Msg_AN_03`: Dùng `chị – em/nhóc`, bỏ cụm "uốn éo… sến súa", giữ nét ngượng ngùng mộc mạc của bà chị tomboy.
+    + `MAIL_AN_BirthDayN:102`: Đổi tôi–bạn thành `chị – nhóc`, diễn tả cảm xúc xúc động cay sống mũi vì có đứa em chí cốt.
+    + `MAIL_RND_MsgC_AN:201`: Đổi tôi–bạn thành `chị – nhóc`, thể hiện việc viết thư hồi âm ngay tắp lự.
+  - **Isabelle (Thư ký đảo):**
+    + `SP_PublicAnnouncement_01_Sza:007_01`: Thay lặp tôi/chúng tôi bằng `mình` và `trên đảo sẽ tổ chức...`, hướng tới toàn thể mọi người trên đảo.
+    + `SP_PublicAnnouncement_01_Sza:007_02`: Diễn đạt tự nhiên, ấm áp lời nhắc nhở countdown đêm Giao Thừa.
+  - **Redd (Jolly Redd):**
+    + `SP_fox:003`: Thay "người anh em" (lặp 3 lần) bằng `chú em` và gọi đúng bản chất giả lả: `Mức Giá Ưu Đãi Chỗ Người Nhà`.
+  - **Gulliver (Hải âu dạt bờ):**
+    + `SP_gul:023`: Sửa "Should be able to fix" thành "tớ nghĩ là có thể sửa", loại bỏ khẳng định chắc chắn sai nguồn, dùng `tớ – cậu`.
+  - **Cranky (Dân làng già dặn):**
+    + `MAIL_KO_ReSpecial:120`: Sửa "nhà BẠN" thành "nhà CHÁU", giữ xưng hô `bác – cháu` ổn định.
+    + `MAIL_KO_SendPresent:006`: Sửa lời đề thư "Gửi nhóc bạn" thành "Gửi nhóc {TAG}".
+  - **Sable (Chị cả Able Sisters):**
+    + `SP_hgs:046`: Sửa "Em và Mabel" thành "Tôi và Mabel" theo persona Sable tôi–bạn/quý khách.
+- **Kiểm định chất lượng & Đóng gói:**
+  - 100% (23/23 nhãn) qua đối chiếu tag raw/ (khớp tuyệt đối cả số lượng, mã hex và thứ tự).
+  - 74/74 tiêu chí QA audit đạt 100%.
+  - Biên dịch thành công 2 archive `TalkSNpc_USen.sarc.zs` và `Mail_USen.sarc.zs`.
+  - Bảng RSTC được kiểm tra và đảm bảo cấp phát bộ nhớ RomFS an toàn.
+  - Đồng bộ cập nhật vào bundle ứng dụng DmIOS.app.
 
 ## Milestone 12: Rà soát & Hiệu đính Toàn bộ Hội thoại Bến thuyền & Tour Đảo Bí ẩn của Kapp'n — 2026-10-26
 
