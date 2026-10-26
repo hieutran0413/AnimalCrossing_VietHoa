@@ -1,0 +1,140 @@
+python3 -c "
+import re
+TAG_REGEX = re.compile(r'\{TAG:[0-9a-fA-F]+\}')
+
+tests = [
+  # 1: SP_Ceremony [009]
+  (
+    '{TAG:0e0028003100040000cd0000}Our fine {TAG:0e006e0008000000} started\nwith nothing more than a single\ntent, and just look at it now.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}That\'s thanks to everyone\'s hard\nwork and dedication.{TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000} I simply can\'t\nthank you all enough!',
+    '{TAG:0e0028003100040000cd0000}Hòn đảo {TAG:0e006e0008000000} tuyệt đẹp của chúng ta những ngày đầu\nchỉ vỏn vẹn một túp lều bạt đơn sơ,\nvậy mà quý vị hãy nhìn thành quả hôm nay xem!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tất cả là nhờ sự cần lao và cống hiến hết mình của mọi người.{TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000} Tôi thực sự không biết nói lời cảm ơn quý vị sao cho xiết!'
+  ),
+  # 2: SP_boc_Spot_WherearenGarden [119_03]
+  (
+    '{TAG:0e0028003500040000cd0000}Isn\'t my apron cute? {TAG:0e000a0002000000}I don\'t like\nto toot my own horn, but I hafta\nadmit it\'s cute!{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} A-heeheehee!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Anyway, I like to tell folks about\nit because Gram-Gram made it for\nme. {TAG:0e000a00000002002800}{TAG:0e0028000400040000cd0000}It matches her pants!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}It\'s nice because I always think\nof her when I look at it. {TAG:0e000a0002000000}So it\'s like\nshe\'s never very far away{TAG:0e006e0000000000}',
+    '{TAG:0e0028003500040000cd0000}Chiếc tạp dề của em dễ thương hông? {TAG:0e000a0002000000}Em chẳng thích tự khen mình đâu, nhưng quả thật là nó cưng xỉu luôn á!{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} Hi-hi-hi!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Em thích khoe với mọi người lắm, vì chiếc tạp dề này là do chính tay bà nội may cho em đó. {TAG:0e000a00000002002800}{TAG:0e0028000400040000cd0000}Họa tiết còn ton-sur-ton với chiếc quần của bà nữa cơ!{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}Mỗi lần ngắm nhìn nó em lại nhớ đến bà. {TAG:0e000a0002000000}Cảm giác như bà luôn ở cạnh em, chẳng hề cách xa chút nào{TAG:0e006e0000000000}'
+  ),
+  # 3: SP_owl_25_Museum_Poster [024]
+  (
+    '{TAG:0e0028002700040000cd0000}Ah yes!{TAG:0e000a0002000000} I sent you another poster.\nThis one is to commemorate the\ncompletion of our{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}{TAG:0e000000030002000100}bug{TAG:0e00000003000200ffff} collection.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}At least, I think I sent you a poster\nof the bug collection.{TAG:0e000a00000002002800} {TAG:0e000000020002004b00}{TAG:0e0028002b00040000cd0000}I actually couldn\'t\nbear to look at it!{TAG:0e000000020002006400}',
+    '{TAG:0e0028002700040000cd0000}À đúng rồi!{TAG:0e000a0002000000} Tôi đã gửi cho bạn thêm một tấm áp phích kỷ niệm.\nTấm này là để chúc mừng bảo tàng chúng ta đã hoàn thành xuất sắc{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000} bộ sưu tập {TAG:0e000000030002000100}côn trùng{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Ít nhất thì tôi cũng nghĩ mình đã gửi đúng tấm áp phích côn trùng đó.{TAG:0e000a00000002002800} {TAG:0e000000020002004b00}{TAG:0e0028002b00040000cd0000}Nói thật lòng là tôi chẳng dám mở mắt ra nhìn nó lấy một giây nữa là!{TAG:0e000000020002006400}'
+  ),
+  # 4: SP_chy_HotelGuest [101_01]
+  (
+    '{TAG:0e0028001c00040000cd0000}Oh, hello again. {TAG:0e000a0002000000}You came to visit me.{TAG:0e000a0002000000}\nA-as I said you could,{TAG:0e000a0001000000} of course.{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}If you\'re here to check on the room,{TAG:0e000a0001000000}\nI can promise as a fellow artist that\nI\'ll take exquisite care of it!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}And naturally you\'re welcome to\nstay and relax as long as you like.',
+    '{TAG:0e0028001c00040000cd0000}Ồ, xin chào bạn hiền. {TAG:0e000a0002000000}Bạn ghé qua thăm tôi đấy à.{TAG:0e000a0002000000}\nĐ-đúng như lời tôi đã mời,{TAG:0e000a0001000000} tất nhiên rồi.{TAG:0e00000004000000}{TAG:0e0028001e00040000cd0000}Nếu bạn tới để xem qua căn phòng,{TAG:0e000a0001000000}\ntôi xin lấy danh dự của một người nghệ sĩ hứa sẽ giữ gìn căn phòng này thật tinh tươm và hoàn mỹ!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Và bạn cứ tự nhiên nán lại thư giãn bao lâu tùy thích nhé.'
+  ),
+  # 5: SP_kpp_Spot_WherearenGarden [111_03]
+  (
+    '{TAG:0e0028000700040000cd0000}Thanks so much fer the terrific home!{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Thar be nothin\' like puttin\' yer feet\nup fer an after-dinner cucumber.',
+    '{TAG:0e0028000700040000cd0000}Cảm ơn cháu rất nhiều vì căn nhà nghỉ dưỡng tuyệt vời này nhé!{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Đúng là chẳng có gì sướng bằng việc gác chân thư thái nhâm nhi một quả dưa chuột giòn rụm sau bữa tối.'
+  ),
+  # 6: SP_owl_Comment_DiveFish [DiveFish_07303]
+  (
+    '{TAG:0e0028003700040000cd0000}Never have I seen a creature that\nwalks the line between creepy and\ncute quite like the {TAG:0e000000030002000100}sea pig{TAG:0e00000003000200ffff} does.\n{TAG:0e0028002900040000cd0000}{TAG:0e000000030002000100}Sea pigs{TAG:0e00000003000200ffff} are, in fact, a type of {TAG:0e000000030002000100}sea\ncucumber{TAG:0e00000003000200ffff} that lives deep down on\nthe ocean floor.\nAbout four inches long, {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}these soft\npinkish oddities use tube-like\nlegs and feelers to get around.\n{TAG:0e0028002900040000cd0000}Thus they snuffle through the mud,{TAG:0e000a0001000000}\nslurping up particles from decaying\ncarcasses.\nMeanwhile, predators be warned{TAG:0e006e0000000000}\n{TAG:0e0028003900040000cd0000}This little piggy tastes like poison.',
+    '{TAG:0e0028003700040000cd0000}Chưa bao giờ tôi thấy một sinh vật nào nằm giữa ranh giới của sự kỳ dị và dễ thương như loài {TAG:0e000000030002000100}lợn biển{TAG:0e00000003000200ffff} này.\n{TAG:0e0028002900040000cd0000}{TAG:0e000000030002000100}Lợn biển{TAG:0e00000003000200ffff} thực chất là một phân loài {TAG:0e000000030002000100}hải sâm{TAG:0e00000003000200ffff} sinh sống ở tận đáy biển sâu thẳm.\nVới chiều dài khoảng mười xăng-ti-mét, {TAG:0e000a0001000000}{TAG:0e0028002200040000cd0000}những sinh vật kỳ dị mềm mại màu hồng phấn này sử dụng các chân ống và xúc tu để di chuyển.\n{TAG:0e0028002900040000cd0000}Chúng lùng sục dưới lớp bùn lầy,{TAG:0e000a0001000000}\nhút lấy các chất hữu cơ từ xác động vật phân hủy.\nTuy nhiên, các loài săn mồi hãy coi chừng{TAG:0e006e0000000000}\n{TAG:0e0028003900040000cd0000}Bởi thịt của chú lợn nhỏ này có độc tố chết người đấy!'
+  ),
+  # 7: SP_owl_Comment_DiveFish [DiveFish_06920]
+  (
+    '{TAG:0e000000030002000100}{TAG:0e0028000600040000cd0000}{TAG:0e00000003000200ffff}The {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}firefly squid{TAG:0e00000003000200ffff} is a wee migratory\nsquid that barely reaches three\ninches in length.\n{TAG:0e0028002500040000cd0000}And though they usually live in deep\nwater,{TAG:0e000a0001000000} they do venture to the coast\nto spawn.\n{TAG:0e0028002900040000cd0000}Like their firefly namesakes, these\nsparkling squid emit a blue\nbioluminescent glow.\n{TAG:0e0028003100040000cd0000}This glow may be used to threaten\nenemies, {TAG:0e000a0001000000}communicate with friends,\nor,{TAG:0e000a0001000000} perhaps,{TAG:0e000a0001000000} to lure food in.\n{TAG:0e0028003a00040000cd0000}Truth be told,{TAG:0e000a0001000000} we do not know for\nsure why the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}firefly squid{TAG:0e00000003000200ffff} glows.{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nWe remain in the dark, as they say.',
+    '{TAG:0e000000030002000100}{TAG:0e0028000600040000cd0000}{TAG:0e00000003000200ffff}Loài {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mực đom đóm{TAG:0e00000003000200ffff} là một loài mực di cư nhỏ bé,\nchiều dài cơ thể hiếm khi vượt quá tám xăng-ti-mét.\n{TAG:0e0028002500040000cd0000}Dù thường sống ở vùng nước sâu,{TAG:0e000a0001000000} nhưng chúng vẫn dạt vào bờ biển để đẻ trứng.\n{TAG:0e0028002900040000cd0000}Đúng như tên gọi đom đóm, loài mực lung linh này phát ra ánh sáng dạ quang màu xanh lam tuyệt đẹp.\n{TAG:0e0028003100040000cd0000}Ánh sáng này có thể dùng để đe dọa kẻ thù, {TAG:0e000a0001000000}giao tiếp với đồng loại,\nhoặc có lẽ{TAG:0e000a0001000000} là{TAG:0e000a0001000000} để dụ con mồi vào bẫy.\n{TAG:0e0028003a00040000cd0000}Thực lòng mà nói,{TAG:0e000a0001000000} giới khoa học chúng tôi vẫn chưa biết chính xác vì sao loài {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mực đom đóm{TAG:0e00000003000200ffff} lại phát sáng.{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nNói như người ta là, chúng tôi vẫn hoàn toàn mù tịt về bí ẩn này đấy ạ.'
+  ),
+  # 8: ZK_Conv_FU [104]
+  (
+    '{TAG:0e0028000500040000cd0000}It\'s OK, {TAG:0e006e001f00020000cd}. {TAG:0e000a0002000000}Try not\nto worry your pretty little\nhead about it too much.',
+    '{TAG:0e0028000500040000cd0000}Không sao đâu mà, {TAG:0e006e001f00020000cd}. {TAG:0e000a0002000000}Cô bé xinh đẹp như em đừng bận tâm suy nghĩ nhiều về chuyện đó làm gì cho mệt đầu.'
+  ),
+  # 9: ZK_Spot_WherearenAmiibo [201_02]
+  (
+    '{TAG:0e0028002200040000cd0000}Hey, hey!{TAG:0e000a0002000000} {TAG:0e006e000a000000} here.{TAG:0e000a0002000000}\nWhat\'s up?{TAG:0e000a0003000000} {TAG:0e0028002000040000cd0000}Hmm!{TAG:0e000a0001000000} So you want me\nto share a house with someone?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I\'m not against the idea{TAG:0e006e0000000000}but only if\nthe feeling is mutual!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Let me head\non over to talk more.',
+    '{TAG:0e0028002200040000cd0000}A lô, a lô!{TAG:0e000a0002000000} {TAG:0e006e000a000000} nghe đây.{TAG:0e000a0002000000}\nCó chuyện gì thế bạn hiền?{TAG:0e000a0003000000} {TAG:0e0028002000040000cd0000}Hừm!{TAG:0e000a0001000000} Cậu muốn tôi chia sẻ chung một căn nhà với ai đó á?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Tôi cũng không phản đối đâu{TAG:0e006e0000000000} nhưng cả hai bên phải cùng thấy hợp cơ!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Để tôi phi qua đó bàn thêm nhé.'
+  ),
+  # 10: OBJ_Snowman [004_01]
+  (
+    '{TAG:0e000a000c000000}Wonderful!{TAG:0e00000004000000}Just. Wonderful.{TAG:0e00000004000000}That\'s some snowy sarcasm, or\n\"snowcasm,\" in case you were\nwondering.\nYou know, as my head ball was\nrolling end-over-end, I had a feeling\nI was going to end up like this.\nI would have said something, but I\ndidn\'t have a mouth yet. And now{TAG:0e006e0000000000}\nNow I just feel unnnncool.',
+    '{TAG:0e000a000c000000}Tuyệt vời!{TAG:0e00000004000000}Quá. Là. Tuyệt vời.{TAG:0e00000004000000}Tôi đang mỉa mai theo phong cách xứ tuyết đấy, nếu bạn có thắc mắc.\nBạn biết đấy, lúc khối tuyết làm đầu tôi bị lăn lông lốc từ đầu này sang đầu nọ, tôi đã linh cảm mình sẽ có kết cục tréo ngoe thế này rồi.\nĐáng lẽ tôi đã lên tiếng can, cơ mà lúc đó đã có miệng đâu mà nói. Và giờ thì{TAG:0e006e0000000000}\nGiờ thì trông tôi chẳng ngầuuu chút nào cả.'
+  ),
+  # 11: AN_Spot_Camp_Amiibo [102_02]
+  (
+    '{TAG:0e0028001d00040000cd0000}Ooh, look at me! {TAG:0e000a0002000000}I\'ve got butterflies in\nmy stomach over here!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I better calm down before I hurt\nmyself, {TAG:0e006e0005000000}.',
+    '{TAG:0e0028001d00040000cd0000}Ối trời, nhìn chị xem này! {TAG:0e000a0002000000}Tự dưng bụng dạ chị cứ bồn chồn nôn nao hết cả lên này!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Chắc phải hít thở bình tĩnh lại kẻo làm đau chính mình mất, {TAG:0e006e0005000000}.'
+  ),
+  # 12: ZK_Conv_KO [004]
+  (
+    '{TAG:0e0028000600040000cd0000}That makes total sense, actually.{TAG:0e000a00000002002800}\n{TAG:0e0028001200040000cd0000}Maybe I\'ll invite that kid over so\nwe can chat about stuff, {TAG:0e006e0005000000}.',
+    '{TAG:0e0028000600040000cd0000}Nghe cũng chí lý lắm đấy chứ bác.{TAG:0e000a00000002002800}\n{TAG:0e0028001200040000cd0000}Có khi cháu sẽ mời cậu nhóc đó qua nhà để hai đứa đàm đạo xem sao, {TAG:0e006e0005000000}.'
+  ),
+  # 13: ZK_FreeA_First02 [005]
+  (
+    '{TAG:0e0028002600040000cd0000}Are you taking a walk?{TAG:0e000a00000002001e00}\n{TAG:0e0028001500040000cd0000}Ah, taking a walk at night.\nThat makes sense to me.\n{TAG:0e0028000600040000cd0000}Going for a stroll under the soft glow\nof the stars is super romantic,\n{TAG:0e006e0005000000}!',
+    '{TAG:0e0028002600040000cd0000}Cậu đang đi tản bộ đấy à?{TAG:0e000a00000002001e00}\n{TAG:0e0028001500040000cd0000}À, đi dạo dưới màn đêm thanh vắng.\nNghe rất chi là tao nhã và hợp lý đấy.\n{TAG:0e0028000600040000cd0000}Dạo bước dưới ánh sao lung linh huyền ảo thì lãng mạn khỏi bàn luôn, {TAG:0e006e0005000000}!'
+  ),
+  # 14: ZK_FreeA_Week [007]
+  (
+    '{TAG:0e0028002200040000cd0000}Yeah, {TAG:0e000a0001000000}that makes total sense.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Thanks for clearing that up,\n{TAG:0e006e0005000000}!',
+    '{TAG:0e0028002200040000cd0000}Chuẩn rồi, {TAG:0e000a0001000000}nghe thế thì hoàn toàn hợp lý.{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}Cảm ơn cậu đã giải thích giúp tôi nhé, {TAG:0e006e0005000000}!'
+  ),
+  # 15: OT_FreeA_AlwaysA [007]
+  (
+    '{TAG:0e0028002200040000cd0000}Yes, that makes total sense.{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}I appreciate you letting me in on your\nlittle secret, {TAG:0e006e0005000000}.',
+    '{TAG:0e0028002200040000cd0000}Phải rồi, nghe thế thì hoàn toàn có lý.{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}Cảm ơn cậu đã tin tưởng chia sẻ bí mật nho nhỏ đó với tôi nhé, {TAG:0e006e0005000000}.'
+  ),
+  # 16: FU_FreeB_Spot [104]
+  (
+    '{TAG:0e0028000600040000cd0000}Oh, {TAG:0e000a0001000000}that makes total sense.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Thanks for being patient with me,\n{TAG:0e006e0005000000}.',
+    '{TAG:0e0028000600040000cd0000}Ồ, {TAG:0e000a0001000000}nghe vậy thì hoàn toàn dễ hiểu rồi.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Cảm ơn bạn đã kiên nhẫn giải thích cho mình nhé, {TAG:0e006e0005000000}.'
+  ),
+  # 17: SP_sza_51_CountDown [006]
+  (
+    '{TAG:0e0028000200040000cd0000}And we\'re counting on you to help\nmake this event extra special!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Now, if you\'ll excuse me,{TAG:0e000a0001000000} I\'d best\nget back to my duties!',
+    '{TAG:0e0028000200040000cd0000}Và chúng tôi rất trông cậy vào sự chung tay của bạn để sự kiện này thêm phần đặc biệt đấy ạ!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Bây giờ, xin phép bạn,{TAG:0e000a0001000000} tôi phải quay lại tiếp tục công việc chuẩn bị đây!'
+  ),
+  # 18: SP_sza_51_CountDown [007]
+  (
+    '{TAG:0e0028000200040000cd0000}And we\'re counting on you to help\nmake tonight extra special!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Now, if you\'ll excuse me,{TAG:0e000a0001000000} I\'d best\nget back to my duties!',
+    '{TAG:0e0028000200040000cd0000}Và chúng tôi rất trông cậy vào bạn để giúp đêm nay trở nên thật đáng nhớ đấy ạ!{TAG:0e00000004000000}{TAG:0e0028000700040000cd0000}Bây giờ, xin phép bạn,{TAG:0e000a0001000000} tôi phải quay lại tiếp tục công việc của mình đây!'
+  ),
+  # 19: SP_owl_00_Common [1001]
+  (
+    '{TAG:0e0028000000040000cd0000}Such {TAG:0e000000030002000100}sea creatures{TAG:0e00000003000200ffff} are a delight to\nbehold!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}As with any fish or bugs you\nfind, I will be happy to care for it.',
+    '{TAG:0e0028000000040000cd0000}Được tận mắt chiêm ngưỡng những {TAG:0e000000030002000100}sinh vật biển{TAG:0e00000003000200ffff} tuyệt vời này quả là một diễm phúc!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Cũng như mọi loài cá hay côn trùng bạn bắt được, tôi sẽ rất hân hạnh được tiếp nhận và chăm sóc cho chúng tại bảo tàng.'
+  ),
+  # 20: MAIL_OT_SendPresent [207]
+  (
+    'Take care of it, {TAG:0e006e000a000000}',
+    'Nhớ giữ gìn món quà cẩn thận nhé, {TAG:0e006e000a000000}'
+  ),
+  # 21: BO_Quest_VisitN_Trade [203]
+  (
+    '{TAG:0e0028000200040000cd0000}I\'ve took real good care of it, so\nit\'s not smelly or too sticky!{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}You take care of it too, OK?',
+    '{TAG:0e0028000200040000cd0000}Tớ giữ gìn nó cẩn thận lắm luôn á, nên không hề bị bốc mùi hay dính dớp tí nào đâu!{TAG:0e000a00000002002800}\n{TAG:0e0028002200040000cd0000}Cậu nhận về cũng nhớ giữ gìn cẩn thận nha, chịu hông?'
+  ),
+  # 22: AN_Select_Present [410]
+  (
+    '{TAG:0e0028000600040000cd0000}This bug is really cool and all, {TAG:0e000a0002000000}but\nI\'m not sure I\'m the right gal to\ntake care of it, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}You should show it to {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}I\'m\nsure he\'ll be really happy{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}after his\nfreak-out, that is.',
+    '{TAG:0e0028000600040000cd0000}Bé bọ này trông ngầu đét đấy chứ, {TAG:0e000a0002000000}nhưng chị không chắc mình là người thích hợp để nuôi nấng chăm nom nó đâu, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Cưng nên đem khoe với {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đi. {TAG:0e000a0002000000}Chắc chắn bác ấy sẽ thích mê cho mà xem{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}tất nhiên là sau khi hết cơn hoảng loạn hét toáng lên đã nhé.'
+  ),
+  # 23: SP_kpp_Amiibo [101]
+  (
+    '{TAG:0e0028000200040000cd0000}Heh,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} what is it ye be needin\' from ol\'\n{TAG:0e000000030002000300}Kapp\'n{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800}{TAG:0e000a0002000000}{TAG:0e0028001d00040000cd0000} Eh? Vacation home?{TAG:0e000a0002000000} Sounds\nbetter\'n buried treasure{TAG:0e006e0000000000}\n{TAG:0e0028002500040000cd0000}I\'ll toss me lot in on that.{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} But ye\'ll be\nmakin\' it a refuge grand enough fer\nthree generations o\' me kin!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I\'ll set sail and head on over now to\nhear yer tall tale.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} This home\'ll come\nstocked with lots o\' cucumbers, yar?',
+    '{TAG:0e0028000200040000cd0000}Hè hè,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} nhóc con có việc gì cần đến lão già {TAG:0e000000030002000300}Kapp\'n{TAG:0e00000003000200ffff} này thế?{TAG:0e000a00000002002800}{TAG:0e000a0002000000}{TAG:0e0028001d00040000cd0000} Hả? Nhà nghỉ dưỡng á?{TAG:0e000a0002000000} Nghe còn bùi tai hơn cả kho báu dưới đáy biển nữa{TAG:0e006e0000000000}\n{TAG:0e0028002500040000cd0000}Chú duyệt liền cái vụ này đó nha.{TAG:0e000a00000002002800}{TAG:0e0028002900040000cd0000} Cơ mà cháu phải dựng cho chú một chốn nghỉ ngơi đủ rộng rãi cho cả ba thế hệ nhà rùa chú đấy nhé!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Giờ chú nhổ neo giong buồm ghé qua chỗ cháu liền để nghe kế hoạch xem sao.{TAG:0e000a00000002002800}{TAG:0e0028000200040000cd0000} Căn nhà này thể nào cũng phải dự trữ đầy ắp dưa chuột giòn rụm đấy nhé, chịu hông?'
+  ),
+  # 24: SP_kps_Spot_WherearenGarden [111_02]
+  (
+    'Dad loooves cucumbers,{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000} but I like\nwatermelon more.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Dad does make yummy cucumber\nstew though.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}',
+    'Bố em mêeee dưa chuột lắm luôn,{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000} nhưng em thì lại khoái dưa hấu hơn nhiều.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cơ mà món dưa chuột hầm do bố nấu thì ngon đỉnh chóp luôn á.{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}'
+  ),
+  # 25: DIALOG_Region [Item_14300]
+  (
+    'Event: {TAG:0e000000030002000100}Obon{TAG:0e00000003000200ffff}\nCelebrated mainly in Japan, it is said\nthat ancestral spirits will visit the living\nbeginning on August 13th, arriving on\ncreatures made from cucumber and\neggplant before departing once\nmore on the 16th.',
+    'Sự kiện: {TAG:0e000000030002000100}Lễ hội Obon{TAG:0e00000003000200ffff}\nMột lễ hội truyền thống lớn tại Nhật Bản. Người ta tin rằng linh hồn tổ tiên sẽ về thăm con cháu bắt đầu từ ngày 13 tháng 8 trên lưng những linh thú cưỡi làm bằng dưa chuột và cà tím, trước khi trở về thế giới bên kia vào ngày 16.'
+  )
+]
+
+for idx, (s, d) in enumerate(tests, 1):
+    s_t = TAG_REGEX.findall(s)
+    d_t = TAG_REGEX.findall(d)
+    assert s_t == d_t, f'Item {idx} tag mismatch!\nSRC: {s_t}\nDST: {d_t}'
+    print(f'Item {idx}: PASSED ({len(s_t)} tags)')
+
+print('\nALL 25 items in Part 1 PASSED tag validation!')
+"
