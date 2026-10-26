@@ -46,3 +46,8 @@ The canonical style contract is established at `docs/design/TRANSLATION_STYLE_CO
 - Continue file-by-file and contiguous-dialogue review across all 11 archives (3,086 JSON files / 120,498 strings per the contract); prioritize confirmed calques and speaker/player persona mismatches.
 
 Continue through all archives and entries, auditing consecutive dialogue in context and tracking confirmed fixes separately from candidates. Do not claim 100% until every translated entry has been reviewed, every applicable tag sequence is verified, and two clean quality passes report no new findings.
+
+
+### 2026-10-26 — Audit hợp đồng v1.1
+
+Sửa các quy định dễ tạo hồi quy: gán người nói theo thư mục, coi TalkObj/TalkFtr là độc thoại, khóa cứng ví dụ thành ngữ, suy scanner/Delta = 0 thành đúng toàn game, và nhầm Yaz0 với Zstd. Bổ sung nguồn đúng vùng, đọc mạch trước/sau, bằng chứng duyệt còn hiệu lực và nghiệm thu thiết bị. Giữ ma trận xưng hô đã chốt. Tiếp tục audit bản dịch theo [hợp đồng](../../design/TRANSLATION_STYLE_CONTRACT.md); những mapping chưa đủ bằng chứng vẫn cần xác minh, không tự áp đại từ.

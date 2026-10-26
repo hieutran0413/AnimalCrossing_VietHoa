@@ -38,3 +38,10 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 - Thêm `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ bằng chứng mới chưa nhập các lần duyệt trước.
 - `tools/build_archive.py` chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`; đã chạy prepare, scan và coverage trên dữ liệu hiện tại. Chưa chạy build thực / deploy iPhone cho milestone chỉ sửa tool này.
+
+
+## Audit hợp đồng phong cách — 2026-10-26
+
+- [Hợp đồng v1.1](../design/TRANSLATION_STYLE_CONTRACT.md): sửa phạm vi độc thoại/người nghe, ví dụ thành ngữ, yêu cầu nguồn đúng vùng và tiêu chí nghiệm thu. Giữ quyết định xưng hô đã chốt; mapping NPC mơ hồ phải xác minh theo nhãn.
+- Đã đối chiếu nguồn cục bộ `doc/SP_doc_Amiibo` (Wilbur), `dod/SP_dod_Amiibo` (Orville), tool build và quy trình hiện tại. Đã rà diff và liên kết tài liệu. Đây là milestone tài liệu; chưa chứng nhận chất lượng toàn game hoặc kiểm thiết bị.
+- Hợp đồng đổi hash: packet/bằng chứng gắn phiên bản cũ cần đối chiếu lại trước khi áp dụng hoặc tính coverage.
