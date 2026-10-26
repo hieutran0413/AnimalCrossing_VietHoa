@@ -58,6 +58,7 @@ def build_single_archive(arc_name):
             unknown = set(items) - set(original)
             if unknown:
                 raise ValueError(f"Unknown labels in {json_path}: {sorted(unknown)}")
+            tag_errors = []
             for lbl, item in items.items():
                 dst = item.get('dst', item.get('text', ''))
                 if not isinstance(dst, str):
@@ -67,7 +68,9 @@ def build_single_archive(arc_name):
                         check_tags(original[lbl], dst)
                         trans_map[lbl] = dst
                     except ValueError as error:
-                        print(f"Warning: Dropping invalid tag translation {json_path}:{lbl}: {error}", file=sys.stderr)
+                        tag_errors.append(f"{json_path}:{lbl}: {error}")
+            if tag_errors:
+                raise ValueError("Build blocked due to invalid tag translations:\n" + "\n".join(tag_errors))
 
         new_entries = []
         for lbl, orig_text in orig_entries:

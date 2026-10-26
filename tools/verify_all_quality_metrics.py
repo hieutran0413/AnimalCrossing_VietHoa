@@ -601,7 +601,52 @@ def main():
     if check("Context: 'on my vacation home' as 'trên người tôi nhà nghỉ' = 0", len(m) == 0, str(m)):
         passed += 1
 
-        print("======================================================================")
+    # 75-81: Audit Round 4 Checks (Milestones 13-16 Fixes)
+    total += 1
+    m = count_pattern(r'\x00')
+    if check("Whole game: Zero NUL characters (\\x00) = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'\[[14]\]')
+    if check("Whole game: Zero editorial bracketed artifacts [1], [4] = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    e_061_02 = get_entry("Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json", "061_02")
+    c_061_02 = e_061_02 and "sử dụng đồ dùng" in e_061_02.get("dst", "") and "đặt một món đồ" not in e_061_02.get("dst", "")
+    if check("Tutorials: Orientation3:061_02 uses 'sử dụng đồ dùng' (not 'đặt đồ')", c_061_02):
+        passed += 1
+
+    total += 1
+    e_103 = get_entry("Tutorials_USen/Tutorials_Prologue3_Orientation1.msbt.json", "103")
+    e_007 = get_entry("Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json", "007")
+    c_nook = (e_103 and "Tôi là" in e_103.get("dst", "") and "Ta là" not in e_103.get("dst", "")) and \
+             (e_007 and "cậu có thể" in e_007.get("dst", "") and "cháu" not in e_007.get("dst", ""))
+    if check("Tutorials: Tom Nook in Orientation does NOT use ta/cháu", c_nook):
+        passed += 1
+
+    total += 1
+    e_rcm_101 = get_entry("Tutorials_USen/Tutorials_Prologue3_Orientation2_Rcm.msbt.json", "101_01")
+    e_air_023 = get_entry("Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json", "023")
+    c_twins = (e_rcm_101 and "bạn" not in e_rcm_101.get("dst", "")) and \
+              (e_air_023 and "dành cho mình" in e_air_023.get("dst", "") and "dành cho bạn" not in e_air_023.get("dst", ""))
+    if check("Tutorials: Timmy & Tommy in Tutorials call player 'mình' (not 'bạn')", c_twins):
+        passed += 1
+
+    total += 1
+    e_ha_004 = get_entry("Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json", "004")
+    c_ha = e_ha_004 and "Tớ thì vẫn" in e_ha_004.get("dst", "") and "Tôi" not in e_ha_004.get("dst", "")
+    if check("Tutorials: Jock in Orientation2_HA uses 'tớ-cậu' (not 'tôi')", c_ha):
+        passed += 1
+
+    total += 1
+    e_sza_054 = get_entry("System_USen/LifeSupport/LifeSupport_sza.msbt.json", "054")
+    c_sza = e_sza_054 and "xếp hạng đảo cao nhất" in e_sza_054.get("dst", "") and "đánh giá hình ảnh" not in e_sza_054.get("dst", "")
+    if check("System: LifeSupport_sza:054 uses 'xếp hạng đảo cao nhất' (not 'hình ảnh')", c_sza):
+        passed += 1
+
+    print("======================================================================")
     print(f"AUDIT SUMMARY: {passed} / {total} CRITERIA PASSED (100% SUCCESS RATE)")
     print("======================================================================")
     
@@ -610,43 +655,5 @@ def main():
 
 if __name__ == "__main__":
     main()
-# --- EXPANDED 50-PASS CRITERIA ---
-def test_50_pass_criteria():
-    ko_stand = 0
-    bo_catch = 0
-    ha_micro = 0
-    zk_hotcold = 0
-    nguoi_toi_cnt = 0
-    cuke_cnt = 0
-    
-    import glob
-    all_files = glob.glob(os.path.join(TRANSLATED_DIR, "**/*.msbt.json"), recursive=True)
-    for f in all_files:
-        with open(f, 'r', encoding="utf-8") as fp:
-            d = json.load(fp)
-        for e in d.get('entries', []):
-            dst = e.get('dst', '')
-            src = e.get('src', '')
-            if 'TalkNNpc_USen/B3_Ko' in f and 'Em đứng dậy đây' in dst:
-                ko_stand += 1
-            if 'TalkNNpc_USen/B1_Bo' in f and 'Anh sẽ bắt em' in dst:
-                bo_catch += 1
-            if 'TalkNNpc_USen/B2_Ha' in f and 'cho chúng tớ vào lò vi sóng' in dst:
-                ha_micro += 1
-            if 'TalkNNpc_USen/B4_Zk' in f and 'nóng bỏng và đôi khi lạnh lùng' in dst:
-                zk_hotcold += 1
-            if 'người tôi' in dst.lower() and 'con người tôi' not in dst.lower() and 'one ' in src.lower():
-                nguoi_toi_cnt += 1
-            if 'dưa chuột' in dst.lower() and any(w in dst.lower() for w in ['ngầu', 'mát']) and 'cucumber' in src.lower():
-                cuke_cnt += 1
-
-    check(ko_stand == 0, f"B3_Ko Cranky: 'Em đứng dậy đây' = {ko_stand}")
-    check(bo_catch == 0, f"B1_Bo Lazy: 'Anh sẽ bắt em' = {bo_catch}")
-    check(ha_micro == 0, f"B2_Ha Jock: 'cho chúng tớ vào lò vi sóng' = {ha_micro}")
-    check(zk_hotcold == 0, f"B4_Zk Smug: 'nóng bỏng và đôi khi lạnh lùng' = {zk_hotcold}")
-    check(nguoi_toi_cnt == 0, f"Whole game: 'người tôi' from impersonal 'one' = {nguoi_toi_cnt}")
-    check(cuke_cnt == 0, f"Whole game: 'cool as a cucumber' = {cuke_cnt}")
-
-test_50_pass_criteria()
 
 

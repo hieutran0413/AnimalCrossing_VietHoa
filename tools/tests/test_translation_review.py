@@ -126,8 +126,28 @@ class BuildChecks(unittest.TestCase):
         self.assertTrue(self.run_build('{TAG:0000} Chào! '))
 
     def test_build_blocks_tag_error(self):
-        with self.assertRaises(ValueError):
-            self.run_build('Chào!')
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / 'Example_USen.sarc.zs').write_bytes(b'vanilla')
+            review.write(root / 'translated/Example_USen/example.msbt.json', {
+                'entries': [{'label': 'one', 'dst': 'Chào!'}]})
+            src = '{TAG:0000}Hello'
+            sarc = {'example.msbt': b'original'}
+            with patch.multiple(builder, ROMFS_MSG=str(root),
+                                TRANSLATED_DIR=str(root / 'translated'),
+                                OUTPUT_DIR=str(root / 'output')), \
+                 patch.object(builder, 'decompress_zstd', side_effect=lambda p: Path(p).read_bytes()), \
+                 patch.object(builder, 'unpack_sarc', side_effect=lambda data: sarc if data == b'vanilla' else {'example.msbt': b'rebuilt'}), \
+                 patch.object(builder, 'parse_msbt', return_value=([], {}, [('one', src)])), \
+                 patch.object(builder, 'build_msbt', return_value=b'rebuilt') as mock_build, \
+                 patch.object(builder, 'pack_sarc', return_value=b'packed') as mock_pack, \
+                 patch.object(builder, 'compress_zstd') as mock_compress:
+                with self.assertRaises(ValueError) as ctx:
+                    builder.build_single_archive('Example_USen')
+                self.assertIn("Build blocked due to invalid tag translations", str(ctx.exception))
+                mock_build.assert_not_called()
+                mock_pack.assert_not_called()
+                mock_compress.assert_not_called()
 
     def test_build_blocks_binary_roundtrip_error(self):
         with self.assertRaises(ValueError):
