@@ -825,7 +825,7 @@
     {
       "label": "1201",
       "src": "Are you sure you want to delete\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff}?",
-      "dst": "Bạn có chắc chắn không?"
+      "dst": "Bạn có chắc chắn muốn xóa\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff} không?"
     },
     {
       "label": "1201_a",
@@ -840,7 +840,7 @@
     {
       "label": "1202",
       "src": "Are you sure you want to delete\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndesigned by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
-      "dst": "Bạn có chắc chắn không?"
+      "dst": "Bạn có chắc chắn muốn xóa\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndo {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} thiết kế không?"
     },
     {
       "label": "1202_a",
@@ -865,7 +865,7 @@
     {
       "label": "1204",
       "src": "Are you sure you want to delete\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\nsaved by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
-      "dst": "Bạn có chắc chắn không?"
+      "dst": "Bạn có chắc chắn muốn xóa\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndo {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} lưu không?"
     },
     {
       "label": "1204_a",
@@ -880,7 +880,7 @@
     {
       "label": "1221",
       "src": "Are you sure you want to overwrite\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff}?",
-      "dst": "Bạn có chắc chắn không?"
+      "dst": "Bạn có chắc chắn muốn ghi đè lên\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff} không?"
     },
     {
       "label": "1221_a",
@@ -895,7 +895,7 @@
     {
       "label": "1222",
       "src": "Are you sure you want to overwrite\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndesigned by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
-      "dst": "Bạn có chắc chắn không?"
+      "dst": "Bạn có chắc chắn muốn ghi đè lên\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndo {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} thiết kế không?"
     },
     {
       "label": "1222_a",
@@ -910,7 +910,7 @@
     {
       "label": "1224",
       "src": "Are you sure you want to overwrite\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\nsaved by {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}?",
-      "dst": "Bạn có chắc chắn không?"
+      "dst": "Bạn có chắc chắn muốn ghi đè lên\n{TAG:0e000000030002000100}{TAG:0e0073000300020000cd}{TAG:0e00000003000200ffff},\ndo {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} lưu không?"
     },
     {
       "label": "1224_a",
@@ -1810,7 +1810,7 @@
     {
       "label": "1801",
       "src": "{TAG:0e000000030002000200}{TAG:0e00320003000000}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} doesn't have a\nhome yet and can't receive mail.",
-      "dst": "miền\nvề nhà và không thể nhận được thư."
+      "dst": "{TAG:0e000000030002000200}{TAG:0e00320003000000}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} hiện chưa có\nnhà trên đảo nên chưa thể nhận thư được."
     },
     {
       "label": "1801_a",
@@ -3760,7 +3760,7 @@
     {
       "label": "10401",
       "src": "It looks like {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} has\nbeen working on {TAG:0e00320001000000}{TAG:0e008c001d00020000cd}.{TAG:0e00000004000000}Are you sure you want to {TAG:0e000000030002000100}delete{TAG:0e00000003000200ffff}\n{TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff}'s progress and\nstart working on this room?",
-      "dst": "Có vẻ như {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} có\nđang làm việc trên {TAG:0e00320001000000}{TAG:0e008c001d00020000cd}. {TAG:0e00000004000000}Bạn có chắc chắn muốn {TAG:0e000000030002000100}xóa{TAG:0e00000003000200ffff} Quá trình và\nbắt đầu làm việc trên căn phòng này?"
+      "dst": "Có vẻ như {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} đang\nlàm dở {TAG:0e00320001000000}{TAG:0e008c001d00020000cd}.{TAG:0e00000004000000}Bạn có chắc chắn muốn {TAG:0e000000030002000100}xóa{TAG:0e00000003000200ffff}\ntiến độ của {TAG:0e000000030002000200}{TAG:0e0073000000020000cd}{TAG:0e00000003000200ffff} và\nbắt đầu thiết kế căn phòng này không?"
     },
     {
       "label": "10401_a",

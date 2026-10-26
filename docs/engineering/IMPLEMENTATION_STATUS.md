@@ -273,3 +273,46 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
   - Cập nhật RSTC: `ResourceSizeTable.srsizetable` (TalkSNpc buffer 6.030.336 bytes).
   - Vượt qua 74/74 tiêu chí kiểm thử nghiệm thu tự động `verify_all_quality_metrics.py` (100% pass rate).
 
+
+## Milestone 15: Rà soát & Hiệu đính Tutorials_USen (Màn mở đầu, Sân bay & Chọn đảo) — 2026-10-26
+
+- **Phạm vi xử lý:** 69 nhãn mở đầu qua 4 files trong `Tutorials_USen`:
+  - `TUT_SelectMap.msbt.json`: Chọn bản đồ, chọn đảo hoang sơ.
+  - `TUT_Prologue1_CheckIn.msbt.json`: Quầy thủ tục sân bay Timmy & Tommy ("muốn mang gì khi ra đảo").
+  - `TUT_Prologue2_Arrival.msbt.json`: Hạ cánh xuống đảo hoang, bước chân đầu tiên.
+  - `TUT_Prologue3_Orientation.msbt.json`: Buổi định hướng đảo của Tom Nook.
+- **Nội dung hiệu đính:**
+  - Chuẩn hóa giọng điệu lễ tân sân bay Nook Inc. của Timmy & Tommy: xưng hô lịch thiệp `tụi em - anh/chị` hoặc xưng danh tính thương hiệu `Nook Inc.`, giải quyết dứt điểm câu hỏi bị thiếu "muốn mang theo gì khi ra đảo".
+  - Chuẩn hóa giọng điệu điều hành doanh nhân Tom Nook trong Prologue: xưng `tôi - mọi người / quý vị`.
+  - Khôi phục trật tự thẻ tag `{TAG:...}` bảo đảm 100% không rớt về tiếng Anh.
+- **Build & Đóng gói:**
+  - Rebuild `Tutorials_USen.sarc.zs` thành công (17 files, 532/532 strings, 100% translated).
+  - Đạt 74/74 tiêu chí kiểm thử nghiệm thu tự động `verify_all_quality_metrics.py`.
+
+
+## Milestone 16: Khắc phục triệt để 404 lỗi thẻ Tag gây rớt tiếng Anh — 2026-10-26
+
+- **Nguyên nhân cốt lõi phát hiện:** Trong `tools/build_archive.py`, khi một nhãn tiếng Việt bị lỗi thẻ tag (`check_tags` báo lỗi), script tự động loại bỏ bản dịch tiếng Việt và nạp lại chuỗi tiếng Anh gốc để phòng tránh crash game. Điều này khiến hàng trăm chuỗi rớt ngược về tiếng Anh trong lúc chơi game.
+- **Phạm vi xử lý:** 404 nhãn qua 11 files thuộc 5 archive:
+  - `System_USen` (384 nhãn):
+    + `OneRoom/OneRoom_ThemeTweet.msbt.json` (178 nhãn): Khôi phục cặp thẻ highlight màu cam `{TAG:0e000000030002000100}...{TAG:0e00000003000200ffff}` cho toàn bộ mong muốn biệt thự nghỉ dưỡng của cư dân.
+    + `OneRoom/OneRoom_ThemeName.msbt.json` (128 nhãn): Loại bỏ thẻ pause `{TAG:0e00000004000000}` bị chèn nhầm, chuẩn hóa cặp thẻ nối tiêu đề `{TAG:0e000a001100020000cd}...{TAG:0f000a001100}`.
+    + `LifeSupport/LifeSupport_rco.msbt.json` (24 nhãn): Lời khuyên NookPhone của Tom Nook, chuẩn hóa nút bấm Switch và thẻ ngày/tháng.
+    + `LifeSupport/LifeSupport_otg.msbt.json` (17 nhãn): Lời khuyên Paradise Planning của Lottie, bảo toàn thẻ Poki, ABD, DIY, nút bấm.
+    + `LifeSupport/LifeSupport_sza.msbt.json` (15 nhãn): Thông báo NookPhone của Isabelle, khôi phục cụm nút bấm Switch (`\ue0a0`, `\ue0a1`, `\ue0a2`, `\ue0a3`).
+    + `Bbs/Bbs_EventNotice_Birthday.msbt.json` (9 nhãn): Bảng tin thông báo sinh nhật cư dân đảo.
+    + `Bbs/Bbs_EventNotice.msbt.json` (8 nhãn): Bảng tin thông báo sự kiện câu cá và bắt côn trùng (chuẩn hóa trật tự tháng/ngày).
+    + `ETC_ChatBalloon.msbt.json` (3 nhãn): Bong bóng chat cảm thán.
+    + `Bbs/Bbs_Information.msbt.json` (1 nhãn): Thông báo đóng cửa nâng cấp tiệm Nook's Cranny.
+    + `Balloon/BLN_Approach.msbt.json` (1 nhãn): Lời gọi tiếp cận của cư dân.
+  - `Dialog_USen` (8 nhãn): Hộp thoại xác nhận ghi đè/xóa thiết kế và thư trong `DIALOG_Msg.msbt.json`.
+  - `String_USen` (6 nhãn): Tên các loại bàn chế tạo thủ công DIY trong `Item/STR_ItemName_00_Ftr.msbt.json`.
+  - `Mail_USen` (4 nhãn): Thư cảm ơn Dodo Airlines (`MAIL_SP_Airline`), thư Bob gửi quà (`MAIL_SNpc_boc`), thư cư dân Peppy (`MAIL_GE_ReSpecial`).
+  - `TalkFtr_USen` (2 nhãn): Tương tác với bàn chế tạo DIY (`FTR_WorkingTable.msbt.json`).
+- **Build & Đóng gói:**
+  - Toàn bộ 11 archive trong game đạt 0 lỗi tag (clean 100%).
+  - Rebuild thành công cả 5 archive `System_USen`, `Dialog_USen`, `Mail_USen`, `String_USen`, `TalkFtr_USen` mà không xuất hiện bất kỳ cảnh báo rớt chuỗi nào.
+  - Vượt qua 74/74 tiêu chí kiểm thử tự động `verify_all_quality_metrics.py`.
+  - Triển khai trực tiếp lên iPhone 14 Pro Max (`00008120-00111CEE22A0C01E`) vào `Documents/mods/Message/`.
+
+
