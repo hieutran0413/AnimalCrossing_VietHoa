@@ -15,7 +15,7 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 | Hạng mục / Archive | Trạng thái hiện tại | Đã hoàn thành & Hoạt động tốt | Điểm cần rà soát thêm | Hành động kế tiếp | Bằng chứng / File chi tiết | Ngày kiểm tra |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Tutorials_USen** (Màn mở đầu, Sân bay, Chọn đảo) | accepted | Khôi phục 100% xưng hô Timmy & Tommy (`em / tụi em – mình`). 0 lỗi "cháu". Lời mời bắt đầu chuẩn "chúng mình". | Đã khóa cứng, cấm regex hàng loạt | Giữ nguyên trạng | [commit 3bf54bd6](https://github.com/hieutran0413/AnimalCrossing_VietHoa/commit/3bf54bd6) | 2026-10-25 |
-| **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, Milestone 8, Milestone 9 và Milestone 10 (chữa dứt điểm lỗi audit P1/P2: Label `SP_hgc:001, 010`, Phineas `SP_CafeAmiibo_fsl`, toàn bộ chuỗi hòa nhạc K.K. Slider `SP_tkk_Live` 28/28 nhãn, 14 nhãn `SP_tkk`, cùng 5 files đặc biệt K.K. Slider: `1stLive` 6/6, `dream` 7/7, `Amiibo` 5/5, `WherearenOrder` 9/9, `WherearenMainField` 4/4). 100% tag đối chiếu raw. | Tiếp tục rà soát các NPC đặc biệt còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
+| **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, Milestone 8, Milestone 9, Milestone 10 và Milestone 11 (chữa dứt điểm lỗi audit P1/P2: Label `SP_hgc:001, 010`, Phineas `SP_CafeAmiibo_fsl`, chuỗi hòa nhạc K.K. Slider `SP_tkk_Live` 28/28 nhãn, 5 files đặc biệt K.K. Slider: `1stLive` 6/6, `dream` 7/7, `Amiibo` 5/5, `WherearenOrder` 9/9, `WherearenMainField` 4/4; và hoàn thành 100% hai file cốt lõi K.K. Slider: `SP_tkk` 110/110 nhãn, `SP_tkk_HotelGuest` 19/19 nhãn). 100% tag đối chiếu raw. | Tiếp tục rà soát các NPC đặc biệt còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkNNpc_USen** (417 dân làng, 8 nhóm tính cách) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, khắc phục 6 lỗi audit P2 (Snooty `OT_FreeB:033`, Lazy `BO_Select:010`, Leap Birthday `OT_GEvent:016`, Smug `ZK_FreeA:309`, 7 nhãn Sisterly loại bỏ "cưng"). 100% tag đối chiếu raw. | Tiếp tục rà từng nhóm theo ngữ cảnh liền kề; tuyệt đối không thay thế đại từ hàng loạt. | Rà từng nhóm, theo các chuỗi thoại liền kề; không thay đại từ hàng loạt. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkObj_USen & TalkFtr_USen** (Thiết bị, Đồ đạc) | in progress — audit chất lượng dịch | Đã sửa hai câu cảm ơn dùng sai cấu trúc “bảo trợ của bạn”; trong Milestone 3 sửa tiếp lỗi "unpack" ở điện thoại quán cà phê Brewster và máy Amiibo thiết kế nhà. | Tiếp tục rà soát các đối tượng và hội thoại thiết bị còn lại. | Tiếp tục đối chiếu từng mục với nguồn và ngữ cảnh tương tác. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **String_USen** (5.506 vật phẩm, DIY, Menu) | accepted | Tên hóa thạch chuẩn (sọ, thân, đuôi ankylosaurus; loại bỏ mắt cá chân). Tên giày dép, công thức chuẩn xác. | Không | Duy trì ổn định | [STR_ItemName_34_Fossil.msbt.json](file:///Volumes/My%20Data/Development/Games/AnimalCrossing_VietHoa/translated/String_USen/Item/STR_ItemName_34_Fossil.msbt.json) | 2026-10-25 |
@@ -35,9 +35,33 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **151 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **265 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Milestone 11: Rà soát & Hiệu đính Toàn bộ Hội thoại Đảo & Khách sạn VIP K.K. Slider — 2026-10-26
+
+- **Phạm vi xử lý:** 114 nhãn thuộc 2 files cốt lõi của K.K. Slider (`TalkSNpc_USen/tkk/`):
+  - `SP_tkk.msbt.json`: 95 nhãn (hoàn thành 100% file audit: 110/110 nhãn) — Toàn bộ hội thoại K.K. Slider tại quảng trường thị trấn: chọn bài hát, menu tâm trạng, bài hát ẩn có mật mã, bài encore, sinh nhật cư dân và dạo đàn.
+  - `SP_tkk_HotelGuest.msbt.json`: 19 nhãn (hoàn thành 100% file audit: 19/19 nhãn) — Toàn bộ hội thoại K.K. Slider nghỉ ngơi tại phòng VIP DLC, tâm sự về cà phê đen, âm nhạc mộc mạc và cuộc sống tự do.
+- **Nội dung hiệu đính:**
+  - Xóa bỏ triệt để các hạt sạn dịch máy tai tiếng nhất trong hội thoại K.K. Slider:
+    + "Làm cho tôi một viên rắn" (`Do me a solid` - `SP_tkk:052`) -> "Giúp tôi một tay dẫn bạn ấy đến đây, được chứ?"
+    + "yêu cầu họ tự trồng" (`ask 'em to plant themselves` - `SP_tkk:037`) -> "nhớ bảo họ kiếm chỗ ngồi yên vị nhé."
+    + "bắt đầu sủa cậu" (`start barkin' at you` - `SP_tkk:037`) -> "cất giọng hát cho cậu nghe."
+    + "sự lựa chọn của lứa" (`pick of the litter` - `SP_tkk:037`) -> "cực phẩm trong bộ sưu tập đấy."
+    + "đặt gan trong bước của tôi... sẵn sàng để tôi khóc chưa" (`puts the hep in my step... ready for me to wail` - `SP_tkk:021`) -> "luôn truyền cảm hứng cho từng bước chân của tôi... cậu đã sẵn sàng để tôi phiêu hết mình trên phím đàn chưa?"
+    + "Một chút xanh..." (`A little blue...` - `SP_tkk:032_d`) -> "Hơi buồn một chút..."
+    + "Lựa chọn của người chia bài" (`Dealer's choice` - `SP_tkk:036`) -> "Tùy tôi chọn bài, hả?"
+    + "quán đậu là nơi trái tim tôi dối trá... lấy màu đen của mình" (`bean brew's where my heart lies... take mine black` - `SP_tkk_HotelGuest:201_01`) -> "hương vị hạt cà phê chính là chân ái trong lòng tôi... luôn uống cà phê đen mộc mạc nguyên bản".
+    + "thời gian ăn mì ra khỏi buổi biểu diễn" (`time to noodle out the next gig` - `SP_tkk_HotelGuest:201_04`) -> "thời gian dạo phím ngẫu hứng cho buổi diễn kế tiếp".
+    + "đào đâu cậu thuộc về" (`dig where you belong` - `SP_tkk_HotelGuest:201_03`) -> "cảm nhận được nơi mình thực sự thuộc về".
+    + "em muốn anh vỗ dây" (`SP_tkk:016`) -> "Cậu có muốn tôi gảy vài nốt đàn cho cậu nghe không?"
+    + Chuẩn hóa tất cả các câu lựa chọn bài hát (`026_a-d`, `028_a-d`, `029_a-d`, `032_a-e`, `053_a-b`, `061_a-b`) và phản hồi của Player.
+- **Build & Đóng gói:**
+  - Biên dịch SARC: `TalkSNpc_USen.sarc.zs` thành công (số chuỗi dịch hợp lệ tăng từ 69 lên 161 strings).
+  - Chạy `tools/patch_rstc.py`: Cập nhật ResourceSizeTable buffer của `TalkSNpc_USen` từ 6.026.240 bytes lên 6.027.008 bytes (kích thước thực tế: 5.764.736 bytes) ở cả 3 thư mục build, clean RomFS, và Payload DmIOS.app.
+  - Codesign Apple Developer và verify 100% hợp lệ trên `ac_install/Payload/DmIOS.app`.
 
 ## Milestone 10: Rà soát & Hiệu đính Chuỗi Giấc Mơ Mở Đầu & Hội Thoại K.K. Slider — 2026-10-26
 
