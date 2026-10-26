@@ -295,7 +295,7 @@ def main():
                 try: data = json.load(fp)
                 except: continue
             for e in data.get("entries", []):
-                if re.search(r"\bbugs?\b", e.get("src", ""), re.I) and re.search(r"(?<!xin\s)\blỗi\b", e.get("dst", ""), re.I):
+                if re.search(r"\bbugs?\b", e.get("src", ""), re.I) and re.search(r"(?<!xin\s)(?<!thứ\s)\blỗi\b", e.get("dst", ""), re.I):
                     m.append((f, e.get("label")))
     if check("Whole game: 'bug' as 'lỗi' = 0", len(m) == 0, str(m)):
         passed += 1

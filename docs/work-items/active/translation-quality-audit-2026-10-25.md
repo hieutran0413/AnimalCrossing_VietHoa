@@ -57,3 +57,25 @@ Sửa các quy định dễ tạo hồi quy: gán người nói theo thư mục,
 ### 2026-10-26 — Audit độc lập milestone 4 / bản nháp 5
 
 Đọc sàng lọc 204 nhãn thay dst (104 milestone 4, 100 working tree), kiểm tag với raw: 204/204 khớp. Ghi nhận 11 nhóm lỗi nội dung/quy trình; chưa nghiệm thu. Xem [báo cáo chi tiết](../../quality/recent-work-audit-2026-10-26.md). Không sửa bản dịch trong lần audit này; chờ diff khắc phục để tái kiểm, kiểm thiết bị chưa thực hiện.
+
+### 2026-10-26 — Khắc phục 11 nhóm lỗi audit & ghi nhận sổ duyệt
+
+Đã xử lý triệt để toàn bộ 11 nhóm lỗi từ báo cáo audit độc lập `recent-work-audit-2026-10-26.md` trên 16 nhãn cụ thể:
+1. **Label (`SP_hgc.msbt.json:010`)**: Giữ biến chủ đề bổ nghĩa cho trang phục (`outfit`), thay “ton-sur-ton” bằng “phối hợp mọi thứ hài hòa từ đầu đến chân”. Khớp 14/14 tag raw.
+2. **Snooty (`OT_FreeB_Furniture_Genre.msbt.json:033`)**: Giữ cảm nhận nhiệt độ/hơi ấm dễ chịu (“mà… thật ra cũng dễ chịu đấy chứ…”), loại bỏ nhận xét bằng mắt (“ngắm kỹ”). Khớp 18/18 tag raw.
+3. **Blathers (`SP_owl_Comment_DiveFish.msbt.json:DiveFish_07303`)**: Giữ ý vị thuốc độc xua đuổi kẻ săn mồi (“Chú 'lợn con' này có vị chẳng khác nào thuốc độc!”), không bịa “chứa độc tố chết người”; đồng bộ tên `lợn biển sâu` khớp với `String_USen`. Khớp 12/12 tag raw.
+4. **Kapp’n (`SP_kpp_Amiibo.msbt.json:101`)**: Xưng chú – nhóc nhất quán theo hợp đồng (“Chú sẽ giương buồm sang đó ngay để nghe chuyện của nhóc đây”), loại bỏ “phi thuyền” và “lão/lão già”. Khớp 14/14 tag raw.
+5. **Isabelle (`SP_sza_50_IslandEvaluation.msbt.json:021`)**: Xưng “mình” với người chơi (“Và mình nghĩ chỉ có một cách duy nhất...”), chuyển câu ví von thành “khắp hòn đảo… từ suối ra tới biển” thay vì calque “từ đầu đến chân”. Khớp 11/11 tag raw.
+6. **Lazy (`BO_Select_General.msbt.json:010`)**: Đổi 2 lần xưng hô “mình” thành “tớ” đúng chuẩn Lazy (`tớ – cậu`) khi trò chuyện cùng người chơi. Khớp 7/7 tag raw.
+7. **Sinh nhật năm nhuận (`OT_GEvent_BirthdayP_G.msbt.json:016`)**: Khôi phục nghĩa ăn mừng bù các năm lỡ (“còn phải ăn mừng bù những lần trước nữa chứ”) thay vì “bù đắp lại cho nhau”. Khớp 8/8 tag raw.
+8. **K.K. Slider (`SP_tkk.msbt.json:001`)**: Chuyển “all jammed out” thành “hôm nay tôi diễn đến đây thôi”, loại bỏ thông tin bịa đặt đã chơi hết danh mục bài. Khớp 2/2 tag raw.
+9. **Smug (`ZK_FreeA_ClothesP.msbt.json:309`)**: Giữ từ lóng tự sáng chế “NOODLING” để giữ nguyên nét hài hước tự luyến đặc trưng của Smug và logic câu hỏi liền sau. Khớp 9/9 tag raw.
+10. **Sisterly (7 nhãn)**: Loại bỏ triệt để đại từ “cưng” ngoài hợp đồng, đưa về xưng hô chuẩn `chị – em / nhóc`:
+    - `AN_FreeA_ClothesP:308`: Xưng chị – em (né đòn đấu vật). Khớp 8/8 tag.
+    - `AN_FreeA_First01:017` & `AN_FreeA_First02:017`: Xưng chị – nhóc (trời mưa to). Khớp 5/5 tag.
+    - `AN_Game_HighLow:115`: Xưng chị – nhóc (an ủi thua game). Khớp 5/5 tag.
+    - `AN_Facility_Cafe:024_01`: Xưng chị – em (quán cà phê). Khớp 3/3 tag.
+    - `AN_Spot_WherearenMainField:117_02`: Xưng chị – em (ca làm việc). Khớp 5/5 tag.
+    - `AN_Quest_CatchFishInsect_Begin:016`: Xưng chị – nhóc (bận rộn). Khớp 6/6 tag.
+11. **Tooling & Sổ duyệt**: Ghi nhận toàn bộ 16 nhãn vào `docs/quality/translation_review_ledger.json` gắn mã SHA-256 của hợp đồng phong cách v1.1 (`3846cc6c...`), SHA-256 chuỗi gốc (`raw_src`) và chuỗi đích (`proposal`). Script `tools/apply_audit_remediation.py` có cơ chế chốt chặn `expected_old_dst` chống stale overwrite.
+- Biên dịch thành công 11 archive SARC (`TalkSNpc_USen`, `TalkNNpc_USen`, v.v.), cập nhật bảng kích thước bộ nhớ `ResourceSizeTable.srsizetable` (Yaz0 nén 402.375 bytes), ký số Apple Developer và đồng bộ vào bản cài iPhone.
