@@ -84,3 +84,37 @@ Sửa các quy định dễ tạo hồi quy: gán người nói theo thư mục,
     - `AN_Quest_CatchFishInsect_Begin:016`: Xưng chị – nhóc (bận rộn). Khớp 6/6 tag.
 11. **Tooling & Sổ duyệt**: Ghi nhận toàn bộ 16 nhãn vào `docs/quality/translation_review_ledger.json` gắn mã SHA-256 của hợp đồng phong cách v1.1 (`3846cc6c...`), SHA-256 chuỗi gốc (`raw_src`) và chuỗi đích (`proposal`). Script `tools/apply_audit_remediation.py` có cơ chế chốt chặn `expected_old_dst` chống stale overwrite.
 - Biên dịch thành công 11 archive SARC (`TalkSNpc_USen`, `TalkNNpc_USen`, v.v.), cập nhật bảng kích thước bộ nhớ `ResourceSizeTable.srsizetable` (Yaz0 nén 402.375 bytes), ký số Apple Developer và đồng bộ vào bản cài iPhone.
+
+### 2026-10-26 — Milestone 7: Rà soát phát hiện Scanner & Mạch thư Cranky/Smug
+
+- **Phạm vi xử lý:** 37 nhãn (26 nhãn hiệu đính + 11 nhãn xác thực hợp lệ giữ nguyên).
+- **Nội dung hiệu đính:**
+  - Sửa thư Cranky (`MAIL_KO_*`: 4 thư): sửa "Gửi đến người bạn của tôi" -> "Gửi nhóc {Name}".
+  - Sửa thư Smug (`MAIL_ZK_*`: 3 thư): sửa "Gửi người bạn {Name}", "Gửi bạn hiền {Name}".
+  - Sửa thư càu nhàu Cranky (`MAIL_RND_MsgC_KO`): loại bỏ cảm thán thô tục "Chết tiệt" (`Dagnabit/Consarnit`) -> "Rõ khổ / Bực cả mình", chuẩn hóa "miếng bánh pie anh đào".
+  - Sửa Lazy nickname (`BO_ApproachB_NickName:105`): "Đó chẳng phải là tên tớ VẪN gọi cậu sao?...".
+  - Sửa Jock, Sisterly, Peppy comics (`HA_FreeD_RumorP_Favorite:101_03`, `AN_FreeD_RumorP_Favorite:100_03`, `101_03`, `GE_FreeD_RumorP_Favorite:101_03`): sửa "loại gì truyện tranh" -> "thể loại truyện tranh nào".
+  - Sửa Smug (`ZK_FreeA_AlwaysA:002`, `ClothesP:016_02`, `RumorOP_Action:006`, `Watching_DFish:003`): sửa MT "khiến mọi người xung quanh phát điên lên", "phối xoay quanh món đồ", FOMO, và làm DJ với đôi càng tôm hùm khổng lồ.
+  - Sửa Peppy (`GE_ApproachA_Emoticons:QuestionMark`, `React_First_Stranger:002_01`, `202_01`): sửa "Biểu cảm Tò mò", "xịn xò", sửa "mời đến di chuyển đến đây".
+  - Sửa Snooty (`OT_FreeA_AlwaysA:103_03`, `AlwaysB:022`, `023_01`-`023_03`, `024`, `HotelGuest:301_04`, `React_First_Acquaintance:021`, `221`): sửa đám mây ánh bạc, tiệm giặt ủi, hiệu sô-cô-la, máy Nook Stop, "Cưng à... VỪA MỚI chuyển đến... đùng đùng dọn đi mất tăm".
+  - Sửa Sisterly (`AN_Force_Flea:005`, `AN_GEvent_Carnival:018`): sửa "may mà có nhóc ở đây", pháo hoa giấy lễ hội Carnival.
+  - Xác thực hợp lệ 4 nhãn scanner nghi vấn: `GE_Quest_LostProperty_Begin:102` (bắt kịp xu hướng), `SP_kpm:602_05_02` & `7305_01_01` (khách trả phòng resort), `SP_plk_HotelGuest:201_04` (trả phòng khách sạn).
+- **Sổ duyệt:** Đạt 53 nhãn `context_reviewed` trong ledger. Commit `cff983e4`.
+
+### 2026-10-26 — Milestone 8: Rà soát MT Calques diện rộng, Cảm thán & Hội thoại Villagers
+
+- **Phạm vi xử lý:** 25 nhãn thuộc 16 files (`TalkSNpc_USen`, `TalkNNpc_USen`).
+- **Nội dung hiệu đính:**
+  - Chữa dứt điểm chùm lỗi dịch máy "Why, ..." -> "Tại sao vậy, xin chào" / "Tại sao, chào buổi tối": Label (`SP_hgc:001`), Phineas (`SP_CafeAmiibo_fsl:001_01`), Snooty (`OT_Spot_WherearenAmiibo:203`, `OT_HotelGuest:001_02`, `OT_React_FirstV_Stranger:001_01, 001_02, 002_01`, `OT_React_First_Stranger:002_01, 101, 502_03`, `OT_Greet_Field1:004`), Cranky (`KO_Dream_Room:001_02`, `KO_React_First_Stranger:302_01, 312`, `KO_Select_Present:401`).
+  - Sửa lỗi thành ngữ lau kính "cleaner" -> "người dọn dẹp": Cranky (`KO_FreeA_AlwaysA:033_04`).
+  - Sửa lỗi "some joker... talks me into movin' in... huckster up and moved away": Cranky (`KO_React_First_Acquaintance:222`) và Snooty (`OT_React_First_Acquaintance:321`).
+  - Vá lỗi tag legacy tại `KO_React_First_Acquaintance:301_01` (tag mở màu bị đẩy xuống cuối câu, thẻ đóng lặp), khôi phục 20/20 tag đúng thứ tự nguyên tác.
+  - Sửa lỗi thành ngữ "on display perks me up" dịch thành "trên màn hình mình dậy": Normal villager (`FU_FreeC_FurnitureN_Genre:041`).
+  - Sửa chùm quà tặng của bác Cranky (`KO_Select_Present:401, 403, 405`): loại bỏ "chàng trai hoa mỹ" (`flowery kinda guy`), "ngôi nhà trong bụng bác" (`good home in my belly`), và nuôi thú cưng nhỏ.
+  - Sửa chùm selfie và quản lý thời gian của quý cô Snooty (`OT_FreeA_AlwaysA:022_01, 022_03`, `OT_FreeA_Questions:006`): loại bỏ "tách trà của tôi" (`not my cup of tea`), "lấy ảnh của chính bạn", "thân yêu của tôi" (`my dear`), "ăn cắp ý tưởng của bạn" (`steal your idea`).
+- **Sổ duyệt:** Đạt **78 nhãn context_reviewed** trong ledger (100% khớp SHA-256 mã nguồn, bản dịch và hợp đồng v1.1 `3846cc6c...`).
+- **Build & Đóng gói:**
+  - Build SARC: `TalkNNpc_USen.sarc.zs` và `TalkSNpc_USen.sarc.zs` thành công.
+  - Vá RSTC: Cập nhật ResourceSizeTable ở cả 3 thư mục build, clean RomFS và Payload.
+  - Codesign Apple Developer và xác thực hợp lệ trên `ac_install/Payload/DmIOS.app`.
+- **QA & Kiểm thử:** 74/74 tiêu chí QA audit đạt 100%, 14/14 unit tests passed, Delta = 0, 100% tag integrity across all modified files.

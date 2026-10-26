@@ -33,11 +33,27 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 | Triển khai thiết bị (iPhone) | accepted | Đồng bộ hoàn tất, game khởi chạy mượt mà không crash. |
 
 
-## Tool kiểm soát hiệu đính — 2026-10-26
+## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- Thêm `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt 53 nhãn context_reviewed (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7) khớp 100% contract SHA-256 và tag raw/.
-- `tools/build_archive.py` chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
-- Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`; đã chạy prepare, scan và coverage trên dữ liệu hiện tại. Chưa chạy build thực / deploy iPhone cho milestone chỉ sửa tool này.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **78 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
+- `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
+- Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Milestone 8: Rà soát & Hiệu đính MT Calques, Interjections & Persona — 2026-10-26
+
+- **Phạm vi xử lý:** 25 nhãn thuộc 16 files (`TalkSNpc_USen`, `TalkNNpc_USen`).
+- **Nội dung hiệu đính:**
+  - Chữa dứt điểm chuỗi thảm họa máy dịch cảm thán "Why, ..." bị dịch thành "Tại sao vậy, xin chào" / "Tại sao, chào buổi tối": Label (`SP_hgc:001`), Phineas (`SP_CafeAmiibo_fsl:001_01`), Snooty (`OT_Spot_WherearenAmiibo:203`, `OT_HotelGuest:001_02`, `OT_React_FirstV_Stranger:001_01, 001_02, 002_01`, `OT_React_First_Stranger:002_01, 101, 502_03`, `OT_Greet_Field1:004`), Cranky (`KO_Dream_Room:001_02`, `KO_React_First_Stranger:302_01, 312`, `KO_Select_Present:401`).
+  - Sửa lỗi thành ngữ "cleaner" lau kính bị dịch thành "người dọn dẹp": Cranky (`KO_FreeA_AlwaysA:033_04`).
+  - Sửa lỗi "some joker... talks me into movin' in... huckster up and moved away" dịch thành "một trò đùa... đứng dậy và chuyển đi... chàng trai chỉ có thể hy vọng": Cranky (`KO_React_First_Acquaintance:222`) và Snooty (`OT_React_First_Acquaintance:321`).
+  - Vá lỗi tag legacy nghiêm trọng ở `KO_React_First_Acquaintance:301_01` (tag mở màu bị đẩy xuống cuối câu, đóng màu bị lặp) và khôi phục văn phong tự nhiên khi bác Cranky dọn tới đảo từ khu cắm trại.
+  - Sửa thành ngữ "on display perks me up" dịch thành "trên màn hình mình dậy": Normal villager (`FU_FreeC_FurnitureN_Genre:041`).
+  - Sửa chùm quà tặng của bác Cranky (`KO_Select_Present:401, 403, 405`): loại bỏ "chàng trai hoa mỹ" (`flowery kinda guy`), "ngôi nhà trong bụng bác" (`good home in my belly`), và nuôi thú cưng nhỏ.
+  - Sửa chùm selfie và quản lý thời gian của quý cô Snooty (`OT_FreeA_AlwaysA:022_01, 022_03`, `OT_FreeA_Questions:006`): loại bỏ "tách trà của tôi" (`not my cup of tea`), "lấy ảnh của chính bạn", "thân yêu của tôi" (`my dear`), "ăn cắp ý tưởng của bạn" (`steal your idea`).
+- **Build & Đóng gói:**
+  - Biên dịch SARC: `TalkNNpc_USen.sarc.zs` và `TalkSNpc_USen.sarc.zs` thành công.
+  - Chạy `tools/patch_rstc.py`: Cập nhật ResourceSizeTable ở cả 3 thư mục build, clean RomFS, và Payload DmIOS.app.
+  - Codesign Apple Developer và xác thực hợp lệ trên `ac_install/Payload/DmIOS.app`.
 
 
 ## Audit hợp đồng phong cách — 2026-10-26
