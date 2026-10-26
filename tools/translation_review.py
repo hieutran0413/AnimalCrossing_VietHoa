@@ -79,6 +79,24 @@ def pair(root, relative):
     return source, current, sources, translations
 
 
+def context_dependencies_current(root, record, cache=None):
+    """New batch reviews also expire when the context actually read changes."""
+    cache = {} if cache is None else cache
+    for dependency in record.get('context_dependencies', []):
+        relative = dependency['file']
+        if relative not in cache:
+            _, _, sources, translations = pair(root, relative)
+            cache[relative] = (sources, translations)
+        sources, translations = cache[relative]
+        label = dependency['label']
+        if label not in sources or label not in translations:
+            return False
+        if (dependency['src_sha256'] != digest(sources[label]['src']) or
+                dependency['dst_sha256'] != digest(translations[label].get('dst', ''))):
+            return False
+    return True
+
+
 def packet(root, relative, labels, window):
     source, current, sources, translations = pair(root, relative)
     ordered = list(sources)
@@ -114,6 +132,12 @@ def validate(root, draft, require_approval=False):
     if draft['contract_sha256'] != digest((root / CONTRACT).read_text(encoding='utf-8')):
         raise ValueError('Style contract changed; prepare/review again')
     _, current, sources, translations = pair(root, draft['file'])
+    for relative, expected in draft.get('context_files', {}).items():
+        _, _, context_src, context_dst = pair(root, relative)
+        rows = [(label, row['src'], context_dst[label].get('dst', ''))
+                for label, row in context_src.items()]
+        if digest(json.dumps(rows, ensure_ascii=False)) != expected:
+            raise ValueError(f'Context changed; export and review again: {relative}')
     seen = set()
     if not draft['entries']:
         raise ValueError('Empty draft')
@@ -165,14 +189,30 @@ def main():
         current = validate(root, draft, require_approval=args.command == 'apply')
         if args.command == 'apply':
             ledger = read(ledger_path) if ledger_path.exists() else {}
+            _, _, sources, _ = pair(root, draft['file'])
             translations = index(current)
             for item in draft['entries']:
                 translations[item['label']]['dst'] = item['proposal']
+            for item in draft['entries']:
                 ledger[draft['file'] + ':' + item['label']] = {
                     key: item[key] for key in ('reviewer', 'speaker', 'listener', 'situation', 'context_evidence', 'notes')}
                 ledger[draft['file'] + ':' + item['label']].update(
                     src_sha256=digest(item['src']), dst_sha256=digest(item['proposal']),
                     contract_sha256=draft['contract_sha256'], status='context_reviewed')
+                if draft.get('context_files'):
+                    dependencies = {(draft['file'], n['label']) for n in item['neighbors']}
+                    for link in draft.get('linked_context', []):
+                        dependencies.update((link['file'], n['label']) for n in link['entries'])
+                    records = []
+                    for relative, label in sorted(dependencies):
+                        if relative == draft['file']:
+                            dep_src, dep_dst = sources[label]['src'], translations[label].get('dst', '')
+                        else:
+                            _, _, dep_sources, dep_translations = pair(root, relative)
+                            dep_src, dep_dst = dep_sources[label]['src'], dep_translations[label].get('dst', '')
+                        records.append(dict(file=relative, label=label,
+                                            src_sha256=digest(dep_src), dst_sha256=digest(dep_dst)))
+                    ledger[draft['file'] + ':' + item['label']]['context_dependencies'] = records
             # Translation first: a failed ledger write cannot create false coverage.
             write(translated_path(root, draft['file']), current)
             write(ledger_path, ledger)
@@ -182,6 +222,7 @@ def main():
         contract_hash = digest((root / CONTRACT).read_text(encoding='utf-8'))
         counts = {'files': 0, 'strings': 0, 'context_reviewed': 0, 'not_currently_reviewed': 0}
         candidates = []
+        dependency_cache = {}
         for path in sorted((root / 'translated').rglob('*.msbt.json')):
             relative = path.relative_to(root / 'translated').as_posix()
             _, _, sources, translations = pair(root, relative)
@@ -193,7 +234,8 @@ def main():
                 valid = (record.get('status') == 'context_reviewed' and
                          record.get('src_sha256') == digest(src) and
                          record.get('dst_sha256') == digest(dst) and
-                         record.get('contract_sha256') == contract_hash)
+                         record.get('contract_sha256') == contract_hash and
+                         context_dependencies_current(root, record, dependency_cache))
                 counts['context_reviewed' if valid else 'not_currently_reviewed'] += 1
                 if args.command == 'scan':
                     hits = [phrase for phrase in SUSPECTS if phrase.casefold() in dst.casefold()]

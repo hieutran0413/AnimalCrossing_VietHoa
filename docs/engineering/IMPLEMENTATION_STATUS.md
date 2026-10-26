@@ -316,3 +316,12 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
   - Triển khai trực tiếp lên iPhone 14 Pro Max (`00008120-00111CEE22A0C01E`) vào `Documents/mods/Message/`.
 
 
+
+## 2026-10-26 — Tool điều phối batch duyệt ngữ cảnh
+
+- Thêm `tools/translation_batches.py`: lập plan từ inventory hiện tại, ưu tiên lỗi kỹ thuật/mẫu nghi vấn, chia file độc quyền trong cùng plan, xuất packet và liên kết nhánh có bằng chứng, kiểm/áp nhãn đã duyệt qua tool hiện có, báo tiến độ và batch tiếp theo theo worker.
+- Mở rộng `translation_review.py`: packet batch bị chặn khi ngữ cảnh thay đổi; ledger mới lưu phụ thuộc ngữ cảnh và coverage loại hồ sơ khi câu lân cận/nhánh đã đọc đổi. Duyệt câu không cần sửa vẫn được ghi nhận. Không tự dịch, gán persona hoặc tự chấp thuận.
+- Hướng dẫn: `docs/operations/TRANSLATION_BATCHES.md`. Plan không khóa agent/tool bên ngoài; cần giao phạm vi riêng và apply tuần tự.
+- Kiểm tra: 23 test của hai tool review/batch đạt trong fixture tạm. Pilot trên corpus thật lập 7.685 batch cho 120.498 nhãn, 4 worker, tối đa 20 nhãn/batch; xuất packet và status thành công trong `/tmp/acnh-batch-tool-pilot-*.json`. Không áp packet vào bản dịch game thật.
+- Snapshot pilot có 179 nhãn lệch tag (kể cả dst rỗng thiếu tag). Coverage cả tool mới và tool cũ đều trả 0 hồ sơ còn hiệu lực vì hash hợp đồng hiện tại `5003a397...` khác hash `3846cc6c...` của 487 hồ sơ cũ; thêm 104 hồ sơ không có hash hợp đồng. Đây là hồ sơ cần đối chiếu lại, không phải kết luận các câu cũ đều dịch sai. Các số này là snapshot khi agent khác đang làm việc.
+- Chỉ kiểm tool; chưa đo tốc độ AI duyệt, chưa nghiệm thu ngữ nghĩa toàn game hoặc thiết bị. Không cần build/deploy vì milestone này không đổi dữ liệu game.
