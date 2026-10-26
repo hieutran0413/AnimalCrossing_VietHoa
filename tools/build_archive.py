@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-import os, sys, json, subprocess, glob
+import os, sys, json, subprocess, glob, tempfile
+from translation_review import check_tags, index
 from msbt_sarc import unpack_sarc, pack_sarc, parse_msbt, build_msbt
 
 ROMFS_MSG = "/Volumes/My Data/Development/Games/AnimalCrossing/01006F8002326000_build/extract/v2228224/RomFS/Message"
@@ -23,9 +24,8 @@ def compress_zstd(data, out_path):
 
 def build_single_archive(arc_name):
     vanilla_path = os.path.join(ROMFS_MSG, f"{arc_name}.sarc.zs")
-    mod_path = os.path.join(MODS_MSG, f"{arc_name}.sarc.zs")
     
-    source_archive = vanilla_path if os.path.exists(vanilla_path) else mod_path
+    source_archive = vanilla_path  # Require the actual target game source; never use a mod as baseline.
     if not os.path.exists(source_archive):
         print(f"Error: Archive source not found for {arc_name}")
         return False
@@ -49,17 +49,24 @@ def build_single_archive(arc_name):
         json_path = os.path.join(trans_arc_dir, file_name + '.json')
         trans_map = {}
         if os.path.exists(json_path):
-            try:
-                with open(json_path, 'r', encoding='utf-8') as f:
-                    jdata = json.load(f)
-                    for item in jdata.get('entries', []):
-                        lbl = item.get('label')
-                        dst = item.get('dst', item.get('text', '')).strip()
-                        if dst:
-                            trans_map[lbl] = dst
-            except Exception as e:
-                print(f"Warning: Failed to load {json_path}: {e}")
-                
+            with open(json_path, 'r', encoding='utf-8') as f:
+                jdata = json.load(f)
+            items = index(jdata)
+            original = dict(orig_entries)
+            unknown = set(items) - set(original)
+            if unknown:
+                raise ValueError(f"Unknown labels in {json_path}: {sorted(unknown)}")
+            for lbl, item in items.items():
+                dst = item.get('dst', item.get('text', ''))
+                if not isinstance(dst, str):
+                    raise ValueError(f"Non-string translation: {json_path}:{lbl}")
+                if dst:
+                    try:
+                        check_tags(original[lbl], dst)
+                    except ValueError as error:
+                        raise ValueError(f"{json_path}:{lbl}: {error}") from error
+                    trans_map[lbl] = dst
+
         new_entries = []
         for lbl, orig_text in orig_entries:
             total_strings += 1
@@ -71,22 +78,42 @@ def build_single_archive(arc_name):
             else:
                 new_entries.append((lbl, orig_text))
                 
-        out_files[file_name] = build_msbt(sec_order, sections, new_entries)
+        rebuilt = build_msbt(sec_order, sections, new_entries)
+        _, _, decoded = parse_msbt(rebuilt)
+        if decoded != new_entries:
+            raise ValueError(f"MSBT round-trip mismatch: {file_name}")
+        out_files[file_name] = rebuilt
         
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     out_path = os.path.join(OUTPUT_DIR, f"{arc_name}.sarc.zs")
     new_sarc = pack_sarc(out_files)
-    compress_zstd(new_sarc, out_path)
+    if unpack_sarc(new_sarc) != out_files:
+        raise ValueError(f"SARC round-trip mismatch: {arc_name}")
+    # Publish only after compression and decompression verification succeed.
+    with tempfile.TemporaryDirectory(dir=OUTPUT_DIR) as temp_dir:
+        staged_path = os.path.join(temp_dir, f"{arc_name}.sarc.zs")
+        compress_zstd(new_sarc, staged_path)
+        if decompress_zstd(staged_path) != new_sarc:
+            raise ValueError(f"Zstd round-trip mismatch: {arc_name}")
+        os.replace(staged_path, out_path)
     
     pct = (translated_count / total_strings * 100) if total_strings else 0
     print(f"[{arc_name}] Built {len(out_files)} files: {translated_count}/{total_strings} strings ({pct:.1f}% translated) -> {out_path}")
     return True
 
 if __name__ == '__main__':
-    if len(sys.argv) > 1:
-        target = sys.argv[1].replace('.sarc.zs', '')
-        build_single_archive(target)
-    else:
-        for p in sorted(glob.glob(os.path.join(ROMFS_MSG, "*_USen.sarc.zs"))):
-            arc = os.path.basename(p).replace('.sarc.zs', '')
-            build_single_archive(arc)
+    try:
+        if len(sys.argv) > 1:
+            target = sys.argv[1].removesuffix('.sarc.zs')
+            if not build_single_archive(target):
+                sys.exit(1)
+        else:
+            archives = sorted(glob.glob(os.path.join(ROMFS_MSG, "*_USen.sarc.zs")))
+            if not archives:
+                raise ValueError("No source archives found")
+            for path in archives:
+                if not build_single_archive(os.path.basename(path).removesuffix('.sarc.zs')):
+                    sys.exit(1)
+    except (ValueError, OSError, KeyError, TypeError, subprocess.CalledProcessError) as error:
+        print(f"BUILD BLOCKED: {error}", file=sys.stderr)
+        sys.exit(1)
