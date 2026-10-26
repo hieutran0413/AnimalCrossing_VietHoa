@@ -157,9 +157,10 @@ rems[("TalkNNpc_USen/B3_Ko/React/KO_React_Talkative.msbt.json", "001")] = (
 
 # 58. TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json : 003
 # KO: Cranky
+# SRC: "{TAG:0e0028001b00040000cd0000}There you are!{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}I was just startin' to\nworry{TAG:0e000a0002000000} you might be avoidin' me.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Been hopin' to catch up,{TAG:0e000a0002000000} since it was\nyour invite that made me decide to\npick up and move here{TAG:0e000a0002000000} to begin with.\n{TAG:0e0028000600040000cd0000}Great seein' you again,{TAG:0e000a0002000000} {TAG:0e006e0005000000}."
 rems[("TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json", "003")] = (
     "{TAG:0e0028001b00040000cd0000}Cháu đây rồi!{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}Bác đang bắt đầu lo{TAG:0e000a0002000000} là cháu tránh mặt bác đấy.{TAG:0e00000004000000}"
-    "{TAG:0e0028003400040000cd0000}Bác cứ ngóng đợi mãi dịp gặp lại cháu để trò chuyện,{TAG:0e000a0002000000} bởi vì ban đầu chính lời mời của cháu đã khiến bác quyết định thu dọn chuyển qua đây sống mà.\n"
+    "{TAG:0e0028003400040000cd0000}Bác cứ ngóng đợi mãi dịp gặp lại cháu để trò chuyện,{TAG:0e000a0002000000} bởi vì ban đầu chính lời mời của cháu đã khiến bác quyết định thu dọn chuyển qua đây sống mà{TAG:0e000a0002000000}.\n"
     "{TAG:0e0028000600040000cd0000}Rất vui được gặp lại cháu nhé,{TAG:0e000a0002000000} {TAG:0e006e0005000000}."
 )
 

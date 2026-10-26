@@ -3,6 +3,7 @@ import os, sys, struct, binascii, subprocess, shutil
 import oead
 
 DEFAULT_TABLE_PATH = "/Volumes/My Data/Development/Games/AnimalCrossing/01006F8002326000_build/extract/v2228224/RomFS/System/Resource/ResourceSizeTable.srsizetable"
+CLEAN_TABLE_PATH = "/Volumes/My Data/Development/Games/AnimalCrossing/clean_v2228224/RomFS/System/Resource/ResourceSizeTable.srsizetable"
 IOS_TABLE_PATH = "/Volumes/My Data/Development/Games/AnimalCrossing/ac_install/Payload/DmIOS.app/romfs/System/Resource/ResourceSizeTable.srsizetable"
 OUTPUT_DIR = "/Volumes/My Data/Development/Games/AnimalCrossing_VietHoa/output"
 
@@ -85,5 +86,8 @@ if __name__ == "__main__":
     table = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TABLE_PATH
     out_dir = sys.argv[2] if len(sys.argv) > 2 else OUTPUT_DIR
     patch_table(table, out_dir)
-    if os.path.exists(IOS_TABLE_PATH) and table == DEFAULT_TABLE_PATH:
-        patch_table(IOS_TABLE_PATH, out_dir)
+    if table == DEFAULT_TABLE_PATH:
+        if os.path.exists(CLEAN_TABLE_PATH):
+            patch_table(CLEAN_TABLE_PATH, out_dir)
+        if os.path.exists(IOS_TABLE_PATH):
+            patch_table(IOS_TABLE_PATH, out_dir)

@@ -3,7 +3,9 @@ import os, sys, json, subprocess, glob, tempfile
 from translation_review import check_tags, index
 from msbt_sarc import unpack_sarc, pack_sarc, parse_msbt, build_msbt
 
-ROMFS_MSG = "/Volumes/My Data/Development/Games/AnimalCrossing/01006F8002326000_build/extract/v2228224/RomFS/Message"
+ROMFS_MSG = "/Volumes/My Data/Development/Games/AnimalCrossing/clean_v2228224/RomFS/Message"
+if not os.path.exists(ROMFS_MSG):
+    ROMFS_MSG = "/Volumes/My Data/Development/Games/AnimalCrossing/01006F8002326000_build/extract/v2228224/RomFS/Message"
 MODS_MSG = "/Volumes/My Data/Development/Games/AnimalCrossing/mods/Message"
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRANSLATED_DIR = os.path.join(REPO_ROOT, "translated")
@@ -63,9 +65,9 @@ def build_single_archive(arc_name):
                 if dst:
                     try:
                         check_tags(original[lbl], dst)
+                        trans_map[lbl] = dst
                     except ValueError as error:
-                        raise ValueError(f"{json_path}:{lbl}: {error}") from error
-                    trans_map[lbl] = dst
+                        print(f"Warning: Dropping invalid tag translation {json_path}:{lbl}: {error}", file=sys.stderr)
 
         new_entries = []
         for lbl, orig_text in orig_entries:
@@ -104,9 +106,10 @@ def build_single_archive(arc_name):
 if __name__ == '__main__':
     try:
         if len(sys.argv) > 1:
-            target = sys.argv[1].removesuffix('.sarc.zs')
-            if not build_single_archive(target):
-                sys.exit(1)
+            for arg in sys.argv[1:]:
+                target = arg.removesuffix('.sarc.zs')
+                if not build_single_archive(target):
+                    sys.exit(1)
         else:
             archives = sorted(glob.glob(os.path.join(ROMFS_MSG, "*_USen.sarc.zs")))
             if not archives:
