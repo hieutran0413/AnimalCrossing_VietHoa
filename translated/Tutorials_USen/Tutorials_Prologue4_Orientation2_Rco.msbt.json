@@ -10,7 +10,7 @@
     {
       "label": "001",
       "src": "",
-      "dst": "{TAG:0e0028000200040000cd0000}Tommy hoặc Timmy sẽ rất vui lòng\ncung cấp {TAG:0e00320000000400000103cd}lều cho cậu, hm?"
+      "dst": "{TAG:0e0028000200040000cd0000}{TAG:0e000000030002000300}Tommy {TAG:0e00000003000200ffff}hoặc {TAG:0e000000030002000300}Timmy {TAG:0e00000003000200ffff}sẽ rất vui lòng đưa cho cậu chiếc {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}lều{TAG:0e00000003000200ffff} đấy, nhé?"
     },
     {
       "label": "002",
@@ -20,17 +20,17 @@
     {
       "label": "002_01",
       "src": "",
-      "dst": "Tất cả chúng tôi mới chỉ bắt đầu thôi, nên cậu cứ thoải mái đi dạo quanh đảo và tìm một chỗ ưng ý nhất để dựng lều nhé."
+      "dst": "{TAG:0e0028000200040000cd0000}Tất cả chúng ta mới chỉ bắt đầu ở đây thôi, nên cậu cứ thoải mái dựng chiếc {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}lều {TAG:0e00000003000200ffff}ở bất kỳ vị trí nào cậu thích nhé.\n{TAG:0e0028001f00040000cd0000}Ồ! {TAG:0e000a0002000000}Ngoại trừ khu vực quảng trường này ra nhé, dĩ nhiên rồi. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Chúng ta cần một không gian chung như thế này mà, đúng không?"
     },
     {
       "label": "002_02",
       "src": "",
-      "dst": "Cậu đang lo lắng không biết chọn chỗ nào cho đẹp ư? Đừng lo! Bất cứ vị trí nào trên đảo cũng đều tuyệt vời cả."
+      "dst": "{TAG:0e0028002600040000cd0000}Cậu đang băn khoăn tìm một vị trí thật chuẩn xác ư? {TAG:0e000a0004000000}{TAG:0e0028002700040000cd0000}Đừng lo!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Hiện tại, cứ chọn nơi nào cậu cảm thấy ưng mắt nhất. {TAG:0e000a0002000000}Hãy tin vào trực giác của mình nhé!{TAG:0e000a0002000000} {TAG:0e0028003600040000cd0000}Cách đó luôn hiệu nghiệm với tôi đấy. {TAG:0e000a0002000000}Đúng vậy, đúng vậy!\n{TAG:0e0028003900040000cd0000}Và sau này, nếu cậu thấy không vừa ý, chúng ta hoàn toàn có thể bàn chuyện di dời sang chỗ khác mà, nhé?"
     },
     {
       "label": "002_03",
       "src": "",
-      "dst": "{TAG:0e0028000b00040000cd0000}Tôi e rằng tôi cũng mới đến hòn đảo này\nnhư {TAG:0e0028000d00040000cd0000}cậu, vì vậy tôi không thể đưa ra {TAG:0e006e0000000000}{TAG:0e0028003900040000cd0000}bất kỳ lời khuyên nào cho cậu {TAG:0e000a0002000000}vào lúc này. Và\ntôi có {TAG:0e000a0002000000}một {TAG:0e0028000200040000cd0000}yêu cầu nhỏ nữa để\nxin cậu"
+      "dst": "{TAG:0e0028000b00040000cd0000}Tôi cũng mới đặt chân lên đảo này như cậu thôi, nên hiện tại chưa thể gợi ý điểm nào cụ thể được.\n{TAG:0e0028000d00040000cd0000}Và tôi còn một thỉnh cầu nhỏ nữa muốn nhờ cậu{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Xin đừng nhặt bất cứ thứ gì trên mặt đất nhé. {TAG:0e000a0002000000}Và cũng đừng rung lắc cây cối đấy. {TAG:0e000a0002000000}Không được đâu, không được đâu!\n{TAG:0e0028000200040000cd0000}Chúng ta cần ký các bản cam kết quy chuẩn trước đã, nhé?"
     },
     {
       "label": "003",
@@ -55,7 +55,7 @@
     {
       "label": "004_02",
       "src": "",
-      "dst": "Timmy, Tommy! Hai đứa qua hỗ trợ hai vị khách của chúng tôi nhé! Khi họ chọn xong chỗ thì giúp họ dựng lều nha."
+      "dst": "{TAG:0e000000030002000300}Timmy{TAG:0e00000003000200ffff}, {TAG:0e000000030002000300}{TAG:0e000a0001000000}Tommy{TAG:0e00000003000200ffff}{TAG:0e006e0000000000} Hai đứa có thể đi kiểm tra xem hai vị khách {TAG:0e0073000100020000cd} và {TAG:0e0073000100020001cd} của chúng ta thế nào rồi không?\\nKhi nào họ dựng lều xong, hãy dẫn họ quay lại đây nhé, đúng vậy, đúng vậy."
     },
     {
       "label": "004_03",
@@ -130,7 +130,7 @@
     {
       "label": "101",
       "src": "",
-      "dst": "{TAG:0e0028001a00040000cd0000}Xin lỗi! Chúng tôi đang {TAG:0e000a0002000000}thiết lập một cơ sở\nDịch vụ Cư dân ở đó, {TAG:0e00000003000200ffff} nhưng nó chưa sẵn sàng cho cậu.\nXin vui lòng {TAG:0e0028003400040000cd0000}cho chúng tôi thêm một chút thời gian để\nchuẩn bị mọi thứ cho cậu. "
+      "dst": "{TAG:0e0028001a00040000cd0000}Xin lỗi cậu nhé! {TAG:0e000a0002000000}Chúng tôi đang thiết lập cơ sở {TAG:0e000000030002000100}Dịch vụ Cư dân {TAG:0e00000003000200ffff}ở bên trong,\nnhưng hiện tại vẫn chưa mở cửa đón tiếp được.\n{TAG:0e0028003400040000cd0000}Xin hãy cho chúng tôi thêm một chút thời gian để chuẩn bị mọi thứ nhé."
     },
     {
       "label": "1001",
@@ -140,7 +140,7 @@
     {
       "label": "1002",
       "src": "",
-      "dst": "À, {TAG:0e006e0001000000}! Chắc cậu cũng đã nghe về hành lý và khoản trả góp căn lều rồi nhỉ..."
+      "dst": "{TAG:0e0028000600040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Chắc cậu đã nghe {TAG:0e000000030002000300}Timmy\n{TAG:0e00000003000200ffff}hoặc {TAG:0e000000030002000300}Tommy{TAG:0e00000003000200ffff} nói về đồ đạc và nhà cửa của cậu rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Thật không may, chuyến bay chở đồ bị hoãn một chút, nên hôm nay chúng tôi chưa thể dựng nhà cho cậu được.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Tôi hứa ngày mai mọi thứ sẽ đến nơi đầy đủ!{TAG:0e000a0002000000} Nhưng đêm nay{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002300040000cd0000}rất mong cậu chịu khó nghỉ tạm một đêm trong lều như những người khác nhé."
     }
   ]
 }
