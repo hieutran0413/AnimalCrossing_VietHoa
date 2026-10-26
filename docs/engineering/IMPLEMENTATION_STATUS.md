@@ -14,7 +14,7 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 | Hạng mục / Archive | Trạng thái hiện tại | Đã hoàn thành & Hoạt động tốt | Điểm cần rà soát thêm | Hành động kế tiếp | Bằng chứng / File chi tiết | Ngày kiểm tra |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Tutorials_USen** (Màn mở đầu, Sân bay, Chọn đảo) | accepted | Khôi phục 100% xưng hô Timmy & Tommy (`em / tụi em – mình`). 0 lỗi "cháu". Lời mời bắt đầu chuẩn "chúng mình". | Đã khóa cứng, cấm regex hàng loạt | Giữ nguyên trạng | [commit 3bf54bd6](https://github.com/hieutran0413/AnimalCrossing_VietHoa/commit/3bf54bd6) | 2026-10-25 |
+| **Tutorials_USen** (Màn mở đầu, Sân bay, Chọn đảo) | accepted | Hoàn thành Milestone 15: Khôi phục 100% xưng hô Timmy & Tommy (`em / tụi em – mình`), Tom Nook (`tôi / ta - cậu / cháu`), Jock HA (`tôi - cậu`). Khắc phục dứt điểm 40 lỗi lệch thẻ tag khiến câu thoại bị tự động drop về tiếng Anh. 0 lỗi rớt tiếng Anh, 471/494 chuỗi hợp lệ, 0 cảnh báo. | Không | Duy trì ổn định | [commit 2b4cedf2](https://github.com/hieutran0413/AnimalCrossing_VietHoa/commit/2b4cedf2) | 2026-10-26 |
 | **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, Milestone 8-12 (chữa dứt điểm lỗi audit P1/P2: Label `SP_hgc:001, 010`, Phineas `SP_CafeAmiibo_fsl`, chuỗi hòa nhạc K.K. Slider `SP_tkk_Live` 28/28 nhãn, 5 files đặc biệt K.K. Slider: `1stLive` 6/6, `dream` 7/7, `Amiibo` 5/5, `WherearenOrder` 9/9, `WherearenMainField` 4/4; hoàn thành 100% hai file cốt lõi K.K. Slider: `SP_tkk` 110/110 nhãn, `SP_tkk_HotelGuest` 19/19 nhãn; và 100% năm file hội thoại Kapp'n: `SP_kpp` 50/50, `SP_kpp_02_TourIsland` 24/24, `SP_kpp_Amiibo` 3/3, `SP_kpp_Spot_WherearenMainField` 4/4, `SP_kpp_Spot_WherearenOrder` 9/9). 100% tag đối chiếu raw. | Tiếp tục rà soát các bài hát của Kapp'n và các NPC còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkNNpc_USen** (417 dân làng, 8 nhóm tính cách) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, khắc phục 6 lỗi audit P2 (Snooty `OT_FreeB:033`, Lazy `BO_Select:010`, Leap Birthday `OT_GEvent:016`, Smug `ZK_FreeA:309`, 7 nhãn Sisterly loại bỏ "cưng"). 100% tag đối chiếu raw. | Tiếp tục rà từng nhóm theo ngữ cảnh liền kề; tuyệt đối không thay thế đại từ hàng loạt. | Rà từng nhóm, theo các chuỗi thoại liền kề; không thay đại từ hàng loạt. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkObj_USen & TalkFtr_USen** (Thiết bị, Đồ đạc) | in progress — audit chất lượng dịch | Đã sửa hai câu cảm ơn dùng sai cấu trúc “bảo trợ của bạn”; trong Milestone 3 sửa tiếp lỗi "unpack" ở điện thoại quán cà phê Brewster và máy Amiibo thiết kế nhà. | Tiếp tục rà soát các đối tượng và hội thoại thiết bị còn lại. | Tiếp tục đối chiếu từng mục với nguồn và ngữ cảnh tương tác. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
@@ -35,9 +35,35 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **418 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11 + 90 nhãn từ Milestone 12 + 11 nhãn mới khắc phục Audit Round 2 & 3 + 52 nhãn từ Milestone 13) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/. Tỷ lệ kiểm duyệt ngữ cảnh sâu có lưu chứng chỉ: **418 / 120.498 (~0,347%)**.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **487 nhãn context_reviewed** (418 nhãn trước + 69 nhãn từ Milestone 15) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/. Tỷ lệ kiểm duyệt ngữ cảnh sâu có lưu chứng chỉ: **487 / 120.498 (~0,404%)**.
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Milestone 15: Hiệu đính Toàn diện Chuỗi Mở Đầu & Hướng dẫn Hoang đảo (Tutorials_USen Suite) — 2026-10-26
+
+- **Phạm vi xử lý:** 69 nhãn qua 8 files hội thoại thuộc chuỗi hướng dẫn và mở đầu trò chơi (`Tutorials_USen`):
+  - `Tutorials_Prologue1_Airport.msbt.json`: 13 nhãn (023, 024, 025_02, 026, 028_01, 101, 102, 103, 1003_02_01, 2002_01, 2008, 2009, 2010) — Khắc phục triệt để lỗi mất câu hỏi "mang theo gì ra hoang đảo" (nhãn 023), chuẩn hóa xưng hô Timmy & Tommy (`em / tụi em – mình`), chụp ảnh hộ chiếu và xác nhận thông tin.
+  - `Tutorials_Prologue1_AreaSelect.msbt.json`: 6 nhãn (111, 112, 113, 114, 116, 311) — Khắc phục lỗi đảo lộn thứ tự thẻ màu `{TAG:...}` khiến tool đóng gói tự động loại bỏ bản dịch và fallback về câu tiếng Anh gốc (chọn bán cầu Bắc / Nam).
+  - `Tutorials_Prologue2_Arrival.msbt.json`: 1 nhãn (002) — Lời chào mừng khi chuyên cơ Dodo Airlines hạ cánh xuống bờ biển hòn đảo mới.
+  - `Tutorials_Prologue3_Orientation1.msbt.json`: 14 nhãn (001, 006, 011, 103, 112_03, 112_06, 112_07, 1002, 1003, 1006, 1007, 1008, 1010, 1021) — Buổi họp mặt đầu tiên tại quảng trường: Tom Nook dặn dò nhận lều, bàn giao nhiệm vụ từ Timmy & Tommy, giới thiệu tòa nhà Dịch vụ Cư dân.
+  - `Tutorials_Prologue3_Orientation2_Rcm.msbt.json`: 9 nhãn (002_03, 101_01, 101_02, 101_03, 111_01, 111_02, 111_03, 122, 1002) — Timmy & Tommy phát lều cho người chơi, hướng dẫn chọn đất dựng lều.
+  - `Tutorials_Prologue4_Orientation2_HA.msbt.json`: 3 nhãn (004, 008_03, 022) — Dân làng Thể thao (Jock) tìm vị trí dựng lều thoáng khí để tập cardio, hỏi thăm người bạn đồng hành.
+  - `Tutorials_Prologue4_Orientation2_Rco.msbt.json`: 7 nhãn (001, 002_01, 002_02, 002_03, 004_02, 101, 1002) — Tom Nook giải thích quy chuẩn bảo tồn cảnh quan đảo, nhờ Timmy & Tommy hỗ trợ kiểm tra khách.
+  - `Tutorials_Prologue4_Orientation3.msbt.json`: 16 nhãn (001, 002, 005, 007, 011, 012_04, 013_01, 015, 016, 021_02, 042_03, 043_02, 045_01_02, 054, 061_02, 111_10) — Tiệc đốt lửa trại, thu gom 10 cành cây khô, hái 6 quả đặc sản, bỏ phiếu đặt tên đảo, chính thức phong danh hiệu Đại diện Cư dân (Resident Representative) và chúc ngủ ngon đêm đầu tiên.
+- **Nội dung hiệu đính:**
+  - Khắc phục dứt điểm nguyên nhân gốc rễ khiến game bị rớt về tiếng Anh: 40 nhãn bị lệch vị trí thẻ tag hoặc thiếu tag đóng màu trong bản dịch cũ đã được sửa khớp tuyệt đối 100% với file RAW.
+  - Chuẩn hóa văn phong mượt mà, thuần Việt, đúng tính cách nhân vật theo hợp đồng `TRANSLATION_STYLE_CONTRACT.md`:
+    + Timmy & Tommy: xưng `em / tụi em – mình / các anh chị`, lễ phép, tươi vui, đồng thanh lặp từ đặc trưng.
+    + Tom Nook: xưng `tôi / ta - cậu / cháu`, tác phong chủ tịch Nook Inc. ấm áp, chu đáo, hào sảng, thích nhắc đến bất động sản.
+    + Dân làng Thể thao: xưng `tôi - cậu`, tràn đầy năng lượng cardio.
+- **Kỹ thuật & Tính toàn vẹn Tag:**
+  - 100% (69/69 nhãn) đối chiếu chuẩn xác với `raw/` cả về số lượng thẻ, mã hex và thứ tự logic hiển thị.
+  - Đã ghi nhận 69 nhãn vào sổ duyệt `docs/quality/translation_review_ledger.json` gắn mã SHA-256 hợp đồng v1.1 (`3846cc6c...`).
+- **Build & Đóng gói:**
+  - Biên dịch SARC: `Tutorials_USen.sarc.zs` thành công (11 files, 471/494 chuỗi hợp lệ, **0 cảnh báo tag mismatch**, 0 dropped translations).
+  - Cập nhật RSTC: `ResourceSizeTable.srsizetable` (Tutorials buffer tăng lên 389.888 bytes).
+  - 74/74 tiêu chí kiểm thử nghiệm thu `verify_all_quality_metrics.py` đạt 100% pass rate.
+  - Triển khai và kiểm tra thực tế trên iPhone 14 Pro Max: màn hình khởi đầu và hướng dẫn hoạt động hoàn hảo 100% tiếng Việt.
 
 ## Milestone 13: Rà soát & Hiệu đính Toàn bộ Khúc ca Hải trình của Thủy thủ Kapp'n (TalkSNpc_USen/kpp/Song) — 2026-10-26
 
