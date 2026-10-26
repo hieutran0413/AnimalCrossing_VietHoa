@@ -52,3 +52,8 @@ Continue through all archives and entries, auditing consecutive dialogue in cont
 ### 2026-10-26 — Audit hợp đồng v1.1
 
 Sửa các quy định dễ tạo hồi quy: gán người nói theo thư mục, coi TalkObj/TalkFtr là độc thoại, khóa cứng ví dụ thành ngữ, suy scanner/Delta = 0 thành đúng toàn game, và nhầm Yaz0 với Zstd. Bổ sung nguồn đúng vùng, đọc mạch trước/sau, bằng chứng duyệt còn hiệu lực và nghiệm thu thiết bị. Giữ ma trận xưng hô đã chốt. Tiếp tục audit bản dịch theo [hợp đồng](../../design/TRANSLATION_STYLE_CONTRACT.md); những mapping chưa đủ bằng chứng vẫn cần xác minh, không tự áp đại từ.
+
+
+### 2026-10-26 — Audit độc lập milestone 4 / bản nháp 5
+
+Đọc sàng lọc 204 nhãn thay dst (104 milestone 4, 100 working tree), kiểm tag với raw: 204/204 khớp. Ghi nhận 11 nhóm lỗi nội dung/quy trình; chưa nghiệm thu. Xem [báo cáo chi tiết](../../quality/recent-work-audit-2026-10-26.md). Không sửa bản dịch trong lần audit này; chờ diff khắc phục để tái kiểm, kiểm thiết bị chưa thực hiện.
