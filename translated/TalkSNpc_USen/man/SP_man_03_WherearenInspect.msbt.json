@@ -10,7 +10,7 @@
     {
       "label": "000",
       "src": "{TAG:0e0028000600040000cd0000}Let me know when you're\nheaded home{TAG:0e00960005000000}",
-      "dst": "{TAG:0e0028000600040000cd0000}Hãy cho em biết khi nào mình\nvề nhà {TAG:0e00960005000000}"
+      "dst": "{TAG:0e0028000600040000cd0000}Khi nào cậu muốn về{TAG:0e00960005000000}\nthì cứ bảo tôi nhé..."
     },
     {
       "label": "001",
@@ -20,7 +20,7 @@
     {
       "label": "001_a",
       "src": "I want to leave.",
-      "dst": "Mình muốn rời đi."
+      "dst": "Tôi muốn về văn phòng."
     },
     {
       "label": "001_b",
@@ -35,7 +35,7 @@
     {
       "label": "001_d",
       "src": "Can I report content?",
-      "dst": "Mình có thể báo cáo nội dung không?"
+      "dst": "Tôi có thể báo cáo nội dung không?"
     },
     {
       "label": "001_e",
@@ -50,7 +50,7 @@
     {
       "label": "001_01_a",
       "src": "I want to leave.",
-      "dst": "Mình muốn rời đi."
+      "dst": "Tôi muốn về văn phòng."
     },
     {
       "label": "001_01_b",
@@ -65,7 +65,7 @@
     {
       "label": "001_02_a",
       "src": "I want to leave.",
-      "dst": "Mình muốn rời đi."
+      "dst": "Tôi muốn về văn phòng."
     },
     {
       "label": "001_02_b",
@@ -75,7 +75,7 @@
     {
       "label": "001_02_c",
       "src": "Can I report content?",
-      "dst": "Mình có thể báo cáo nội dung không?"
+      "dst": "Tôi có thể báo cáo nội dung không?"
     },
     {
       "label": "001_02_d",
@@ -90,7 +90,7 @@
     {
       "label": "010",
       "src": "You're leaving?",
-      "dst": "Mình sắp rời đi à?"
+      "dst": "Cậu muốn về rồi sao?"
     },
     {
       "label": "010_a",
@@ -100,12 +100,12 @@
     {
       "label": "010_b",
       "src": "{TAG:0e0028002700040001cd0000}I changed my mind.",
-      "dst": "{TAG:0e0028002700040001cd0000}Mình đã đổi ý rồi."
+      "dst": "{TAG:0e0028002700040001cd0000}Tôi đổi ý rồi."
     },
     {
       "label": "011",
       "src": "{TAG:0e0028000600040000cd0000}OK{TAG:0e00960005000000}{TAG:0e000a0002000000} Let's leave this place.",
-      "dst": "{TAG:0e0028000600040000cd0000}Được rồi {TAG:0e00960005000000}{TAG:0e000a0002000000}Tụi em hãy rời khỏi nơi này."
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi{TAG:0e00960005000000}{TAG:0e000a0002000000} Chúng ta cùng về nhé."
     },
     {
       "label": "012",
@@ -115,12 +115,12 @@
     {
       "label": "021",
       "src": "Press the {TAG:0e000000030002000100} Button {TAG:0e00000003000200ffff}to report\nuploaded content that makes\nyou uncomfortable.",
-      "dst": "Nhấn nút {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} để báo cáo\nđã tải lên nội dung khiến\nmình khó chịu."
+      "dst": "Hãy nhấn {TAG:0e000000030002000100}Nút  {TAG:0e00000003000200ffff}để báo cáo\nnhững nội dung được đăng tải khiến\ncậu thấy không thoải mái."
     },
     {
       "label": "030",
       "src": "Mrrm{TAG:0e00960005000000} {TAG:0e0028002500040000cd0000}I believe you're already\nfollowing {TAG:0e0073000000020000cd}.",
-      "dst": "Mrrm {TAG:0e00960005000000}{TAG:0e0028002500040000cd0000}Em tin rằng mình đã\ntheo sau {TAG:0e0073000000020000cd}."
+      "dst": "Hừm...{TAG:0e00960005000000} {TAG:0e0028002500040000cd0000}Tôi thấy cậu đã\ntheo dõi {TAG:0e0073000000020000cd} rồi đấy."
     },
     {
       "label": "031",
@@ -150,7 +150,7 @@
     {
       "label": "034",
       "src": "{TAG:0e0028002700040000cd0000}Your follow list is{TAG:0e00960005000000}very full.{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}Organize your list first,{TAG:0e000a0002000000} OK?",
-      "dst": "{TAG:0e0028002700040000cd0000}Danh sách theo dõi của mình {TAG:0e00960005000000}rất đầy đủ. {TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000}Hãy sắp xếp danh sách của mình trước nhé {TAG:0e000a0002000000}Được chứ?"
+      "dst": "{TAG:0e0028002700040000cd0000}Danh sách theo dõi của cậu{TAG:0e00960005000000}đầy mất rồi.{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}Hãy dọn bớt danh sách trước đã nhé,{TAG:0e000a0002000000} được chứ?"
     },
     {
       "label": "035",
@@ -160,12 +160,12 @@
     {
       "label": "040",
       "src": "{TAG:0e000a0002000000}Touring is an important part{TAG:0e00960005000000}{TAG:0e000a0002000000}of the\njob{TAG:0e0028000200040000cd0000}{TAG:0e00960005000000}{TAG:0e000a0002000000}I've seen you working hard.",
-      "dst": "{TAG:0e000a0002000000}Touring là một phần quan trọng {TAG:0e00960005000000}{TAG:0e000a0002000000}của\ncông việc {TAG:0e0028000200040000cd0000}{TAG:0e00960005000000}{TAG:0e000a0002000000}Em đã thấy mình làm việc chăm chỉ."
+      "dst": "{TAG:0e000a0002000000}Đi tham quan các biệt thự là phần rất quan trọng{TAG:0e00960005000000}{TAG:0e000a0002000000}trong\ncông việc này{TAG:0e0028000200040000cd0000}{TAG:0e00960005000000}{TAG:0e000a0002000000}Tôi thấy cậu luôn làm việc hết mình."
     },
     {
       "label": "041",
       "src": "{TAG:0e0028002500040000cd0000}You're passionate{TAG:0e00960005000000}{TAG:0e000a0002000000}about touring.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}You're a very hard worker.",
-      "dst": "{TAG:0e0028002500040000cd0000}Mình đam mê {TAG:0e00960005000000}{TAG:0e000a0002000000}đi lưu diễn. {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Mình là một người rất chăm chỉ."
+      "dst": "{TAG:0e0028002500040000cd0000}Cậu rất tâm huyết{TAG:0e00960005000000}{TAG:0e000a0002000000}với việc đi tham quan biệt thự.{TAG:0e000a0002000000}\n{TAG:0e0028000200040000cd0000}Cậu làm việc chăm chỉ thật đấy."
     },
     {
       "label": "042",
@@ -175,7 +175,7 @@
     {
       "label": "044",
       "src": "You can take home custom designs\n{TAG:0e0028002500040000cd0000}you discover on your tours. {TAG:0e000a00000002002800}Aren't\n{TAG:0e0073000000020000cd}'s designs nice?",
-      "dst": "Mình có thể mang thiết kế theo yêu cầu về nhà\n {TAG:0e0028002500040000cd0000}mình khám phá trong chuyến tham quan của mình. {TAG:0e000a00000002002800}Không phải\n Thiết kế của {TAG:0e0073000000020000cd} có đẹp không?"
+      "dst": "Cậu có thể lưu các mẫu thiết kế tùy chỉnh về dùng\n{TAG:0e0028002500040000cd0000}khi đi tham quan các khu biệt thự. {TAG:0e000a00000002002800}Những thiết kế\ncủa {TAG:0e0073000000020000cd} thật đẹp đúng không?"
     },
     {
       "label": "044_a",
@@ -190,7 +190,7 @@
     {
       "label": "045",
       "src": "{TAG:0e0028002600040000cd0000}Do you wish to see the custom\ndesigns of {TAG:0e0073000000020000cd}?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}They're also{TAG:0e00960005000000}{TAG:0e000a00000002002800}the creator of this\nproperty.",
-      "dst": "{TAG:0e0028002600040000cd0000}Mình có muốn xem phong tục không\nthiết kế của {TAG:0e0073000000020000cd}? {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Họ cũng là {TAG:0e00960005000000}{TAG:0e000a00000002002800}người tạo ra thứ này\ntài sản."
+      "dst": "{TAG:0e0028002600040000cd0000}Cậu có muốn xem các mẫu thiết kế\ntùy chỉnh của {TAG:0e0073000000020000cd} không?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Đó cũng chính là{TAG:0e00960005000000}{TAG:0e000a00000002002800}nhà thiết kế của căn\nbiệt thự này đấy."
     },
     {
       "label": "045_a",

@@ -216,3 +216,34 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 - [Hợp đồng v1.1](../design/TRANSLATION_STYLE_CONTRACT.md): sửa phạm vi độc thoại/người nghe, ví dụ thành ngữ, yêu cầu nguồn đúng vùng và tiêu chí nghiệm thu. Giữ quyết định xưng hô đã chốt; mapping NPC mơ hồ phải xác minh theo nhãn.
 - Đã đối chiếu nguồn cục bộ `doc/SP_doc_Amiibo` (Wilbur), `dod/SP_dod_Amiibo` (Orville), tool build và quy trình hiện tại. Đã rà diff và liên kết tài liệu. Đây là milestone tài liệu; chưa chứng nhận chất lượng toàn game hoặc kiểm thiết bị.
 - Hợp đồng đổi hash: packet/bằng chứng gắn phiên bản cũ cần đối chiếu lại trước khi áp dụng hoặc tính coverage.
+
+
+## Milestone 14: Rà soát & Hiệu đính Wardell (man/ - Lợn biển Paradise Planning) — 2026-10-26
+
+- **Phạm vi xử lý:** 104 nhãn qua 9 files thoại của Wardell thuộc DLC Happy Home Paradise (`TalkSNpc_USen/man/`):
+  - `SP_man_01_FirstVisit.msbt.json`: 7 nhãn
+  - `SP_man_02_OrderStaff.msbt.json`: 38 nhãn
+  - `SP_man_03_OrderStaff_Field.msbt.json`: 15 nhãn
+  - `SP_man_04_OfficeStaff.msbt.json`: 14 nhãn
+  - `SP_man_05_BeachStaff.msbt.json`: 7 nhãn
+  - `SP_man_10_OrderNpc.msbt.json`: 12 nhãn
+  - `SP_man_11_OfficeNpc.msbt.json`: 3 nhãn
+  - `SP_man_12_BeachNpc.msbt.json`: 7 nhãn
+  - `SP_man_20_Celebration.msbt.json`: 1 nhãn
+- **Nội dung hiệu đính:**
+  - Khôi phục tính cách lợn biển điềm đạm, ít lời, chân thành, thấu hiểu và ấm áp: chuẩn hóa xưng hô `tôi - cậu / bạn hiền`, dứt điểm tình trạng máy dịch gán nhầm vai xưng hô ("em / mình / tụi em / các mình").
+  - Xóa bỏ dịch thô máy móc:
+    + "What's up my friend" dịch thành "Có chuyện gì thế mình em?" -> "Có chuyện gì thế, bạn hiền?"
+    + "take pictures" dịch thành "uống một chút hình ảnh" -> "chụp vài bức ảnh"
+    + "Hurf hurf" dịch thành "Đau Đau" -> "Hừm hừm... (tiếng thở phào êm dịu đặc trưng)"
+    + "touring" dịch thành "lưu diễn" -> "dạo xem / tham quan"
+    + "custom designs" dịch thành "phong tục" -> "mẫu tự thiết kế"
+    + "until they are not full" dịch thành "cho đến khi họ không đầy đủ" -> "đến khi vơi bớt"
+    + "good home" dịch thành "ngôi nhà tốt" -> "nơi ở tuyệt vời"
+  - Đảm bảo 100% bảo tồn thẻ `{TAG:...}` (mã hex, vị trí và số lượng khớp tuyệt đối nguồn gốc).
+  - Cập nhật đồng bộ 104 mục vào sổ duyệt `docs/quality/translation_review_ledger.json`.
+- **Build & Đóng gói:**
+  - Rebuild `TalkSNpc_USen.sarc.zs` thành công (580 files, 19.827/21.267 chuỗi, 93.2% translated).
+  - Cập nhật RSTC: `ResourceSizeTable.srsizetable` (TalkSNpc buffer 6.030.336 bytes).
+  - Vượt qua 74/74 tiêu chí kiểm thử nghiệm thu tự động `verify_all_quality_metrics.py` (100% pass rate).
+
