@@ -35,9 +35,27 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **366 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11 + 90 nhãn từ Milestone 12 + 11 nhãn mới khắc phục Audit Round 2 & 3) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/. Tỷ lệ kiểm duyệt ngữ cảnh sâu có lưu chứng chỉ: **366 / 120.498 (~0,304%)**.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **418 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11 + 90 nhãn từ Milestone 12 + 11 nhãn mới khắc phục Audit Round 2 & 3 + 52 nhãn từ Milestone 13) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/. Tỷ lệ kiểm duyệt ngữ cảnh sâu có lưu chứng chỉ: **418 / 120.498 (~0,347%)**.
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Milestone 13: Rà soát & Hiệu đính Toàn bộ Khúc ca Hải trình của Thủy thủ Kapp'n (TalkSNpc_USen/kpp/Song) — 2026-10-26
+
+- **Phạm vi xử lý:** 52 nhãn thuộc trọn bộ 7 files khúc ca hải trình và phản ứng bỏ qua bài hát của Kapp'n (`TalkSNpc_USen/kpp/Song/`):
+  - `SP_kpp_Song_Cancel.msbt.json`: 20 nhãn (20/20 nhãn) — Lời Kapp'n phản ứng hài hước, dỗi hờn đáng yêu khi người chơi bấm nút liên tục để bỏ qua bài hát: chuẩn hóa xưng hô `chú – nhóc`, gọi người chơi là "con mực loi nhoi", "chú tôm nhỏ", "chú cá nhỏ", loại bỏ hoàn toàn các lỗi MT "lão già này", "Vâng! Cháu đang vội thế à?", "lũ gỗ dính", "đánh chú những nốt nhạc hay nhất".
+  - `SP_kpp_Song_Way1.msbt.json`: 6 nhãn (6/6 nhãn) — 5 bài hát lượt đi (50, 48, 50, 49, 51 slots âm tiết): Chuyện chú ếch già hát nốt cao, thuyền dưa chuột bị gặm, ước mơ vượt 7 đại dương trong 10 phút, những người đắm tàu hoang đảo, và hải trình vẽ bản đồ rạn san hô.
+  - `SP_kpp_Song_Way2.msbt.json`: 4 nhãn (4/4 nhãn) — Lời dặn ngắn trên đường đi: phong độ thời trai trẻ, vươn tới ước mơ, hỏi thăm say sóng.
+  - `SP_kpp_Song_Way3.msbt.json`: 6 nhãn (6/6 nhãn) — 5 bài hát ngắn lượt đi (19, 20, 20, 20, 18 slots âm tiết): Khúc ca cuộc đời kỳ thú, đừng khóc vì ước mơ chưa tròn, thế giới xoay vần, khói máy thuyền làm say sóng, lời người vợ hiền an ủi ngày mai trời lại sáng.
+  - `SP_kpp_Song_Return1.msbt.json`: 6 nhãn (6/6 nhãn) — 5 bài hát lượt về (45, 44, 43, 46, 43 slots âm tiết): Kapp'n như bác thợ cắt tóc lắng nghe tâm tình, kỷ niệm bà nội đọc truyện giọng vui nhộn, cô con gái nhỏ yêu biển khơi biết buộc dây neo tàu, sốt mayonnaise dưa chuột gia truyền của mẹ, và chuyện trời nắng trăng thanh chống đói do bão.
+  - `SP_kpp_Song_Return2.msbt.json`: 4 nhãn (4/4 nhãn) — Lời dặn ngắn lượt về: đào bới đồ hay ho, cuộc đời như một giấc mơ, trở về bình an vô sự.
+  - `SP_kpp_Song_Return3.msbt.json`: 6 nhãn (6/6 nhãn) — 5 bài hát ngắn lượt về (24, 26, 25, 25, 25 slots âm tiết): Thuật ngữ hàng hải dạy nhóc tôm, cả nhà sum vầy ngủ ngon, đàn ông đôi khi cũng khóc vì phim buồn, nỗi nhớ cô con gái như viên ngọc quý, và chợp mắt ngủ tiếp giấc mơ xưa.
+- **Kỹ thuật & Tính toàn vẹn Tag:**
+  - Áp dụng cơ chế ghép nối slot `build_song_text()` bảo toàn 100% thẻ `{TAG:0e0064000c000000}` (timing tag), `{TAG:0e000000020002004b00}` (bắt đầu hát), `{TAG:0e00000004000000}` (nghỉ nhịp/ngắt khổ), và `{TAG:0e000000020002006400}` (kết thúc câu). Khôi phục hoàn toàn 2 thẻ tag bị rơi rớt trong bản dịch cũ (`Return1:001_03` thiếu 1 tag, `Return3:001_04` thiếu tag đặc biệt `0b000000`).
+  - 100% 52/52 nhãn khớp chính xác tuyệt đối danh sách thẻ với `raw/` (số lượng, mã hex, thứ tự).
+- **Build & Đóng gói:**
+  - Biên dịch SARC: `TalkSNpc_USen.sarc.zs` thành công (580 files, 19.827 chuỗi, 0 lỗi).
+  - Vá RSTC: Cập nhật ResourceSizeTable buffer của `TalkSNpc_USen` lên 6.027.776 bytes (kích thước thực tế: 5.765.504 bytes) ở cả 3 thư mục build, clean RomFS, và Payload DmIOS.app.
+- **Sổ duyệt:** Đạt **418 nhãn context_reviewed** trong ledger (`translation_review_ledger.json`).
 
 ## Remediation: Khắc phục Toàn diện 14 Nhóm Lỗi Audit Vòng 2 & Vòng 3 (2026-10-26)
 
