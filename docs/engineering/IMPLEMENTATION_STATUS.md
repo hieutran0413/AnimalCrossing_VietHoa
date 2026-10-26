@@ -15,7 +15,7 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 | Hạng mục / Archive | Trạng thái hiện tại | Đã hoàn thành & Hoạt động tốt | Điểm cần rà soát thêm | Hành động kế tiếp | Bằng chứng / File chi tiết | Ngày kiểm tra |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Tutorials_USen** (Màn mở đầu, Sân bay, Chọn đảo) | accepted | Khôi phục 100% xưng hô Timmy & Tommy (`em / tụi em – mình`). 0 lỗi "cháu". Lời mời bắt đầu chuẩn "chúng mình". | Đã khóa cứng, cấm regex hàng loạt | Giữ nguyên trạng | [commit 3bf54bd6](https://github.com/hieutran0413/AnimalCrossing_VietHoa/commit/3bf54bd6) | 2026-10-25 |
-| **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, Milestone 8, Milestone 9, Milestone 10 và Milestone 11 (chữa dứt điểm lỗi audit P1/P2: Label `SP_hgc:001, 010`, Phineas `SP_CafeAmiibo_fsl`, chuỗi hòa nhạc K.K. Slider `SP_tkk_Live` 28/28 nhãn, 5 files đặc biệt K.K. Slider: `1stLive` 6/6, `dream` 7/7, `Amiibo` 5/5, `WherearenOrder` 9/9, `WherearenMainField` 4/4; và hoàn thành 100% hai file cốt lõi K.K. Slider: `SP_tkk` 110/110 nhãn, `SP_tkk_HotelGuest` 19/19 nhãn). 100% tag đối chiếu raw. | Tiếp tục rà soát các NPC đặc biệt còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
+| **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, Milestone 8-12 (chữa dứt điểm lỗi audit P1/P2: Label `SP_hgc:001, 010`, Phineas `SP_CafeAmiibo_fsl`, chuỗi hòa nhạc K.K. Slider `SP_tkk_Live` 28/28 nhãn, 5 files đặc biệt K.K. Slider: `1stLive` 6/6, `dream` 7/7, `Amiibo` 5/5, `WherearenOrder` 9/9, `WherearenMainField` 4/4; hoàn thành 100% hai file cốt lõi K.K. Slider: `SP_tkk` 110/110 nhãn, `SP_tkk_HotelGuest` 19/19 nhãn; và 100% năm file hội thoại Kapp'n: `SP_kpp` 50/50, `SP_kpp_02_TourIsland` 24/24, `SP_kpp_Amiibo` 3/3, `SP_kpp_Spot_WherearenMainField` 4/4, `SP_kpp_Spot_WherearenOrder` 9/9). 100% tag đối chiếu raw. | Tiếp tục rà soát các bài hát của Kapp'n và các NPC còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkNNpc_USen** (417 dân làng, 8 nhóm tính cách) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, khắc phục 6 lỗi audit P2 (Snooty `OT_FreeB:033`, Lazy `BO_Select:010`, Leap Birthday `OT_GEvent:016`, Smug `ZK_FreeA:309`, 7 nhãn Sisterly loại bỏ "cưng"). 100% tag đối chiếu raw. | Tiếp tục rà từng nhóm theo ngữ cảnh liền kề; tuyệt đối không thay thế đại từ hàng loạt. | Rà từng nhóm, theo các chuỗi thoại liền kề; không thay đại từ hàng loạt. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkObj_USen & TalkFtr_USen** (Thiết bị, Đồ đạc) | in progress — audit chất lượng dịch | Đã sửa hai câu cảm ơn dùng sai cấu trúc “bảo trợ của bạn”; trong Milestone 3 sửa tiếp lỗi "unpack" ở điện thoại quán cà phê Brewster và máy Amiibo thiết kế nhà. | Tiếp tục rà soát các đối tượng và hội thoại thiết bị còn lại. | Tiếp tục đối chiếu từng mục với nguồn và ngữ cảnh tương tác. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **String_USen** (5.506 vật phẩm, DIY, Menu) | accepted | Tên hóa thạch chuẩn (sọ, thân, đuôi ankylosaurus; loại bỏ mắt cá chân). Tên giày dép, công thức chuẩn xác. | Không | Duy trì ổn định | [STR_ItemName_34_Fossil.msbt.json](file:///Volumes/My%20Data/Development/Games/AnimalCrossing_VietHoa/translated/String_USen/Item/STR_ItemName_34_Fossil.msbt.json) | 2026-10-25 |
@@ -35,9 +35,33 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **265 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **354 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9 + 31 nhãn từ Milestone 10 + 114 nhãn từ Milestone 11 + 90 nhãn từ Milestone 12) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Milestone 12: Rà soát & Hiệu đính Toàn bộ Hội thoại Bến thuyền & Tour Đảo Bí ẩn của Kapp'n — 2026-10-26
+
+- **Phạm vi xử lý:** 90 nhãn thuộc 5 files hội thoại của Kapp'n (`TalkSNpc_USen/kpp/`):
+  - `SP_kpp.msbt.json`: 50 nhãn (hoàn thành 100% file audit: 50/50 nhãn) — Hội thoại bến thuyền chính: mời đi tour bằng thuyền, chi phí 1.000 Nook Miles, giới hạn 1 chuyến/ngày, hòm quyên góp công cụ, tương tác gia đình và kỷ niệm hải trình.
+  - `SP_kpp_02_TourIsland.msbt.json`: 24 nhãn (hoàn thành 100% file audit: 24/24 nhãn) — Hội thoại trên đảo bí ẩn: cập bến, dặn dò khám phá, chuẩn bị nhổ neo về đảo chính, hòm đồ đầy túi, dọn dẹp hầm tàu.
+  - `SP_kpp_Amiibo.msbt.json`: 3 nhãn (3/3 nhãn) — Mời Kapp'n ghé quán cà phê The Roost.
+  - `SP_kpp_Spot_WherearenMainField.msbt.json`: 4 nhãn (4/4 nhãn) — Kapp'n dạo chơi ngoài bãi biển DLC Happy Home Paradise.
+  - `SP_kpp_Spot_WherearenOrder.msbt.json`: 9 nhãn (9/9 nhãn) — Nhận đơn thiết kế biệt thự nghỉ dưỡng cho Kapp'n.
+- **Nội dung hiệu đính:**
+  - Chuẩn hóa persona Kapp'n: xưng `chú – cháu / nhóc`, giữ chất thủy thủ già từng trải, ấm áp, thích kể chuyện xưa.
+  - Xóa bỏ triệt để các lỗi dịch máy thô thiển:
+    + "một tuần nữa mã thông báo o' chú 'giá cao" (`a wee token o' me 'preciation` - `SP_kpp:001_03`) -> "chút tấm lòng thơm thảo của chú"
+    + "miếng gạc / tăm bông" (`swabbies` - `SP_kpp:022`) -> "hành khách / tay chèo mới"
+    + "I'll pass" (`SP_kpp_02_TourIsland:001`) -> "Thôi, mình chưa về đâu" (thay vì "Mình sẽ vượt qua")
+    + "nhà một câu chuyện / hai câu chuyện" (`one-story / two-story` - `SP_kpp_Spot_WherearenOrder`) -> "nhà một tầng / hai tầng"
+    + "bắn rong biển thẳng ra khỏi mõm" (`blow sea kelp straight out me snout`) -> "phun cả đống rong biển ra khỏi mũi"
+    + "hầm hàng của cháu" (`cargo hold`) -> "túi đồ của nhóc"
+- **Toàn vẹn thẻ & Kỹ thuật:**
+  - 100% tag đối chiếu raw/ (số lượng, mã hex, thứ tự).
+  - Khôi phục chuẩn xác thẻ ngắt nhịp `{TAG:0e000a0002000000}` tại `SP_kpp:112`.
+  - Giữ chuẩn thuật ngữ thương hiệu `Nook Miles` (loại bỏ hoàn toàn biến thể "dặm Nook / Nook Dặm").
+  - Đã vá RSTC bảng cấp phát bộ nhớ RomFS (`TalkSNpc_USen` tăng lên 6.028.800 bytes).
+  - Codesign DmIOS.app thành công với valid Apple Development signature và entitlements.
 
 ## Milestone 11: Rà soát & Hiệu đính Toàn bộ Hội thoại Đảo & Khách sạn VIP K.K. Slider — 2026-10-26
 
