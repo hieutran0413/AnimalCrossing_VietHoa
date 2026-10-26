@@ -15,7 +15,7 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 | Hạng mục / Archive | Trạng thái hiện tại | Đã hoàn thành & Hoạt động tốt | Điểm cần rà soát thêm | Hành động kế tiếp | Bằng chứng / File chi tiết | Ngày kiểm tra |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Tutorials_USen** (Màn mở đầu, Sân bay, Chọn đảo) | accepted | Khôi phục 100% xưng hô Timmy & Tommy (`em / tụi em – mình`). 0 lỗi "cháu". Lời mời bắt đầu chuẩn "chúng mình". | Đã khóa cứng, cấm regex hàng loạt | Giữ nguyên trạng | [commit 3bf54bd6](https://github.com/hieutran0413/AnimalCrossing_VietHoa/commit/3bf54bd6) | 2026-10-25 |
-| **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, khắc phục 5 lỗi audit P1/P2 (Label `SP_hgc:010`, Blathers `SP_owl:DiveFish_07303`, Kapp'n `SP_kpp:101`, Isabelle `SP_sza:021`, K.K. Slider `SP_tkk:001`). 100% tag đối chiếu raw. | Tiếp tục rà soát các NPC đặc biệt còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
+| **TalkSNpc_USen** (74 NPC đặc biệt, 66 thư mục) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, Milestone 8 và Milestone 9 (chữa dứt điểm lỗi audit P1/P2: Label `SP_hgc:001, 010`, Phineas `SP_CafeAmiibo_fsl`, toàn bộ chuỗi hòa nhạc K.K. Slider `SP_tkk_Live` 28/28 nhãn và 14 nhãn `SP_tkk`). 100% tag đối chiếu raw. | Tiếp tục rà soát các NPC đặc biệt còn lại. | Tiếp tục rà từng cụm thoại và từng persona, kiểm tag theo nhãn. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkNNpc_USen** (417 dân làng, 8 nhóm tính cách) | in progress — audit chất lượng dịch | Đã hoàn thành Milestone 1-4, khắc phục 6 lỗi audit P2 (Snooty `OT_FreeB:033`, Lazy `BO_Select:010`, Leap Birthday `OT_GEvent:016`, Smug `ZK_FreeA:309`, 7 nhãn Sisterly loại bỏ "cưng"). 100% tag đối chiếu raw. | Tiếp tục rà từng nhóm theo ngữ cảnh liền kề; tuyệt đối không thay thế đại từ hàng loạt. | Rà từng nhóm, theo các chuỗi thoại liền kề; không thay đại từ hàng loạt. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **TalkObj_USen & TalkFtr_USen** (Thiết bị, Đồ đạc) | in progress — audit chất lượng dịch | Đã sửa hai câu cảm ơn dùng sai cấu trúc “bảo trợ của bạn”; trong Milestone 3 sửa tiếp lỗi "unpack" ở điện thoại quán cà phê Brewster và máy Amiibo thiết kế nhà. | Tiếp tục rà soát các đối tượng và hội thoại thiết bị còn lại. | Tiếp tục đối chiếu từng mục với nguồn và ngữ cảnh tương tác. | [Bản ghi audit](../work-items/active/translation-quality-audit-2026-10-25.md) | 2026-10-26 |
 | **String_USen** (5.506 vật phẩm, DIY, Menu) | accepted | Tên hóa thạch chuẩn (sọ, thân, đuôi ankylosaurus; loại bỏ mắt cá chân). Tên giày dép, công thức chuẩn xác. | Không | Duy trì ổn định | [STR_ItemName_34_Fossil.msbt.json](file:///Volumes/My%20Data/Development/Games/AnimalCrossing_VietHoa/translated/String_USen/Item/STR_ItemName_34_Fossil.msbt.json) | 2026-10-25 |
@@ -35,9 +35,41 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **78 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **120 nhãn context_reviewed** (16 nhãn từ Audit remediation + 37 nhãn từ Milestone 7 + 25 nhãn từ Milestone 8 + 42 nhãn từ Milestone 9) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/.
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
 - Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+
+## Milestone 9: Rà soát & Hiệu đính Chuỗi Hòa nhạc K.K. Slider — 2026-10-26
+
+- **Phạm vi xử lý:** 42 nhãn thuộc 2 files chuyên biệt của K.K. Slider (`TalkSNpc_USen/tkk/SP_tkk_Live.msbt.json`: 28/28 nhãn — đạt 100% file audit; `TalkSNpc_USen/tkk/SP_tkk.msbt.json`: 14 nhãn concert & requests).
+- **Nội dung hiệu đính:**
+  - Chữa dứt điểm chuỗi thảm họa máy dịch tiếng lóng nhạc jazz/beatnik thập niên 60-70 của K.K. Slider:
+    + "hep cats and odd dogs in the house" (`SP_tkk_Live:015`) bị dịch thành "Tới tất cả gan mèo và chó kỳ lạ trong nhà" -> chuẩn hóa thành: "Gửi tới tất cả các bạn sành điệu và những tâm hồn tự do có mặt tại đêm diễn hôm nay."
+    + "tuned up and ready to roll" (`SP_tkk_Live:001`) bị dịch thành "đã điều chỉnh và sẵn sàng để cuộn" -> "Đàn đã lên dây, sẵn sàng bùng nổ rồi đây."
+    + "Goin' out to {Player}, it's {Song} time" (`SP_tkk_Live:002`) bị dịch thành "Đi ra {Player}, đấy {Song} thời gian" -> "Dành tặng riêng cho {Player}, giai điệu {Song} bắt đầu cất lên."
+    + "Cool, daddio... back catalog" (`SP_tkk_Live:003`) bị dịch thành "Hay quá bố ơi... lôi một cái ra khỏi danh mục phía sau" -> "Tuyệt lắm, người anh em... chọn tạm một bản cũ trong kho nhạc của mình."
+    + "hep cats and kittens... dig?" (`SP_tkk_Live:004`) bị dịch thành "cậu gan mèo và mèo con... đào?" -> "hỡi những tâm hồn yêu nhạc... cảm được chứ?"
+    + "Feelin' dullsville... put some pep in your step" (`SP_tkk_Live:005`) bị dịch thành "Cảm thấy buồn tẻ... mang lại chút động lực cho cậu bước" -> "Đang thấy tẻ nhạt sao... truyền thêm năng lượng cho từng bước chân của cậu."
+    + "drive slow in the fast lane... I can dig it" (`SP_tkk_Live:006`) bị dịch thành "lái xe chậm ở làn đường nhanh... Tôi có thể đào nó" -> "Muốn sống chậm lại một chút giữa dòng đời hối hả ư?... Tôi hiểu cảm giác đó chứ."
+    + "lay that beat down" (`SP_tkk_Live:007`) bị dịch thành "đặt nhịp đó xuống" -> "khơi lại nhịp điệu cho cậu."
+    + "cats who don't like to be boxed in" (`SP_tkk_Live:008`) bị dịch thành "những chú mèo không biết thích bị đóng hộp quá" -> "những tâm hồn tự do không thích bị gò bó."
+    + "This birthday blast goes out to my cool cat" (`SP_tkk_Live:009`) bị dịch thành "Vụ nổ sinh nhật này đi ra ngoài con mèo ngầu của tôi" -> "Bản hòa ca sinh nhật này xin dành tặng người bạn tuyệt vời."
+    + "groovesville with some choice notes" (`SP_tkk_Live:011`) bị dịch thành "ra khơi thôi rãnhville với một số sự lựa chọn ghi chú" -> "xuôi dòng phiêu lãng vào thế giới giai điệu với những nốt nhạc tuyệt hảo."
+    + "Early is the new late... get that worm" (`SP_tkk_Live:012`) bị dịch thành "Sớm là muộn mới đào được? Vậy đi bắt con sâu đó thôi chim nhỏ" -> "Dậy sớm mới là phong cách của thời nay, hiểu chứ? Vậy thì cùng săn bắt mồi thôi nào, chú chim sớm."
+    + "make the celebration scene" (`SP_tkk_Live:013`) bị dịch thành "làm cảnh ăn mừng" -> "hòa mình vào không khí tiệc tùng."
+    + "new jam" (`SP_tkk_Live:014`) bị dịch thành "mứt mới" -> "giai điệu mới toanh."
+    + "tuning your dial in my direction" (`SP_tkk_Live:016`) bị dịch thành "điều chỉnh quay số theo hướng của tôi" -> "mở lòng hòa nhịp cùng tiếng đàn của tôi."
+    + "packed to the walls, daddio" (`SP_tkk_Live:018`) bị dịch thành "chật cứng vào tường, bố ơi" -> "chật ních mất rồi, người anh em ơi."
+    + Loại bỏ hoàn toàn xưng hô "anh - em" tán tỉnh gái (`SP_tkk_Live:019`, `024`) sang xưng hô phong trần `tôi - các bạn / cậu / mọi người`.
+    + "Happy candle day, man... fresh boot... snail mail" (`SP_tkk_Live:020, 021, 022`) bị dịch thành "Ngày nến vui vẻ anh nhé... thư ốc... khởi động mới... Cậu đào?" -> "Chúc mừng sinh nhật nhé, người anh em... đĩa thu âm buổi diễn... hòm thư... Cảm được chứ?"
+    + "making the scene" (`SP_tkk_Live:023, 025, 026, 027`) bị dịch thành "làm hiện trường / quay cảnh này" -> "tới chung vui / hòa mình cùng đêm diễn hôm nay."
+    + "Stay true, {Island}" (`SP_tkk_Live:029`) bị dịch thành "Hãy luôn đúng nhé, {Island}" -> "Mãi giữ trọn chất riêng nhé, {Island}."
+    + Các câu giục ngồi và yêu cầu bài hát trong `SP_tkk.msbt.json`: `002` ("Cậu lấy một ngồi đi và tôi bắt tay vào chơi"), `003` ("đứng lên đôi chân của cậu"), `005` ("jammin' / sit down to get down"), `006` ("Anh sẽ là cảnh sát ngồi xuống"), `007_a` ("Nói mình nghe xem nào!" -> "Biểu diễn đi nào!"), `008` & `009` ("Hấp dẫn... chộp lấy một chỗ ngồi"), `010` ("Bắt lấy em lần sau" -> "Hẹn gặp lại cậu lần sau nhé"), `011` ("đập chân ra của đây, bóp được ở một số cuối cùng, giờ làm tròn" -> "thu dọn đàn rời khỏi đây, nán lại chơi thêm bản nhạc cuối cùng, sắp hết giờ rồi"), `081` & `083` & `084` ("chơi phép giai điệu, nhấn con đường, đến bắt tôi đi, cậu đào à?" -> "chơi nhạc một thời gian, tiếp tục lên đường lưu diễn, lúc đó nhớ ghé qua nghe nhé, hiểu chứ?").
+- **Build & Đóng gói:**
+  - Biên dịch SARC: `TalkSNpc_USen.sarc.zs` thành công.
+  - Chạy `tools/patch_rstc.py`: Cập nhật ResourceSizeTable buffer của `TalkSNpc_USen` từ 6.023.936 bytes lên 6.025.472 bytes (kích thước thực tế: 5.763.200 bytes) ở cả 3 thư mục build, clean RomFS, và Payload DmIOS.app.
+  - Codesign Apple Developer và verify 100% hợp lệ trên `ac_install/Payload/DmIOS.app`.
+
 
 ## Milestone 8: Rà soát & Hiệu đính MT Calques, Interjections & Persona — 2026-10-26
 
