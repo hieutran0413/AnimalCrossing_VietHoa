@@ -1,0 +1,785 @@
+{
+  "dân gian": [
+    {
+      "file": "TalkSNpc_USen/owl/SP_owl_01_MuseumTent.msbt.json",
+      "label": "012",
+      "src": "{TAG:0e0028002900040000cd0000}Now, since {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff} construction\nbegins tomorrow,{TAG:0e000a00000002000d00} I must pack up\nthis tent shortly.{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000} But worry not!\nOnce the {TAG:0e000000030002000100}museum {TAG:0e00000003000200ffff}opens, {TAG:0e0028000200040000cd0000}I shall\nagain accept donations from\ngenerous {TAG:0e006e0021000000} folk.",
+      "dst": "{TAG:0e0028002900040000cd0000}Bây giờ, kể từ khi {TAG:0e000000030002000100}bảo tàng{TAG:0e00000003000200ffff} xây dựng\nbắt đầu vào ngày mai, {TAG:0e000a00000002000d00}tôi phải thu dọn đồ đạc\nchiếc lều này trong thời gian ngắn. {TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000} Nhưng đừng lo!\nKhi bảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} mở ra, {TAG:0e0028000200040000cd0000}tôi sẽ\nmột lần nữa chấp nhận quyên góp từ\nhào phóng {TAG:0e006e0021000000} dân gian."
+    },
+    {
+      "file": "String_USen/Outfit/GroupName/STR_OutfitGroupName_Tops.msbt.json",
+      "label": "370",
+      "src": "{TAG:0e00320000000400000103cd}folk shirt",
+      "dst": "{TAG:0e00320000000400000103cd}áo dân gian"
+    },
+    {
+      "file": "String_USen/Outfit/GroupName/STR_OutfitGroupName_OnePiece.msbt.json",
+      "label": "469",
+      "src": "{TAG:0e00320000000400000103cd}folk-dance outfit",
+      "dst": "{TAG:0e00320000000400000103cd}trang phục múa dân gian"
+    },
+    {
+      "file": "String_USen/Rnd/STR_Music.msbt.json",
+      "label": "012",
+      "src": "{TAG:0e00320000000400000103cd}folk",
+      "dst": "{TAG:0e00320000000400000103cd}dân gian"
+    },
+    {
+      "file": "TalkNNpc_USen/B1_Bo/GEvent/BO_GEvent_BirthdayN_G.msbt.json",
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}The star of the day\nis {TAG:0e0073000100020000cd}!{TAG:0e00000004000000}{TAG:0e0028000400040000cd0000}I love birthdays. {TAG:0e000a0002000000}I love eating cake!\n{TAG:0e000a0004000000}{TAG:0e0028003100040000cd0000}And a second slice of cake.{TAG:0e000a0004000000}\nAnd then a third slice. {TAG:0e000a0002000000}And a fourth!{TAG:0e00000004000000}{TAG:0e0028003300040000cd0000}And then, ya know, there's other\nfolk's leftovers{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}",
+      "dst": "{TAG:0e0028000200040000cd0000}Ngôi sao của ngày\nlà {TAG:0e0073000100020000cd}! {TAG:0e00000004000000}​​{TAG:0e0028000400040000cd0000}Tớ yêu sinh nhật. {TAG:0e000a0002000000}Tớ thích ăn bánh!\n {TAG:0e000a0004000000}{TAG:0e0028003100040000cd0000} Và miếng bánh thứ hai. {TAG:0e000a0004000000} Và sau đó là miếng thứ ba. {TAG:0e000a0002000000} Và thứ tư! {TAG:0e00000004000000}{TAG:0e0028003300040000cd0000} Và sau đó, cậu biết đấy, có những thứ khác\nđồ thừa của dân gian {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Stranger.msbt.json",
+      "label": "502_03",
+      "src": "{TAG:0e0028002000040000cd0000}Hmm?{TAG:0e000a0002000000} Well, now!{TAG:0e000a00000002002800} Don't think we've\nmet.{TAG:0e000a00000002001e00} {TAG:0e0028002200040000cd0000}I'm {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}And I've been a proud resident\nof {TAG:0e006e0008000000} since,{TAG:0e000a0002000000} lessee{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028002500040000cd0000}couple days now,{TAG:0e000a0002000000} at least.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Well,{TAG:0e000a0002000000} I'm gonna practice shooin' folk\noff my lawn.{TAG:0e000a00000002001e00} If you ever wanna chat\nwith a grump,{TAG:0e000a0002000000} swing on by!",
+      "dst": "{TAG:0e0028002000040000cd0000}Hửm? {TAG:0e000a0002000000}Giờ thì! {TAG:0e000a00000002002800}Đừng nghĩ chúng ta đã\nđã gặp. {TAG:0e000a00000002001e00}{TAG:0e0028002200040000cd0000}Bác là {TAG:0e006e000a000000}. {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000} Và bác đã là một cư dân đáng tự hào\ncủa {TAG:0e006e0008000000} kể từ, {TAG:0e000a0002000000}bên thuê {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e0028002500040000cd0000}vài ngày nay, ít nhất là {TAG:0e000a0002000000}. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Thôi {TAG:0e000a0002000000}Mình đi tập shooin' dân gian\nra khỏi bãi cỏ của bác. {TAG:0e000a00000002001e00} Nếu cháu muốn trò chuyện\ngắt gỏng, {TAG:0e000a0002000000}lao tới!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Stranger.msbt.json",
+      "label": "302_03",
+      "src": "{TAG:0e0028002400040000cd0000}Well now, pleasure to meet you.{TAG:0e000a0002000000}\nMy name's {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}You know {TAG:0e0073000000020000cd}, right?{TAG:0e000a0002000000}\nGood folk. {TAG:0e000a0002000000}We got to chattin'\nat the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff} a while back.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Guess I made a positive impression.{TAG:0e000a0002000000}\nGot myself invited to move here\nlickety-split, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}But I gotta be honest. {TAG:0e000a0002000000}This is such a\nnice place that I probably woulda\nmoved here anyway!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}What I'm gettin' at is that a friend or\nneighbor of {TAG:0e0073000000020000cd} is a\nfriend of mine.{TAG:0e0028000100040000cd0000}{TAG:0e00000004000000}And also that I'm sure we'll get to\nknow each other in time.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}Lookin'\nforward to it, in fact!",
+      "dst": "{TAG:0e0028002400040000cd0000}Bây giờ, rất vui được gặp cháu. {TAG:0e000a0002000000}Tên bác là {TAG:0e006e000a000000}. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Cháu biết {TAG:0e0073000000020000cd} phải không? {TAG:0e000a0002000000}Dân gian tốt. {TAG:0e000a0002000000}Chúng ta phải trò chuyện\nở khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} cách đây không lâu. {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Có lẽ bác đã tạo được ấn tượng tích cực. {TAG:0e000a0002000000}Bác được mời chuyển đến đây\nchia nhỏ, {TAG:0e006e0005000000}! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000} Nhưng bác phải thành thật mà nói. {TAG:0e000a0002000000}Đây chính là một\nmột nơi tuyệt vời mà có lẽ bác sẽ thích\ndù sao cũng đã chuyển đến đây! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Điều bác đang nghĩ tới là một người bạn hoặc\nhàng xóm của {TAG:0e0073000000020000cd} là một\ncháu của bác. {TAG:0e0028000100040000cd0000}{TAG:0e00000004000000} Và bác cũng chắc chắn rằng chúng ta sẽ đạt được\nquen nhau đúng lúc. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Nhìn kìa\nthực tế là mong chờ nó!"
+    },
+    {
+      "file": "TalkSys_USen/SYS_Museum_Art.msbt.json",
+      "label": "art_12535_1",
+      "src": "",
+      "dst": "Một tấm bia đá được tìm thấy ở Rosetta, Ai Cập\nvào năm 1799. Giúp ích cho việc giải mã\nchữ tượng hình Ai Cập cổ đại. {TAG:0e00000004000000}Văn bản gần như giống hệt nhau được viết bằng\nchữ tượng hình ở trên cùng, sau đó là chữ viết dân gian, và cuối cùng là chữ Hy Lạp. "
+    }
+  ],
+  "ngón tay cái": [
+    {
+      "file": "TalkSNpc_USen/owl/SP_owl_Comment_DiveFish.msbt.json",
+      "label": "DiveFish_02845",
+      "src": "{TAG:0e0028000b00040000cd0000}Think carefully before you mock the\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mantis shrimp{TAG:0e00000003000200ffff} for its diminutive size.{TAG:0e000a0002000000}\nI warn you,{TAG:0e000a0001000000}{TAG:0e0028000800040000cd0000} it's itching for a fight!\n{TAG:0e0028002900040000cd0000}A pugilist through and through, {TAG:0e000a0001000000}this\nbrightly hued fellow packs a punch\nunparalleled on land or sea.\nNot only are its forelimbs shaped\nlike clubs and scythes,{TAG:0e000a0001000000}{TAG:0e0028002000040000cd0000} its arms are\nnaturally spring-loaded too!\n{TAG:0e0028002500040000cd0000}Thus the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mantis shrimp{TAG:0e00000003000200ffff}'s high-speed\nblows crack open crab and oyster\nshells with ease.\nAnd should you grab it with your\nhands,{TAG:0e000a0001000000} {TAG:0e0028001300040000cd0000}you might discover why it's\ncalled \"the thumb splitter\" too!",
+      "dst": "{TAG:0e0028000b00040000cd0000}Hãy suy nghĩ kỹ trước khi chế giễu\n {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}tôm bọ ngựa {TAG:0e00000003000200ffff} vì kích thước nhỏ bé của nó. {TAG:0e000a0002000000}Tôi cảnh báo rồi, {TAG:0e000a0001000000}{TAG:0e0028000800040000cd0000}ngứa ngáy muốn đánh nhau quá!\n {TAG:0e0028002900040000cd0000} Một võ sĩ xuyên suốt, {TAG:0e000a0001000000}thế này\nchú ốc có màu sắc rực rỡ thực hiện một cú đấm\nvô song trên đất liền hoặc trên biển.\nChi trước của nó không chỉ có hình dạng\ngiống như gậy và lưỡi hái, {TAG:0e000a0001000000}{TAG:0e0028002000040000cd0000}cánh tay của nó\ntự nhiên cũng có lò xo!\n {TAG:0e0028002500040000cd0000}Như vậy là {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}tôm bọ ngựa {TAG:0e00000003000200ffff} tốc độ cao\nthổi mở cua và hàu\nvỏ một cách dễ dàng.\nVà bạn có nên lấy nó bằng\ntay, {TAG:0e000a0001000000}{TAG:0e0028001300040000cd0000}bạn có thể khám phá ra lý do tại sao\ncòn được gọi là \"bộ chia ngón tay cái\"!"
+    },
+    {
+      "file": "TalkSNpc_USen/owl/SP_owl_Comment_Fossil.msbt.json",
+      "label": "Fossil_00188",
+      "src": "{TAG:0e0028000300040000cd0000}Ah, that graceful ballerina of the\nCretaceous, the {TAG:0e000000030002000100}Iguanodon{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}When I say it was graceful, I mean\nby the{TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}ahem{TAG:0e006e0000000000}rather low bar set by\nother large herbivores.\n{TAG:0e0028002100040000cd0000}Apparently it would nimbly dodge the\nattacks of predators {TAG:0e0028001a00040000cd0000}and fight back\nwith its thumb claws!\n{TAG:0e0028001700040000cd0000}It could even walk on two legs when\nit wanted to!{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}Er{TAG:0e006e0000000000}truly it was the\nmost elegant and lithe of dinosaurs.",
+      "dst": "{TAG:0e0028000300040000cd0000}Ah, nữ diễn viên ballet duyên dáng của\nKỷ Phấn Trắng, {TAG:0e000000030002000100}Iguanodon{TAG:0e00000003000200ffff}! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000} Khi tôi nói nó duyên dáng, ý tôi là\nbởi {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}ahem {TAG:0e006e0000000000} thanh khá thấp được thiết lập bởi\nđộng vật ăn cỏ lớn khác.\n {TAG:0e0028002100040000cd0000}Rõ ràng là nó sẽ nhanh chóng né được\ncuộc tấn công của kẻ săn mồi {TAG:0e0028001a00040000cd0000}và chống trả\nvới móng vuốt ngón tay cái của nó!\n {TAG:0e0028001700040000cd0000}Nó thậm chí có thể đi bằng hai chân khi\nnó muốn! {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}Er {TAG:0e006e0000000000} thực sự đó là\nthanh lịch và uyển chuyển nhất của loài khủng long."
+    },
+    {
+      "file": "TalkSNpc_USen/owl/SP_owl_Comment_Fossil.msbt.json",
+      "label": "Fossil_00189",
+      "src": "{TAG:0e0028000300040000cd0000}Ah, that graceful ballerina of the\nCretaceous, the {TAG:0e000000030002000100}Iguanodon{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}When I say it was graceful, I mean\nby the{TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}ahem{TAG:0e006e0000000000}rather low bar set by\nother large herbivores.\n{TAG:0e0028002100040000cd0000}Apparently it would nimbly dodge the\nattacks of predators {TAG:0e0028001a00040000cd0000}and fight back\nwith its thumb claws!\n{TAG:0e0028001700040000cd0000}It could even walk on two legs when\nit wanted to!{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}Er{TAG:0e006e0000000000}truly it was the\nmost elegant and lithe of dinosaurs.",
+      "dst": "{TAG:0e0028000300040000cd0000}Ah, nữ diễn viên ballet duyên dáng của\nKỷ Phấn Trắng, {TAG:0e000000030002000100}Iguanodon{TAG:0e00000003000200ffff}! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000} Khi tôi nói nó duyên dáng, ý tôi là\nbởi {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}ahem {TAG:0e006e0000000000} thanh khá thấp được thiết lập bởi\nđộng vật ăn cỏ lớn khác.\n {TAG:0e0028002100040000cd0000}Rõ ràng là nó sẽ nhanh chóng né được\ncuộc tấn công của kẻ săn mồi {TAG:0e0028001a00040000cd0000}và chống trả\nvới móng vuốt ngón tay cái của nó!\n {TAG:0e0028001700040000cd0000}Nó thậm chí có thể đi bằng hai chân khi\nnó muốn! {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}Er {TAG:0e006e0000000000} thực sự đó là\nthanh lịch và uyển chuyển nhất của loài khủng long."
+    },
+    {
+      "file": "TalkSNpc_USen/owl/SP_owl_Comment_Fossil.msbt.json",
+      "label": "Fossil_00190",
+      "src": "{TAG:0e0028000300040000cd0000}Ah, that graceful ballerina of the\nCretaceous, the {TAG:0e000000030002000100}Iguanodon{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}When I say it was graceful, I mean\nby the{TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}ahem{TAG:0e006e0000000000}rather low bar set by\nother large herbivores.\n{TAG:0e0028002100040000cd0000}Apparently it would nimbly dodge the\nattacks of predators {TAG:0e0028001a00040000cd0000}and fight back\nwith its thumb claws!\n{TAG:0e0028001700040000cd0000}It could even walk on two legs when\nit wanted to!{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}Er{TAG:0e006e0000000000}truly it was the\nmost elegant and lithe of dinosaurs.",
+      "dst": "{TAG:0e0028000300040000cd0000}Ah, nữ diễn viên ballet duyên dáng của\nKỷ Phấn Trắng, {TAG:0e000000030002000100}Iguanodon{TAG:0e00000003000200ffff}! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000} Khi tôi nói nó duyên dáng, ý tôi là\nbởi {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}ahem {TAG:0e006e0000000000} thanh khá thấp được thiết lập bởi\nđộng vật ăn cỏ lớn khác.\n {TAG:0e0028002100040000cd0000}Rõ ràng là nó sẽ nhanh chóng né được\ncuộc tấn công của kẻ săn mồi {TAG:0e0028001a00040000cd0000}và chống trả\nvới móng vuốt ngón tay cái của nó!\n {TAG:0e0028001700040000cd0000}Nó thậm chí có thể đi bằng hai chân khi\nnó muốn! {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}Er {TAG:0e006e0000000000} thực sự đó là\nthanh lịch và uyển chuyển nhất của loài khủng long."
+    },
+    {
+      "file": "TalkSNpc_USen/owl/SP_owl_Comment_Fish.msbt.json",
+      "label": "Fish_02219",
+      "src": "{TAG:0e0028002500040000cd0000}Oh, the {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}carp{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}have you ever seen their teeth?{TAG:0e000a00000002002800}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000} For your sake, I hope\nyou have not!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Carp{TAG:0e00000003000200ffff} have teeth in their throat{TAG:0e000a00000002001e00}{TAG:0e0028003a00040000cd0000}\nstrong enough to crunch on hard\nthings like shells {TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}and fingers!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000}A good rule of thumb when dealing\nwith other species is to keep your\nfingers out of their mouths.\n{TAG:0e0028002000040000cd0000}Although, having neither thumbs nor\nfingers,{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} I am quite safe from this\nlittle fellow!",
+      "dst": "{TAG:0e0028002500040000cd0000}Ôi, {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}cá chép {TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}{TAG:0e000a0002000000}bạn đã nhìn thấy răng của chúng chưa? {TAG:0e000a00000002002800}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000} Vì lợi ích của bạn, tôi hy vọng\nbạn chưa có! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Cá chép {TAG:0e00000003000200ffff} có răng trong họng {TAG:0e000a00000002001e00}{TAG:0e0028003a00040000cd0000}đủ mạnh để nghiền nát\nnhững thứ như vỏ sò {TAG:0e000a0002000000}{TAG:0e0028001a00040000cd0000}và ngón tay! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}{TAG:0e000a0002000000} Một nguyên tắc nhỏ khi giao dịch\nvới các loài khác là để giữ cho bạn\nngón tay ra khỏi miệng.\n {TAG:0e0028002000040000cd0000}Mặc dù không có ngón tay cái cũng như không có\nngón tay, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Tôi khá an toàn trước chuyện này\nbạn nhỏ ơi!"
+    },
+    {
+      "file": "String_USen/Item/STR_ItemName_00_Ftr.msbt.json",
+      "label": "Ftr_07045",
+      "src": "{TAG:0e00320000000400000103cd}recycled-can thumb piano",
+      "dst": "{TAG:0e00320000000400000103cd}đàn piano ngón tay cái có thể tái chế"
+    },
+    {
+      "file": "TalkNNpc_USen/B1_Bo/Free/BO_FreeD_RumorOP_Action.msbt.json",
+      "label": "150",
+      "src": "Did they get a new look? {TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}I keep\nthinking I should get a new look{TAG:0e006e0000000000}{TAG:0e00000004000000}Like, maybe I could get a third\neyeball, or an extra mouth, or an\nopposable thumb or something.",
+      "dst": "Họ đã có được một diện mạo mới? {TAG:0e0028000d00040000cd0000}{TAG:0e000a0002000000}Tớ giữ\nnghĩ rằng tớ nên có một diện mạo mới {TAG:0e006e0000000000}{TAG:0e00000004000000}Kiểu như, có lẽ tớ có thể có được cái thứ ba\nnhãn cầu, hoặc một cái miệng thừa, hoặc một\nngón tay cái đối diện hoặc một cái gì đó."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/Free/OT_FreeE_Snpc.msbt.json",
+      "label": "020",
+      "src": "{TAG:0e0028002200040000cd0000}Why, {TAG:0e006e0003000000},{TAG:0e000a0001000000} have you\nheard?{TAG:0e000a0002000000} {TAG:0e000000030002000300}{TAG:0e0028000600040000cd0000}Leif{TAG:0e00000003000200ffff} has set up his shop\nover in the event plaza.\n{TAG:0e0028002900040000cd0000}I'm quite keen to see what kind of\nfabulous plants that adorable little\nhorticulturist has on offer.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I like to think I have a green thumb,\nyou know{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}but it's really more of\na chartreuse thumb, darling.",
+      "dst": "{TAG:0e0028002200040000cd0000}Ô kìa, {TAG:0e006e0003000000}, {TAG:0e000a0001000000}có cậu\nnghe chưa? {TAG:0e000a0002000000}{TAG:0e000000030002000300}{TAG:0e0028000600040000cd0000}Leif {TAG:0e00000003000200ffff} đã mở cửa hàng của mình\nở quảng trường sự kiện.\n {TAG:0e0028002900040000cd0000}Tôi khá tò mò muốn xem đó là loại gì\nnhững loài cây tuyệt vời mà bé nhỏ đáng yêu\nngười làm vườn đã cung cấp. {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tôi thích nghĩ mình rất khéo tay làm vườn,\nbạn biết {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}nhưng nó thực sự còn hơn thế nữa\nngón tay cái màu lục nhạt, cậu yêu."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeF_CatchFishFes.msbt.json",
+      "label": "004",
+      "src": "{TAG:0e0028000d00040000cd0000}Sure are a lotta folks out fishin'\ntoday{TAG:0e006e0000000000} {TAG:0e0028001d00040000cd0000}OH! {TAG:0e000a0001000000}I forgot about\nthe tourney!\n{TAG:0e0028001200040000cd0000}Ah, well. {TAG:0e000a0002000000}If some of us stay home\nand twiddle our thumbs, that gives\nthe fish a fightin' chance, I suppose.",
+      "dst": "{TAG:0e0028000d00040000cd0000}Chắc chắn có rất nhiều người đi câu cá\nhôm nay {TAG:0e006e0000000000}{TAG:0e0028001d00040000cd0000}Ôi! {TAG:0e000a0001000000}Bác đã quên mất\ngiải đấu!\n {TAG:0e0028001200040000cd0000}À, à. {TAG:0e000a0002000000} Nếu một số người trong chúng ta ở nhà\nvà xoay ngón tay cái của bọn ta, điều đó mang lại\nBác cho rằng con cá là một cơ hội chiến đấu."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Quest/KO_Quest_VisitN_Begin.msbt.json",
+      "label": "205",
+      "src": "{TAG:0e0028003900040000cd0000}Now don't forget! You promised!{TAG:0e000a00000002002800}\n{TAG:0e0028003600040000cd0000}I don't wanna sit around twiddlin'\nmy thumbs all day, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028003900040000cd0000}Bây giờ đừng quên nhé! Cháu đã hứa! {TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000}Bác không muốn ngồi xoay người'\nngón tay cái của bác cả ngày, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/Free/GE_FreeC_FurnitureP_Genre.msbt.json",
+      "label": "005",
+      "src": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}Whoa, a plant! A live one! Do you\nhave a green thumb?{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}My plants always die{TAG:0e006e0000000000}{TAG:0e000a0002000000} If you only\ncounted my green thumbs, {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}I wouldn't have any thumbs at all!",
+      "dst": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}Ôi, một cái cây! Một người sống! Cậu có\nrất khéo tay làm vườn? {TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}Cây của tớ chết luôn {TAG:0e006e0000000000}{TAG:0e000a0002000000} Nếu cậu chỉ\nđếm mát tay trồng cây của tớ, {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}Tớ sẽ không có ngón tay cái nào cả!"
+    }
+  ],
+  "dưới thời tiết": [],
+  "treo ở đó": [
+    {
+      "file": "TalkNNpc_USen/G3_Ot/Free/OT_FreeA_AlwaysB.msbt.json",
+      "label": "009",
+      "src": "{TAG:0e0028002500040000cd0000}I finally got my hands on a dress I've\n{TAG:0e0028002200040000cd0000}been looking for forEVER.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I was selling some old clothes at a\nsecondhand store, and I happened\nto see this dress just hanging there.\n{TAG:0e0028001500040000cd0000}For a great find like that, I didn't\neven think before I splurged on it.",
+      "dst": "{TAG:0e0028002500040000cd0000}Cuối cùng tôi cũng đã có được chiếc váy mà tôi đã có\n {TAG:0e0028002200040000cd0000}đã tìm kiếm mãi mãi. {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Tôi đang bán mấy bộ quần áo cũ ở một cửa hàng\ncửa hàng đồ cũ, và tôi đã tình cờ\nđể thấy chiếc váy này chỉ treo ở đó.\n {TAG:0e0028001500040000cd0000} Để có được một phát hiện tuyệt vời như vậy, tôi đã không\nthậm chí hãy suy nghĩ trước khi tôi vung tiền vào nó."
+    }
+  ],
+  "cắn viên đạn": [],
+  "đổ hạt đậu": [],
+  "gãy chân": [],
+  "gọi nó là một ngày": [],
+  "rung chuông": [],
+  "thắt nút": [
+    {
+      "file": "TalkNNpc_USen/B2_Ha/Free/HA_FreeC_FurnitureP_Theme.msbt.json",
+      "label": "023",
+      "src": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028002000040000cd0000}Hey, I didn't know you were the\nseafaring type, {TAG:0e006e0003000000}.{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}\nNice {TAG:0e007d00000002000000}!{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028003500040000cd0000}If you're ever looking for a good crew\nmember, look no further!{TAG:0e000a0002000000} I tie knots\nso tight that I can't untie them!",
+      "dst": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028002000040000cd0000}Này, tớ không biết cậu chính là\nloại đi biển, {TAG:0e006e0003000000}. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Tốt lắm {TAG:0e007d00000002000000}! {TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028003500040000cd0000} Nếu cậu đang tìm kiếm một ekip tốt\nthành viên, đừng tìm đâu xa! {TAG:0e000a0002000000}Tớ thắt nút\nchặt đến nỗi tớ không thể cởi chúng ra được!"
+    }
+  ],
+  "kéo chân": [],
+  "trên hàng rào": [],
+  "ra khỏi màu xanh": [],
+  "xuống trái đất": [
+    {
+      "file": "TalkSNpc_USen/ows/SP_ows.msbt.json",
+      "label": "105",
+      "src": "{TAG:0e0028002600040000cd0000}Have you ever heard that a wish\nupon a falling star will bring you\ngood fortune, {TAG:0e006e0001000000}?\n{TAG:0e0028003100040000cd0000}The stars above, {TAG:0e000a0002000000}falling all the way\nto earth just to hear our wishes{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000}\nIsn't that a lovely, romantic idea?",
+      "dst": "{TAG:0e0028002600040000cd0000}Cậu đã bao giờ nghe điều ước\nkhi một ngôi sao rơi sẽ mang đến cho cậu\nchúc may mắn, {TAG:0e006e0001000000}?\n {TAG:0e0028003100040000cd0000}Những ngôi sao trên cao, {TAG:0e000a0002000000}rơi rụng hết\nxuống trái đất chỉ để nghe ước muốn của chúng tớ {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000}Đó chẳng phải là một ý tưởng đáng yêu và lãng mạn sao?"
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Conv/ZK_Conv_BO.msbt.json",
+      "label": "003",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, back to it!{TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000} {TAG:0e0014000300020005cd}Now, the first\nthing we've gotta work on is your\noverall look.\n{TAG:0e0028002600040000cd0000}What are you trying to say with this\nensemble?{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000} It's not screaming \"I'm a\nconfident and awesome dude.\"\n{TAG:0e0028000d00040000cd0000}I'd say you should start with the\ntightest and most expensive sweater\nyou can fit over your head.\nAnd then{TAG:0e006e0000000000}{TAG:0e0028001b00040000cd0000}cut, like, five or six\nholes in it. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}It shows that you're\ndown to earth.",
+      "dst": "{TAG:0e0028002500040000cd0000}Được rồi, quay lại thôi! {TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000}{TAG:0e0014000300020005cd}Bây giờ, lần đầu tiên\nviệc chúng tôi phải làm là của cậu\nnhìn tổng thể.\n {TAG:0e0028002600040000cd0000}Cậu đang muốn nói gì với điều này\nhòa tấu? {TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}Không phải là hét lên \"Tôi là một\ncậu chàng tự tin và tuyệt vời.\"\n {TAG:0e0028000d00040000cd0000}Tôi khuyên cậu nên bắt đầu với\nchiếc áo len bó sát nhất và đắt nhất\ncậu có thể vừa vặn trên đầu của cậu.\nVà rồi {TAG:0e006e0000000000}{TAG:0e0028001b00040000cd0000}cắt, khoảng năm hay sáu\nnhững lỗ hổng trong đó. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Nó cho thấy cậu là người\nxuống trái đất."
+    }
+  ],
+  "đá cái xô": [],
+  "bướm trong bụng/dạ dày": [
+    {
+      "file": "TalkNNpc_USen/B1_Bo/OneRoom/BO_Spot_WherearenMainField.msbt.json",
+      "label": "202",
+      "src": "{TAG:0e0028000600040000cd0000}OK!{TAG:0e000a0002000000} But now why do I suddenly feel\nlike I've got butterflies in my tummy?{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}A huh huh huh!{TAG:0e000a0002000000} Butterflies tickle!",
+      "dst": "{TAG:0e0028000600040000cd0000}Được rồi! {TAG:0e000a0002000000} Nhưng bây giờ sao tớ chợt cảm thấy\nnhư thể tớ có bướm trong bụng vậy? {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}A hả hả hả! {TAG:0e000a0002000000}Bướm nhột!"
+    }
+  ],
+  "ngủ trên đó": [],
+  "giữ ngựa": [],
+  "lấy hơi thở": [
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_LookingUp.msbt.json",
+      "label": "004_02",
+      "src": "{TAG:0e0028000600040000cd0000}Quite a sight, ain't it?\nJust takes my breath away.{TAG:0e000a0002000000}\n{TAG:0e0028000b00040000cd0000}But I kinda need my breath{TAG:0e006e0000000000}",
+      "dst": "{TAG:0e0028000600040000cd0000}Cảnh tượng thật tuyệt vời phải không?\nChỉ cần lấy hơi thở của bác đi. {TAG:0e000a0002000000}{TAG:0e0028000b00040000cd0000} Nhưng bác cần hơi thở của mình {TAG:0e006e0000000000}"
+    }
+  ],
+  "chân lạnh": [
+    {
+      "file": "TalkNNpc_USen/G3_Ot/Free/OT_FreeC_FurnitureN_Genre.msbt.json",
+      "label": "033",
+      "src": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028000600040000cd0000}If your hands or feet are cold,{TAG:0e000a0002000000}\nfeel free to set up camp by my\n{TAG:0e007d00000002000000}!\n{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028001400040000cd0000}To be honest, {TAG:0e000a0002000000}that's as close\nas I ever come to camping\nanymore, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028000600040000cd0000} Nếu tay chân lạnh, {TAG:0e000a0002000000}cứ thoải mái dựng trại bên tôi nhé\n {TAG:0e007d00000002000000}!\n {TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028001400040000cd0000}Thành thật mà nói, {TAG:0e000a0002000000}chừng đó là quá đủ trải nghiệm cắm trại đối với tôi rồi, {TAG:0e006e0006000000}."
+    }
+  ],
+  "đập vào bao tải": [],
+  "hét lên nếu": [
+    {
+      "file": "TalkSNpc_USen/poo/SP_poo_Spot_WherearenGarden.msbt.json",
+      "label": "110_01",
+      "src": "{TAG:0e0028002400040000cd0000}Alright then. Just holler if you need\nsomething.",
+      "dst": "{TAG:0e0028002400040000cd0000}Được rồi. Chỉ cần hét lên nếu cậu cần\nmột cái gì đó."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Free/AN_FreeA_First01.msbt.json",
+      "label": "017",
+      "src": "{TAG:0e0028002000040000cd0000}It's really coming down{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028003700040000cd0000}You're\nprobably gonna need to shout if you\nwant me to hear you, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002000040000cd0000}Nó đang thực sự đi xuống {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}Cậu đang\ncó lẽ cậu sẽ cần phải hét lên nếu cậu\nmuốn chị nghe thấy cậu, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Free/AN_FreeA_First02.msbt.json",
+      "label": "017",
+      "src": "{TAG:0e0028002000040000cd0000}It's really coming down{TAG:0e006e0000000000}{TAG:0e000a0002000000} {TAG:0e0028003700040000cd0000}You're\nprobably gonna need to shout if you\nwant me to hear you, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002000040000cd0000}Nó đang thực sự đi xuống {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}Cậu đang\ncó lẽ cậu sẽ cần phải hét lên nếu cậu\nmuốn chị nghe thấy cậu, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/OneRoom/AN_Facility_Cafe.msbt.json",
+      "label": "001_04",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002400040000cd0000}Just yell if you need something!{TAG:0e000a0002000000} And\nthen ignore all the dirty looks the\nothers'll give you.{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Bwa ha ha!",
+      "dst": "{TAG:0e0014000200020006cd}{TAG:0e0028002400040000cd0000}Chỉ cần hét lên nếu cậu cần thứ gì đó! {TAG:0e000a0002000000} Và\nsau đó bỏ qua tất cả những vẻ bẩn thỉu\nngười khác sẽ cho cậu. {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}Ôi ha ha!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/OneRoom/AN_Facility_Cafe.msbt.json",
+      "label": "024_01",
+      "src": "{TAG:0e0028002500040000cd0000}Hey, no sweat.{TAG:0e000a0002000000} Yell if you need\nsomething, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002500040000cd0000}Này, đừng đổ mồ hôi. {TAG:0e000a0002000000}Hãy hét lên nếu cậu cần\ngì đó, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Spot.msbt.json",
+      "label": "120",
+      "src": "{TAG:0e0028000600040000cd0000}So, the other day I was at\nthe {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff}, and I saw a\nlittle {TAG:0e0087000d0002000100}{TAG:0e006e0000000000}\n{TAG:0e0028000d00040000cd0000}And it got me thinkin'.{TAG:0e000a0002000000} When I was\na youngster, I would've picked one\nof those things up with my hand.\n{TAG:0e0028002700040000cd0000}But now that I'm a grown man,\nI reckon I'd scream if one landed\non me. {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Go figure, {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028000600040000cd0000}Thế là hôm nọ bác đã ở\nbảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, và bác thấy một\nnhỏ {TAG:0e0087000d0002000100}{TAG:0e006e0000000000}{TAG:0e0028000d00040000cd0000} Và nó khiến bác phải suy nghĩ. {TAG:0e000a0002000000} Khi bác còn\nmột chàng trai trẻ, bác sẽ chọn một\ntrong số những thứ đó bằng tay của bác.\n {TAG:0e0028002700040000cd0000} Nhưng giờ bác đã trưởng thành rồi,\nBác nghĩ bác sẽ hét lên nếu một chiếc hạ cánh\ntrên bác. {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Bắt đầu đi, {TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Quest/KO_Quest_VisitN_Trade.msbt.json",
+      "label": "012",
+      "src": "{TAG:0e0028001200040000cd0000}No problem, kiddo. {TAG:0e000a0002000000}Holler if you\nchange your mind, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028001200040000cd0000}Không sao đâu nhóc. {TAG:0e000a0002000000}Hãy hét lên nếu cháu\nđổi ý đi, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/Free/GE_FreeA_First02.msbt.json",
+      "label": "007",
+      "src": "{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}I'm out for a late-night spooky stroll.{TAG:0e000a00000002002800}\nIt's not very spooky so far, {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}but you'll\nhear me scream if that changes!",
+      "dst": "{TAG:0e0028000700040000cd0000}{TAG:0e000a0002000000}Tớ ra ngoài đi dạo đêm khuya đầy ma quái. {TAG:0e000a00000002002800}Cho đến giờ nó vẫn chưa ma quái lắm, {TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}nhưng cậu sẽ\nhãy nghe tớ hét lên nếu điều đó thay đổi!"
+    }
+  ],
+  "đừng đổ mồ hôi": [
+    {
+      "file": "TalkNNpc_USen/B1_Bo/Quest/BO_Quest_CatchFishInsect_End.msbt.json",
+      "label": "013",
+      "src": "{TAG:0e0028000600040000cd0000}Hey, no sweat.{TAG:0e000a00000002002800} They're real hard to\ncome by. I get why you'd keep it.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you catch another bug from a tree\nstump, please show me?{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}They must think about so many\ninteresting things{TAG:0e006e0000000000}",
+      "dst": "{TAG:0e0028000600040000cd0000}Này, đừng đổ mồ hôi. {TAG:0e000a00000002002800}Họ thực sự khó làm được\nghé qua. Tớ hiểu tại sao cậu lại giữ nó. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000} Nếu cậu bắt được một con bọ khác từ trên cây\ngốc cây, xin vui lòng chỉ cho tớ? {TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Chắc họ phải nghĩ đến nhiều lắm\nnhững điều thú vị {TAG:0e006e0000000000}"
+    },
+    {
+      "file": "TalkNNpc_USen/B1_Bo/Select/BO_Select_General.msbt.json",
+      "label": "010",
+      "src": "{TAG:0e0028000600040000cd0000}I was thinking about what to give you\nas thanks{TAG:0e0028001a00040000cd0000}, but your pockets are full\nof all kinds of things!{TAG:0e00000004000000}Some of them might be alive things?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Don't sweat it.{TAG:0e000a00000002003200} {TAG:0e0028002200040000cd0000}I'll just send it to your\nhouse later, {TAG:0e006e0006000000}!",
+      "dst": "{TAG:0e0028000600040000cd0000}Tớ đang nghĩ nên tặng gì cho cậu\nthay lời cảm ơn {TAG:0e0028001a00040000cd0000}nhưng túi của cậu đã đầy rồi\nđủ thứ! {TAG:0e00000004000000}​​Một số trong chúng có thể là sinh vật sống? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Đừng đổ mồ hôi. {TAG:0e000a00000002003200}{TAG:0e0028002200040000cd0000}Tớ sẽ gửi nó cho cậu\nvề nhà sau, {TAG:0e006e0006000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Free/AN_FreeA_ClothesP.msbt.json",
+      "label": "308",
+      "src": "{TAG:0e0028002600040000cd0000}You got a wrestling match coming up\nor something, {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Don't sweat it. {TAG:0e000a0001000000}You got this.{TAG:0e000a0002000000} As much\nas I see you running around,{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}you can\njust dodge 'em until they tire out!",
+      "dst": "{TAG:0e0028002600040000cd0000}Cậu sắp có một trận đấu vật\nhay gì đó, {TAG:0e006e0005000000}? {TAG:0e00000004000000}​​{TAG:0e0028003600040000cd0000}Đừng đổ mồ hôi. {TAG:0e000a0001000000}Cậu hiểu rồi. {TAG:0e000a0002000000}Nhiều thế\nkhi chị thấy cậu chạy xung quanh, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}cậu có thể\ncứ né chúng cho đến khi chúng kiệt sức!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Free/AN_FreeD_RumorP_Favorite.msbt.json",
+      "label": "061",
+      "src": "{TAG:0e0028002000040000cd0000}No? {TAG:0e000a0002000000}Like, at all?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Don't sweat it,\nit's all good. {TAG:0e000a0002000000}I was just makin'\ntotally sure, {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028002000040000cd0000}Không? {TAG:0e000a0002000000}Giống như vậy à? {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Đừng đổ mồ hôi,\ntất cả đều tốt. {TAG:0e000a0002000000}Chị chỉ đang làm thôi\nhoàn toàn chắc chắn, {TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Game/AN_Game_HighLow.msbt.json",
+      "label": "115",
+      "src": "{TAG:0e0028003700040000cd0000}So today's not your day. {TAG:0e000a0002000000}Happens to\neveryone, so don't sweat it. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}There'll\nbe a next time, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028003700040000cd0000}Vậy hôm nay không phải là ngày của cậu. {TAG:0e000a0002000000}Xảy ra\nmọi người đừng đổ mồ hôi nhé. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Sẽ có\nhẹn lần sau nhé {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Quest/AN_Quest_CatchFishInsect_Begin.msbt.json",
+      "label": "016",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}I know you got a lot on your\nplate.{TAG:0e000a0002000000} Don't sweat it, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002500040000cd0000}Ừ {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}Chị biết cậu có rất nhiều thứ trên đời\ntấm. {TAG:0e000a0002000000}Đừng đổ mồ hôi, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/OneRoom/AN_Spot_WherearenMainField.msbt.json",
+      "label": "117_02",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh, uh{TAG:0e006e0000000000}you're on the clock, aren't\nyou?{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Don't sweat it.{TAG:0e000a0001000000} It can wait.",
+      "dst": "{TAG:0e0028001a00040000cd0000}Oh, uh {TAG:0e006e0000000000} cậu đang làm việc đúng giờ phải không\ncậu? {TAG:0e000a00000002002800}​​{TAG:0e0028002400040000cd0000}Đừng đổ mồ hôi. {TAG:0e000a0001000000}Nó có thể đợi được."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/OneRoom/AN_Facility_Cafe.msbt.json",
+      "label": "024_01",
+      "src": "{TAG:0e0028002500040000cd0000}Hey, no sweat.{TAG:0e000a0002000000} Yell if you need\nsomething, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002500040000cd0000}Này, đừng đổ mồ hôi. {TAG:0e000a0002000000}Hãy hét lên nếu cậu cần\ngì đó, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Conv/ZK_Conv_HA.msbt.json",
+      "label": "205",
+      "src": "{TAG:0e0028003600040000cd0000}Hey, anything to pump up my\nexposure. {TAG:0e000a0002000000}No such thing as\nbad publicity, right?\n{TAG:0e0028000b00040000cd0000}{TAG:0e000000030002000400}Just try not to sweat on me\nwhile you're doing it{TAG:0e006e0000000000}{TAG:0e00000003000200ffff}",
+      "dst": "{TAG:0e0028003600040000cd0000}Này, bất cứ điều gì làm tôi hứng khởi\ntiếp xúc. {TAG:0e000a0002000000}Không có chuyện đó đâu\ndư luận xấu, phải không?\n {TAG:0e0028000b00040000cd0000}{TAG:0e000000030002000400}Cố gắng đừng đổ mồ hôi lên tôi nhé\ntrong khi cậu đang làm việc đó {TAG:0e006e0000000000}{TAG:0e00000003000200ffff}"
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Quest/ZK_Quest_VisitN_Trade.msbt.json",
+      "label": "208",
+      "src": "{TAG:0e006e0000000000}{TAG:0e0028003a00040000cd0000}Ooh. {TAG:0e000a0002000000}So, even though I just said\nall that, I can't give this to you when\nyour pockets are full.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Don't sweat it! {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}We can do this\nexchange when you have room\nto carry something, OK?",
+      "dst": "{TAG:0e006e0000000000}{TAG:0e0028003a00040000cd0000}Ồ. {TAG:0e000a0002000000}Thế nên, dù tôi vừa nói\ntất cả những thứ đó, tôi không thể đưa cái này cho cậu khi\ntúi của cậu đã đầy. {TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Đừng đổ mồ hôi! {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Chúng tôi có thể làm được điều này\ntrao đổi khi cậu có chỗ\nmang theo thứ gì đó, được chứ?"
+    },
+    {
+      "file": "TalkNNpc_USen/B2_Ha/GEvent/HA_GEvent_BirthdayN_H.msbt.json",
+      "label": "080",
+      "src": "{TAG:0e0028002500040000cd0000}Getting a gift from a visitor? {TAG:0e000a0002000000}That's\nmighty{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}MIGHTY of you! {TAG:0e000a0002000000}Thanks!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I've got a thank-you gift here, but{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028002700040000cd0000}your pockets look like they're gonna\nburst, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Don't sweat it. {TAG:0e000a0002000000}I'm doing a full day of\nworkouts here. {TAG:0e000a0002000000}Just clear some space\nand swing back before you leave.",
+      "dst": "{TAG:0e0028002500040000cd0000}Nhận quà của khách? {TAG:0e000a0002000000}Đó là\nhùng mạnh {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}MIGHTY của các cậu! {TAG:0e000a0002000000}Cảm ơn! {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Mình có quà cảm ơn đây, nhưng {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002700040000cd0000}Túi của cậu trông như sắp sửa\nnổ tung, {TAG:0e006e0005000000}. {TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Đừng đổ mồ hôi. {TAG:0e000a0002000000}Tớ đang làm cả ngày\ntập luyện tại đây. {TAG:0e000a0002000000}Chỉ cần giải phóng một số không gian\nvà quay lại trước khi cậu rời đi."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Approach/KO_ApproachC_Want.msbt.json",
+      "label": "202",
+      "src": "{TAG:0e0028003600040000cd0000}Heh.{TAG:0e000a0002000000} I wouldn't sell it either.{TAG:0e000a00000002001e00}\nDon't sweat it, kiddo.{TAG:0e000a0002000000} I'll go\nfind another one.",
+      "dst": "{TAG:0e0028003600040000cd0000}Ơ. {TAG:0e000a0002000000}Bác cũng sẽ không bán nó. {TAG:0e000a00000002001e00}Đừng đổ mồ hôi, nhóc. {TAG:0e000a0002000000}Bác sẽ đi\ntìm một cái khác."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Quest/KO_Quest_CatchFishInsect_Begin.msbt.json",
+      "label": "104",
+      "src": "{TAG:0e0028001200040000cd0000}Eh, I understand. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Don't sweat\nit, kiddo.",
+      "dst": "{TAG:0e0028001200040000cd0000}Ơ, bác hiểu rồi. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Đừng đổ mồ hôi\nđấy nhóc."
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/Free/GE_FreeD_RumorP_Favorite.msbt.json",
+      "label": "101_10",
+      "src": "{TAG:0e0028000600040000cd0000}Ohmigosh, don't sweat it!{TAG:0e000a0003000000} I start new\nhobbies all the time!{TAG:0e0028000000040000cd0000}{TAG:0e0028002600040000cd0000} What hobbies\nare you into right now?",
+      "dst": "{TAG:0e0028000600040000cd0000}Ôi trời, đừng đổ mồ hôi! {TAG:0e000a0003000000}Tớ bắt đầu mới\nsở thích mọi lúc! {TAG:0e0028000000040000cd0000}{TAG:0e0028002600040000cd0000}Sở thích gì\nbây giờ cậu có quan tâm không?"
+    }
+  ],
+  "trả phòng": [
+    {
+      "file": "TalkSNpc_USen/plk/SP_plk_HotelGuest.msbt.json",
+      "label": "201_04",
+      "src": "{TAG:0e0028002900040000cd0000}When I check out of a hotel, I try to\nput the room back together like it\nwas when I arrived{TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} It's a nice idea.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I guess I do a lot of organizing in my\nkitchen too.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Guess that's just who\nI am.",
+      "dst": "{TAG:0e0028002900040000cd0000} Khi trả phòng khách sạn, tôi cố gắng\nđặt căn phòng lại như cũ\nlà khi tôi đến {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Đó là một ý tưởng hay. {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Tôi đoán là tôi sắp xếp rất nhiều trong công việc của mình.\nnhà bếp cũng vậy. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Đoán xem đó là ai\nTôi là vậy."
+    },
+    {
+      "file": "TalkSNpc_USen/kpm/SP_kpm.msbt.json",
+      "label": "602_05_02",
+      "src": "Once a guest checks out,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} I'll go in\nan' {TAG:0e000000030002000100}clear everything outta the room{TAG:0e00000003000200ffff}.",
+      "dst": "Khi khách trả phòng, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Mình sẽ vào\nan' {TAG:0e000000030002000100}dọn sạch mọi thứ ra khỏi phòng{TAG:0e00000003000200ffff}."
+    },
+    {
+      "file": "TalkSNpc_USen/kpm/SP_kpm.msbt.json",
+      "label": "7305_01_01",
+      "src": "Once a guest checks out,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} I'll go in\nan' {TAG:0e000000030002000100}clear everything outta the room{TAG:0e00000003000200ffff}.",
+      "dst": "Khi khách trả phòng, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Mình sẽ vào\nan' {TAG:0e000000030002000100}dọn sạch mọi thứ ra khỏi phòng{TAG:0e00000003000200ffff}."
+    }
+  ],
+  "nhìn về phía trước": [
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Free/ZK_FreeD_RumorP_Favorite.msbt.json",
+      "label": "107_03",
+      "src": "{TAG:0e0028002500040000cd0000}Makes sense, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}You're the type that wants to live in\nthe present and experience things\nfirst-hand, I guess.\n{TAG:0e0028000500040000cd0000}Me?{TAG:0e000a00000002002800} I'm always looking ahead.\n{TAG:0e0028000700040000cd0000}How else am I gonna discover the\nnext big thing?",
+      "dst": "{TAG:0e0028002500040000cd0000}Có lý đấy, {TAG:0e006e0005000000}. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Cậu là kiểu người muốn sống ở đó\nhiện tại và trải nghiệm những điều\ntrực tiếp, tôi đoán vậy.\n {TAG:0e0028000500040000cd0000}Tôi? {TAG:0e000a00000002002800}Tôi luôn nhìn về phía trước.\n {TAG:0e0028000700040000cd0000}Còn cách nào khác tôi sẽ khám phá được\nđiều lớn tiếp theo?"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_LookingUp.msbt.json",
+      "label": "006_02",
+      "src": "{TAG:0e0028000d00040000cd0000}We're always lookin' at the front\nside of the moon.{TAG:0e000a0003000000} None of us {TAG:0e0028003900040000cd0000}has\never seen the back of the thing.\n{TAG:0e0028000500040000cd0000}Can't say I blame it for wantin' to\nhide its backside.{TAG:0e000a0003000000} {TAG:0e0028003b00040000cd0000}It's a good policy.",
+      "dst": "{TAG:0e0028000d00040000cd0000}Chúng ta luôn nhìn về phía trước\nphía của mặt trăng. {TAG:0e000a0003000000}Không ai trong chúng ta {TAG:0e0028003900040000cd0000}có\ntừng nhìn thấy mặt sau của sự việc.\n {TAG:0e0028000500040000cd0000}Không thể nói là bác trách nó vì đã muốn thế\ngiấu mặt sau của nó. {TAG:0e000a0003000000}{TAG:0e0028003b00040000cd0000}Đó là một chính sách tốt."
+    }
+  ],
+  "bắt kịp": [
+    {
+      "file": "TalkSNpc_USen/mnc/SP_mnc_04_WherearenEvent.msbt.json",
+      "label": "051",
+      "src": "{TAG:0e0028002200040000cd0000}Hey, hey there! {TAG:0e000a0002000000}You need a ride\nto {TAG:0e0073000900020000cd}'s, right?{TAG:0e000000030002000300}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Lottie{TAG:0e00000003000200ffff} caught me up. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Shall we go\nright now?",
+      "dst": "{TAG:0e0028002200040000cd0000}Này này này! {TAG:0e000a0002000000}Mình cần đi nhờ\ntới {TAG:0e0073000900020000cd}'s, phải không? {TAG:0e000000030002000300}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Lottie {TAG:0e00000003000200ffff} đã bắt kịp tớ. {TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Tụi tớ đi thôi\nngay bây giờ?"
+    },
+    {
+      "file": "TalkSNpc_USen/bey/SP_bey_daily.msbt.json",
+      "label": "252",
+      "src": "{TAG:0e0028002400040000cd0000}Yo! {TAG:0e000a0001000000}'Sup? {TAG:0e000a0002000000}You fishin' out here? {TAG:0e000a0001000000}Nyuk!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Pro tip! {TAG:0e000a0002000000}Make friends with a local and\nask 'em about the best fishin' spots.{TAG:0e000a0002000000}\nYou never know what's out there!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'm gonna be castin' my show here\nfor a while longer. {TAG:0e000a0002000000}We'll catch up\nnext time I'm on {TAG:0e006e0009000000}!",
+      "dst": "{TAG:0e0028002400040000cd0000}Này! {TAG:0e000a0001000000}'Súp? {TAG:0e000a0002000000}​​Bạn đang câu cá ở đây à? {TAG:0e000a0001000000}Nyuk! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Mẹo chuyên nghiệp! {TAG:0e000a0002000000}Kết bạn với người dân địa phương và\nhỏi họ về những điểm câu cá tốt nhất. {TAG:0e000a0002000000}Bạn không bao giờ biết những gì ngoài kia! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi sẽ casting chương trình của mình ở đây\nmột thời gian nữa. {TAG:0e000a0002000000}Chúng tôi sẽ bắt kịp\nlần sau tôi sẽ vào {TAG:0e006e0009000000}!"
+    },
+    {
+      "file": "TalkSNpc_USen/fsl/SP_fsl_HotelGuest.msbt.json",
+      "label": "001_01",
+      "src": "{TAG:0e0028000200040000cd0000}What a splendid room!{TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000} A delightful\ngift, to be sure.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I'll be able to unwind and relax like\nnever before.{TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000} Thank you for this.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If you have time later, {TAG:0e0028000200040000cd0000}do drop in for\nsome catching up!",
+      "dst": "{TAG:0e0028000200040000cd0000}Thật là một căn phòng lộng lẫy! {TAG:0e000a00000002002800}{TAG:0e0028001500040000cd0000}Thật thú vị\nquà tặng, chắc chắn rồi. {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Tôi sẽ có thể thư giãn và thư giãn như\nchưa bao giờ trước đây {TAG:0e000a00000002002800}{TAG:0e0028002500040000cd0000}Cảm ơn bạn vì điều này. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000} Nếu sau này có thời gian, {TAG:0e0028000200040000cd0000}hãy ghé qua nhé\nmột số bắt kịp!"
+    },
+    {
+      "file": "TalkSNpc_USen/tkk/SP_tkk.msbt.json",
+      "label": "001",
+      "src": "Sorry, cool cat, but I'm all jammed\nout.{TAG:0e000a00000002003c00} {TAG:0e002d000500040000cd0000}Swing by again sometime if you\nwant to catch the gig, dig?",
+      "dst": "Xin lỗi nhé, mèo ngầu, nhưng tôi đang bận rồi\nra ngoài. {TAG:0e000a00000002003c00}{TAG:0e002d000500040000cd0000}Thỉnh thoảng hãy ghé qua nếu cậu\nmuốn bắt kịp buổi biểu diễn, đào?"
+    },
+    {
+      "file": "TalkSNpc_USen/rct/SP_rct_Spot_WherearenGarden.msbt.json",
+      "label": "111_04",
+      "src": "Do you have someone you consider a\nrole model, {TAG:0e0028002600040000cd0000}{TAG:0e006e0001000000}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Mine is our company president,\n{TAG:0e000000030002000300}{TAG:0e0028000700040000cd0000}Tom Nook{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}That said, he's almost larger than\nlife.{TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000} I feel like I'll never catch up to\nhis greatness.",
+      "dst": "Mình có ai đó mà mình coi là\nhình mẫu, {TAG:0e0028002600040000cd0000}{TAG:0e006e0001000000}? {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Của em là chủ tịch công ty tụi em,\n {TAG:0e000000030002000300}{TAG:0e0028000700040000cd0000}Tom Nook {TAG:0e00000003000200ffff}! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Nói vậy chứ, anh ấy gần như lớn hơn\ncuộc sống. {TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}Em cảm thấy như mình sẽ không bao giờ bắt kịp được\nsự vĩ đại của anh ấy."
+    },
+    {
+      "file": "TalkSNpc_USen/otg/SP_otg_HotelGuest.msbt.json",
+      "label": "201_05",
+      "src": "I have a lot of {TAG:0e0028002500040000cd0000}acquaintances\non {TAG:0e006e0008000000}.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}I'll have to make the rounds and say\nhi to everyone while I'm out seeing\nthe sights.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I wonder how {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}'s doing{TAG:0e006e0000000000} I'd\nlove to catch up with her. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}That girl\ncan chat!",
+      "dst": "Tôi có rất nhiều {TAG:0e0028002500040000cd0000}người quen\ntrên {TAG:0e006e0008000000}. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Tôi sẽ phải đi vòng quanh và nói\nxin chào mọi người trong khi tôi ra ngoài gặp\ncác điểm tham quan. {TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Không biết {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff} của {TAG:0e006e0000000000} thế nào rồi\nthích bắt kịp cô ấy. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Cô gái đó\ncó thể trò chuyện!"
+    },
+    {
+      "file": "TalkSNpc_USen/Event/SP_Ceremony.msbt.json",
+      "label": "232",
+      "src": "{TAG:0e0028000600040000cd0000}I'm so glad for this opportunity to\nsay thanks to {TAG:0e006e0008000000}!{TAG:0e000a00000002001e00}\n{TAG:0e0028000000040000cd0000}Like {TAG:0e000000030002000300}Mr. Nook{TAG:0e00000003000200ffff} said, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}I'm {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I haven't been on the island long, so{TAG:0e000a0002000000}\n{TAG:0e0028002700040000cd0000}I have a ways to go until I'm fully up\nto speed, but{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You can bet your bottom Bell that I'll\nhelp in any way I can!{TAG:0e000a00000002001e00}{TAG:0e0028000700040000cd0000} If you need\nanything, come see me!",
+      "dst": "{TAG:0e0028000600040000cd0000}Tôi rất vui vì có cơ hội này\ngửi lời cảm ơn đến {TAG:0e006e0008000000}! {TAG:0e000a00000002001e00}{TAG:0e0028000000040000cd0000}Như {TAG:0e000000030002000300}Anh Nook{TAG:0e00000003000200ffff} đã nói, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}Tôi là {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Mình lên đảo chưa lâu nên {TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000}mình vẫn còn nhiều điều cần học hỏi để bắt kịp công việc, nhưng {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}mọi người cứ yên tâm tuyệt đối là mình sẽ dốc hết sức hỗ trợ\nbất cứ khi nào có thể nhé! {TAG:0e000a00000002001e00}{TAG:0e0028000700040000cd0000} Nếu bạn cần\ncó gì thì đến gặp tôi nhé!"
+    },
+    {
+      "file": "TalkNNpc_USen/B1_Bo/Quest/BO_Quest_CatchFishInsect_Begin.msbt.json",
+      "label": "032",
+      "src": "The sea breeze makes me EXTRA\nchill. {TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}Puts me in a total daze{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Once I'm all zoned out, I can't catch\nany fish at all.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}So could you catch {TAG:0e0028002400040000cd0000}one for me?{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}Any fish from the ocean is cool.{TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}",
+      "dst": "Gió biển làm tớ THÊM\nthư giãn. {TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}Làm tớ choáng váng {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000} Khi đã khoanh vùng xong, tớ không thể bắt kịp\nbất kỳ con cá nào cả. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Vậy cậu có thể bắt cho tớ một {TAG:0e0028002400040000cd0000}được không? {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000}Cá biển nào cũng ngầu. {TAG:0e000a0001000000}{TAG:0e0028000600040000cd0000}"
+    },
+    {
+      "file": "TalkNNpc_USen/B1_Bo/HotelGuest/BO_HotelGuest_NoRoom.msbt.json",
+      "label": "042_01",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh, hold on{TAG:0e006e0000000000}aren't you waiting on\nsomeone else to hang out with?{TAG:0e00000004000000}{TAG:0e0028002400040000cd0000}That's no problemo!{TAG:0e000a0002000000} Don't wanna\nderail your plans.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}We can catch up\nlater if ya find some time.",
+      "dst": "{TAG:0e0028000d00040000cd0000}Ôi, chờ đã {TAG:0e006e0000000000} cậu đang đợi phải không?\ncó ai khác để đi chơi cùng không? {TAG:0e00000004000000}​​{TAG:0e0028002400040000cd0000}Không sao đâu! {TAG:0e000a0002000000}Không muốn\nlàm hỏng kế hoạch của cậu. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Chúng tớ có thể bắt kịp\nsau này nếu cậu tìm được chút thời gian."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Free/AN_FreeC_FurnitureP_Theme.msbt.json",
+      "label": "999_03",
+      "src": "{TAG:0e0028000200040000cd0000}Check this place out!{TAG:0e000a0002000000} What can I say.{TAG:0e000a0001000000}\nI'm impressed!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}You really know how\nto decorate, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Alright, clearly I've got a lot of\ncatching up to do{TAG:0e000a0002000000}. {TAG:0e0028003200040000cd0000}Like{TAG:0e006e0000000000}{TAG:0e000a0002000000}A{TAG:0e000a0002000000} L{TAG:0e000a0001000000}O{TAG:0e000a0001000000}T.",
+      "dst": "{TAG:0e0028000200040000cd0000}Hãy khám phá nơi này! {TAG:0e000a0002000000}Chị có thể nói gì đây. {TAG:0e000a0001000000}Chị rất ấn tượng! {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Cậu thật biết cách\nđể trang trí, {TAG:0e006e0005000000}! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi, rõ ràng là chị có rất nhiều\nbắt kịp để làm {TAG:0e000a0002000000}. {TAG:0e0028003200040000cd0000}Như {TAG:0e006e0000000000}{TAG:0e000a0002000000}A {TAG:0e000a0002000000}L {TAG:0e000a0001000000}O {TAG:0e000a0001000000}T."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/GEvent/AN_GEvent_CatchInsectFes.msbt.json",
+      "label": "013",
+      "src": "{TAG:0e0028003100040000cd0000}Just when you think you can't catch\nanother bug{TAG:0e006e0000000000}{TAG:0e000a0002000000}you gotta dig deep and\nwill yourself to keep going! {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}YEAH!",
+      "dst": "{TAG:0e0028003100040000cd0000}Ngay khi cậu nghĩ mình không thể bắt kịp\nmột con bọ khác {TAG:0e006e0000000000}{TAG:0e000a0002000000}cậu phải đào sâu và\nbản thân cậu sẽ tiếp tục đi tiếp! {TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}YÊU!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Conv/AN_Conv_KO.msbt.json",
+      "label": "008",
+      "src": "{TAG:0e0014000300020007cd}{TAG:0e0028001400040000cd0000}{TAG:0e0028003b00040002cd0000}GAAAA HA HA HA!{TAG:0e000a0002000000} I knew it!{TAG:0e000a0002000000} That\ndoom glare of yours has finally\ncaught up to you!{TAG:0e0028000100040000cd0000}",
+      "dst": "{TAG:0e0014000300020007cd}{TAG:0e0028001400040000cd0000}{TAG:0e0028003b00040002cd0000}GAAAA HA HA HA! {TAG:0e000a0002000000}Chị biết rồi! {TAG:0e000a0002000000}Cái đó\nánh mắt diệt vong của cậu cuối cùng đã\nbắt kịp cậu! {TAG:0e0028000100040000cd0000}"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Conv/AN_Conv_KO.msbt.json",
+      "label": "028",
+      "src": "{TAG:0e0028001400040000cd0000}{TAG:0e0028003b00040002cd0000}GAAAAA HA HA HA!{TAG:0e000a0002000000} I KNEW IT!{TAG:0e00000004000000}{TAG:0e0014000300020001cd}{TAG:0e0028000200040000cd0000}All that shrill screamin' in all them\ntalentless hack bands finally\ncaught up to you!{TAG:0e0028000100040000cd0000}",
+      "dst": "{TAG:0e0028001400040000cd0000}{TAG:0e0028003b00040002cd0000}GAAAAA HA HA HA! {TAG:0e000a0002000000}​​TÔI BIẾT NÓ! {TAG:0e00000004000000}{TAG:0e0014000300020001cd}{TAG:0e0028000200040000cd0000}Tất cả những tiếng la hét chói tai đó\nban nhạc hack bất tài cuối cùng\nbắt kịp cậu! {TAG:0e0028000100040000cd0000}"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/Conv/AN_Conv_KO.msbt.json",
+      "label": "102",
+      "src": "{TAG:0e0028000900040000cd0000}What?{TAG:0e000a0002000000} I'm fine!{TAG:0e000a0002000000} Why's everyone\nalways thinkin' I ain't hip to these\nwhiz-bang gizmos?{TAG:0e000a0002000000} Hmph!{TAG:0e0028000100040000cd0000}",
+      "dst": "{TAG:0e0028000900040000cd0000}Cái gì cơ? {TAG:0e000a0002000000}Bác hoàn toàn ổn! {TAG:0e000a0002000000}Sao lúc nào mọi người cũng nghĩ là bác không bắt kịp mấy món đồ công nghệ tân thời này thế hả? {TAG:0e000a0002000000}Hừm! {TAG:0e0028000100040000cd0000}"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/HotelGuest/AN_HotelGuest.msbt.json",
+      "label": "102_02",
+      "src": "{TAG:0e0028003900040000cd0000}Hmm{TAG:0e006e0000000000}{TAG:0e000a0001000000} I'm actually kinda glad\nI moved off of {TAG:0e006e0008000000}.{TAG:0e00000004000000}Tourist-destination local is so not\nmy style.{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Tourist-destination visitor\nthough?{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}Now we're talkin'!{TAG:0e00000004000000}This place is still as awesome as ever\nto wander around.{TAG:0e000a0002000000} And catching up\nwith my buds?{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}It's the best!",
+      "dst": "{TAG:0e0028003900040000cd0000}Hmm {TAG:0e006e0000000000}{TAG:0e000a0001000000}Thực ra chị thấy hơi vui\nChị đã rời khỏi {TAG:0e006e0008000000}. {TAG:0e00000004000000}Địa điểm du lịch địa phương thì không\nphong cách của chị. {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Du khách đến nơi du lịch\nmặc dù vậy? {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Bây giờ chị em mình đang nói chuyện! {TAG:0e00000004000000}Nơi này vẫn tuyệt vời như ngày nào\nđi loanh quanh. {TAG:0e000a0002000000} Và bắt kịp\nvới nụ của chị? {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} Tuyệt nhất!"
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/HotelGuest/AN_HotelGuest.msbt.json",
+      "label": "2201_02",
+      "src": "I went into this trip thinking I wanted\nmax hype at all hours, but{TAG:0e006e0000000000}{TAG:0e0028000600040000cd0000}maybe\nthis {TAG:0e000000030002000100}museum{TAG:0e00000003000200ffff} is what I really needed.{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Like, I was never the best student,\nso it's a good chance to do a little\ncatch-up learning, {TAG:0e006e0006000000}.",
+      "dst": "Chị tham gia chuyến đi này vì nghĩ rằng chị muốn\ncường điệu tối đa mọi lúc, nhưng {TAG:0e006e0000000000}{TAG:0e0028000600040000cd0000}có thể\nbảo tàng {TAG:0e000000030002000100}{TAG:0e00000003000200ffff} này chính là thứ chị thực sự cần. {TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Kiểu như, chị chưa bao giờ là học sinh giỏi nhất,\nvì vậy đây là cơ hội tốt để làm một chút\nhọc bắt kịp, {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/React/AN_React_First_Acquaintance.msbt.json",
+      "label": "014",
+      "src": "{TAG:0e0028003900040000cd0000}We meet again, {TAG:0e006e0003000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028002b00040000cd0000}COUGH, COUGH, COOOOUUUGH!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Ugh.{TAG:0e000a0002000000} Yeah{TAG:0e006e0000000000}{TAG:0e000a0002000000}I'm sick.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}It does make\nmy voice sound kinda cool though.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I'm guessing I caught some kind of\n{TAG:0e006e0008000000} bug. {TAG:0e000a0002000000}Or it's a\nparting gift from {TAG:0e0073000200020000cd}.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Anyway, glad I got to say hi to you.{TAG:0e000a0002000000}\nLet's catch up when I'm feeling\nbetter, {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028003900040000cd0000}Chị em mình lại gặp nhau rồi, {TAG:0e006e0003000000}. {TAG:0e000a00000002002800}{TAG:0e0028002b00040000cd0000}KHÔ, KHÔ, KHỔNG! {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Ờ. {TAG:0e000a0002000000}Ừ {TAG:0e006e0000000000}{TAG:0e000a0002000000}Nhóc ốm rồi. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Nó làm\nnhưng giọng nói của chị nghe có vẻ hay đấy. {TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Chị đoán là chị đã bắt gặp một loại gì đó\n {TAG:0e006e0008000000} côn trùng. {TAG:0e000a0002000000}Hoặc đó là một\nquà chia tay của {TAG:0e0073000200020000cd}. {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Dù sao thì, rất vui vì được chào các cậu. {TAG:0e000a0002000000}Hãy bắt kịp khi chị cảm thấy\ntốt hơn, {TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G4_An/React/AN_React_First_Acquaintance.msbt.json",
+      "label": "214",
+      "src": "{TAG:0e0028003900040000cd0000}We meet again, {TAG:0e006e0003000000}.{TAG:0e000a00000002002800}\n{TAG:0e0028002b00040000cd0000}COUGH, COUGH, COOUUGH!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Ugh.{TAG:0e000a0002000000} Yeah{TAG:0e006e0000000000}{TAG:0e000a0002000000}I'm sick.{TAG:0e000a0002000000} {TAG:0e0028000600040000cd0000}It does make\nmy voice sound kinda cool, though.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I'm guessin' I caught some kind of\nbug at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh, {TAG:0e000a0002000000}the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.{TAG:0e000a00000002002800} {TAG:0e0028003900040000cd0000}{TAG:0e00320003000000}{TAG:0e0073000000020000cd}\nwas talkin' up {TAG:0e006e0009000000}\nover there, so I kinda{TAG:0e006e0000000000}moved.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Yep. {TAG:0e000a0002000000}I'm your neighbor now. And\nother than catching this stupid cold,\n{TAG:0e006e0009000000}'s pretty sweet.\n{TAG:0e0028002500040000cd0000}Anyway, glad I got to say hey to you.{TAG:0e000a0002000000}\nLet's catch up when I'm feeling\nbetter, {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028003900040000cd0000}Chị em mình lại gặp nhau rồi, {TAG:0e006e0003000000}. {TAG:0e000a00000002002800}{TAG:0e0028002b00040000cd0000}KHỔ, KHUYẾN, KHUYẾN! {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Ờ. {TAG:0e000a0002000000}Ừ {TAG:0e006e0000000000}{TAG:0e000a0002000000}Nhóc ốm rồi. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Nó làm\nTuy nhiên giọng nói của chị nghe khá ngầu. {TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Chị đoán là chị đã bắt được một loại gì đó\nsâu bọ ở khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Ồ, {TAG:0e000a0002000000}khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}{TAG:0e00320003000000}{TAG:0e0073000000020000cd} đang nói chuyện {TAG:0e006e0009000000} ở đằng kia nên chị hơi {TAG:0e006e0000000000} chuyển động. {TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Ừ. {TAG:0e000a0002000000}Bây giờ nhóc là hàng xóm của nhóc rồi. Và\nngoài việc bị cảm lạnh ngu ngốc này,\n {TAG:0e006e0009000000} khá ngọt ngào.\n {TAG:0e0028002500040000cd0000}Dù sao thì, rất vui vì chị đã nói lời chào với cậu. {TAG:0e000a0002000000}Hãy bắt kịp khi chị cảm thấy\ntốt hơn, {TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/GEvent/FU_GEvent_CatchInsectFes.msbt.json",
+      "label": "004",
+      "src": "{TAG:0e0028002200040000cd0000}Are you netting lots of bugs?\n{TAG:0e0028000b00040000cd0000}I'm just hoping I can catch up\n{TAG:0e0028000f00040000cd0000}before the 6 o'clock deadline!",
+      "dst": "{TAG:0e0028002200040000cd0000}Bạn có gặp nhiều sâu bọ không?\n {TAG:0e0028000b00040000cd0000}Mình chỉ mong mình có thể bắt kịp\n {TAG:0e0028000f00040000cd0000}trước thời hạn 6h!"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/HotelGuest/FU_HotelGuest.msbt.json",
+      "label": "002_02",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh, {TAG:0e000a0001000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's me,{TAG:0e000a0002000000} {TAG:0e006e000a000000}!{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} I used to\nlive on this island{TAG:0e006e0000000000}{TAG:0e00000004000000}I was hoping I'd run into you,{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}\nso it's perfect that we've crossed\npaths like this.{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}I'm staying at the hotel today,{TAG:0e000a0002000000}\nso let's catch up, {TAG:0e006e0006000000}!",
+      "dst": "{TAG:0e0028001b00040000cd0000}Ôi, {TAG:0e000a0001000000}{TAG:0e006e0001000000}! {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Là mình đây, {TAG:0e000a0002000000}{TAG:0e006e000a000000}! {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Mình đã từng\nsống trên hòn đảo này {TAG:0e006e0000000000}{TAG:0e00000004000000}Cậu đã mong được gặp cậu, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}thật hoàn hảo khi chúng mình đã vượt qua\nnhững con đường như thế này. {TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Hôm nay mình ở khách sạn, {TAG:0e000a0002000000}vậy nên hãy bắt kịp nhé, {TAG:0e006e0006000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/HotelGuest/FU_HotelGuest.msbt.json",
+      "label": "004_02",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Hello, hello!{TAG:0e000a0002000000} I'm back again!{TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000} I can't\nget enough of this island.{TAG:0e000a0002000000} I moved\naway, but I keep coming back to visit.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}There are so many perks!{TAG:0e000a0002000000} I can just\nrelax{TAG:0e006e0000000000} There's a hotel{TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028000700040000cd0000} And I can\nbump into you!{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}I hope we get a chance to catch up\nwhile I'm here, {TAG:0e006e0006000000}!",
+      "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Xin chào, xin chào! {TAG:0e000a0002000000}​​Mình lại quay trở lại đây! {TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000}Mình không thể\ncó đủ hòn đảo này. {TAG:0e000a0002000000}Mình đã chuyển đi\nđi xa nhưng mình vẫn quay lại thăm. {TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}{TAG:0e000a0002000000}Nhiều đặc quyền quá! {TAG:0e000a0002000000}Mình chỉ có thể\nthư giãn {TAG:0e006e0000000000} Có một khách sạn {TAG:0e006e0000000000}{TAG:0e000a0001000000}{TAG:0e0028000700040000cd0000} Và mình có thể\nva vào bạn! {TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Mong chúng mình có cơ hội bắt kịp\ntrong khi mình ở đây, {TAG:0e006e0006000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_First_Acquaintance.msbt.json",
+      "label": "014",
+      "src": "{TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e000a00000002002800} {TAG:0e0028003400040000cd0000}Hi, {TAG:0e006e0003000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}Sorry about that.{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}Surprised to see\nme?{TAG:0e000a0003000000} I decided to move here{TAG:0e000a0002000000} after\n{TAG:0e0073000000020000cd} suggested it.\n{TAG:0e0028000000040000cd0000}If I wasn't sick with this cold{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028002c00040000cd0000}Ah-CHOO!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}I'd suggest getting\ntogether to catch up.{TAG:0e000a0003000000} {TAG:0e0028002c00040000cd0000}ACHOO!\n{TAG:0e0028003400040000cd0000}Let's try to do that soon,{TAG:0e000a0002000000} OK?",
+      "dst": "{TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e000a00000002002800}{TAG:0e0028003400040000cd0000}Xin chào, {TAG:0e006e0003000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}Xin lỗi về điều đó. {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Ngạc nhiên khi thấy\nmình? {TAG:0e000a0003000000}Sau này mình quyết định chuyển đến đây {TAG:0e000a0002000000}{TAG:0e0073000000020000cd} đã đề xuất nó.\n {TAG:0e0028000000040000cd0000} Nếu mình không bị cảm lạnh thế này {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e0028002c00040000cd0000}Ah-CHOO! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Mình khuyên bạn nên đi\ncùng nhau bắt kịp. {TAG:0e000a0003000000}{TAG:0e0028002c00040000cd0000}ACHOO!\n {TAG:0e0028003400040000cd0000}Hãy cố gắng làm điều đó sớm nhé {TAG:0e000a0002000000}Được không?"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_First_Acquaintance.msbt.json",
+      "label": "214",
+      "src": "{TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e000a00000002002800} {TAG:0e0028003400040000cd0000}Hi, {TAG:0e006e0003000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}\nSurprised to see me?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}I got talked into moving here\nby {TAG:0e0073000000020000cd}{TAG:0e000a0002000000} while I was\nstaying at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.\n{TAG:0e0028000b00040000cd0000}If I wasn't sick with this cold{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e0028002c00040000cd0000}Ah-CHOO!{TAG:0e000a00000002002800} {TAG:0e0028000000040000cd0000}I'd suggest getting\ntogether to catch up.{TAG:0e000a0003000000} {TAG:0e0028002c00040000cd0000}ACHOO!\n{TAG:0e0028000600040000cd0000}Let's try to do that{TAG:0e000a0002000000} as soon as\nI'm well again,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e000a00000002002800}{TAG:0e0028003400040000cd0000}Xin chào, {TAG:0e006e0003000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000} Ngạc nhiên khi nhìn thấy mình? {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Mình bị thuyết phục chuyển tới đây\nbởi {TAG:0e0073000000020000cd}{TAG:0e000a0002000000} khi mình còn\nlưu trú tại khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.\n {TAG:0e0028000b00040000cd0000} Nếu mình không bị cảm lạnh thế này {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e0028002c00040000cd0000}Ah-CHOO! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Mình khuyên bạn nên đi\ncùng nhau bắt kịp. {TAG:0e000a0003000000}{TAG:0e0028002c00040000cd0000}ACHOO!\n {TAG:0e0028000600040000cd0000}Hãy cố gắng làm điều đó {TAG:0e000a0002000000}ngay khi\nMình khỏe lại rồi, {TAG:0e000a0002000000}{TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_First_Acquaintance.msbt.json",
+      "label": "221",
+      "src": "{TAG:0e0028003400040000cd0000}Had you heard that I moved here?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Someone from your island{TAG:0e000a0002000000} talked me\ninto it while I was camping here,{TAG:0e000a0002000000} but\nthey moved away in the meantime.\n{TAG:0e0028000b00040000cd0000}After that,{TAG:0e000a0002000000} I started wondering if\nI'd made the right decision.{TAG:0e000a0003000000} {TAG:0e0028000600040000cd0000}I feel\nbetter{TAG:0e000a0002000000} now that you've stopped by.\n{TAG:0e0028000300040000cd0000}I can't wait to catch up with you,{TAG:0e000a0002000000} now\nthat we're neighbors,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028003400040000cd0000}Bạn có nghe tin mình chuyển đến đây không? {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Ai đó từ hòn đảo của bạn {TAG:0e000a0002000000}đã nói chuyện với mình\nvào đó khi đang cắm trại ở đây, {TAG:0e000a0002000000}nhưng\ntrong thời gian đó họ đã chuyển đi.\n {TAG:0e0028000b00040000cd0000}Sau đó, {TAG:0e000a0002000000}Mình bắt đầu tự hỏi liệu\nMình đã có quyết định đúng đắn. {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cảm thấy\ntốt hơn {TAG:0e000a0002000000}bây giờ bạn đã ghé qua.\n {TAG:0e0028000300040000cd0000}Mình nóng lòng muốn bắt kịp cậu, {TAG:0e000a0002000000}ngay bây giờ\nrằng chúng mình là hàng xóm, {TAG:0e000a0002000000}{TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_First_Acquaintance.msbt.json",
+      "label": "304",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh my gosh,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000000040000cd0000}I haven't— {TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Sorry,{TAG:0e000a0002000000} it's this cold.{TAG:0e000a0003000000} {TAG:0e0028003400040000cd0000}I haven't seen\nyou{TAG:0e000a0002000000} since you encouraged me to\nmove to the island,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.\nWell,{TAG:0e000a0002000000} I took your suggestion—\n{TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e000a00000002002800} {TAG:0e0028003800040000cd0000}Sorry.{TAG:0e000a0003000000} We should try to\ncatch up once I get over this.",
+      "dst": "{TAG:0e0028001a00040000cd0000}Ôi chúa ơi, {TAG:0e000a0002000000}{TAG:0e006e0003000000}! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}Mình chưa— {TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}trời lạnh thế này. {TAG:0e000a0003000000}{TAG:0e0028003400040000cd0000}Mình chưa thấy\nbạn {TAG:0e000a0002000000}vì bạn đã khuyến khích mình\ndi chuyển ra đảo, {TAG:0e000a0002000000}{TAG:0e006e0005000000}.\nChà, {TAG:0e000a0002000000}Mình đã nghe theo gợi ý của bạn—\n {TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e000a00000002002800}{TAG:0e0028003800040000cd0000}Xin lỗi. {TAG:0e000a0003000000}Chúng mình nên cố gắng\nbắt kịp khi mình vượt qua được điều này."
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_First_Acquaintance.msbt.json",
+      "label": "314",
+      "src": "{TAG:0e0028001a00040000cd0000}Well, hey there,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!{TAG:0e00000004000000}Don't think I've seen you{TAG:0e000a0002000000} since I was\ncamping on the island,{TAG:0e000a0002000000} but— {TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Sorry{TAG:0e000a0001000000}{TAG:0e006e0000000000} {TAG:0e0028000000040000cd0000}I moved here after that trip.{TAG:0e000a0003000000}\n{TAG:0e0028002500040000cd0000}That was {TAG:0e0073000000020000cd}'s idea!{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}It's too bad{TAG:0e000a0002000000} we finally ran into each\nother again while I'm sick{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}We should catch up{TAG:0e000a0002000000} once I can\nfight off this cold.{TAG:0e000a0003000000} {TAG:0e0028002c00040000cd0000}ACHOO!",
+      "dst": "{TAG:0e0028001a00040000cd0000}Này, {TAG:0e000a0002000000}{TAG:0e006e0003000000}! {TAG:0e00000004000000}Đừng nghĩ là mình đã nhìn thấy cậu {TAG:0e000a0002000000}từ khi còn nhỏ\ncắm trại trên đảo, {TAG:0e000a0002000000}nhưng— {TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Xin lỗi {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e0028000000040000cd0000}Sau chuyến đi đó mình chuyển đến đây. {TAG:0e000a0003000000}{TAG:0e0028002500040000cd0000}Đó là ý tưởng của {TAG:0e0073000000020000cd}! {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Tiếc quá {TAG:0e000a0002000000}Cuối cùng chúng mình cũng gặp nhau\nngười khác nữa khi mình đang ốm {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Chúng mình nên bắt kịp {TAG:0e000a0002000000}khi mình có thể\nchống chọi với cái lạnh này. {TAG:0e000a0003000000}{TAG:0e0028002c00040000cd0000}ACHOO!"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_GEvent_BirthdayP.msbt.json",
+      "label": "002",
+      "src": "You do know this is a special day for\n{TAG:0e0073000000020000cd},{TAG:0e000a0002000000} {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Well,{TAG:0e000a0002000000} I know somebody around here\nis really hoping to catch up with\nthem today{TAG:0e000a0002000000} when they're alone{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}So can you pass on that message to\n{TAG:0e0073000000020000cd}?{TAG:0e000a0002000000} To check back\nhere later on.",
+      "dst": "Bạn có biết đây là một ngày đặc biệt đối với\n {TAG:0e0073000000020000cd}, {TAG:0e000a0002000000}{TAG:0e006e0005000000}? {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}À, {TAG:0e000a0002000000}Mình biết ai đó quanh đây\nthực sự hy vọng có thể bắt kịp\nhôm nay họ {TAG:0e000a0002000000}khi họ ở một mình {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Vậy bạn có thể chuyển lời nhắn đó tới\n {TAG:0e0073000000020000cd}? {TAG:0e000a0002000000} Để kiểm tra lại\nở đây sau này."
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_Missing30.msbt.json",
+      "label": "003_01",
+      "src": "{TAG:0e0028001d00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}!\n{TAG:0e0028000f00040000cd0000}Where've you been?{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I was running out of ways to fill\nmy days, waiting to see you again.{TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}I can't wait to catch up on things!",
+      "dst": "{TAG:0e0028001d00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}!\n {TAG:0e0028000f00040000cd0000}Bạn đã ở đâu thế? {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Mình đã hết cách để lấp đầy\nnhững ngày của mình, chờ đợi để gặp lại bạn. {TAG:0e00000004000000}{TAG:0e0028000300040000cd0000}Mình nóng lòng muốn bắt kịp mọi thứ!"
+    },
+    {
+      "file": "TalkNNpc_USen/G1_Fu/React/FU_React_FirstV_Acquaintance.msbt.json",
+      "label": "001",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}? Is that you?\nAre you on the island for a visit?{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I just moved to {TAG:0e006e0008000000}.\n{TAG:0e0028000600040000cd0000}First day of my brand-new start!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Sorry I don't have any furniture\nunpacked for you to sit on yet,\nor {TAG:0e0028000600040000cd0000}I'd have you over to catch up.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Once I'm settled in, {TAG:0e0028000200040000cd0000}we should\nget together, {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0003000000}? Đó có phải là bạn không?\nBạn đang ở trên đảo để tham quan? {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Mình mới chuyển sang {TAG:0e006e0008000000}.\n {TAG:0e0028000600040000cd0000}Ngày đầu tiên trong sự khởi đầu mới của mình! {TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Xin lỗi mình không có đồ đạc gì\nđã mở gói ra để bạn ngồi lên chưa,\nhoặc {TAG:0e0028000600040000cd0000}Mình sẽ gọi bạn đến để bắt kịp. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000} Khi cậu đã ổn định chỗ ở rồi, {TAG:0e0028000200040000cd0000}chúng mình nên\ngặp nhau nhé, {TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/Free/OT_FreeA_AlwaysA.msbt.json",
+      "label": "103_01",
+      "src": "{TAG:0e0028000700040000cd0000}But it was lovely!{TAG:0e000a0002000000} {TAG:0e0028002900040000cd0000}I caught up with\nfriends I hadn't seen in forever and\nheard all about their lives.\n{TAG:0e0028002200040000cd0000}One of my old friends was always\njoking around in school.{TAG:0e000a0001000000}{TAG:0e0028000000040000cd0000} And now{TAG:0e006e0000000000}\n{TAG:0e0028003b00040000cd0000}he's a professional clown!\n{TAG:0e0028002900040000cd0000}He said he just followed the school\ncounselor's advice: {TAG:0e0028000400040000cd0000}Do what you\nlove,{TAG:0e000a0001000000} and love what you do!",
+      "dst": "{TAG:0e0028000700040000cd0000} Nhưng nó thật đáng yêu! {TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000}Tôi đã bắt kịp\nnhững người bạn tôi đã lâu không gặp và\nnghe tất cả về cuộc sống của họ.\n {TAG:0e0028002200040000cd0000} Một trong những người bạn cũ của tôi đã luôn\nđùa giỡn ở trường. {TAG:0e000a0001000000}{TAG:0e0028000000040000cd0000} Và bây giờ là {TAG:0e006e0000000000}{TAG:0e0028003b00040000cd0000}Cậu ấy là một chú hề chuyên nghiệp!\n {TAG:0e0028002900040000cd0000}Cậu ấy bảo chỉ đi theo trường thôi\nlời khuyên của nhân viên tư vấn: {TAG:0e0028000400040000cd0000}Hãy làm những gì bạn\nyêu, {TAG:0e000a0001000000}và yêu việc mình làm!"
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/GEvent/OT_GEvent_Carnival.msbt.json",
+      "label": "010",
+      "src": "{TAG:0e0028002000040000cd0000}Ah, did my dance catch your\nattention, {TAG:0e006e0003000000}?{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}It's quite understandable.{TAG:0e000a00000002002800}{TAG:0e0028003500040000cd0000} Once a\nhighly trained dancer, always a\nhighly trained dancer, {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002000040000cd0000}Ah, điệu nhảy của tôi có bắt kịp bạn không?\nchú ý, {TAG:0e006e0003000000}? {TAG:0e00000004000000}​​{TAG:0e0028001200040000cd0000}Khá dễ hiểu. {TAG:0e000a00000002002800}{TAG:0e0028003500040000cd0000} Một lần\nvũ công được đào tạo chuyên sâu, luôn luôn là một\nvũ công được đào tạo bài bản, {TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/GEvent/OT_GEvent_BirthdayP_G.msbt.json",
+      "label": "016",
+      "src": "{TAG:0e0028003400040000cd0000}Your birthday comes only once every\nfour years{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}but at long last,{TAG:0e000a0001000000} the day\nis here!\n{TAG:0e0028001b00040000cd0000}I say we celebrate four times as\nmuch! {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}After all, {TAG:0e000a0001000000}we have a lot of\ncatching up to do.",
+      "dst": "{TAG:0e0028003400040000cd0000}Sinh nhật của bạn chỉ đến một lần\nbốn năm {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}nhưng cuối cùng, {TAG:0e000a0001000000}ngày\nđang ở đây!\n {TAG:0e0028001b00040000cd0000}Tôi nói chúng tôi ăn mừng bốn lần như\nnhiều! {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Sau cùng thì {TAG:0e000a0001000000}chúng tôi có rất nhiều\nbắt kịp để làm."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/OneRoom/OT_Spot_WherearenMainField.msbt.json",
+      "label": "012",
+      "src": "{TAG:0e0028000600040000cd0000}Oh, well, in that case, mission\naccomplished. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Nice catching up\nwith you, {TAG:0e006e0003000000}.",
+      "dst": "{TAG:0e0028000600040000cd0000}Ồ, trong trường hợp đó thì nhiệm vụ\nđã hoàn thành. {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}Bắt kịp tốt rồi\nvới bạn, {TAG:0e006e0003000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/React/OT_React_First_Acquaintance.msbt.json",
+      "label": "001_01",
+      "src": "{TAG:0e0028001b00040000cd0000}There you are, {TAG:0e000a0001000000}{TAG:0e006e0003000000}!{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}As you can see, my dear,{TAG:0e000a0001000000} {TAG:0e0028001700040000cd0000}I took your\nadvice and moved to this island!\n{TAG:0e0028003700040000cd0000}As you can also see,{TAG:0e000a0001000000} I am totally\nunable to entertain anyone at the\nmoment. {TAG:0e000a0001000000}It's quite embarrassing.\n{TAG:0e0028000600040000cd0000}But I should have this cleaned up by\ntomorrow,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} so let's take some time\nto catch up soon, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028001b00040000cd0000}Đây rồi, {TAG:0e000a0001000000}{TAG:0e006e0003000000}! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Như cậu thấy đấy, cậu ơi, {TAG:0e000a0001000000}{TAG:0e0028001700040000cd0000}Cậu đã lấy cậu rồi\nlời khuyên và chuyển đến hòn đảo này!\n {TAG:0e0028003700040000cd0000}Như bạn cũng thấy, {TAG:0e000a0001000000}Tôi hoàn toàn\nkhông thể làm hài lòng bất cứ ai tại\nkhoảnh khắc. {TAG:0e000a0001000000}Thật là xấu hổ quá.\n {TAG:0e0028000600040000cd0000} Nhưng tôi nên dọn dẹp cái này bằng\nngày mai, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}vậy nên hãy dành chút thời gian nhé\nđể sớm bắt kịp nhé {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/React/OT_React_First_Acquaintance.msbt.json",
+      "label": "101_01",
+      "src": "{TAG:0e0028001b00040000cd0000}There you are, {TAG:0e000a0001000000}{TAG:0e006e0003000000}!{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}As you can see, my dear,{TAG:0e000a0001000000} {TAG:0e0028001700040000cd0000}I took your\nadvice and moved to this island!\n{TAG:0e0028003700040000cd0000}As you can also see,{TAG:0e000a0001000000} I am totally\nunable to entertain anyone at the\nmoment. {TAG:0e000a0001000000}It's quite embarrassing.\n{TAG:0e0028000600040000cd0000}But I should have this cleaned up by\ntomorrow,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} so let's take some time\nto catch up soon, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028001b00040000cd0000}Đây rồi, {TAG:0e000a0001000000}{TAG:0e006e0003000000}! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Như cậu thấy đấy, cậu ơi, {TAG:0e000a0001000000}{TAG:0e0028001700040000cd0000}Cậu đã lấy cậu rồi\nlời khuyên và chuyển đến hòn đảo này!\n {TAG:0e0028003700040000cd0000}Như bạn cũng thấy, {TAG:0e000a0001000000}Tôi hoàn toàn\nkhông thể làm hài lòng bất cứ ai tại\nkhoảnh khắc. {TAG:0e000a0001000000}Thật là xấu hổ quá.\n {TAG:0e0028000600040000cd0000} Nhưng tôi nên dọn dẹp cái này bằng\nngày mai, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}vậy nên hãy dành chút thời gian nhé\nđể sớm bắt kịp nhé {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/React/OT_React_First_Acquaintance.msbt.json",
+      "label": "201_01",
+      "src": "{TAG:0e0028001b00040000cd0000}There you are, {TAG:0e000a0001000000}{TAG:0e006e0003000000}!{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}As you can see, my dear,{TAG:0e000a0001000000} {TAG:0e0028001700040000cd0000}I took your\nadvice and moved to this island!\n{TAG:0e0028003700040000cd0000}As you can also see,{TAG:0e000a0001000000} I am totally\nunable to entertain anyone at the\nmoment. {TAG:0e000a0001000000}It's quite embarrassing.\n{TAG:0e0028000600040000cd0000}But I should have this cleaned up by\ntomorrow,{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} so let's take some time\nto catch up soon, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028001b00040000cd0000}Đây rồi, {TAG:0e000a0001000000}{TAG:0e006e0003000000}! {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Như cậu thấy đấy, cậu ơi, {TAG:0e000a0001000000}{TAG:0e0028001700040000cd0000}Cậu đã lấy cậu rồi\nlời khuyên và chuyển đến hòn đảo này!\n {TAG:0e0028003700040000cd0000}Như bạn cũng thấy, {TAG:0e000a0001000000}Tôi hoàn toàn\nkhông thể làm hài lòng bất cứ ai tại\nkhoảnh khắc. {TAG:0e000a0001000000}Thật là xấu hổ quá.\n {TAG:0e0028000600040000cd0000} Nhưng tôi nên dọn dẹp cái này bằng\nngày mai, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}vậy nên hãy dành chút thời gian nhé\nđể sớm bắt kịp nhé {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/React/OT_React_First_Acquaintance.msbt.json",
+      "label": "304",
+      "src": "{TAG:0e0028002b00040000cd0000}Cough! Cough!{TAG:0e000a00000002003c00}{TAG:0e0028000b00040000cd0000} Oh{TAG:0e006e0000000000} It's you{TAG:0e006e0000000000}{TAG:0e000a0002000000}\n{TAG:0e00320003000000}{TAG:0e006e0003000000}{TAG:0e000a00000002000d00}, right{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Well, I did as you suggested back\nat the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} I moved here.{TAG:0e000a0002000000}{TAG:0e00000004000000}Though{TAG:0e000a00000002000d00}{TAG:0e0028002700040000cd0000} I don't think this island has\ntaken to me quite as much as I've\ntaken to it.\n{TAG:0e0028000b00040000cd0000}Because as soon as I got here,{TAG:0e000a0001000000}\n{TAG:0e0028000c00040000cd0000}I caught this horrific cold.{TAG:0e000a00000002002800}\n{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}AAAACHOOOO!{TAG:0e000a0009000000}{TAG:0e000a00000002002800}\n{TAG:0e0028000b00040000cd0000}Why don't we catch up when I'm\nback to my old self, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028002b00040000cd0000}Khụ! Ho! {TAG:0e000a00000002003c00}{TAG:0e0028000b00040000cd0000}Ồ {TAG:0e006e0000000000} Là cậu đây {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00320003000000}{TAG:0e006e0003000000}{TAG:0e000a00000002000d00}, phải {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}À, tôi đã làm như bạn gợi ý rồi\ntại khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Tôi chuyển đến đây. {TAG:0e000a0002000000}{TAG:0e00000004000000}Dù {TAG:0e000a00000002000d00}{TAG:0e0028002700040000cd0000}Tôi không nghĩ hòn đảo này có\nđã đến với tôi nhiều như tôi đã từng\nđưa đến nó.\n {TAG:0e0028000b00040000cd0000} Vì ngay khi tới đây, {TAG:0e000a0001000000}{TAG:0e0028000c00040000cd0000}Tôi bị cảm lạnh kinh khủng này. {TAG:0e000a00000002002800}{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}AAAACHOOOO! {TAG:0e000a0009000000}{TAG:0e000a00000002002800}{TAG:0e0028000b00040000cd0000}Tại sao chúng tôi không bắt kịp khi tôi\ntrở lại với con người cũ của mình, {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/React/OT_React_First_Acquaintance.msbt.json",
+      "label": "314",
+      "src": "{TAG:0e0028002000040000cd0000}Is that you, {TAG:0e006e0003000000}?{TAG:0e000a00000002002800}\n{TAG:0e0028002c00040000cd0000}Achooo!{TAG:0e000a00000002004600} {TAG:0e0028000b00040000cd0000}We met at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.\nYou might not remember.\n{TAG:0e0028002900040000cd0000}In fact, {TAG:0e0073000000020000cd} invited me\nto move here for good when I was\nthere visiting. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}So we're neighbors{TAG:0e006e0000000000}\n{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}BLAAAAACHOOOIE!{TAG:0e000a0009000000}{TAG:0e000a00000002003200}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}It's just my luck.{TAG:0e000a0002000000} I finally run into\nyou again,{TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000} but I've fallen ill.{TAG:0e00000004000000}{TAG:0e0028002b00040000cd0000}Hopefully I'll feel better soon and\nwe can catch up, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028002000040000cd0000}Cậu đấy à, {TAG:0e006e0003000000}? {TAG:0e000a00000002002800}{TAG:0e0028002c00040000cd0000}Ôi! {TAG:0e000a00000002004600}{TAG:0e0028000b00040000cd0000}Chúng tôi gặp nhau ở khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.\nBạn có thể không nhớ.\n {TAG:0e0028002900040000cd0000}Thực ra là {TAG:0e0073000000020000cd} đã mời tôi\nchuyển đến đây mãi mãi khi tôi còn\nở đó thăm quan. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000}Vậy chúng tôi là hàng xóm {TAG:0e006e0000000000}{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}BLAAAAACHOOOIE! {TAG:0e000a0009000000}{TAG:0e000a00000002003200}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Đó chỉ là sự may mắn của tôi mà thôi. {TAG:0e000a0002000000}Cuối cùng tôi cũng gặp phải\nlại là bạn nữa, {TAG:0e000a0002000000}{TAG:0e0028000c00040000cd0000}nhưng tôi bị ốm rồi. {TAG:0e00000004000000}{TAG:0e0028002b00040000cd0000}Mong rằng tôi sẽ sớm cảm thấy khỏe hơn và\nchúng tôi có thể bắt kịp, {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G3_Ot/React/OT_React_DIY.msbt.json",
+      "label": "020",
+      "src": "{TAG:0e0028002900040000cd0000}Mark my words, {TAG:0e006e0005000000},{TAG:0e000a00000002000d00} if this\nrecipe catches on{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}everyone who's anyone\nis going to want {TAG:0e00320002000000}\n{TAG:0e007d00000002000000}!",
+      "dst": "{TAG:0e0028002900040000cd0000}Hãy đánh dấu lời tôi nói, {TAG:0e006e0005000000}, {TAG:0e000a00000002000d00}nếu đây\ncông thức bắt kịp {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}mọi người ai cũng vậy\nsẽ muốn {TAG:0e00320002000000}{TAG:0e007d00000002000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Free/ZK_FreeA_Week.msbt.json",
+      "label": "102_02",
+      "src": "{TAG:0e0028000200040000cd0000}On the positive side, I've got a little\ntime to catch up on some reading.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Gonna curl up with some\n{TAG:0e0087000100020000cd} and a copy of\n{TAG:0e0087000000020000cd}.",
+      "dst": "{TAG:0e0028000200040000cd0000}Về mặt tích cực, tôi có một chút\nthời gian để bắt kịp một số đọc. {TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Sẽ cuộn tròn với chút gì đó\n {TAG:0e0087000100020000cd}và một bản sao của\n {TAG:0e0087000000020000cd}."
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Free/ZK_FreeA_ClothesP.msbt.json",
+      "label": "309",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa. {TAG:0e000a00000002002800}Not everyone can pull off\nsuch a flashy outfit.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}But you are\nNOODLING right now, {TAG:0e006e0005000000}!{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Do you like that?{TAG:0e000a0001000000} Noodling?{TAG:0e000a0002000000} I'm\ntrying to make it catch on.",
+      "dst": "{TAG:0e0028001a00040000cd0000}Ôi. {TAG:0e000a00000002002800}Không phải ai cũng có thể thành công\ntrang phục hào nhoáng như vậy. {TAG:0e000a00000002002800}{TAG:0e0028000700040000cd0000} Nhưng cậu là\nĐang ăn mì ngay bây giờ, {TAG:0e006e0005000000}! {TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Cậu có thích điều đó không? {TAG:0e000a0001000000}Mì? {TAG:0e000a0002000000}Tôi là\nđang cố gắng làm cho nó bắt kịp."
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Conv/ZK_Conv_GE.msbt.json",
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}\"Good\"? {TAG:0e000a0001000000}It was \"good\"? {TAG:0e000a0002000000}Who says\nthat?! {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Get with the times!{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Was it yummy?{TAG:0e000a0002000000} Or maybe delicious?{TAG:0e000a0002000000}\n{TAG:0e0028003500040000cd0000}Or even, you know, soooo exquisite?",
+      "dst": "{TAG:0e0028001a00040000cd0000}\"Tốt\"? {TAG:0e000a0001000000}Nó \"tốt\" à? {TAG:0e000a0002000000}Ai nói\ncái đó?! {TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}Hãy bắt kịp thời đại! {TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Ngon không? {TAG:0e000a0002000000}Hoặc có thể là ngon? {TAG:0e000a0002000000}{TAG:0e0028003500040000cd0000}Hoặc thậm chí, cậu biết đấy, quá tuyệt vời?"
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/OneRoom/ZK_Facility_Tailor.msbt.json",
+      "label": "001_01",
+      "src": "{TAG:0e0028002400040000cd0000}Any items catching your eye?{TAG:0e000a0002000000} {TAG:0e0028002900040000cd0000}Our\nlineup is trend-proof, so they'll be\nas cool next year as they are now!",
+      "dst": "{TAG:0e0028002400040000cd0000}Có món đồ nào khiến cậu chú ý không? {TAG:0e000a0002000000}{TAG:0e0028002900040000cd0000}Của chúng tôi\ndòng sản phẩm bắt kịp xu hướng nên chúng sẽ\nnăm tới cũng tuyệt vời như bây giờ!"
+    },
+    {
+      "file": "TalkNNpc_USen/B4_Zk/Spot/ZK_Spot_Cafe_Amiibo.msbt.json",
+      "label": "401_03",
+      "src": "{TAG:0e0028002400040000cd0000}The atmosphere in this café is great.{TAG:0e000a0004000000}\n{TAG:0e0028003100040000cd0000}We can just relax and catch up on\nconversations we never had. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Ha HA!",
+      "dst": "{TAG:0e0028002400040000cd0000}Không khí ở quán cà phê này thật tuyệt. {TAG:0e000a0004000000}{TAG:0e0028003100040000cd0000}Chúng tôi có thể thư giãn và bắt kịp\nnhững cuộc trò chuyện mà chúng tôi chưa bao giờ có. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Ha HA!"
+    },
+    {
+      "file": "TalkNNpc_USen/B2_Ha/GEvent/HA_GEvent_Countdown.msbt.json",
+      "label": "006",
+      "src": "{TAG:0e0028000200040000cd0000}The new year's almost here!{TAG:0e000a00000002002800} {TAG:0e0028003700040000cd0000}Seems\nlike it doesn't matter how fast you\nrun, time'll catch you.",
+      "dst": "{TAG:0e0028000200040000cd0000} Năm mới đang đến gần rồi! {TAG:0e000a00000002002800}{TAG:0e0028003700040000cd0000}Có vẻ như vậy\nnhư thể không quan trọng cậu nhanh thế nào\nchạy đi, thời gian sẽ bắt kịp cậu."
+    },
+    {
+      "file": "TalkNNpc_USen/B2_Ha/Quest/HA_Quest_CatchFishInsect_End.msbt.json",
+      "label": "204",
+      "src": "{TAG:0e0028002500040000cd0000}Think you're fast enough to catch\n{TAG:0e00320002000000}{TAG:0e007d000200020000cd}?{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}Prove it, my worthy rival!{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}You'll find 'em flying around super\nfast—like me on a hang glider.{TAG:0e000a0002000000}\nWith less screaming.",
+      "dst": "{TAG:0e0028002500040000cd0000}Nghĩ rằng cậu đủ nhanh để bắt kịp\n {TAG:0e00320002000000}{TAG:0e007d000200020000cd}? {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Hãy chứng minh đi, đối thủ xứng tầm của tớ! {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Cậu sẽ thấy chúng bay vòng quanh siêu\nnhanh—như tớ trên một chiếc tàu lượn. {TAG:0e000a0002000000}Với ít la hét hơn."
+    },
+    {
+      "file": "TalkNNpc_USen/B2_Ha/React/HA_React_Missing30.msbt.json",
+      "label": "005_01",
+      "src": "{TAG:0e0028000700040000cd0000}Yo, {TAG:0e006e0003000000}!{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Haven't\ncaught up with you in a while.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}I suppose I could've come by your\nplace to chat{TAG:0e006e0000000000}{TAG:0e000a0002000000} Believe it or not, I'm\nactually kinda shy, {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028000700040000cd0000}Này, {TAG:0e006e0003000000}! {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Chưa\nđã bắt kịp cậu trong một thời gian. {TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Tớ cho rằng tớ có thể đến bên cậu\nnơi trò chuyện {TAG:0e006e0000000000}{TAG:0e000a0002000000}Tin hay không tùy cậu, tớ là\nthực sự là hơi ngại ngùng, {TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/B2_Ha/React/HA_React_Missing7.msbt.json",
+      "label": "002_01",
+      "src": "{TAG:0e0028002000040000cd0000}Huh? It's {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}How're you doing?{TAG:0e000a0002000000} We haven't\ncaught up lately, {TAG:0e006e0005000000}.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I saw you around the other day. {TAG:0e000a0002000000}You\nhad quite a spring in your step{TAG:0e006e0000000000}{TAG:0e000a00000002002800}\n{TAG:0e0028000800040000cd0000}Have you been skipping leg day?",
+      "dst": "{TAG:0e0028002000040000cd0000}Hả? Đó là {TAG:0e006e0003000000}! {TAG:0e00000004000000}​​{TAG:0e0028000200040000cd0000}Cậu khỏe không? {TAG:0e000a0002000000}Chúng tớ chưa\nbắt kịp thời gian gần đây, {TAG:0e006e0005000000}. {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Hôm nọ tớ có gặp cậu. {TAG:0e000a0002000000}Cậu\nbước đi của cậu thật trẻ trung {TAG:0e006e0000000000}{TAG:0e000a00000002002800}{TAG:0e0028000800040000cd0000}Cậu đã bỏ ngày tập chân chưa?"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_ItemP.msbt.json",
+      "label": "103",
+      "src": "{TAG:0e0028001b00040000cd0000}Well look at you,{TAG:0e000a0002000000} catchin' all sortsa\nbugs,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Seems like I see you runnin' around\nwith a net in your hand{TAG:0e000a0002000000} all the time\nthese days.\n{TAG:0e0028000700040000cd0000}I better up my game,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e0028000600040000cd0000}",
+      "dst": "{TAG:0e0028001b00040000cd0000}Nhìn cháu kìa,{TAG:0e000a0002000000} bắt đủ mọi loại\ncôn trùng luôn,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Dạo này dường như lúc nào bác cũng thấy cháu\nchạy loanh quanh với chiếc vợt trong tay{TAG:0e000a0002000000} suốt cả ngày.\n{TAG:0e0028000700040000cd0000}Chắc bác cũng phải cố gắng bắt kịp cháu thôi,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!{TAG:0e0028000600040000cd0000}"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_Questions.msbt.json",
+      "label": "002",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh yeah? {TAG:0e000a0001000000}That's not the answer\nI was expectin'.{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Gahaha!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}See, I'm not a huge fan of\nveggies myself.{TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}I try to eat the amount they say\nyou should, but I always end up\nwith extras on the plate.\n{TAG:0e0028001200040000cd0000}I'll be stuck eatin' veggies for the\nrest of my life if I ever wanna\ncatch up{TAG:0e006e0000000000}",
+      "dst": "{TAG:0e0028001a00040000cd0000}Ồ vậy à? {TAG:0e000a0001000000}Đó không phải là câu trả lời\nBác đã mong đợi. {TAG:0e000a0002000000}​​{TAG:0e0028001400040000cd0000}Gahaha! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Thấy chưa, bác không phải là fan cuồng của\nbản thân bác cũng có rau. {TAG:0e00000004000000}{TAG:0e0028003700040000cd0000}Cháu cố gắng ăn đủ số lượng người ta nói\ncháu nên làm vậy, nhưng bác luôn kết thúc\nvới các tính năng bổ sung trên đĩa.\n {TAG:0e0028001200040000cd0000}Bác sẽ bị mắc kẹt trong việc ăn rau suốt thời gian này\nphần còn lại của cuộc đời bác nếu bác muốn\nbắt kịp {TAG:0e006e0000000000}"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/Conv/KO_Conv_GE.msbt.json",
+      "label": "107",
+      "src": "{TAG:0e0028001300040000cd0000}I lost you around the part about\ngettin' with the times,{TAG:0e000a0002000000} {TAG:0e006e0005000000},{TAG:0e000a0002000000}\nbut {TAG:0e0028001200040000cd0000}I sure am sorry I asked{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": "{TAG:0e0028001300040000cd0000}Cháu đã lạc mất bác ở đoạn về\nbắt kịp thời đại, {TAG:0e000a0002000000}{TAG:0e006e0005000000}, {TAG:0e000a0002000000}nhưng {TAG:0e0028001200040000cd0000}bác chắc chắn xin lỗi vì đã hỏi {TAG:0e000a0001000000}{TAG:0e006e0000000000}"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/OneRoom/KO_Facility_Hospital.msbt.json",
+      "label": "201_03",
+      "src": "{TAG:0e001400020002000ecd}{TAG:0e0028002500040000cd0000}You gotta learn to pipe up when\nyou're not feelin' well.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If folks knew what was going on,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}you\nmight could've saved yourself a trip\nhere, {TAG:0e006e0006000000}!",
+      "dst": "{TAG:0e001400020002000ecd}{TAG:0e0028002500040000cd0000}Cháu phải học cách bắt kịp khi\ncháu cảm thấy không được khỏe {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000} Nếu mọi người biết chuyện gì đang xảy ra, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}cháu\nlẽ ra có thể tiết kiệm cho mình một chuyến đi\nđây, {TAG:0e006e0006000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/OneRoom/KO_Facility_Hospital.msbt.json",
+      "label": "205_03",
+      "src": "{TAG:0e0014000200020006cd}{TAG:0e0028002500040000cd0000}You gotta learn to pipe up when\nyou're not feelin' well.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}If folks know what's going on,{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}you\nmight save yourself a trip here!",
+      "dst": "{TAG:0e0014000200020006cd}{TAG:0e0028002500040000cd0000}Cháu phải học cách bắt kịp khi\ncháu cảm thấy không được khỏe {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000} Nếu mọi người biết chuyện gì đang xảy ra, {TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}cháu\ncó thể tiết kiệm cho mình một chuyến đi đến đây!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/OneRoom/KO_Spot_WherearenGarden.msbt.json",
+      "label": "116",
+      "src": "{TAG:0e0028000600040000cd0000}Sounds grand!{TAG:0e000a0002000000} Nothin' to it but to\nbreak the news, then.{TAG:0e000a00000002002800} {TAG:0e0028000d00040000cd0000}I wonder how\n{TAG:0e0073000100020000cd}'s gonna take it{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}You head on back, kiddo.{TAG:0e000a0002000000} I'll catch up\nto you in a bit.",
+      "dst": "{TAG:0e0028000600040000cd0000}Nghe hoành tráng quá! {TAG:0e000a0002000000}Chẳng có gì ngoài việc đó\nvậy thì báo tin đi. {TAG:0e000a00000002002800}{TAG:0e0028000d00040000cd0000}Bác tự hỏi làm thế nào\n {TAG:0e0073000100020000cd} sẽ chịu đựng được {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Quay lại đi nhóc. {TAG:0e000a0002000000}Bác sẽ bắt kịp\ncho cháu một chút."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/HotelGuest/KO_HotelGuest.msbt.json",
+      "label": "1403_03",
+      "src": "{TAG:0e0028001200040000cd0000}All that walkin' around earlier musta\ncaught up with me.{TAG:0e000a0003000000} But{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003a00040000cd0000}I've still\ngot plenty of gas in the tank{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Stick around, {TAG:0e006e0006000000}. Help me\nwake up.",
+      "dst": "{TAG:0e0028001200040000cd0000}Tất cả những gì đang dạo quanh trước đó musta\nbắt kịp bác. {TAG:0e000a0003000000} Nhưng {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003a00040000cd0000}Bác vẫn vậy\nbình xăng còn nhiều {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Cố lên, {TAG:0e006e0006000000}. Giúp bác với\nthức dậy."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_GEvent_Quest.msbt.json",
+      "label": "001",
+      "src": "{TAG:0e0028001a00040000cd0000}Whoa, looks like you're catchin'\nlotsa bugs! {TAG:0e000a0001000000}{TAG:0e0028002800040000cd0000}Don't slow down!",
+      "dst": "{TAG:0e0028001a00040000cd0000}Wow, có vẻ như cháu đang bắt kịp rồi\nrất nhiều sâu bọ! {TAG:0e000a0001000000}{TAG:0e0028002800040000cd0000}Đừng chậm lại!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_Talkative.msbt.json",
+      "label": "001",
+      "src": "{TAG:0e0028001200040000cd0000}Sorry, kiddo.{TAG:0e000a0002000000} I'm fresh out of small\ntalk right now. {TAG:0e000a0002000000}Catch up with me\nanother time, OK?",
+      "dst": "{TAG:0e0028001200040000cd0000}Xin lỗi nhóc. {TAG:0e000a0002000000}Bác vừa mới ra đời\nnói chuyện ngay bây giờ. {TAG:0e000a0002000000}Hãy bắt kịp bác\nlúc khác nhé, được không?"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "003",
+      "src": "{TAG:0e0028001b00040000cd0000}There you are!{TAG:0e000a00000002002800} {TAG:0e0028003600040000cd0000}I was just startin' to\nworry{TAG:0e000a0002000000} you might be avoidin' me.{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Been hopin' to catch up,{TAG:0e000a0002000000} since it was\nyour invite that made me decide to\npick up and move here{TAG:0e000a0002000000} to begin with.\n{TAG:0e0028000600040000cd0000}Great seein' you again,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.",
+      "dst": "{TAG:0e0028001b00040000cd0000}Cháu đây rồi! {TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000}Bác mới bắt đầu\nlo lắng {TAG:0e000a0002000000}cháu có thể đang tránh mặt bác. {TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Đã hy vọng bắt kịp, {TAG:0e000a0002000000}kể từ khi\nlời mời của cháu đã khiến bác quyết định\nnhặt và di chuyển đến đây {TAG:0e000a0002000000}để bắt đầu.\n {TAG:0e0028000600040000cd0000}Rất vui được gặp lại cháu, {TAG:0e000a0002000000}{TAG:0e006e0005000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "013",
+      "src": "{TAG:0e0028001b00040000cd0000}Oh! {TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0003000000}! Good to\nsee ya!{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}It's me,{TAG:0e000a0001000000} {TAG:0e006e000a000000}.\n{TAG:0e000a0001000000}From {TAG:0e0073000200020000cd}.\n{TAG:0e0028003500040000cd0000}{TAG:0e00320003000000}{TAG:0e0073000000020000cd} sang this place's\npraises. {TAG:0e000a0001000000}Practically begged me\nto move here.\n{TAG:0e0028000500040000cd0000}So I came on over just so I could\nsee what all the fuss was about!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Wish we coulda caught up sooner.{TAG:0e000a00000002002800}\nBut we're neighbors now,{TAG:0e000a0001000000} {TAG:0e0028000200040000cd0000}so I'll be\nseein' ya around plenty!",
+      "dst": "{TAG:0e0028001b00040000cd0000}Ôi! {TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0003000000}! Tốt để\nhẹn gặp lại! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Là bác đây, {TAG:0e000a0001000000}{TAG:0e006e000a000000}.\n {TAG:0e000a0001000000}Từ {TAG:0e0073000200020000cd}.\n {TAG:0e0028003500040000cd0000}{TAG:0e00320003000000}{TAG:0e0073000000020000cd} hát nơi này\nkhen ngợi. {TAG:0e000a0001000000}Thực tế là đã cầu xin bác\nđể di chuyển đến đây.\n {TAG:0e0028000500040000cd0000}Thế nên bác đến chỉ để có thể\nhãy xem tất cả những gì ồn ào là về! {TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Ước gì chúng ta có thể bắt kịp sớm hơn. {TAG:0e000a00000002002800} Nhưng giờ chúng ta là hàng xóm rồi, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}nên bác sẽ\ngặp cháu nhiều lắm!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "401",
+      "src": "{TAG:0e0028002200040000cd0000}Heya,{TAG:0e000a0001000000} {TAG:0e006e0003000000}. {TAG:0e000a0001000000}\nGuess what!{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}I've moved back\nhere to good ol' {TAG:0e006e0008000000}!\n{TAG:0e0028000000040000cd0000}It's been a while since we had a\nchance to catch up.{TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000} I can't wait to\nget together and swap stories!\n{TAG:0e0028000000040000cd0000}I've still got a lot of unpackin' to do.{TAG:0e000a0002000000}\nBut come tomorrow, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}I'll be ready for\ncompany, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028002200040000cd0000}Này, {TAG:0e000a0001000000}{TAG:0e006e0003000000}. {TAG:0e000a0001000000}Đoán xem! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Cháu đã chuyển về rồi\nchúc mọi người vui vẻ' {TAG:0e006e0008000000}!\n {TAG:0e0028000000040000cd0000}Đã lâu rồi chúng ta mới có một\ncơ hội để bắt kịp. {TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}Bác nóng lòng muốn được\ngặp nhau và trao đổi câu chuyện!\n {TAG:0e0028000000040000cd0000}Bác vẫn còn rất nhiều việc phải làm. {TAG:0e000a0002000000} Nhưng hãy đến vào ngày mai, {TAG:0e000a0001000000}{TAG:0e0028000200040000cd0000}Bác sẽ sẵn sàng cho\ncông ty, {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "204",
+      "src": "Bwuh{TAG:0e000a0001000000}{TAG:0e006e0000000000} Bwah{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}{TAG:0e000000020002009600}BWAAAACHOOOOEE!{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028002b00040000cd0000}Ugh{TAG:0e000a0001000000}{TAG:0e006e0000000000} H-heya,{TAG:0e000a0002000000} {TAG:0e006e0003000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}\nIt's m-me,{TAG:0e000a0002000000} {TAG:0e006e000a000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I moved here to the island after you\ninvited me to{TAG:0e000a0002000000} back at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Of all the rotten luck,{TAG:0e000a0002000000} you caught up\nwith me while I'm sick,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.\nDon't that beat all?{TAG:0e000a00000002001e00}\n{TAG:0e0028000600040000cd0000}Soon as I'm feelin' better,{TAG:0e000a0002000000} we should\ntry an' hang ow{TAG:0e000a0001000000}{TAG:0e006e0000000000}ow{TAG:0e000a0001000000}{TAG:0e006e0000000000}\n{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}{TAG:0e000000020002009600}AAAAACHOOOGIE!{TAG:0e000000020002006400}",
+      "dst": "Ôi {TAG:0e000a0001000000}{TAG:0e006e0000000000} Ôi {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}{TAG:0e000000020002009600}BWAAAACHOOOOEE! {TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028002b00040000cd0000}Ugh {TAG:0e000a0001000000}{TAG:0e006e0000000000} H-heya, {TAG:0e000a0002000000}{TAG:0e006e0003000000}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}Là bác-bác, {TAG:0e000a0002000000}{TAG:0e006e000a000000}! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Bác chuyển đến đảo này sau cháu\nmời mình về {TAG:0e000a0002000000}ở khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Trong số tất cả những điều xui xẻo, {TAG:0e000a0002000000}cháu đã bắt kịp\nbên cháu lúc cháu ốm, {TAG:0e000a0002000000}{TAG:0e006e0005000000}.\nKhông phải điều đó đã đánh bại tất cả sao? {TAG:0e000a00000002001e00}{TAG:0e0028000600040000cd0000}Ngay khi bác thấy khỏe hơn, {TAG:0e000a0002000000}chúng ta nên\nthử an' treo ow {TAG:0e000a0001000000}{TAG:0e006e0000000000} ow {TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}{TAG:0e000000020002009600}AAAAACHOOGIE! {TAG:0e000000020002006400}"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "304",
+      "src": "{TAG:0e0028001a00040000cd0000}Look who it is!{TAG:0e000a00000002001e00} {TAG:0e0028000b00040000cd0000}Remember me,{TAG:0e000a0002000000}\nfrom back at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}?{TAG:0e000a00000002001e00}\n{TAG:0e00320003000000}{TAG:0e006e000a000000}?{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Sure you do!{TAG:0e000a00000002001e00} You— {TAG:0e0028002c00040000cd0000}YAH-CHOO!{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}This head cold's got me all woolly-\nheaded.{TAG:0e000a0003000000} {TAG:0e0028003400040000cd0000}Been meanin' to thank you\nfor convincin' me to move here.\n{TAG:0e0028003800040000cd0000}Let's catch up once my fever breaks{TAG:0e000a0002000000}\nand I'm on the mend,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.\n{TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e000a00000002002800} {TAG:0e0028000900040000cd0000}Consarn it,{TAG:0e000a0002000000} anyway!",
+      "dst": "{TAG:0e0028001a00040000cd0000}Nhìn xem đó là ai! {TAG:0e000a00000002001e00}{TAG:0e0028000b00040000cd0000}Nhớ bác nhé {TAG:0e000a0002000000}từ lúc ở khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}? {TAG:0e000a00000002001e00}{TAG:0e00320003000000}{TAG:0e006e000a000000}? {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Chắc chắn rồi! {TAG:0e000a00000002001e00}Cháu— {TAG:0e0028002c00040000cd0000}YAH-CHOO! {TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Cái lạnh đầu này làm bác lạnh cả người-\nđứng đầu. {TAG:0e000a0003000000}{TAG:0e0028003400040000cd0000}Thật muốn cảm ơn cháu\nvì đã thuyết phục bác chuyển đến đây.\n {TAG:0e0028003800040000cd0000}Hãy bắt kịp cơn sốt của bác {TAG:0e000a0002000000}và bác đang hồi phục, {TAG:0e000a0002000000}{TAG:0e006e0005000000}.\n {TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e000a00000002002800}{TAG:0e0028000900040000cd0000}Dù sao đi nữa, {TAG:0e000a0002000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "311_02",
+      "src": "{TAG:0e0028002200040000cd0000}Howdy,{TAG:0e000a0002000000} {TAG:0e006e0003000000}!{TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Hey,{TAG:0e000a0002000000} I just wanna tell you how much\nI appreciated your neighborliness{TAG:0e000a0002000000}\nback when I stayed at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}You and {TAG:0e0073000000020000cd}{TAG:0e000a0002000000} made me\nfeel real welcome here.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}That's why I packed up all this junk\nand moved myself to your island.{TAG:0e00000004000000}{TAG:0e0028003800040000cd0000}Once I'm a bit less discombobulated,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}we should catch up,{TAG:0e000a0002000000} {TAG:0e006e0005000000}!",
+      "dst": "{TAG:0e0028002200040000cd0000}Xin chào, {TAG:0e000a0002000000}{TAG:0e006e0003000000}! {TAG:0e00000004000000}{TAG:0e0028003400040000cd0000}Này, {TAG:0e000a0002000000}Bác chỉ muốn nói cho cháu biết bao nhiêu\nBác đánh giá cao sự hàng xóm của cháu {TAG:0e000a0002000000}hồi còn ở khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Cháu và {TAG:0e0073000000020000cd}{TAG:0e000a0002000000} đã tạo nên bác\ncảm thấy thực sự được chào đón ở đây {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Thế nên bác mới thu dọn đống rác này\nvà tự mình chuyển đến hòn đảo của cháu. {TAG:0e00000004000000}{TAG:0e0028003800040000cd0000} Khi bác bớt rối loạn hơn một chút, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}chúng ta nên bắt kịp thôi, {TAG:0e000a0002000000}{TAG:0e006e0005000000}!"
+    },
+    {
+      "file": "TalkNNpc_USen/B3_Ko/React/KO_React_First_Acquaintance.msbt.json",
+      "label": "314",
+      "src": "{TAG:0e0028001a00040000cd0000}Oh! Uh,{TAG:0e000a0002000000} {TAG:0e006e0003000000},{TAG:0e000a0002000000} right?{TAG:0e000a0004000000}\n{TAG:0e0028000b00040000cd0000}It's me.{TAG:0e000a0002000000} {TAG:0e006e000a000000}?{TAG:0e00000004000000}I think we met back at the— {TAG:0e0028002c00040000cd0000}ACHOO!{TAG:0e000a00000002002800}\n{TAG:0e0028003800040000cd0000}Sorry, {TAG:0e000a0002000000}at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}That's when I got my arm twisted to\nmove here{TAG:0e000a0002000000} by that {TAG:0e0073000000020000cd}\ncharacter,{TAG:0e000a0002000000} {TAG:0e006e0005000000}{TAG:0e006e0000000000}\n{TAG:0e0028002b00040000cd0000}Love to c-catch up,{TAG:0e000a0002000000} but you may\nwanna keep your distance{TAG:0e000a0002000000} while\nI'm sufferin' from this c-cold{TAG:0e000a0001000000}{TAG:0e006e0000000000}",
+      "dst": "{TAG:0e0028001a00040000cd0000}Ôi! Ờ, {TAG:0e000a0002000000}{TAG:0e006e0003000000}, {TAG:0e000a0002000000}phải không? {TAG:0e000a0004000000}{TAG:0e0028000b00040000cd0000}Là bác đây. {TAG:0e000a0002000000}{TAG:0e006e000a000000}? {TAG:0e00000004000000}Bác nghĩ chúng ta đã gặp nhau ở— {TAG:0e0028002c00040000cd0000}ACHOO! {TAG:0e000a00000002002800}{TAG:0e0028003800040000cd0000}Xin lỗi, {TAG:0e000a0002000000}tại khu cắm trại {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}{TAG:0e000a0001000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Đó là lúc bác bị trẹo tay đến\ndi chuyển tới đây {TAG:0e000a0002000000}qua đó {TAG:0e0073000000020000cd} nhân vật, {TAG:0e000a0002000000}{TAG:0e006e0005000000}{TAG:0e006e0000000000}{TAG:0e0028002b00040000cd0000}Thích c-bắt kịp, {TAG:0e000a0002000000}nhưng cháu có thể\nmuốn giữ khoảng cách {TAG:0e000a0002000000}trong khi\nBác đang chịu đựng cái lạnh này {TAG:0e000a0001000000}{TAG:0e006e0000000000}"
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/Free/GE_FreeA_First01.msbt.json",
+      "label": "011",
+      "src": "{TAG:0e0028000600040000cd0000}You're out for a walk? Yay! I started\nwalking earlier and hoped it would\ncatch on. {TAG:0e0028003500040000cd0000}{TAG:0e000a0002000000}I'm such a trendsetter.",
+      "dst": "{TAG:0e0028000600040000cd0000}Cậu ra ngoài đi dạo à? Đúng! tớ bắt đầu\nđi bộ sớm hơn và hy vọng nó sẽ\nbắt kịp. {TAG:0e0028003500040000cd0000}{TAG:0e000a0002000000}Tớ đúng là người tạo ra xu hướng."
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/Conv/GE_Conv_KO.msbt.json",
+      "label": "116",
+      "src": "{TAG:0e0028002900040000cd0000}Fact: the books are great. But the\nshow is great too. After you read all\nthe novels, {TAG:0e0028002400040000cd0000}we can watch it together!{TAG:0e00000004000000}There are 600 episodes, but they're\nonly up to the fourth book!{TAG:0e0028000400040002cd0000} Lots of\ntime to catch up before next season.",
+      "dst": "{TAG:0e0028002900040000cd0000}Sự thật: sách rất hay. Nhưng\nbuổi biểu diễn cũng rất tuyệt. Sau khi cậu đọc hết\ntiểu thuyết, {TAG:0e0028002400040000cd0000}chúng tớ cùng xem nhé! {TAG:0e00000004000000}Có 600 tập nhưng\nchỉ đến cuốn thứ tư! {TAG:0e0028000400040002cd0000}Rất nhiều\nthời gian để bắt kịp trước mùa giải tới."
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/Quest/GE_Quest_LostProperty_Begin.msbt.json",
+      "label": "102",
+      "src": "{TAG:0e0028000e00040000cd0000}Argh, {TAG:0e000a0002000000}this is the WORST!{TAG:0e000a0003000000} I lost my\nfavorite bag this morning{TAG:0e000a0002000000} and\nthat is a HUGE problem{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}I can't carry my stuff in my arms.\nThat is so last year's style!{TAG:0e000a00000002002800} I have\nto look on trend at all times, 'K?!",
+      "dst": "{TAG:0e0028000e00040000cd0000}Argh, {TAG:0e000a0002000000}đây là Tệ nhất! {TAG:0e000a0003000000}Tớ bị mất\nchiếc túi yêu thích sáng nay {TAG:0e000a0002000000}và\nđó là một vấn đề LỚN {TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001300040000cd0000}Tớ không thể xách đồ trên tay được.\nĐó là phong cách của năm ngoái! {TAG:0e000a00000002002800}Tớ có\nđể luôn bắt kịp xu hướng, 'K?!"
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/HotelGuest/GE_HotelGuest.msbt.json",
+      "label": "002_02",
+      "src": "{TAG:0e0028001b00040000cd0000}Ohmigosh!{TAG:0e000a0002000000} It's {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}Remember me?{TAG:0e000a0002000000} {TAG:0e006e000a000000}?{TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}I'm back on a little solo tour of my\nold digs.{TAG:0e000a0002000000} How super lucky that I got\nto run into you, {TAG:0e006e0006000000}!{TAG:0e00000004000000}{TAG:0e0028001000040000cd0000}I'm,{TAG:0e000a0001000000} like,{TAG:0e000a0001000000} so overwhelmed with feels\nright now!{TAG:0e000a00000002002800} {TAG:0e0028002200040000cd0000}We def need to catch up,{TAG:0e000a0001000000}\nso stop by the hotel anytime!",
+      "dst": "{TAG:0e0028001b00040000cd0000}Ôi trời! {TAG:0e000a0002000000}Là {TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Nhớ tớ không? {TAG:0e000a0002000000}{TAG:0e006e000a000000}? {TAG:0e00000004000000}{TAG:0e0028001500040000cd0000}Tớ trở lại với chuyến lưu diễn solo nho nhỏ của mình\nhố đào cũ. {TAG:0e000a0002000000}Tớ thật may mắn làm sao\nđể tình cờ gặp cậu, {TAG:0e006e0006000000}! {TAG:0e00000004000000}{TAG:0e0028001000040000cd0000}Tớ, {TAG:0e000a0001000000}kiểu như, {TAG:0e000a0001000000}quá choáng ngợp với cảm xúc\nngay bây giờ! {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}Chúng tớ nhất định phải bắt kịp, {TAG:0e000a0001000000}vì vậy hãy ghé qua khách sạn bất cứ lúc nào!"
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/HotelGuest/GE_HotelGuest.msbt.json",
+      "label": "002_03",
+      "src": "{TAG:0e0028003900040000cd0000}What the what?{TAG:0e000a0003000000}{TAG:0e0028000700040000cd0000} {TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nIt's you!{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Oh,{TAG:0e000a0001000000} you remember me.{TAG:0e000a0002000000} Our island's\n{TAG:0e0028001800040000cd0000}brightest,{TAG:0e000a0001000000} most talented,{TAG:0e000a0001000000} soon-to-be-\nfamous star?{TAG:0e000a0002000000} {TAG:0e006e000a000000}?{TAG:0e00000004000000}Becoming a celeb is hard work,{TAG:0e000a0001000000} so I\nsaid to myself,{TAG:0e000a0001000000} \"Self, you need a trip.{TAG:0e000a0002000000}\n{TAG:0e0028000700040000cd0000}So hellooo,{TAG:0e000a0001000000} {TAG:0e006e0008000000}!\"{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm just here on a whirlwind tour,{TAG:0e000a0001000000} but\n{TAG:0e0028002200040000cd0000}I'd looove to catch up, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028003900040000cd0000}Cái gì cái gì? {TAG:0e000a0003000000}{TAG:0e0028000700040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}Đó là cậu! {TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Ôi {TAG:0e000a0001000000}cậu nhớ cậu rồi. {TAG:0e000a0002000000}Hòn đảo của chúng tớ\n {TAG:0e0028001800040000cd0000}sáng nhất, {TAG:0e000a0001000000}tài năng nhất, {TAG:0e000a0001000000}sắp trở thành-\nngôi sao nổi tiếng? {TAG:0e000a0002000000}{TAG:0e006e000a000000}? {TAG:0e00000004000000}Trở thành người nổi tiếng là một công việc khó khăn, {TAG:0e000a0001000000}nên tớ\nTự nhủ {TAG:0e000a0001000000}\"Bản thân mình, mình cần một chuyến đi. {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Xin chào, {TAG:0e000a0001000000}{TAG:0e006e0008000000}!\" {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ chỉ ở đây trong chuyến du lịch gió lốc, {TAG:0e000a0001000000}nhưng\n {TAG:0e0028002200040000cd0000}Tớ muốn bắt kịp, {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/React/GE_React_Shopping_Tailor.msbt.json",
+      "label": "010",
+      "src": "{TAG:0e0028000600040000cd0000}Do you think I'd ba-zow everybody\nwhen I walked into a party in\nthis {TAG:0e007d00000002000000}?{TAG:0e00000004000000}Do you think \"ba-zow\" is something\nthat could catch on? {TAG:0e000a0002000000}It'd be neat to\ncreate some slang, {TAG:0e006e0006000000}.",
+      "dst": "{TAG:0e0028000600040000cd0000}Cậu có nghĩ tớ sẽ ba-zow mọi người không\nkhi tớ bước vào một bữa tiệc ở\n{TAG:0e007d00000002000000} này? {TAG:0e00000004000000}Cậu có nghĩ \"ba-zow\" là cái gì không\nđiều đó có thể bắt kịp? {TAG:0e000a0002000000}Sẽ thật tuyệt nếu\ntạo ra một số tiếng lóng, {TAG:0e006e0006000000}."
+    },
+    {
+      "file": "TalkNNpc_USen/G2_Ge/React/GE_React_First_Acquaintance.msbt.json",
+      "label": "404",
+      "src": "{TAG:0e0028002b00040000cd0000}Hi there, {TAG:0e006e0003000000}{TAG:0e006e0000000000}\nI decided to move back\nto this isl-{TAG:0e000a0002000000}ah-{TAG:0e000a0002000000}ah{TAG:0e006e0000000000}\n{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}{TAG:0e000a0002000000}ACHOOIE!!!{TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000}But I think all the stress from the\nmove has finally caught up to me.{TAG:0e00000004000000}{TAG:0e0028002b00040000cd0000}Once I'm better, let's hang out. 'K?",
+      "dst": "{TAG:0e0028002b00040000cd0000} Chào cậu, {TAG:0e006e0003000000}{TAG:0e006e0000000000} Tớ quyết định quay lại\ntới đây này- {TAG:0e000a0002000000}ah- {TAG:0e000a0002000000}ah {TAG:0e006e0000000000}{TAG:0e000a000a000000}{TAG:0e0028002c00040000cd0000}{TAG:0e000a0002000000}ACHOOIE!!! {TAG:0e00000004000000}{TAG:0e000a0009000000}{TAG:0e0028000c00040000cd0000}{TAG:0e000a0002000000} Nhưng tớ nghĩ tất cả những căng thẳng từ\nhành động cuối cùng đã bắt kịp tớ. {TAG:0e00000004000000}{TAG:0e0028002b00040000cd0000} Khi nào ổn hơn thì mình đi chơi nhé. 'K?"
+    }
+  ]
+}
