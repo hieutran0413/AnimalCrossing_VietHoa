@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-01T22:30:41.920180Z",
+  "last_updated": "2026-11-01T22:33:29.718006Z",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 3105,
-    "unreviewed_strings": 117393
+    "reviewed_strings": 3238,
+    "unreviewed_strings": 117260
   },
-  "current_stage": "Prologue tutorials completed, moving to AreaSelect",
+  "current_stage": "All Tutorials_USen Prologue files 100% completed",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -47,5 +47,5 @@
     }
   ],
   "plan_file": "docs/workbench/inventory_plan.json",
-  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope Tutorials_USen/Tutorials_Prologue1_AreaSelect.msbt.json"
+  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope Tutorials_USen/"
 }
