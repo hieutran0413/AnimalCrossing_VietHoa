@@ -103414,5 +103414,981 @@
         "dst_sha256": "c7e854f77ca7ca6fa61c6897d8362ce63dc150144c6d850e9dbb7f1b5e5604e7"
       }
     ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:002": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Lệnh chuyển cảnh nhị phân",
+    "listener": "Engine",
+    "situation": "Orientation 2 Rco - Thẻ ngắt chuyển cảnh.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "001",
+        "src_sha256": "e2f5f63de2b394ec74768ebc40cd3ce9ee0a508b452a2bd68de8540128c78066",
+        "dst_sha256": "7861c18c1d6a82afd237ca5287f6434638733ab0f192a004bec8e269b05225cf"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e7d6be2d1149693f29cf28899c051ab740ad5135fc653a835fdcf8c2b33c7b7d",
+        "dst_sha256": "679a584b370b1eae9f23ec37f747d349af44534c141d88ef210aae42222eeb7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_02",
+        "src_sha256": "a72bb63618c5c6767c443148ee75e1d3c15776e93d9b4c04c18541c97e0a655a",
+        "dst_sha256": "def88f3d99ddaa6ba158e63081d18f459ddf68c7f34521962cf1ccdbb2485a2d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_03",
+        "src_sha256": "2706ec2b4978dcdbc5d40d99cf8d916676fa2d1c35985e6646bf31a0ed4cc98f",
+        "dst_sha256": "dfee2b1bc7859f14f006963b3dfb54fc6b51f526b5433e31aa022c1b49d7e6e6"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:003": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Sửa câu thoại tự nhiên, đúng giọng Tom Nook hỏi người chơi.",
+    "notes": "Sửa câu thoại tự nhiên, đúng giọng Tom Nook hỏi người chơi.",
+    "src_sha256": "15ff2ffe4f0da1823a68da966dc1b8a2f01925467c2f7cac3bfbd98aa04bbb32",
+    "dst_sha256": "409bd46d83923e23a609a1ec82b3dfa9cf1c79f21f375a8b2a5f8527b6a57968",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e7d6be2d1149693f29cf28899c051ab740ad5135fc653a835fdcf8c2b33c7b7d",
+        "dst_sha256": "679a584b370b1eae9f23ec37f747d349af44534c141d88ef210aae42222eeb7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_02",
+        "src_sha256": "a72bb63618c5c6767c443148ee75e1d3c15776e93d9b4c04c18541c97e0a655a",
+        "dst_sha256": "def88f3d99ddaa6ba158e63081d18f459ddf68c7f34521962cf1ccdbb2485a2d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_03",
+        "src_sha256": "2706ec2b4978dcdbc5d40d99cf8d916676fa2d1c35985e6646bf31a0ed4cc98f",
+        "dst_sha256": "dfee2b1bc7859f14f006963b3dfb54fc6b51f526b5433e31aa022c1b49d7e6e6"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_a",
+        "src_sha256": "082cb158de32f2d90ad813145d491221d8719732f1f65a7f6f385692b99ab159",
+        "dst_sha256": "7aaaa1f6d1314362a4e75075f1190e9ee733535c2f479d8dab00ee441a73a7c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_b",
+        "src_sha256": "fea295d0a0c941e83ee9d1c1dc28ebf4d4938873d2c0c3dba36f003a987a9b62",
+        "dst_sha256": "a2999e8b0d0dca032331339e16d1fae8fb4582f30d33a14d7e13759d371b3f83"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_01",
+        "src_sha256": "b1053b8dffc24890a50954637b677e23812bca5c58e8988f0ffee1ce42744955",
+        "dst_sha256": "48173a664ee19335f09d9602f74f1f6c12e574e2c98507c33d0bd15140cfc47a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:003_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Tom Nook (rco)",
+    "situation": "Orientation 2 Rco - Lựa chọn phản hồi của người chơi khi Tom Nook hỏi về tiến độ dựng lều.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "082cb158de32f2d90ad813145d491221d8719732f1f65a7f6f385692b99ab159",
+    "dst_sha256": "7aaaa1f6d1314362a4e75075f1190e9ee733535c2f479d8dab00ee441a73a7c8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_02",
+        "src_sha256": "a72bb63618c5c6767c443148ee75e1d3c15776e93d9b4c04c18541c97e0a655a",
+        "dst_sha256": "def88f3d99ddaa6ba158e63081d18f459ddf68c7f34521962cf1ccdbb2485a2d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_03",
+        "src_sha256": "2706ec2b4978dcdbc5d40d99cf8d916676fa2d1c35985e6646bf31a0ed4cc98f",
+        "dst_sha256": "dfee2b1bc7859f14f006963b3dfb54fc6b51f526b5433e31aa022c1b49d7e6e6"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003",
+        "src_sha256": "15ff2ffe4f0da1823a68da966dc1b8a2f01925467c2f7cac3bfbd98aa04bbb32",
+        "dst_sha256": "409bd46d83923e23a609a1ec82b3dfa9cf1c79f21f375a8b2a5f8527b6a57968"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_b",
+        "src_sha256": "fea295d0a0c941e83ee9d1c1dc28ebf4d4938873d2c0c3dba36f003a987a9b62",
+        "dst_sha256": "a2999e8b0d0dca032331339e16d1fae8fb4582f30d33a14d7e13759d371b3f83"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_01",
+        "src_sha256": "b1053b8dffc24890a50954637b677e23812bca5c58e8988f0ffee1ce42744955",
+        "dst_sha256": "48173a664ee19335f09d9602f74f1f6c12e574e2c98507c33d0bd15140cfc47a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_02",
+        "src_sha256": "287b0e04bede113a88634e7e668d1a0023f506ee031f171308761a5194bc2bd1",
+        "dst_sha256": "a42a5737373d2493b29d1f951c243297cd92ebb49c75b12b9422bd214ecb9a7a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:003_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Tom Nook (rco)",
+    "situation": "Orientation 2 Rco - Lựa chọn phản hồi của người chơi khi Tom Nook hỏi về tiến độ dựng lều.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "fea295d0a0c941e83ee9d1c1dc28ebf4d4938873d2c0c3dba36f003a987a9b62",
+    "dst_sha256": "a2999e8b0d0dca032331339e16d1fae8fb4582f30d33a14d7e13759d371b3f83",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "002_03",
+        "src_sha256": "2706ec2b4978dcdbc5d40d99cf8d916676fa2d1c35985e6646bf31a0ed4cc98f",
+        "dst_sha256": "dfee2b1bc7859f14f006963b3dfb54fc6b51f526b5433e31aa022c1b49d7e6e6"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003",
+        "src_sha256": "15ff2ffe4f0da1823a68da966dc1b8a2f01925467c2f7cac3bfbd98aa04bbb32",
+        "dst_sha256": "409bd46d83923e23a609a1ec82b3dfa9cf1c79f21f375a8b2a5f8527b6a57968"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_a",
+        "src_sha256": "082cb158de32f2d90ad813145d491221d8719732f1f65a7f6f385692b99ab159",
+        "dst_sha256": "7aaaa1f6d1314362a4e75075f1190e9ee733535c2f479d8dab00ee441a73a7c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_01",
+        "src_sha256": "b1053b8dffc24890a50954637b677e23812bca5c58e8988f0ffee1ce42744955",
+        "dst_sha256": "48173a664ee19335f09d9602f74f1f6c12e574e2c98507c33d0bd15140cfc47a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_02",
+        "src_sha256": "287b0e04bede113a88634e7e668d1a0023f506ee031f171308761a5194bc2bd1",
+        "dst_sha256": "a42a5737373d2493b29d1f951c243297cd92ebb49c75b12b9422bd214ecb9a7a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_03",
+        "src_sha256": "4e576daaec5a2d157b13b7a3380f8d4f02499e580f9fc14785948721da1904ee",
+        "dst_sha256": "ccff04151e32b0766e76f87e3dc305ec91b78493bfc77cff01435fdddc5b30f1"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:004_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Dịch tự nhiên So helpful of you! thành Cậu nhiệt tình quá!.",
+    "notes": "Dịch tự nhiên So helpful of you! thành Cậu nhiệt tình quá!.",
+    "src_sha256": "b1053b8dffc24890a50954637b677e23812bca5c58e8988f0ffee1ce42744955",
+    "dst_sha256": "48173a664ee19335f09d9602f74f1f6c12e574e2c98507c33d0bd15140cfc47a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003",
+        "src_sha256": "15ff2ffe4f0da1823a68da966dc1b8a2f01925467c2f7cac3bfbd98aa04bbb32",
+        "dst_sha256": "409bd46d83923e23a609a1ec82b3dfa9cf1c79f21f375a8b2a5f8527b6a57968"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_a",
+        "src_sha256": "082cb158de32f2d90ad813145d491221d8719732f1f65a7f6f385692b99ab159",
+        "dst_sha256": "7aaaa1f6d1314362a4e75075f1190e9ee733535c2f479d8dab00ee441a73a7c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_b",
+        "src_sha256": "fea295d0a0c941e83ee9d1c1dc28ebf4d4938873d2c0c3dba36f003a987a9b62",
+        "dst_sha256": "a2999e8b0d0dca032331339e16d1fae8fb4582f30d33a14d7e13759d371b3f83"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_02",
+        "src_sha256": "287b0e04bede113a88634e7e668d1a0023f506ee031f171308761a5194bc2bd1",
+        "dst_sha256": "a42a5737373d2493b29d1f951c243297cd92ebb49c75b12b9422bd214ecb9a7a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_03",
+        "src_sha256": "4e576daaec5a2d157b13b7a3380f8d4f02499e580f9fc14785948721da1904ee",
+        "dst_sha256": "ccff04151e32b0766e76f87e3dc305ec91b78493bfc77cff01435fdddc5b30f1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "005",
+        "src_sha256": "281e085c83e4d03c2639f7195a903e180653718725ff7871b6a222c25cd1df50",
+        "dst_sha256": "1e56de0b11d4e9ad6b548266302f4de872a7adeedaaa61401cce86186c824e97"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:004_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Tom Nook (rco)",
+    "situation": "Orientation 2 Rco - Lựa chọn phản hồi của người chơi khi Tom Nook hỏi về tiến độ dựng lều.",
+    "context_evidence": "Lựa chọn của người chơi: On it! -> Tôi đi ngay đây!.",
+    "notes": "Lựa chọn của người chơi: On it! -> Tôi đi ngay đây!.",
+    "src_sha256": "4e576daaec5a2d157b13b7a3380f8d4f02499e580f9fc14785948721da1904ee",
+    "dst_sha256": "ccff04151e32b0766e76f87e3dc305ec91b78493bfc77cff01435fdddc5b30f1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "003_b",
+        "src_sha256": "fea295d0a0c941e83ee9d1c1dc28ebf4d4938873d2c0c3dba36f003a987a9b62",
+        "dst_sha256": "a2999e8b0d0dca032331339e16d1fae8fb4582f30d33a14d7e13759d371b3f83"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_01",
+        "src_sha256": "b1053b8dffc24890a50954637b677e23812bca5c58e8988f0ffee1ce42744955",
+        "dst_sha256": "48173a664ee19335f09d9602f74f1f6c12e574e2c98507c33d0bd15140cfc47a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_02",
+        "src_sha256": "287b0e04bede113a88634e7e668d1a0023f506ee031f171308761a5194bc2bd1",
+        "dst_sha256": "a42a5737373d2493b29d1f951c243297cd92ebb49c75b12b9422bd214ecb9a7a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "005",
+        "src_sha256": "281e085c83e4d03c2639f7195a903e180653718725ff7871b6a222c25cd1df50",
+        "dst_sha256": "1e56de0b11d4e9ad6b548266302f4de872a7adeedaaa61401cce86186c824e97"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006",
+        "src_sha256": "0e20574eeeafb8d10f08219c64aeea92f7fd6ada880cab21ac6b8c59b222e6be",
+        "dst_sha256": "1ec18be1cade59520967ab8fcf8b30dd7e78a5bc36c631fb19a993495f25380e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_a",
+        "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+        "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:005": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Dịch tự nhiên, nhã nhặn đúng chất Tom Nook.",
+    "notes": "Dịch tự nhiên, nhã nhặn đúng chất Tom Nook.",
+    "src_sha256": "281e085c83e4d03c2639f7195a903e180653718725ff7871b6a222c25cd1df50",
+    "dst_sha256": "1e56de0b11d4e9ad6b548266302f4de872a7adeedaaa61401cce86186c824e97",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_01",
+        "src_sha256": "b1053b8dffc24890a50954637b677e23812bca5c58e8988f0ffee1ce42744955",
+        "dst_sha256": "48173a664ee19335f09d9602f74f1f6c12e574e2c98507c33d0bd15140cfc47a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_02",
+        "src_sha256": "287b0e04bede113a88634e7e668d1a0023f506ee031f171308761a5194bc2bd1",
+        "dst_sha256": "a42a5737373d2493b29d1f951c243297cd92ebb49c75b12b9422bd214ecb9a7a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_03",
+        "src_sha256": "4e576daaec5a2d157b13b7a3380f8d4f02499e580f9fc14785948721da1904ee",
+        "dst_sha256": "ccff04151e32b0766e76f87e3dc305ec91b78493bfc77cff01435fdddc5b30f1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006",
+        "src_sha256": "0e20574eeeafb8d10f08219c64aeea92f7fd6ada880cab21ac6b8c59b222e6be",
+        "dst_sha256": "1ec18be1cade59520967ab8fcf8b30dd7e78a5bc36c631fb19a993495f25380e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_a",
+        "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+        "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_b",
+        "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+        "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:006": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Sửa câu thoại tự nhiên, rành mạch.",
+    "notes": "Sửa câu thoại tự nhiên, rành mạch.",
+    "src_sha256": "0e20574eeeafb8d10f08219c64aeea92f7fd6ada880cab21ac6b8c59b222e6be",
+    "dst_sha256": "1ec18be1cade59520967ab8fcf8b30dd7e78a5bc36c631fb19a993495f25380e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_02",
+        "src_sha256": "287b0e04bede113a88634e7e668d1a0023f506ee031f171308761a5194bc2bd1",
+        "dst_sha256": "a42a5737373d2493b29d1f951c243297cd92ebb49c75b12b9422bd214ecb9a7a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_03",
+        "src_sha256": "4e576daaec5a2d157b13b7a3380f8d4f02499e580f9fc14785948721da1904ee",
+        "dst_sha256": "ccff04151e32b0766e76f87e3dc305ec91b78493bfc77cff01435fdddc5b30f1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "005",
+        "src_sha256": "281e085c83e4d03c2639f7195a903e180653718725ff7871b6a222c25cd1df50",
+        "dst_sha256": "1e56de0b11d4e9ad6b548266302f4de872a7adeedaaa61401cce86186c824e97"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_a",
+        "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+        "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_b",
+        "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+        "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "011",
+        "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+        "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:006_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Tom Nook (rco)",
+    "situation": "Orientation 2 Rco - Lựa chọn phản hồi của người chơi khi Tom Nook hỏi về tiến độ dựng lều.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+    "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "004_03",
+        "src_sha256": "4e576daaec5a2d157b13b7a3380f8d4f02499e580f9fc14785948721da1904ee",
+        "dst_sha256": "ccff04151e32b0766e76f87e3dc305ec91b78493bfc77cff01435fdddc5b30f1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "005",
+        "src_sha256": "281e085c83e4d03c2639f7195a903e180653718725ff7871b6a222c25cd1df50",
+        "dst_sha256": "1e56de0b11d4e9ad6b548266302f4de872a7adeedaaa61401cce86186c824e97"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006",
+        "src_sha256": "0e20574eeeafb8d10f08219c64aeea92f7fd6ada880cab21ac6b8c59b222e6be",
+        "dst_sha256": "1ec18be1cade59520967ab8fcf8b30dd7e78a5bc36c631fb19a993495f25380e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_b",
+        "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+        "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "011",
+        "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+        "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "012",
+        "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+        "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:006_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Tom Nook (rco)",
+    "situation": "Orientation 2 Rco - Lựa chọn phản hồi của người chơi khi Tom Nook hỏi về tiến độ dựng lều.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+    "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "005",
+        "src_sha256": "281e085c83e4d03c2639f7195a903e180653718725ff7871b6a222c25cd1df50",
+        "dst_sha256": "1e56de0b11d4e9ad6b548266302f4de872a7adeedaaa61401cce86186c824e97"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006",
+        "src_sha256": "0e20574eeeafb8d10f08219c64aeea92f7fd6ada880cab21ac6b8c59b222e6be",
+        "dst_sha256": "1ec18be1cade59520967ab8fcf8b30dd7e78a5bc36c631fb19a993495f25380e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_a",
+        "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+        "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "011",
+        "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+        "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "012",
+        "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+        "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "013",
+        "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+        "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:011": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Sửa giọng điệu Tom Nook ấm áp, tự nhiên.",
+    "notes": "Sửa giọng điệu Tom Nook ấm áp, tự nhiên.",
+    "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+    "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006",
+        "src_sha256": "0e20574eeeafb8d10f08219c64aeea92f7fd6ada880cab21ac6b8c59b222e6be",
+        "dst_sha256": "1ec18be1cade59520967ab8fcf8b30dd7e78a5bc36c631fb19a993495f25380e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_a",
+        "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+        "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_b",
+        "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+        "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "012",
+        "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+        "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "013",
+        "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+        "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "014",
+        "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+        "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:012": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Chuẩn hóa câu cửa miệng Tom Nook Yes, yes! thành Vâng, vâng!.",
+    "notes": "Chuẩn hóa câu cửa miệng Tom Nook Yes, yes! thành Vâng, vâng!.",
+    "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+    "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_a",
+        "src_sha256": "c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e",
+        "dst_sha256": "590a1e0bb4af37b1834b2201fd0e46efd6d323156365ebf8549007bf704d4016"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_b",
+        "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+        "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "011",
+        "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+        "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "013",
+        "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+        "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "014",
+        "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+        "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "015",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:013": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+    "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "006_b",
+        "src_sha256": "2e8d97e60a0a80f2e00ea910ba261395c4ac58c9b5b9934b5f168966c7157357",
+        "dst_sha256": "2cf7fe58263d4a2ee7166033549f95efafd739747810541a5475ecc6f3b779d1"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "011",
+        "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+        "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "012",
+        "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+        "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "014",
+        "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+        "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "015",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "016",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:014": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+    "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "011",
+        "src_sha256": "759a9040dc6a4f567ee1ea6762ff97f446a72f4cab2724cbf693287f5a2ffef8",
+        "dst_sha256": "edcaad1441f7f5c075a2f29cf3eea08649aa181558a8261fd6168d827279e904"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "012",
+        "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+        "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "013",
+        "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+        "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "015",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "016",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "017",
+        "src_sha256": "88b36e2dfe7d82014a838f7c0d5fcd287400fa6ec9592ae64ebbc46245e57bf8",
+        "dst_sha256": "ac14f44d759824bb912a887d06b3e93fe3a4aaba86e332e029d7afe251e23c46"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:015": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+    "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "012",
+        "src_sha256": "9980bea1005e94dc8c500f180a3d1147ef06cf0428fd9503958e732c381ea7bc",
+        "dst_sha256": "15ea7f7232d176800b2f56de8287db01f6e3ff95dbd61ea137924a6bd69a35e9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "013",
+        "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+        "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "014",
+        "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+        "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "016",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "017",
+        "src_sha256": "88b36e2dfe7d82014a838f7c0d5fcd287400fa6ec9592ae64ebbc46245e57bf8",
+        "dst_sha256": "ac14f44d759824bb912a887d06b3e93fe3a4aaba86e332e029d7afe251e23c46"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "018",
+        "src_sha256": "692297ae0b3856618f2ac30e49c06653bb9c25b03ac4ca7278e3bfb750dd7bd6",
+        "dst_sha256": "b4bc11221922cb2a5b66b6a8faf76ba84505ff0bb6a30133a177e06cfaea76b5"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:016": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Sửa câu dịch máy thô (\"Bằng mọi cách\"), chuẩn hóa tiếng cười Oho! -> Ô hô!.",
+    "notes": "Sửa câu dịch máy thô (\"Bằng mọi cách\"), chuẩn hóa tiếng cười Oho! -> Ô hô!.",
+    "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+    "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "013",
+        "src_sha256": "9a88df149ade2a3cb63aad0ce0ed3beea5c430e5d58309657fb3aee6d40ecd6c",
+        "dst_sha256": "8fb3b38802604f70824b218ca8f233049942baedb4ece3667727c6bc72fa1409"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "014",
+        "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+        "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "015",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "017",
+        "src_sha256": "88b36e2dfe7d82014a838f7c0d5fcd287400fa6ec9592ae64ebbc46245e57bf8",
+        "dst_sha256": "ac14f44d759824bb912a887d06b3e93fe3a4aaba86e332e029d7afe251e23c46"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "018",
+        "src_sha256": "692297ae0b3856618f2ac30e49c06653bb9c25b03ac4ca7278e3bfb750dd7bd6",
+        "dst_sha256": "b4bc11221922cb2a5b66b6a8faf76ba84505ff0bb6a30133a177e06cfaea76b5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "019",
+        "src_sha256": "5b5a40dd9282ffd1d554fd3b7fb61903df4ba6016a0585aa37340ea58ad27c1e",
+        "dst_sha256": "4b62eebf446011d3e9241cbc80fdf7f2e11cbdb66e7740d5f39fd198d01719cb"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:017": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "88b36e2dfe7d82014a838f7c0d5fcd287400fa6ec9592ae64ebbc46245e57bf8",
+    "dst_sha256": "ac14f44d759824bb912a887d06b3e93fe3a4aaba86e332e029d7afe251e23c46",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "014",
+        "src_sha256": "bfc4de6005f645eace1bcd2027c9fc240a88c3345e30cbd7c97ac26cf740c36b",
+        "dst_sha256": "52978dc7ab89074a7d95e0d0d08883fc57bbf6449afbb8db4526a5fd45c475c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "015",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "016",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "018",
+        "src_sha256": "692297ae0b3856618f2ac30e49c06653bb9c25b03ac4ca7278e3bfb750dd7bd6",
+        "dst_sha256": "b4bc11221922cb2a5b66b6a8faf76ba84505ff0bb6a30133a177e06cfaea76b5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "019",
+        "src_sha256": "5b5a40dd9282ffd1d554fd3b7fb61903df4ba6016a0585aa37340ea58ad27c1e",
+        "dst_sha256": "4b62eebf446011d3e9241cbc80fdf7f2e11cbdb66e7740d5f39fd198d01719cb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "101",
+        "src_sha256": "44c0b20998350ae6f4a08dce6c64aef1bc861b733dd88f99447bc248cc0845c8",
+        "dst_sha256": "05cb67b84290b3f784b1605c0318837d120fd5fc9a2ac248e3d360818e48523d"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:018": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "692297ae0b3856618f2ac30e49c06653bb9c25b03ac4ca7278e3bfb750dd7bd6",
+    "dst_sha256": "b4bc11221922cb2a5b66b6a8faf76ba84505ff0bb6a30133a177e06cfaea76b5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "015",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "2de5d8e87fd147ab70ee653ca75444153e39dd024c55ea6fc4fde2b961b3a751"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "016",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "017",
+        "src_sha256": "88b36e2dfe7d82014a838f7c0d5fcd287400fa6ec9592ae64ebbc46245e57bf8",
+        "dst_sha256": "ac14f44d759824bb912a887d06b3e93fe3a4aaba86e332e029d7afe251e23c46"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "019",
+        "src_sha256": "5b5a40dd9282ffd1d554fd3b7fb61903df4ba6016a0585aa37340ea58ad27c1e",
+        "dst_sha256": "4b62eebf446011d3e9241cbc80fdf7f2e11cbdb66e7740d5f39fd198d01719cb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "1001",
+        "src_sha256": "6d69d5cac44a26c7e89fcc326cfb744fbb5f21c369ffc55a5757a545cbf2b60e",
+        "dst_sha256": "428219f20ece39102f8de43fc46bce8cfa089a6a8b77bfcb3dc8810bfa20c240"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "101",
+        "src_sha256": "44c0b20998350ae6f4a08dce6c64aef1bc861b733dd88f99447bc248cc0845c8",
+        "dst_sha256": "05cb67b84290b3f784b1605c0318837d120fd5fc9a2ac248e3d360818e48523d"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:019": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Tom Nook và bảo toàn thẻ.",
+    "src_sha256": "5b5a40dd9282ffd1d554fd3b7fb61903df4ba6016a0585aa37340ea58ad27c1e",
+    "dst_sha256": "4b62eebf446011d3e9241cbc80fdf7f2e11cbdb66e7740d5f39fd198d01719cb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "016",
+        "src_sha256": "bdf07e1b12a06d0a57502fba8c4f17a352a18070a758f87b419b77510c2821c4",
+        "dst_sha256": "7d4a4b781b76cfe9458098d9ccd6d212c28199bc962d32ef1bce973387ab0df3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "017",
+        "src_sha256": "88b36e2dfe7d82014a838f7c0d5fcd287400fa6ec9592ae64ebbc46245e57bf8",
+        "dst_sha256": "ac14f44d759824bb912a887d06b3e93fe3a4aaba86e332e029d7afe251e23c46"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "018",
+        "src_sha256": "692297ae0b3856618f2ac30e49c06653bb9c25b03ac4ca7278e3bfb750dd7bd6",
+        "dst_sha256": "b4bc11221922cb2a5b66b6a8faf76ba84505ff0bb6a30133a177e06cfaea76b5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "1001",
+        "src_sha256": "6d69d5cac44a26c7e89fcc326cfb744fbb5f21c369ffc55a5757a545cbf2b60e",
+        "dst_sha256": "428219f20ece39102f8de43fc46bce8cfa089a6a8b77bfcb3dc8810bfa20c240"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "1002",
+        "src_sha256": "d336375d8378a76693af457ac9e21b55ca0a68160465519b1c6f731edf0e422a",
+        "dst_sha256": "6b79c6b9da26c67b9b20132bd1727b25d4fb9c4a5b68bc6eb0dda0ac1b6c5611"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "101",
+        "src_sha256": "44c0b20998350ae6f4a08dce6c64aef1bc861b733dd88f99447bc248cc0845c8",
+        "dst_sha256": "05cb67b84290b3f784b1605c0318837d120fd5fc9a2ac248e3d360818e48523d"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:1001": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Người chơi (Tên)",
+    "situation": "Orientation 2 Rco - Tom Nook kiểm tra tiến độ dựng lều và nhờ người chơi đi hỗ trợ hai cư dân còn lại.",
+    "context_evidence": "Hoàn thiện câu bị cắt cụt ở cuối, chuẩn hóa thuật ngữ Gói Nghỉ Dưỡng Đảo Hoang.",
+    "notes": "Hoàn thiện câu bị cắt cụt ở cuối, chuẩn hóa thuật ngữ Gói Nghỉ Dưỡng Đảo Hoang.",
+    "src_sha256": "6d69d5cac44a26c7e89fcc326cfb744fbb5f21c369ffc55a5757a545cbf2b60e",
+    "dst_sha256": "428219f20ece39102f8de43fc46bce8cfa089a6a8b77bfcb3dc8810bfa20c240",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "018",
+        "src_sha256": "692297ae0b3856618f2ac30e49c06653bb9c25b03ac4ca7278e3bfb750dd7bd6",
+        "dst_sha256": "b4bc11221922cb2a5b66b6a8faf76ba84505ff0bb6a30133a177e06cfaea76b5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "019",
+        "src_sha256": "5b5a40dd9282ffd1d554fd3b7fb61903df4ba6016a0585aa37340ea58ad27c1e",
+        "dst_sha256": "4b62eebf446011d3e9241cbc80fdf7f2e11cbdb66e7740d5f39fd198d01719cb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "1002",
+        "src_sha256": "d336375d8378a76693af457ac9e21b55ca0a68160465519b1c6f731edf0e422a",
+        "dst_sha256": "6b79c6b9da26c67b9b20132bd1727b25d4fb9c4a5b68bc6eb0dda0ac1b6c5611"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+        "label": "101",
+        "src_sha256": "44c0b20998350ae6f4a08dce6c64aef1bc861b733dd88f99447bc248cc0845c8",
+        "dst_sha256": "05cb67b84290b3f784b1605c0318837d120fd5fc9a2ac248e3d360818e48523d"
+      }
+    ]
   }
 }
