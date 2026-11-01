@@ -159758,5 +159758,2483 @@
         "dst_sha256": "4813666e6ae24e8eca83378c42178926dab11088fb5967d9a4415fb3cc3374a6"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:000": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001",
+        "src_sha256": "90a7f9e65d89d8fe4ef43dedb9027ab1cac125273141f805ce1d78435169b0d4",
+        "dst_sha256": "86c15d083a47aee02553913571fa2735ab07e69f325650bb5c011a6f62660afc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_a",
+        "src_sha256": "a033c2dbcbcd4825ccf20ddc507749a831a34c975864945398a2dbacb3ce1ddf",
+        "dst_sha256": "68cdba1dc8e4204c96392ab4f6f4824a728b3495292305c656bf904d162bee89"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_b",
+        "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+        "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "90a7f9e65d89d8fe4ef43dedb9027ab1cac125273141f805ce1d78435169b0d4",
+    "dst_sha256": "86c15d083a47aee02553913571fa2735ab07e69f325650bb5c011a6f62660afc",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "000",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_a",
+        "src_sha256": "a033c2dbcbcd4825ccf20ddc507749a831a34c975864945398a2dbacb3ce1ddf",
+        "dst_sha256": "68cdba1dc8e4204c96392ab4f6f4824a728b3495292305c656bf904d162bee89"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_b",
+        "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+        "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_01",
+        "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+        "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:001_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player phone response option",
+    "context_evidence": "Branch choice over phone",
+    "notes": "",
+    "src_sha256": "a033c2dbcbcd4825ccf20ddc507749a831a34c975864945398a2dbacb3ce1ddf",
+    "dst_sha256": "68cdba1dc8e4204c96392ab4f6f4824a728b3495292305c656bf904d162bee89",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "000",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001",
+        "src_sha256": "90a7f9e65d89d8fe4ef43dedb9027ab1cac125273141f805ce1d78435169b0d4",
+        "dst_sha256": "86c15d083a47aee02553913571fa2735ab07e69f325650bb5c011a6f62660afc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_b",
+        "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+        "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_01",
+        "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+        "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02",
+        "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+        "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:001_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player phone response option",
+    "context_evidence": "Branch choice over phone",
+    "notes": "",
+    "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+    "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "000",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001",
+        "src_sha256": "90a7f9e65d89d8fe4ef43dedb9027ab1cac125273141f805ce1d78435169b0d4",
+        "dst_sha256": "86c15d083a47aee02553913571fa2735ab07e69f325650bb5c011a6f62660afc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_a",
+        "src_sha256": "a033c2dbcbcd4825ccf20ddc507749a831a34c975864945398a2dbacb3ce1ddf",
+        "dst_sha256": "68cdba1dc8e4204c96392ab4f6f4824a728b3495292305c656bf904d162bee89"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_01",
+        "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+        "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02",
+        "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+        "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02_01",
+        "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+        "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:002_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+    "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001",
+        "src_sha256": "90a7f9e65d89d8fe4ef43dedb9027ab1cac125273141f805ce1d78435169b0d4",
+        "dst_sha256": "86c15d083a47aee02553913571fa2735ab07e69f325650bb5c011a6f62660afc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_a",
+        "src_sha256": "a033c2dbcbcd4825ccf20ddc507749a831a34c975864945398a2dbacb3ce1ddf",
+        "dst_sha256": "68cdba1dc8e4204c96392ab4f6f4824a728b3495292305c656bf904d162bee89"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_b",
+        "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+        "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02",
+        "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+        "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02_01",
+        "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+        "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_03",
+        "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+        "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:002_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+    "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_a",
+        "src_sha256": "a033c2dbcbcd4825ccf20ddc507749a831a34c975864945398a2dbacb3ce1ddf",
+        "dst_sha256": "68cdba1dc8e4204c96392ab4f6f4824a728b3495292305c656bf904d162bee89"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_b",
+        "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+        "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_01",
+        "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+        "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02_01",
+        "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+        "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_03",
+        "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+        "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_01",
+        "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+        "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:002_02_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+    "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "001_b",
+        "src_sha256": "4bf88facb1b4ac545fb289c4f83d73bcfc1a01f7fedc175d6bf372e17fac71aa",
+        "dst_sha256": "8005d5358ed2b7cf492f09c31bc36c61be7a538f66a30a07199be22ff6503c1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_01",
+        "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+        "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02",
+        "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+        "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_03",
+        "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+        "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_01",
+        "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+        "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_02",
+        "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+        "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:002_03": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+    "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_01",
+        "src_sha256": "74aa8c9d7f217685d5ebf038fb2d093c941ee0c2aa983831d12d2616463dbe20",
+        "dst_sha256": "56a48ec3bd8ed00eb474a880d7917ccbe050343f2b0dc1f32ccd34cafb621a03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02",
+        "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+        "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02_01",
+        "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+        "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_01",
+        "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+        "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_02",
+        "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+        "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "101",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:003_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+    "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02",
+        "src_sha256": "6dfae66b46a73a12f9683c1b2dd202b748204cbfe5423723f347743ee6a63c79",
+        "dst_sha256": "d76971034c84ba9abd2a5ad57a2845c007ff2610cf76e7f1238b857f0bd071c0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02_01",
+        "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+        "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_03",
+        "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+        "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_02",
+        "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+        "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "101",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "102",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:003_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+    "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_02_01",
+        "src_sha256": "0d92cf2a79cfa71e30782bae008c77df6a912f15c10ff57ca861ee7465f6f94a",
+        "dst_sha256": "3242792badf2d707a56c9dcaeca51b4bf3ecd2929cf389174d440b5851f799b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_03",
+        "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+        "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_01",
+        "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+        "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "101",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "102",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:101": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "002_03",
+        "src_sha256": "526e245abc73583e2d83f4d8ba83ec289285b4a91a7361c8bd8b3c26072aad0b",
+        "dst_sha256": "2d65cdd61b3771a09f3aea4ab31cefbf19640d176ec93f10513ee634e1190d1b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_01",
+        "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+        "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_02",
+        "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+        "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "102",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103_01",
+        "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+        "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:102": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+    "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_01",
+        "src_sha256": "c77ca4918aaa735ed858d02f1298d6493481174f2c35246675108933a7909157",
+        "dst_sha256": "a229ba09a971fbcda587ef846c4010522f872b08e370ed48a0449e260ff8d78d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_02",
+        "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+        "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "101",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103_01",
+        "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+        "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "104",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:103": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+    "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "003_02",
+        "src_sha256": "4cd0f435ce346cdf2de1e22baa8d15099fdfe42b896922c7792967b63167569e",
+        "dst_sha256": "5495265ec3b0ec3508f35c893f4b86282c85bc81069f7af26a7a4c64f1922583"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "101",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "102",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103_01",
+        "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+        "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "104",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "105",
+        "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+        "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:103_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+    "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "101",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "102",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "104",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "105",
+        "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+        "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "106",
+        "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+        "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:104": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+    "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "102",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "c15e4b48a0067c3db37407cfa693893cbf543929e2d498e0565ce4a91ef16fe0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103_01",
+        "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+        "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "105",
+        "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+        "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "106",
+        "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+        "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "107",
+        "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+        "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:105": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+    "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "8da2a69e7e8491e1d8bcdcec730426c4b36bd85e661485ebdd9b321b044706fc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103_01",
+        "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+        "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "104",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "106",
+        "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+        "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "107",
+        "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+        "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "151",
+        "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+        "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:106": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+    "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "103_01",
+        "src_sha256": "1215f8d5a523c4ecb1e735a06e78d153e691098926a0a28721af0ea2904fedf2",
+        "dst_sha256": "268d25bb0a5d7d6d4507efaf320bde458af9e45f541cbabab3407ea83007bc82"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "104",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "105",
+        "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+        "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "107",
+        "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+        "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "151",
+        "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+        "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "152",
+        "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+        "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:107": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+    "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "104",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "105",
+        "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+        "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "106",
+        "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+        "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "151",
+        "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+        "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "152",
+        "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+        "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "153",
+        "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+        "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:151": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+    "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "105",
+        "src_sha256": "f2ac17904327f66d0dc8b52d3e1d68d00de55a9c72908ce6d892c208e23cfc0f",
+        "dst_sha256": "aac8c8c2853d5b357e596a3a3e7871dc9c0647eb4394033cd50f4dff1d89afb1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "106",
+        "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+        "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "107",
+        "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+        "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "152",
+        "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+        "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "153",
+        "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+        "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "201",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:152": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (written notification)",
+    "listener": "Player",
+    "situation": "Notification message explaining Call Resident app",
+    "context_evidence": "In-game text message / memo from Tom Nook",
+    "notes": "",
+    "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+    "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "106",
+        "src_sha256": "9daf3404d2279cf8761ab04f41821075d8c1a1fec30b46e01929a0241aac7246",
+        "dst_sha256": "8004850427a8dd1ac296c6f81202d72ba111d9d35ec4adecc9f997ab912f41e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "107",
+        "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+        "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "151",
+        "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+        "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "153",
+        "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+        "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "201",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "202",
+        "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+        "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:153": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+    "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "107",
+        "src_sha256": "5752d7ee8ea54cc6cfe1e35c6539e9583358da0999db088c6675ac738ba55a50",
+        "dst_sha256": "dc9fd20a19ef5459cf796a3d63fd2d7d4adfde1578745cfa3cc4d7cfa8387bb6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "151",
+        "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+        "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "152",
+        "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+        "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "201",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "202",
+        "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+        "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203",
+        "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+        "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:201": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "151",
+        "src_sha256": "c4fa4d49dc092d03cb97edb1809d30b002d7de77c80f23908d2aaa0bccaef4c5",
+        "dst_sha256": "2d9987fe738fddc44524f3634532cce3e3796e3df7d0efb2f6d811ccc8e8d246"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "152",
+        "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+        "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "153",
+        "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+        "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "202",
+        "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+        "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203",
+        "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+        "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_a",
+        "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+        "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:202": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+    "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "152",
+        "src_sha256": "02fb7df49b81d6daa3d3f8aac5cadcb55edfd8e2c9e7c559e414b89ae0bb889e",
+        "dst_sha256": "ec22469dfba837030d135c8fde86acadf01fa8a3078524cb21f48b251b4ae8c5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "153",
+        "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+        "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "201",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203",
+        "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+        "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_a",
+        "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+        "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_b",
+        "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+        "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:203": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+    "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "153",
+        "src_sha256": "7a3dbb40605484e445822209631fd04a99614b8f826e6fd9b0f6b9bbc2109b6f",
+        "dst_sha256": "6e607ced2921a57454796561465d3645548afff0279ffbfcb37258c3f7d9b43b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "201",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "202",
+        "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+        "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_a",
+        "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+        "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_b",
+        "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+        "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "204",
+        "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+        "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:203_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player phone response option",
+    "context_evidence": "Branch choice over phone",
+    "notes": "",
+    "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+    "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "201",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "202",
+        "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+        "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203",
+        "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+        "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_b",
+        "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+        "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "204",
+        "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+        "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "205",
+        "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+        "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:203_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player phone response option",
+    "context_evidence": "Branch choice over phone",
+    "notes": "",
+    "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+    "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "202",
+        "src_sha256": "2250356842022a74544e7706644f2ceb77c41e0bb31786df83b6446cf5011958",
+        "dst_sha256": "ca92d674bf597a70c419733ef882d5bcc8f5b120fa629148d5c8a59e91ddd2e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203",
+        "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+        "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_a",
+        "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+        "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "204",
+        "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+        "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "205",
+        "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+        "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "206",
+        "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+        "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:204": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+    "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203",
+        "src_sha256": "4f934666a5f8f6351d38df1536dd3e0144c0e8cce65502954f7f1dc74557490d",
+        "dst_sha256": "116599a413e1f885d3c3e41d683239797680a40b22780c3529badeaf875bdd05"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_a",
+        "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+        "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_b",
+        "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+        "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "205",
+        "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+        "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "206",
+        "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+        "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "207",
+        "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+        "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:205": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+    "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_a",
+        "src_sha256": "bc60af01bc6b2db7968e26e0ad7d4ad55620035e4693d006ba0950dbff21ee9a",
+        "dst_sha256": "7259208b440f0562fcd9bb848ac75960b3465d469d9b51c53125809e1a5f8453"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_b",
+        "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+        "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "204",
+        "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+        "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "206",
+        "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+        "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "207",
+        "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+        "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "301",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:206": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+    "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "203_b",
+        "src_sha256": "10481513cf49c658def8b72ece4b638ea09dcfc810d283bfd92ef10ab3ed9349",
+        "dst_sha256": "014c1a213bd65153326967a7eb35bf8d1492875e0932a4d1d42c501d90b602bd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "204",
+        "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+        "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "205",
+        "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+        "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "207",
+        "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+        "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "301",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "302",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:207": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+    "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "204",
+        "src_sha256": "21cdd71a8b30cd324477148119a623aa467c808ba8d9ed21eb74d719c45e385f",
+        "dst_sha256": "3056dc06461ebcb4d16714bd8439840343e72d5990e0d43edce2f50aecdafc03"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "205",
+        "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+        "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "206",
+        "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+        "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "301",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "302",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "303",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:301": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "205",
+        "src_sha256": "09f68390997447409f89a869486f73420af329d12c2392839f49e97cda3f1cd0",
+        "dst_sha256": "1db1b770f086a412766b900c0fc50cb2f47a1d8ad550361a026e3d1a62f32363"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "206",
+        "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+        "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "207",
+        "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+        "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "302",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "303",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "304",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:302": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+    "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "206",
+        "src_sha256": "60f120d15726e3b240f8f0a4d3de987e4095abc9b1e56204eb8c09761a124697",
+        "dst_sha256": "38aabebdbe3bf1bfb9a48f1a04a9a3a16afc2db700c44f9c3ac887163db3475d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "207",
+        "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+        "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "301",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "303",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "304",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "305",
+        "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+        "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:303": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+    "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "207",
+        "src_sha256": "8aaef113d4ae656593ebfd5efca3a3f240776f76619420c1d25fa34224f88280",
+        "dst_sha256": "0a319691c91e43a5dbbb66b1a4b69066aea0baf1e2dd7753b0f629d8578bc50a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "301",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "302",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "304",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "305",
+        "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+        "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "306",
+        "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+        "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:304": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+    "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "301",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "302",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "303",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "305",
+        "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+        "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "306",
+        "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+        "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "401",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:305": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+    "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "302",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "303",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "304",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "306",
+        "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+        "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "401",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:306": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+    "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "303",
+        "src_sha256": "5bc3b97a3be068f5224907efd3e0110e5aca00d8f74d5b40c857297915092ed9",
+        "dst_sha256": "d3127293e35369bf40e418f74d89b62b2d373ff3008b56baad7bca7820c7c66b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "304",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "305",
+        "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+        "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "401",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402_01",
+        "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+        "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:401": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "304",
+        "src_sha256": "15afb6c16c6ca538b6c81bcf7f8fc19ba1eb2f81942b28be11a481e961b55fa0",
+        "dst_sha256": "ae54ad4f5a51068596f2da718a5a643d4769b484aeffe964bc0e3c1dbb664cf1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "305",
+        "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+        "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "306",
+        "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+        "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402_01",
+        "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+        "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "403",
+        "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+        "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:402": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+    "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "305",
+        "src_sha256": "a88f256726a60188e257abae54f86a1c74118d48f448ce1a37a670ab14c114ba",
+        "dst_sha256": "122fc77a309adb987584112796df23be0f0484358678481e96eb00931ae0922f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "306",
+        "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+        "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "401",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402_01",
+        "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+        "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "403",
+        "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+        "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "501",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:402_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+    "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "306",
+        "src_sha256": "cde8977032d806afa2fde456062af13b654f4ff16d0142fd3a3b13e3be777246",
+        "dst_sha256": "5529cd39ce6802f98e17d46cec88bb01db05bb07e6fac835c826f9314022ac95"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "401",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "403",
+        "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+        "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "501",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "502",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:403": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+    "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "401",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402_01",
+        "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+        "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "501",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "502",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "503",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:501": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402_01",
+        "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+        "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "403",
+        "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+        "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "502",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "503",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "504",
+        "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+        "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:502": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+    "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "402_01",
+        "src_sha256": "f340bf52a5a1682e831f7b4620f1c91474cdfa76baa665df1f8eb14f612abcd0",
+        "dst_sha256": "da046a507fdbcbdb6058094e3e689e1f9e2c50084383ec2c8c9db29cd64de472"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "403",
+        "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+        "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "501",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "503",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "504",
+        "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+        "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "505",
+        "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+        "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:503": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+    "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "403",
+        "src_sha256": "890c2c1069d8b5105fee11e940b3926e2e1795f1c64e8b88418126856ad7261c",
+        "dst_sha256": "d1949cabeb48e1bd106137408187a29e8e63d31d686313cf7c0317c22d97eff2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "501",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "502",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "504",
+        "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+        "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "505",
+        "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+        "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "601",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:504": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+    "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "501",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "502",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "503",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "505",
+        "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+        "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "601",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "602",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:505": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+    "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "502",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "503",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "504",
+        "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+        "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "601",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "602",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "603",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:601": {
+    "reviewer": "antigravity",
+    "speaker": "Player (internal thought)",
+    "listener": "Self",
+    "situation": "Phone ringing / player checking app notification",
+    "context_evidence": "Player phone monologue",
+    "notes": "",
+    "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+    "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "503",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "a4e0627aecc3e5b28e39da13bf826fcf8aa60d87b73e6737cbc112d63850d512"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "504",
+        "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+        "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "505",
+        "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+        "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "602",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "603",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "604",
+        "src_sha256": "8d560d2b661e42f6cbb4003dc3127bd4ae5313af97e50b6a13f0f1decefd1fb1",
+        "dst_sha256": "4a6a1356eebeb446bd14793765760e57b1e3ef54125a916fe054b140394ee9ac"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:602": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+    "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "504",
+        "src_sha256": "0759a9eee91892e787fe2f5e35d14f184c1aa046d94b2b28e6d658f34c3eaeb0",
+        "dst_sha256": "09f42b4cbf970e1e811e6880c31fe9c4f3d2fcd953afca2443810744a32b8b43"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "505",
+        "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+        "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "601",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "603",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "604",
+        "src_sha256": "8d560d2b661e42f6cbb4003dc3127bd4ae5313af97e50b6a13f0f1decefd1fb1",
+        "dst_sha256": "4a6a1356eebeb446bd14793765760e57b1e3ef54125a916fe054b140394ee9ac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605",
+        "src_sha256": "b19f915dbf6e801455da062c1083b44e175ebd9df6ffc82c790089358b5e7839",
+        "dst_sha256": "53d5d4f980c86c229f22eec5aae9355a53ae375b858166926069b72b658fc4eb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:603": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+    "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "505",
+        "src_sha256": "fe830b92c67e18a7abadf216881430a573830551c95efea6ebbb015e4a8b9676",
+        "dst_sha256": "be00c6527113b3322b7731cf1b727104d6e46a1e58db825f84c4f9d16fc44635"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "601",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "602",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "604",
+        "src_sha256": "8d560d2b661e42f6cbb4003dc3127bd4ae5313af97e50b6a13f0f1decefd1fb1",
+        "dst_sha256": "4a6a1356eebeb446bd14793765760e57b1e3ef54125a916fe054b140394ee9ac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605",
+        "src_sha256": "b19f915dbf6e801455da062c1083b44e175ebd9df6ffc82c790089358b5e7839",
+        "dst_sha256": "53d5d4f980c86c229f22eec5aae9355a53ae375b858166926069b72b658fc4eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605_01",
+        "src_sha256": "b21c2b40228ca1b7421299fac006eda09ed4bdca831b8d5b6b407693bade786a",
+        "dst_sha256": "7610cd4b425d734859d396363701a8b946e2efc87296b28958225ef9d020ff1c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:604": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "8d560d2b661e42f6cbb4003dc3127bd4ae5313af97e50b6a13f0f1decefd1fb1",
+    "dst_sha256": "4a6a1356eebeb446bd14793765760e57b1e3ef54125a916fe054b140394ee9ac",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "601",
+        "src_sha256": "a51dc0f9acf9faf85ff30c892f70e8ed61a255bde0a4b29d63ed13d2dfbf0917",
+        "dst_sha256": "d14fbb510a73397ae7529a3c4d336c5f58fd2fca2e1e2e0ec424f1e1e3ee7d32"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "602",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "603",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605",
+        "src_sha256": "b19f915dbf6e801455da062c1083b44e175ebd9df6ffc82c790089358b5e7839",
+        "dst_sha256": "53d5d4f980c86c229f22eec5aae9355a53ae375b858166926069b72b658fc4eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605_01",
+        "src_sha256": "b21c2b40228ca1b7421299fac006eda09ed4bdca831b8d5b6b407693bade786a",
+        "dst_sha256": "7610cd4b425d734859d396363701a8b946e2efc87296b28958225ef9d020ff1c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:605": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "b19f915dbf6e801455da062c1083b44e175ebd9df6ffc82c790089358b5e7839",
+    "dst_sha256": "53d5d4f980c86c229f22eec5aae9355a53ae375b858166926069b72b658fc4eb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "602",
+        "src_sha256": "e64e60c39cc4d4a9bba8b803943a27049c125a8722eca8ba972426fa9021699b",
+        "dst_sha256": "2477a8ed8eeef240626d2af92c2851de5378c893673d4b7374de60fe630b62e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "603",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "604",
+        "src_sha256": "8d560d2b661e42f6cbb4003dc3127bd4ae5313af97e50b6a13f0f1decefd1fb1",
+        "dst_sha256": "4a6a1356eebeb446bd14793765760e57b1e3ef54125a916fe054b140394ee9ac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605_01",
+        "src_sha256": "b21c2b40228ca1b7421299fac006eda09ed4bdca831b8d5b6b407693bade786a",
+        "dst_sha256": "7610cd4b425d734859d396363701a8b946e2efc87296b28958225ef9d020ff1c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json:605_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook calls player on NookPhone",
+    "context_evidence": "Tom Nook phone call dialogue",
+    "notes": "",
+    "src_sha256": "b21c2b40228ca1b7421299fac006eda09ed4bdca831b8d5b6b407693bade786a",
+    "dst_sha256": "7610cd4b425d734859d396363701a8b946e2efc87296b28958225ef9d020ff1c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "603",
+        "src_sha256": "671ae63ebb24185fd95b7423e5ac08a5f33b966a1ed5bca3d1e3f436bad7e5ec",
+        "dst_sha256": "f7841ba8f2e4c2e34aee0685cd44dfe6434173351d0838779bf11681d92c5aa7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "604",
+        "src_sha256": "8d560d2b661e42f6cbb4003dc3127bd4ae5313af97e50b6a13f0f1decefd1fb1",
+        "dst_sha256": "4a6a1356eebeb446bd14793765760e57b1e3ef54125a916fe054b140394ee9ac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_20_PhoneCall.msbt.json",
+        "label": "605",
+        "src_sha256": "b19f915dbf6e801455da062c1083b44e175ebd9df6ffc82c790089358b5e7839",
+        "dst_sha256": "53d5d4f980c86c229f22eec5aae9355a53ae375b858166926069b72b658fc4eb"
+      }
+    ]
   }
 }
