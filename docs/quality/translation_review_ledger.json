@@ -225574,5 +225574,483 @@
         "dst_sha256": "84f37b98d2b62b559b5fd1c6c99c486d2eb514832d4b08a37dc57de176ebf251"
       }
     ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:001_01": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "8f7e48ea65b3d3c08e6589d35dea0eb3c7e5dc7c5d1360eca9c92ef4c779d497",
+    "dst_sha256": "3326473ac3d99baffc4013fad2b96c2298d0e0af18a605ef84cd067fa70935e1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "001_02",
+        "src_sha256": "fee32ad468ae79858e30605c4e015178aa2e42d6edf537a052de324e8cf978e7",
+        "dst_sha256": "25c1e7bba7c9e2fa79f3f948b5e1468affeb69e7716a29a2bacce6ce9e2de448"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "1a3bf753884b308909923fec83137300d67699382e54efef57401a4a29adab5a",
+        "dst_sha256": "2f6248eb66165f17489e59681efb72af40dc003acf551ba52efc21d643dad44f"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:001_02": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "fee32ad468ae79858e30605c4e015178aa2e42d6edf537a052de324e8cf978e7",
+    "dst_sha256": "25c1e7bba7c9e2fa79f3f948b5e1468affeb69e7716a29a2bacce6ce9e2de448",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8f7e48ea65b3d3c08e6589d35dea0eb3c7e5dc7c5d1360eca9c92ef4c779d497",
+        "dst_sha256": "3326473ac3d99baffc4013fad2b96c2298d0e0af18a605ef84cd067fa70935e1"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "1a3bf753884b308909923fec83137300d67699382e54efef57401a4a29adab5a",
+        "dst_sha256": "2f6248eb66165f17489e59681efb72af40dc003acf551ba52efc21d643dad44f"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02",
+        "src_sha256": "78882a10e25f729c9b5527f033be5f50604f2798ff7e3928f2fb2972ca4dbc1e",
+        "dst_sha256": "0553cb64a6f7c528a7438873d946db17446bc9c81a2faca1bf32e92210f61614"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:002": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "1a3bf753884b308909923fec83137300d67699382e54efef57401a4a29adab5a",
+    "dst_sha256": "2f6248eb66165f17489e59681efb72af40dc003acf551ba52efc21d643dad44f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8f7e48ea65b3d3c08e6589d35dea0eb3c7e5dc7c5d1360eca9c92ef4c779d497",
+        "dst_sha256": "3326473ac3d99baffc4013fad2b96c2298d0e0af18a605ef84cd067fa70935e1"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "001_02",
+        "src_sha256": "fee32ad468ae79858e30605c4e015178aa2e42d6edf537a052de324e8cf978e7",
+        "dst_sha256": "25c1e7bba7c9e2fa79f3f948b5e1468affeb69e7716a29a2bacce6ce9e2de448"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02",
+        "src_sha256": "78882a10e25f729c9b5527f033be5f50604f2798ff7e3928f2fb2972ca4dbc1e",
+        "dst_sha256": "0553cb64a6f7c528a7438873d946db17446bc9c81a2faca1bf32e92210f61614"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_a",
+        "src_sha256": "31d97edd207ed75daeb22b92d945f07301d8237449e7b1cccc7673816dbc3c5f",
+        "dst_sha256": "5a54a12f7902c9e35c7229db9babdb20cd647b89d59b33deb30a0b9d3ac8494a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:002_02": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "78882a10e25f729c9b5527f033be5f50604f2798ff7e3928f2fb2972ca4dbc1e",
+    "dst_sha256": "0553cb64a6f7c528a7438873d946db17446bc9c81a2faca1bf32e92210f61614",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "001_02",
+        "src_sha256": "fee32ad468ae79858e30605c4e015178aa2e42d6edf537a052de324e8cf978e7",
+        "dst_sha256": "25c1e7bba7c9e2fa79f3f948b5e1468affeb69e7716a29a2bacce6ce9e2de448"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "1a3bf753884b308909923fec83137300d67699382e54efef57401a4a29adab5a",
+        "dst_sha256": "2f6248eb66165f17489e59681efb72af40dc003acf551ba52efc21d643dad44f"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_a",
+        "src_sha256": "31d97edd207ed75daeb22b92d945f07301d8237449e7b1cccc7673816dbc3c5f",
+        "dst_sha256": "5a54a12f7902c9e35c7229db9babdb20cd647b89d59b33deb30a0b9d3ac8494a"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_b",
+        "src_sha256": "635d5acd25687600f24f2452a1dc3cbc40e834c689f372be3bc39fbcf284c8bb",
+        "dst_sha256": "8b6c4dc9dc777dd4c3b394aed9b5909f19981bb9a1d43093c7c119ab55beadb8"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+        "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:002_02_a": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Player",
+    "listener": "Isabelle (sza)",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "31d97edd207ed75daeb22b92d945f07301d8237449e7b1cccc7673816dbc3c5f",
+    "dst_sha256": "5a54a12f7902c9e35c7229db9babdb20cd647b89d59b33deb30a0b9d3ac8494a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "1a3bf753884b308909923fec83137300d67699382e54efef57401a4a29adab5a",
+        "dst_sha256": "2f6248eb66165f17489e59681efb72af40dc003acf551ba52efc21d643dad44f"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02",
+        "src_sha256": "78882a10e25f729c9b5527f033be5f50604f2798ff7e3928f2fb2972ca4dbc1e",
+        "dst_sha256": "0553cb64a6f7c528a7438873d946db17446bc9c81a2faca1bf32e92210f61614"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_b",
+        "src_sha256": "635d5acd25687600f24f2452a1dc3cbc40e834c689f372be3bc39fbcf284c8bb",
+        "dst_sha256": "8b6c4dc9dc777dd4c3b394aed9b5909f19981bb9a1d43093c7c119ab55beadb8"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+        "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_01",
+        "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+        "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:002_02_b": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Player",
+    "listener": "Isabelle (sza)",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "635d5acd25687600f24f2452a1dc3cbc40e834c689f372be3bc39fbcf284c8bb",
+    "dst_sha256": "8b6c4dc9dc777dd4c3b394aed9b5909f19981bb9a1d43093c7c119ab55beadb8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02",
+        "src_sha256": "78882a10e25f729c9b5527f033be5f50604f2798ff7e3928f2fb2972ca4dbc1e",
+        "dst_sha256": "0553cb64a6f7c528a7438873d946db17446bc9c81a2faca1bf32e92210f61614"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_a",
+        "src_sha256": "31d97edd207ed75daeb22b92d945f07301d8237449e7b1cccc7673816dbc3c5f",
+        "dst_sha256": "5a54a12f7902c9e35c7229db9babdb20cd647b89d59b33deb30a0b9d3ac8494a"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+        "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_01",
+        "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+        "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_02",
+        "src_sha256": "c86b5b590c9d0e1f50de39477d58e877c854866413b44d19c6ed2cd4981daa8b",
+        "dst_sha256": "c909a5e92226b875c5187641ad611028554f49369a4e16b3cecd4fc5e7a50f5c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:003": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+    "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02",
+        "src_sha256": "78882a10e25f729c9b5527f033be5f50604f2798ff7e3928f2fb2972ca4dbc1e",
+        "dst_sha256": "0553cb64a6f7c528a7438873d946db17446bc9c81a2faca1bf32e92210f61614"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_a",
+        "src_sha256": "31d97edd207ed75daeb22b92d945f07301d8237449e7b1cccc7673816dbc3c5f",
+        "dst_sha256": "5a54a12f7902c9e35c7229db9babdb20cd647b89d59b33deb30a0b9d3ac8494a"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_b",
+        "src_sha256": "635d5acd25687600f24f2452a1dc3cbc40e834c689f372be3bc39fbcf284c8bb",
+        "dst_sha256": "8b6c4dc9dc777dd4c3b394aed9b5909f19981bb9a1d43093c7c119ab55beadb8"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_01",
+        "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+        "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_02",
+        "src_sha256": "c86b5b590c9d0e1f50de39477d58e877c854866413b44d19c6ed2cd4981daa8b",
+        "dst_sha256": "c909a5e92226b875c5187641ad611028554f49369a4e16b3cecd4fc5e7a50f5c"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_03",
+        "src_sha256": "39590c03c143af12f24756865e95e39bf47b9fbc34a32bc618bc451189868f32",
+        "dst_sha256": "283d6e5ab61460e8e2a024a815763c0ea5e5bbe543390881ead33af9e9a3e782"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:021_01": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+    "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_a",
+        "src_sha256": "31d97edd207ed75daeb22b92d945f07301d8237449e7b1cccc7673816dbc3c5f",
+        "dst_sha256": "5a54a12f7902c9e35c7229db9babdb20cd647b89d59b33deb30a0b9d3ac8494a"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_b",
+        "src_sha256": "635d5acd25687600f24f2452a1dc3cbc40e834c689f372be3bc39fbcf284c8bb",
+        "dst_sha256": "8b6c4dc9dc777dd4c3b394aed9b5909f19981bb9a1d43093c7c119ab55beadb8"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+        "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_02",
+        "src_sha256": "c86b5b590c9d0e1f50de39477d58e877c854866413b44d19c6ed2cd4981daa8b",
+        "dst_sha256": "c909a5e92226b875c5187641ad611028554f49369a4e16b3cecd4fc5e7a50f5c"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_03",
+        "src_sha256": "39590c03c143af12f24756865e95e39bf47b9fbc34a32bc618bc451189868f32",
+        "dst_sha256": "283d6e5ab61460e8e2a024a815763c0ea5e5bbe543390881ead33af9e9a3e782"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "022",
+        "src_sha256": "b6fa5d5542b38fbdf57456851243a15d44bf89ac0b69b46957395cfbec4f34fa",
+        "dst_sha256": "0837ffdf54cbbb26ce88f0ad4082a6faf9683f258de4694d1a5525257cc76af5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:021_02": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "c86b5b590c9d0e1f50de39477d58e877c854866413b44d19c6ed2cd4981daa8b",
+    "dst_sha256": "c909a5e92226b875c5187641ad611028554f49369a4e16b3cecd4fc5e7a50f5c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "002_02_b",
+        "src_sha256": "635d5acd25687600f24f2452a1dc3cbc40e834c689f372be3bc39fbcf284c8bb",
+        "dst_sha256": "8b6c4dc9dc777dd4c3b394aed9b5909f19981bb9a1d43093c7c119ab55beadb8"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+        "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_01",
+        "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+        "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_03",
+        "src_sha256": "39590c03c143af12f24756865e95e39bf47b9fbc34a32bc618bc451189868f32",
+        "dst_sha256": "283d6e5ab61460e8e2a024a815763c0ea5e5bbe543390881ead33af9e9a3e782"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "022",
+        "src_sha256": "b6fa5d5542b38fbdf57456851243a15d44bf89ac0b69b46957395cfbec4f34fa",
+        "dst_sha256": "0837ffdf54cbbb26ce88f0ad4082a6faf9683f258de4694d1a5525257cc76af5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:021_03": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "39590c03c143af12f24756865e95e39bf47b9fbc34a32bc618bc451189868f32",
+    "dst_sha256": "283d6e5ab61460e8e2a024a815763c0ea5e5bbe543390881ead33af9e9a3e782",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "c0a62239300973ff566118f2f976296f2feebd57a46599734cd0ea293673da55",
+        "dst_sha256": "40be3044cdab1f14dbb015ce3b5b5e3d5c1f04e39208c2eedf1e59bc91c5156b"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_01",
+        "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+        "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_02",
+        "src_sha256": "c86b5b590c9d0e1f50de39477d58e877c854866413b44d19c6ed2cd4981daa8b",
+        "dst_sha256": "c909a5e92226b875c5187641ad611028554f49369a4e16b3cecd4fc5e7a50f5c"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "022",
+        "src_sha256": "b6fa5d5542b38fbdf57456851243a15d44bf89ac0b69b46957395cfbec4f34fa",
+        "dst_sha256": "0837ffdf54cbbb26ce88f0ad4082a6faf9683f258de4694d1a5525257cc76af5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json:022": {
+    "reviewer": "Antigravity AI Reviewer",
+    "speaker": "Isabelle (sza)",
+    "listener": "Player",
+    "situation": "Isabelle giới thiệu quầy dịch vụ cư dân tại Resident Services",
+    "context_evidence": "Đối chiếu cốt truyện văn phòng dịch vụ cư dân (Resident Services), lời thoại giới thiệu của Isabelle.",
+    "notes": "",
+    "src_sha256": "b6fa5d5542b38fbdf57456851243a15d44bf89ac0b69b46957395cfbec4f34fa",
+    "dst_sha256": "0837ffdf54cbbb26ce88f0ad4082a6faf9683f258de4694d1a5525257cc76af5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_01",
+        "src_sha256": "993eefe210a56b30b753767aee42f40eed936bf7bc35186a326772bf1ae38af6",
+        "dst_sha256": "3469813a106b09a594306ce3fc419a33594aec985644eef1268e0db92e8f3406"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_02",
+        "src_sha256": "c86b5b590c9d0e1f50de39477d58e877c854866413b44d19c6ed2cd4981daa8b",
+        "dst_sha256": "c909a5e92226b875c5187641ad611028554f49369a4e16b3cecd4fc5e7a50f5c"
+      },
+      {
+        "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+        "label": "021_03",
+        "src_sha256": "39590c03c143af12f24756865e95e39bf47b9fbc34a32bc618bc451189868f32",
+        "dst_sha256": "283d6e5ab61460e8e2a024a815763c0ea5e5bbe543390881ead33af9e9a3e782"
+      }
+    ]
   }
 }

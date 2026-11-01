@@ -10,17 +10,17 @@
     {
       "label": "001_01",
       "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000300040000cd0000}Here you are already!",
-      "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0003000000}{TAG:0e0028000300040000cd0000}Bạn đã đến rồi đây!"
+      "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Ôi, {TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000300040000cd0000}Bạn đã đến rồi đấy à!"
     },
     {
       "label": "001_02",
       "src": "{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000}Welcome, {TAG:0e000a0001000000}{TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000200040000cd0000}In case you don't remember,{TAG:0e000a0001000000}\n{TAG:0e0028000700040000cd0000}I'm {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}.\n{TAG:0e0028002500040000cd0000}I look forward to being of\nassistance with your life here\non {TAG:0e006e0008000000}!",
-      "dst": "{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000} Chào mừng, {TAG:0e000a0001000000}{TAG:0e006e0001000000}! {TAG:0e000a0003000000}{TAG:0e0028000200040000cd0000}Trong trường hợp bạn không nhớ, {TAG:0e000a0001000000}{TAG:0e0028000700040000cd0000}Tôi là {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}.\n {TAG:0e0028002500040000cd0000}Tôi rất mong được trở thành\nhỗ trợ cuộc sống của bạn ở đây\ntrên {TAG:0e006e0008000000}!"
+      "dst": "{TAG:0e0028002200040000cd0000}{TAG:0e000a0001000000}Chào mừng bạn, {TAG:0e000a0001000000}{TAG:0e006e0001000000}!{TAG:0e000a0003000000}\n{TAG:0e0028000200040000cd0000}Phòng khi bạn chưa nhớ rõ,{TAG:0e000a0001000000}\n{TAG:0e0028000700040000cd0000}tôi là {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}.\n{TAG:0e0028002500040000cd0000}Tôi rất mong được hỗ trợ cuộc sống của bạn tại đảo {TAG:0e006e0008000000} này!"
     },
     {
       "label": "002",
       "src": "{TAG:0e0028002900040000cd0000}At this counter, {TAG:0e000a0002000000}I can help you\nwith both general issues and issues\nyou may face with other residents.\n{TAG:0e0028000200040000cd0000}We can delve into the details when\nspecific concerns arise.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} No need\nto worry about that right now!",
-      "dst": "{TAG:0e0028002900040000cd0000}Tại quầy này, {TAG:0e000a0002000000}Tôi có thể giúp bạn\nvới cả những vấn đề chung và những vấn đề\nbạn có thể phải đối mặt với những cư dân khác.\n {TAG:0e0028000200040000cd0000}Tụi mình có thể đi sâu vào chi tiết khi\nmối quan tâm cụ thể phát sinh. {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Không cần\nphải lo lắng về điều đó ngay bây giờ!"
+      "dst": "{TAG:0e0028002900040000cd0000}Tại quầy này, {TAG:0e000a0002000000}tôi có thể hỗ trợ bạn các vấn đề chung cũng như những băn khoăn về các cư dân khác.\n{TAG:0e0028000200040000cd0000}Chúng ta có thể bàn chi tiết khi có thắc mắc cụ thể nhé.{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000} Lúc này thì không cần phải lo lắng gì đâu!"
     },
     {
       "label": "002_01",
@@ -30,42 +30,42 @@
     {
       "label": "002_02",
       "src": "{TAG:0e0028000d00040000cd0000}But since you're here{TAG:0e000a0001000000}, I may as\nwell ask{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Do you have any specific\nconcerns at the moment?",
-      "dst": "{TAG:0e0028000d00040000cd0000} Nhưng vì em ở đây {TAG:0e000a0001000000}nên tôi có thể\nhãy hỏi {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000}Bạn có câu hỏi cụ thể nào không\nmối quan tâm lúc này?"
+      "dst": "{TAG:0e0028000d00040000cd0000}Nhưng nhân tiện bạn đang ở đây{TAG:0e000a0001000000}, tôi cũng xin phép hỏi luôn{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Hiện tại bạn có điều gì cần hỗ trợ không?"
     },
     {
       "label": "002_02_a",
       "src": "Indeed, I do.",
-      "dst": "Quả thực, mình biết."
+      "dst": "Đúng vậy, mình có việc cần hỏi."
     },
     {
       "label": "002_02_b",
       "src": "Nah, I'm good.",
-      "dst": "Thôi, mình ổn rồi."
+      "dst": "Không, mình ổn rồi."
     },
     {
       "label": "003",
       "src": "{TAG:0e0028001600040000cd0000}Oh, this is so exciting!{TAG:0e000a0002000000}\n{TAG:0e0028001500040000cd0000}My first official request!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Ahem{TAG:0e006e0000000000}{TAG:0e000a0002000000} I'm sorry{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}That wasn't professional, {TAG:0e000a0001000000}was it?{TAG:0e000a0003000000}\n{TAG:0e0028003200040000cd0000}Now then{TAG:0e006e0000000000}",
-      "dst": "{TAG:0e0028001600040000cd0000}Ôi, thú vị quá! {TAG:0e000a0002000000}{TAG:0e0028001500040000cd0000}Yêu cầu chính thức đầu tiên của tôi! {TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Ahem {TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi xin lỗi {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Thật không chuyên nghiệp, {TAG:0e000a0001000000}phải không? {TAG:0e000a0003000000}{TAG:0e0028003200040000cd0000}Giờ thì {TAG:0e006e0000000000}"
+      "dst": "{TAG:0e0028001600040000cd0000}Ôi, thật là háo hức quá!{TAG:0e000a0002000000}\n{TAG:0e0028001500040000cd0000}Yêu cầu chính thức đầu tiên của tôi!{TAG:0e00000004000000}{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Khụ{TAG:0e006e0000000000}{TAG:0e000a0002000000} Tôi xin lỗi nhé{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Như vậy có vẻ hơi thiếu chuyên nghiệp rồi, {TAG:0e000a0001000000}phải không?{TAG:0e000a0003000000}\n{TAG:0e0028003200040000cd0000}Nào, quay lại công việc thôi{TAG:0e006e0000000000}"
     },
     {
       "label": "021_01",
       "src": "{TAG:0e0028000300040000cd0000}It's nice to meet you!{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}My name is\n{TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}and I work here at\n{TAG:0e000000030002000100}Resident Services{TAG:0e00000003000200ffff}.",
-      "dst": "{TAG:0e0028000300040000cd0000}Rất vui được gặp bạn! {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Tên tôi là\n {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}và tôi làm việc tại đây\n {TAG:0e000000030002000100}Văn phòng Dân cư{TAG:0e00000003000200ffff}."
+      "dst": "{TAG:0e0028000300040000cd0000}Rất vui được gặp bạn!{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}Tên tôi là {TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff}, {TAG:0e000a0002000000}và tôi phụ trách công việc tại {TAG:0e000000030002000100}Văn phòng Dịch vụ Cư dân{TAG:0e00000003000200ffff}."
     },
     {
       "label": "021_02",
       "src": "{TAG:0e0028003900040000cd0000}You must be tired from all your\ntravels, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}but I just want you to know\nthat I'm always here to help.",
-      "dst": "{TAG:0e0028003900040000cd0000}Chắc hẳn bạn đã mệt mỏi vì tất cả\nđi du lịch, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}nhưng anh chỉ muốn em biết\nrằng tôi luôn ở đây để giúp đỡ."
+      "dst": "{TAG:0e0028003900040000cd0000}Chắc hẳn bạn đang thấm mệt sau chuyến hành trình dài rồi,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} nhưng tôi chỉ muốn bạn biết rằng tôi luôn ở đây để sẵn lòng giúp đỡ."
     },
     {
       "label": "021_03",
       "src": "{TAG:0e0028000d00040000cd0000}I've looked forward to meeting you!{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}I hope you know that I'm here to\nhelp you however I can!",
-      "dst": "{TAG:0e0028000d00040000cd0000}Tôi rất mong được gặp bạn! {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Tôi hy vọng bạn biết rằng tôi ở đây để\ngiúp bạn dù sao tôi có thể!"
+      "dst": "{TAG:0e0028000d00040000cd0000}Tôi đã rất mong chờ được gặp bạn đấy!{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}Hy vọng bạn biết rằng tôi luôn sẵn sàng hỗ trợ bạn hết sức mình!"
     },
     {
       "label": "022",
       "src": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}It's nice\nto see you again!{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Oh! {TAG:0e000a0002000000}I don't think I've ever seen\nyou in here, though.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Let me give\nyou a quick overview.",
-      "dst": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}Thật tuyệt\nđể gặp lại bạn! {TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Tôi không nghĩ mình từng thấy\nnhưng cậu ở đây. {TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Để anh cho\nbạn một cái nhìn tổng quan nhanh chóng."
+      "dst": "{TAG:0e0028000200040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}Rất vui được gặp lại bạn!{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}Ồ! {TAG:0e000a0002000000}Hình như tôi chưa từng thấy bạn ghé vào đây lần nào thì phải.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Để tôi giới thiệu sơ qua cho bạn nắm nhé."
     }
   ]
 }

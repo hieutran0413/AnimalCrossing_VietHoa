@@ -7,10 +7,10 @@
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 5455,
-    "unreviewed_strings": 115043
+    "reviewed_strings": 5466,
+    "unreviewed_strings": 115032
   },
-  "current_stage": "TalkSNpc_USen rco (Tom Nook) 100% COMPLETED (33/33 files)",
+  "current_stage": "TalkSNpc_USen sza SP_sza_2_Office completed (11 reviewed, 1 empty pending)",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -49,6 +49,13 @@
       "file": "TalkSNpc_USen/rco/SP_rco_00_Common.msbt.json",
       "labels": [
         "263"
+      ],
+      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
+      "labels": [
+        "002_01"
       ],
       "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
     }
