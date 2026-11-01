@@ -7,10 +7,10 @@
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 5466,
-    "unreviewed_strings": 115032
+    "reviewed_strings": 5590,
+    "unreviewed_strings": 114908
   },
-  "current_stage": "TalkSNpc_USen sza SP_sza_2_Office completed (11 reviewed, 1 empty pending)",
+  "current_stage": "TalkSNpc_USen sza (Isabelle) progress: 4/12 files completed (122 labels in sza reviewed)",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -56,6 +56,13 @@
       "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
       "labels": [
         "002_01"
+      ],
+      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/sza/SP_sza_Amiibo.msbt.json",
+      "labels": [
+        "301"
       ],
       "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
     }
