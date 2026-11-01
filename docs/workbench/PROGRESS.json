@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-01T22:35:52.727464Z",
+  "last_updated": "2026-11-01T22:38:05.488855Z",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 3303,
-    "unreviewed_strings": 117195
+    "reviewed_strings": 3370,
+    "unreviewed_strings": 117128
   },
-  "current_stage": "TalkSNpc_USen rco maingame day 1 completed",
+  "current_stage": "TalkSNpc_USen rco loan completed",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -47,5 +47,5 @@
     }
   ],
   "plan_file": "docs/workbench/inventory_plan.json",
-  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope TalkSNpc_USen/rco/SP_rco_02_Loan.msbt.json"
+  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope TalkSNpc_USen/rco/SP_rco_03_PcHouseTent.msbt.json"
 }
