@@ -1,25 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T05:24:15Z",
+  "last_updated": "2026-11-01T22:30:41.920180Z",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 2972,
-    "unreviewed_strings": 117526
+    "reviewed_strings": 3105,
+    "unreviewed_strings": 117393
   },
-  "current_stage": {
-    "completed_files": [
-      "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json (83/85 reviewed)",
-      "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json (70/73 reviewed)",
-      "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json (4/4 reviewed)",
-      "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json (12/13 reviewed)",
-      "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json (12/13 reviewed)"
-    ],
-    "next_file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json"
-  },
+  "current_stage": "Prologue tutorials completed, moving to AreaSelect",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -56,5 +47,5 @@
     }
   ],
   "plan_file": "docs/workbench/inventory_plan.json",
-  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json --out /tmp/plan-airport.json"
+  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope Tutorials_USen/Tutorials_Prologue1_AreaSelect.msbt.json"
 }

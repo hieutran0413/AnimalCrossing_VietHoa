@@ -1,0 +1,1432 @@
+{
+  "schema": 1,
+  "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json",
+  "source_archive_metadata": "Tutorials_EUen",
+  "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+  "contract": "# Hợp đồng phong cách dịch và quy chuẩn ngôn ngữ\n## Animal Crossing: New Horizons — Bản Việt hóa\n\n> **Phiên bản:** 1.1 — sửa sau audit ngày 2026-10-26; giữ ma trận xưng hô đã chốt\n> **Áp dụng cho:** Toàn bộ dữ liệu bản dịch trong repo. Lần đếm ngày 2026-10-26: 11 archive, 3.086 JSON, 120.498 chuỗi; đếm lại khi dữ liệu thay đổi. Đây là phạm vi, chưa phải số chuỗi đã duyệt.\n> **Nguyên tắc tối cao:** Khóa cứng toàn bộ xưng hô theo nhân vật, cấm tuyệt đối script regex tìm-thay thế mù quáng, bảo toàn 100% thẻ điều khiển nhị phân `{TAG:...}`, tuyệt đối không dịch máy từ lóng/thành ngữ.\n\n### Cách áp dụng\n\n- Quy định trong hợp đồng là chuẩn biên tập; trạng thái nghiệm thu nằm ở [IMPLEMENTATION_STATUS.md](../engineering/IMPLEMENTATION_STATUS.md). Tên gọi “đã chốt” không xác nhận bản dịch hiện tại đã đạt chuẩn.\n- Tuân thủ yêu cầu trực tiếp của người dùng và `AGENTS.md`. Nếu mã NPC, ví dụ hoặc bảng thuật ngữ mâu thuẫn với nguồn, ghi rõ chỗ cần xác minh; không suy đoán rồi sửa hàng loạt. Thay đổi quyết định xưng hô đã chốt cần được người dùng chấp thuận.\n- Giọng viết của Hiếu hỗ trợ cách diễn đạt tiếng Việt rõ và tự nhiên. Mỗi nhân vật vẫn giữ giọng riêng theo nguồn và ma trận; không đồng nhất cả game thành giọng của người biên tập.\n- Ví dụ trong tài liệu là minh họa do biên tập, không mặc định là câu Nintendo đã viết hoặc câu thay thế dùng ở mọi nơi.\n\n---\n\n## 1. Điều Khoản Tối Cao: Phòng Chống Hồi Quy (Anti-Regression Contract)\n\n1. **Cấm tìm–thay thế mù quáng; cho phép quét và kiểm tra chỉ đọc**:\n   - Nghiêm cấm chạy bất kỳ script tự động nào thay đổi đại từ nhân xưng trên diện rộng (như bài học từ `tools/clean_timmy_tommy_master.py` đã làm hỏng xưng hô của Timmy & Tommy trước đây).\n   - Mọi điều chỉnh xưng hô phải được định danh chính xác theo nhân vật (mã thư mục NPC hoặc nhóm tính cách dân làng), kiểm tra ngữ cảnh câu nói, người đối thoại và xác minh tính toàn vẹn của thẻ tag.\n   - Regex được dùng để tìm ứng viên và đối chiếu tag. Áp dụng bản dịch phải theo danh sách `file + label` đã được duyệt riêng từng câu; không tự thay đại từ theo từ khóa.\n2. **Bảo toàn 100% thẻ tag điều khiển game (`{TAG:...}`)**:\n   - Tất cả các thẻ hiển thị tên người chơi `{TAG:0e006e0001000000}`, tên dân làng `{TAG:0e006e0005000000}`, tên vật phẩm `{TAG:0e007d...}`, hiệu ứng âm thanh `{TAG:0e0096...}`, biểu cảm `{TAG:0e0028...}`, ngắt câu `{TAG:0e000a...}` phải khớp 100% cả về số lượng, mã hex và thứ tự logic với chuỗi nguồn tiếng Anh (`src`).\n   - Đối chiếu tag với nhị phân vanilla đúng phiên bản/vùng game đích khi build. `src` trong `translated/` có thể trống; nguồn hiệu đính lấy từ `raw/`, ghi lại metadata vùng và kiểm chứng khi khác vùng. Các mã hex kể trên là ví dụ, không phải bảng giải mã đầy đủ.\n   - Giữ chính xác số lượng, hex và thứ tự tag. Không tự dời tag sang đoạn nội dung khác, gộp hoặc xóa tag để làm câu trôi chảy. Khớp danh sách tag chưa chứng minh phạm vi màu, tên động và nhịp hiển thị đúng; phải đọc và kiểm tra trong ngữ cảnh.\n3. **Không dịch máy nguyên nghĩa (Zero Machine Translation Calques)**:\n   - Không dịch từng chữ (word-by-word) các thành ngữ, cụm từ cố định hoặc tiếng lóng tiếng Anh. Chuyển đúng nghĩa, sắc thái và chức năng của câu sang tiếng Việt tự nhiên. Giữ mức chắc chắn, phủ định, điều kiện, chủ thể, số lượng và ý đùa của nguồn. Không thêm cảm xúc, kiến thức, câu cửa miệng hoặc chi tiết văn hóa khi nguồn không có căn cứ.\n\n---\n\n## 2. Ma Trận Đại Từ Xưng Hô & Tính Cách Nhân Vật Độc Bản (Persona Matrix)\n\n### Quy tắc đọc ma trận\n\nMa trận dưới đây quy định cách nhân vật nói **với người chơi**, trừ khi ghi khác. Câu trích lời người khác, NPC nói với NPC, thư, lời dẫn, đáp án lựa chọn và độc thoại phải xác định chủ thể riêng. Không lấy một đại từ xuất hiện trong câu làm bằng chứng rằng nhân vật đang tự xưng như vậy. Giữ quan hệ xưng hô ổn định trong cùng mạch thoại; chọn trong các biến thể được chốt theo tình huống, không đổi tùy hứng từng câu.\n\nTên thư mục là đầu mối, không phải bằng chứng duy nhất. Nguồn cục bộ xác nhận Orville trong `dod/SP_dod_Amiibo`, Wilbur trong `doc/SP_doc_Amiibo`; một file vẫn có thể chứa nhiều vai. Với mã còn mơ hồ hoặc bảng gộp nhiều nhân vật, cần xác minh từ câu nguồn và scene trước khi áp dụng. Không coi bảng này là mapping đã kiểm chứng đầy đủ mọi NPC trong game.\n\n### 2.1. Nhóm Nhân Vật Biểu Tượng Của Đảo (Core Staff)\n\n| Mã Thư Mục | Tên Nhân Vật | Vai Trò & Tính Cách | Tự Xưng | Gọi Người Chơi | Đặc Trưng Thoại & Câu Cửa Miệng |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`rcm`** | **Timmy** (Mamezarou) | Nhân viên học việc Nook Inc. Lễ phép, tận tụy, nhanh nhẹn, tôn trọng khách hàng. | `em` / `tụi em` / `chúng em` | `mình` / `quý khách` | *\"Tụi em rất vui mừng được đón tiếp mình ở đây!\"*, *\"Nào, chúng mình bắt đầu luôn nhé?\"*. **CẤM xưng cháu với người chơi.** |\n| **`rct`** | **Tommy** (Tsubokichi) | Nhân viên học việc (Em song sinh). Rụt rè hơn, có các lượt thoại nhắc lại lời Timmy. | `em` / `tụi em` | `mình` / `quý khách` | Giữ tiếng vang khi nguồn có lượt thoại tương ứng; không tự thêm vào mọi câu. Cách diễn đạt: `...ạ!` hoặc `...đây ạ!` (ví dụ: *\"Còn em là Tommy đây ạ!\"*, *\"... đón tiếp mình ở đây ạ!\"*). |\n| **`rco`** | **Tom Nook** (Tanukichi) | Chủ tịch tập đoàn Nook Inc. Doanh nhân niềm nở, thực tế, luôn tìm kiếm cơ hội làm ăn nhưng rất chu đáo. | `tôi` / `chúng tôi` | `cậu` | Câu cửa miệng kinh điển: *\"Vâng, vâng!\"* (*\"Yes, yes!\"*). Giọng điệu thân tình của một người bảo trợ đáng tin cậy. |\n| **`sza`** | **Isabelle** (Shizue) | Thư ký Dịch vụ Dân cư. Chăm chỉ, ngọt ngào, lạc quan, yêu đời, thích tin tức buổi sáng. | `mình` / `em` | `mọi người` / `bạn` / `{Tên}` | Lời chào thông báo buổi sáng ấm áp, hay kể chuyện đời thường ngắn (tìm thấy tất, xem TV đêm). |\n| **`dod` (Orville)** | **Orville** | Tiếp tân mặt đất sân bay Dodo Airlines. Niềm nở, tận tụy, tác phong hàng không chuyên nghiệp. | `em` / `Dodo Airlines` | `mình` / `quý khách` | *\"Dodo Airlines xin nghe ạ!\"*, *\"Cảm ơn mình đã bay cùng Dodo Airlines!\"*. |\n| **`doc` (đã thấy trong dữ liệu); `dod` nếu có bằng chứng người nói là Wilbur** | **Wilbur** | Cơ trưởng máy bay thủy phi cơ Dodo Airlines. Quân nhân kỷ luật, ngắn gọn, phong cách điện đài phi công. | `tôi` | `cậu` / `đồng chí` / `{Tên}` | Mật danh điện đài: *\"Roger!\"*, *\"Oscar Foxtrot!\"*, *\"Điểm đáp an toàn!\"*. |\n\n---\n\n### 2.2. Nhóm NPC Du Mục & Chuyên Gia Đặc Biệt (Visiting & Service NPCs)\n\n| Mã | Tên Nhân Vật | Tính Cách & Ngữ Cảnh Xuất Hiện | Tự Xưng | Gọi Người Chơi | Phong Cách Thoại Chuẩn |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`tkk` / `tkkB`** | **K.K. Slider** (Totakeke) | Nhạc sĩ cún lang thang. Lãng tử, phong trần, triết lý âm nhạc tự do, tiếng lóng thập niên 70. | `tôi` | `người anh em` / `bạn hiền` / `cậu` | *\"Cứ tin lời một kẻ lãng du từng trải như tôi đi...\"*, *\"Âm nhạc sinh ra là để tự do, người anh em à.\"* **CẤM dùng \"anh cậu\".** |\n| **`owl`** | **Blathers** (Futa) | Viện trưởng Viện bảo tàng. Học thức uyên bác, trang trọng, lịch thiệp, cực kỳ sợ côn trùng. | `tôi` | `bạn` / `{Tên}` | *\"Ôi trời đất ơi, côn trùng gớm ghiếc!\"*, giải thích hóa thạch và sinh vật say mê, giàu kiến thức khoa học. |\n| **`ows`** | **Celeste** (Fuuko) | Em gái Blathers, nhà thiên văn ngắm sao. Mộng mơ, lãng mạn, thông thái về các chòm sao. | `tớ` / `mình` | `cậu` / `bạn` | Giọng điệu dịu dàng, say sưa kể thần thoại các cung hoàng đạo khi người chơi đưa mảnh sao. |\n| **`pge`** | **Brewster** (Master) | Chủ quán cà phê The Roost. Trầm lặng, kiệm lời, tinh tế, đam mê cà phê nguyên bản. | `tôi` | `cậu` / `bạn` | *\"Cà phê nóng... cứ từ từ thưởng thức.\"*, ít lời nhưng mỗi câu nói đều đậm chất nghệ nhân. |\n| **`fox`** | **Redd** (Tsunekichi) | Cáo buôn tranh nghệ thuật & đồ giả. Lươn lẹo, dẻo mỏ, tỏ vẻ thân quen như người nhà để bán hàng. | `tôi` / `ông anh họ này` | `chú em` | *\"Thuyền Kho Báu Jolly Redd\"*, *\"Mức Giá Ưu Đãi Cho Anh Em Họ!\"*, gọi thân mật là `chú em`. |\n| **`gul`** | **Gulliver / Gullivarrr** | Hải âu thủy thủ trôi dạt bờ biển. Hậu đậu, mê sảng khi thức dậy, hài hước, mê biển cả. | `tớ` / `ta` | `cậu` / `bạn` / `nhóc` | Lời lẩm bẩm khi tỉnh dậy: *\"Ối chà chà, trời đất ơi!\"*, nhờ tìm linh kiện máy phát tín hiệu. |\n| **`slo`** | **Leif** (Rajindo) | Chú lười bán hoa cây cảnh. Chậm rãi, hiền lành, yêu thiên nhiên, lan tỏa năng lượng tích cực. | `tớ` | `cậu` / `bạn hiền` | *\"Cứ thong thả làm những gì khiến tâm hồn cậu nở hoa nhé!\"* **CẤM dùng \"anh cậu\".** |\n| **`skk`** | **Kicks** (Shubert) | Chú chồn bán giày dép ba lô. Bụi bặm, chân thành, tự tin vào tay nghề thủ công, xưng hô hào sảng. | `tớ` | `cậu` / `bạn hiền` | Lời chào phong cách Anh quốc: *\"'Allo!\"*, tự hào về những đôi giày thủ công đặt riêng. |\n| **`chm`** | **Flick** (Rex) | Tắc kè nghệ sĩ say mê côn trùng. Nhiệt huyết bốc lửa, coi côn trùng là kiệt tác nghệ thuật của vũ trụ. | `tôi` / `tớ` | `cậu` | Ngôn từ hoa mỹ, bay bổng, tôn sùng vẻ đẹp của loài bọ: *\"Linh hồn thuần khiết của thiên nhiên!\"*. |\n| **`bev`** | **C.J.** (Justin) | Hải ly streamer giải đấu câu cá. Tràn đầy năng lượng, bắt trend mạng xã hội, phong cách livestream. | `tớ` | `cậu` / `người anh em` | *\"Người anh em chiến hữu!\"*, *\"Check-in kênh câu cá nào!\"*, chụp ảnh khoe fan. |\n| **`bey`** | **Daisy Mae** (Urimai) | Cô bé heo con bán củ cải Turnip ngày Chủ nhật. Ngây thơ, chăm chỉ nối nghiệp bà nội. | `cháu` / `em` | `mình` / `bác` / `cậu` | Giọng nói trẻ con dễ thương, chảy nước mũi nhưng luôn tự hào về những củ cải tươi rói. |\n| **`hgs` / `hgh` / `hgc`** | **Chị em Nhím Able Sisters** | Mabel (Bán hàng niềm nở), Sable (Thợ may trầm lắng), Label (Nhà thiết kế thời trang sang trọng). | `em` (Mabel), `tôi` (Sable/Label) | `mình` / `bạn` | Mabel niềm nở đón khách; Sable từ tốn ấm áp khi thân quen; Label thanh lịch, tinh tế. |\n| **`ttl`** | **Tortimer** (Kotobuki) | Cụ rùa cựu thị trưởng hưu trí. Già dặn, phúc hậu, hoài niệm, thích kể chuyện xưa. | `ông` / `lão này` | `cháu` / `nhóc` | *\"Xin thương xót tấm thân già này!\"*, xưng ông - cháu hiền từ. |\n| **`kpp` / gia đình** | **Kapp'n** & Nhà rùa | Kapp'n (Lái thuyền hát rong), Grams (Bà ngoại), Leilani (Vợ), Leila (Con gái nhỏ). | `chú` (Kapp'n), `bà` (Grams), `cháu` (Leila) | `cháu` / `nhóc` | Kapp'n hát những bài ca đi biển trữ tình, dạy triết lý sống bằng chất giọng mộc mạc. |\n| **`man` / `wrl` — xác minh người nói từng file trước khi áp dụng** | **Wardell** (Nikuson) | Lợn biển khổng lồ Paradise Planning. Ít nói, giọng trầm ấm, tình cảm. Không suy danh tính chỉ từ một mã âm thanh. | `tôi` | `bạn hiền` / `cậu` | Lời nói chậm rãi, mộc mạc: *\"Cảm ơn cậu nhé, bạn hiền.\"*, *\"Về nhà thôi nào, bạn hiền.\"*. |\n| **`lom` / `mnc`** | **Lottie & Niko** | Đội ngũ thiết kế Paradise Planning DLC. Lottie tận tâm chuyên nghiệp, Niko nhí nhảnh nhiệt tình. | `mình` / `chị` (Lottie); `em` / `tớ` (Niko) | `mình` / `cậu` | Phối hợp ăn ý trong công việc thiết kế biệt thự nghỉ dưỡng. |\n| **`gst`** | **Wisp** (Yūtarō) | Hồn ma nhát gan. Nhút nhát, sợ hãi khi người chơi chạm vào làm văng 5 mảnh linh hồn. | `tớ` | `cậu` | *\"Á á á! Ma kìa! Ơ khoan... tớ mới là ma mà?!\"*, giọng điệu ngượng ngùng, biết ơn khi được giúp đỡ. |\n| **`boc`** | **Rover** (Mishike) | Chú mèo lữ hành mê phiêu lưu. Yêu tự do, thích làm quen bạn mới trên những chuyến tàu. | `tớ` | `cậu` | Phong cách phóng khoáng, cởi mở, thích chia sẻ những kỷ niệm du ngoạn. |\n\n---\n\n### 2.3. Toàn Bộ 417 Dân Làng Theo 8 Nhóm Tính Cách (`TalkNNpc_USen`)\n\n| Thư Mục | Nhóm Tính Cách | Đặc Trưng Tính Cách & Chủ Đề Trò Chuyện | Tự Xưng | Gọi Người Chơi | Chuẩn Thoại & Giọng Điệu |\n| :---: | :--- | :--- | :---: | :---: | :--- |\n| **`B1_Bo`** | **Lazy** (Háu ăn / Ngây thơ) | Mê ăn vặt, thích ngủ nướng, nói chuyện với mấy chú bọ sàn nhà, trí tưởng tượng trẻ thơ ngộ nghĩnh. | `tớ` | `cậu` | Giọng điệu trẻ con ngây thơ: *\"A ha ha, bánh ngon quá xá!\"*, *\"Mấy chú bọ dưới sàn mách tớ là...\"*. |\n| **`B2_Ha`** | **Jock** (Thể thao / Năng động) | Cuồng tập gym, thích chạy bộ, khoe cơ bụng 6 múi, cơ bắp tay, cạnh tranh thể thao lành mạnh. | `tớ` | `cậu` | Hào sảng, tràn đầy năng lượng: *\"Cơ bắp hôm nay căng đét rồi!\"*, *\"Chạy 100 vòng quanh đảo nào!\"*. |\n| **`B3_Ko`** | **Cranky** (Bác già càu nhàu) | Giọng trầm già dặn, hay hoài niệm quá khứ, càu nhàu vì đau lưng mỏi gối nhưng cực kỳ tốt bụng. | `bác` / `lão già này` | `cháu` / `nhóc` | Giọng điệu từng trải: *\"Khà khà khà!\"*, *\"Cái khớp chân dở chứng của bác lại nhức rồi...\"*, thương quý người chơi như con cháu trong nhà. |\n| **`B4_Zk`** | **Smug** (Lãng tử / Hào hoa) | Quý tộc phương Tây, ga-lăng, am hiểu thời trang, âm nhạc, nghệ thuật, tự tin vào sức hút bản thân. | `tôi` | `cậu` | Lịch thiệp, phong nhã: *\"Chào cậu, người bạn tao nhã.\"*, thỉnh thoảng chêm từ tiếng Pháp/Ý tao nhã. |\n| **`G1_Fu`** | **Normal** (Dịu dàng / Nhã nhặn) | Thích đọc sách, làm bánh, khiêm tốn, dịu dàng, quan tâm chăm sóc mọi người xung quanh. | `mình` | `bạn` / `cậu` | Nhẹ nhàng, ân cần: *\"Chúc bạn một ngày thật an lành nhé!\"*, hỏi han sức khỏe chu đáo. |\n| **`G2_Ge`** | **Peppy** (Nhí nhảnh / Thần tượng) | Ước mơ thành siêu sao Pop Idol, nhiều năng lượng, thích thời trang sành điệu, nói nhanh, nhiều cảm thán. | `tớ` | `cậu` | Tươi tắn, nhí nhảnh: *\"Oa, tuyệt quá!\"*, *\"Sau này tớ làm ca sĩ nổi tiếng thì...\"*. |\n| **`G3_Ot`** | **Snooty** (Quý cô kiêu kỳ) | Sang chảnh, quan tâm đến làm đẹp, chăm sóc da, thời trang cao cấp, thỉnh thoảng mỉa mai nhẹ nhàng nhưng quý mến thật lòng. | `tôi` | `bạn` / `cậu` | Sang trọng, đài các: *\"Ồ bạn yêu à...\"*, nhận xét thời trang tinh tế, không xuề xòa. |\n| **`G4_An`** | **Sisterly** (Chị đại nghĩa hiệp) | Thẳng thắn, nghĩa khí, luôn đứng ra bảo vệ người chơi, thức khuya, thích hoa thơm và tự tay làm quà. | `chị` | `em` / `nhóc` / `cậu` | Cá tính mạnh mẽ, hào hiệp: *\"Chào nhóc!\"*, *\"Có đứa nào bắt nạt nhóc thì cứ bảo chị!\"*. **CẤM DÙNG \"nhóc cậu\".** |\n\n---\n\n### 2.4. Độc Thoại Người Chơi & Tương Tác Hệ Thống (`Player Monologue`)\n\n- Khi nguồn thực sự là người chơi tự nhủ, dùng **`mình`** nếu cần đại từ; có thể lược chủ ngữ cho tự nhiên. Không xưng “tôi” trong loại độc thoại này.\n- `SYS_Get_*` là đầu mối thường gặp, nhưng `TalkFtr`, `TalkObj` và `TalkSys` không mặc định chỉ có người chơi nói. Phải phân biệt thoại NPC, thiết bị, thông báo hệ thống và đáp án người chơi theo từng nhãn.\n- Thông báo hệ thống dùng lời ngắn, rõ, đúng hành động; không tự thêm “mình” hoặc cảm xúc. Lựa chọn trả lời phải khớp người được hỏi, câu trước và kết quả/nhánh sau.\n\n---\n\n## 3. Bộ Từ Điển Thuật Ngữ Chuẩn Hóa (Standardized Game Glossary)\n\n| Thuật Ngữ Gốc (English) | Bản Dịch Tiếng Việt Chuẩn | Giải Thích & Quy Định Dịch Thuật |\n| :--- | :--- | :--- |\n| **Bells** | **Bells** | Tiền tệ trong game. Viết hoa chữ cái đầu, giữ nguyên danh từ riêng, không dịch thành \"chuông\". |\n| **Nook Miles** | **Nook Miles** | Điểm tích lũy của Nook Inc. Giữ nguyên thuật ngữ thương hiệu. |\n| **NookPhone** | **NookPhone** | Điện thoại thông minh do Nook Inc. cấp. Giữ nguyên viết liền hoa chữ P. |\n| **Nook Inc.** | **Nook Inc.** | Tên tập đoàn của Tom Nook. |\n| **Nook's Cranny** | **Nook's Cranny** | Tên cửa hàng tạp hóa của Timmy & Tommy. |\n| **Deserted Island Getaway Package** | **Gói Nghỉ Dưỡng Đảo Hoang** | Dịch vụ du lịch định cư trọng tâm của game. |\n| **DIY Recipe / DIY Workbench** | **Công thức DIY / Bàn chế tạo DIY** | Thuật ngữ chế tác đồ thủ công Do-It-Yourself. |\n| **Turnip / Stalk Market** | **Củ cải Turnip / Thị trường củ cải** | Mặt hàng mua bán củ cải; giữ lối chơi chữ thị trường khi có trong nguồn. |\n| **Custom Designs** | **Thiết kế riêng / Thiết kế tự tạo** | Ứng dụng vẽ hoa văn trang trí pixel. |\n| **Gyroid** | **Tượng Gyroid** | Đồ vật cổ gốm sứ phát ra âm thanh và nhảy múa. Không dịch thành \"con quay\". |\n| **Island Evaluation** | **Đánh giá đảo** | Hệ thống xếp hạng sao (1 - 5 sao) của Isabelle. |\n| **Resident Services** | **Dịch vụ Dân cư** | Tòa nhà hành chính trung tâm của Tom Nook và Isabelle. |\n| **Dodo Airlines (DAL)** | **Hãng hàng không Dodo Airlines** | Sân bay kết nối multiplayer và du ngoạn đảo hoang. |\n| **The Roost** | **Quán cà phê The Roost** | Quán cà phê ấm cúng của bác Brewster tại tầng 2 Viện bảo tàng. |\n| **Able Sisters** | **Tiệm may Able Sisters** | Cửa hàng quần áo thời trang của ba chị em nhím. |\n| **Toy Day** | **Ngày Hội Đồ Chơi (Toy Day)** | Sự kiện Giáng sinh 24/12 hàng năm cùng tuần lộc Jingle. |\n| **Turkey Day** | **Lễ Tạ Ơn (Turkey Day)** | Sự kiện ẩm thực mùa thu cùng đầu bếp Franklin (cấm dịch thành \"ngày Thổ Nhĩ Kỳ\"). |\n| **Fossil (Skull / Torso / Tail)** | **Hộp sọ / Thân / Đuôi hóa thạch** | Các bộ phận hóa thạch khủng long (cấm dịch ankylosaurus thành \"mắt cá chân\"). |\n| **Foul ball** | **Bóng phạm luật** | Thuật ngữ bóng chày; không đồng nhất với đánh hụt bóng. Dịch theo tình huống, không dùng “bóng hôi”. |\n\n---\n\nTên trong bảng là chuẩn dự án; giữ cách viết tên thương hiệu. Phần mô tả là chú giải, không tự chèn vào thoại. Trong câu thường có thể viết hoa theo ngữ pháp tiếng Việt; nhãn UI giữ cách viết thống nhất với màn hình liên quan. Khi một mục có hai cách dịch, ghi quyết định theo loại nội dung trong sổ thuật ngữ trước khi chuẩn hóa. Tên vật phẩm phải đối chiếu nhãn tương ứng trong `String_USen`, tránh sửa tên trong thoại làm lệch tên menu.\n\n## 4. Xử Lý Thành Ngữ & Tiếng Lóng Phương Tây (Idioms & Cultural Nuances)\n\nCác phương án dưới đây chỉ dùng khi nguồn mang đúng nghĩa nêu ra. Điều chỉnh đại từ theo người nói/người nghe. Cụm tiếng Việt có nghĩa đen hợp lệ không bị cấm toàn game. Giữ chơi chữ nếu tái hiện được tự nhiên; nếu phải đánh đổi, ưu tiên đúng ý và giọng, ghi lý do trong lần duyệt.\n\n| Cụm Từ Tiếng Anh Gốc | Dịch sai khi dùng theo nghĩa thành ngữ | Phương án tham khảo theo ngữ cảnh |\n| :--- | :--- | :--- |\n| *Lay it on me!* | Đặt nó lên tôi đi! | **Nói tôi nghe xem nào! / Kể nghe thử xem nào!** |\n| *Why mess with success?* | Tại sao lại lộn xộn với sự thành công? | **Đã ưng ý rồi thì sao phải thay đổi làm gì chứ!** |\n| *Take it from a cat who's been on the road* | Hãy lấy nó từ một con mèo đã lên đường | **Cứ tin lời một kẻ lãng du từng trải như tôi đi...** |\n| *Fall is spring's dark cousin* | Mùa thu là người anh em họ tăm tối của mùa xuân | **Mùa thu chính là bản sao u tối của mùa xuân...** |\n| *Shower you with attention* | Tắm cho bạn với sự chú ý | **Quan tâm đến bạn thật nhiều**, hoặc cách nói khác phù hợp quan hệ; không mặc định là cưng nựng |\n| *I'm telling my grandkids this story* | Tôi sắp kể đây cháu tôi câu chuyện này | **Sau này tôi nhất định sẽ kể cho con cháu nghe lại chuyện này!** |\n| *Cool as a cucumber* | Mát như một quả dưa chuột | **Bình tĩnh như không / Điềm nhiên**; tránh thêm nghĩa “bất biến” hoặc “ngầu” khi nguồn không có |\n| *Piece of cake* | Một miếng bánh | **Dễ như ăn kẹo / Chuyện nhỏ như con thỏ!** |\n| *Ring a bell* (idiom) | Rung một cái chuông | **Nghe quen quen / Nhớ mang máng** |\n| *Ring a bell* (nghĩa đen) | Áp câu về trí nhớ vào thao tác với chuông | **Rung chuông / Bấm chuông**, tùy vật thể và cả câu nguồn; không tự viết thêm câu đố |\n| *Take it off your hands* | Lấy nó ra khỏi tay bạn | **Thu nhận lại món này giúp bạn / Mua lại giúp bạn** |\n| *Slip into* (bath / clothes) | Trượt vào bồn tắm / giày | **Ngâm mình thư giãn trong bồn / Xỏ chân vào đôi giày** |\n| *Have a great time* | Đang có một thời gian tuyệt vời | **Tận hưởng những giây phút thật vui vẻ / Chơi vui hết nấc** |\n| *Caught my eye* | Đập vào mắt tôi | **Làm tôi chú ý / Lọt vào mắt tôi**; chỉ dùng “hút hồn” khi sắc thái đủ mạnh |\n\n---\n\n## 5. Đọc ngữ cảnh và lưu bằng chứng từng nhãn\n\n1. Đọc câu nguồn, câu trước và sau; mở rộng tới đủ mạch hỏi–đáp, lựa chọn và kết quả. Nhãn kề nhau trong JSON có thể thuộc nhánh khác: ghi rõ phần nào chỉ là lân cận lưu trữ, phần nào đã chứng minh liên kết hội thoại.\n2. Xác định người nói, người nghe, đối tượng được nhắc, tình huống và cách xưng hô. Xử lý câu trích dẫn, phủ định, điều kiện, số ít/số nhiều và biến tên động. Nếu thiếu bằng chứng quan trọng, để trạng thái cần xác minh; không đánh dấu đã duyệt.\n3. Viết lại toàn câu tự nhiên, giữ ý và nhịp nguồn. Đọc câu mới cùng câu trước/sau để kiểm tra nối ý, câu đùa và sự nhất quán tính cách. Không tự thêm tiếng lóng đang thịnh hành, lối nói vùng miền hoặc kính ngữ vào mọi câu.\n4. Lưu `file`, `label`, nguồn, bản dịch trước/sau, người nói/nghe, tình huống, bằng chứng ngữ cảnh, người duyệt và hash hợp đồng. Chỉ số nhãn sửa khác số nhãn đã đọc duyệt: câu không cần sửa vẫn phải có bằng chứng duyệt khi tính độ bao phủ.\n5. Dùng [translation_review.py](../../tools/translation_review.py) và [quy trình thao tác](../operations/TRANSLATION_WORKFLOW.md). Đổi nguồn, bản dịch hoặc hợp đồng làm bằng chứng cũ cần được đối chiếu lại. Scanner chỉ tạo ứng viên, không tự chứng nhận lỗi hoặc chất lượng.\n\n## 6. Kiểm tra và nghiệm thu trước phát hành\n\n```mermaid\nflowchart TD\n    A[Đọc nguồn và ngữ cảnh] --> B[Hiệu đính và duyệt từng nhãn]\n    B --> C[Kiểm tag và QA hai vòng cùng snapshot]\n    C --> D[Build 11 archive Zstd và đọc ngược đối chiếu]\n    D --> E[Vá RSTC và kiểm staging cùng bản build]\n    E --> F[Nạp iPhone và kiểm tình huống thực tế]\n    F --> G[Lưu bằng chứng, trạng thái, commit và push]\n```\n\n- **Hai vòng n+1 và n+2:** dùng cùng dữ liệu và phiên bản checker; lưu hash đầu vào và báo cáo. Mọi tiêu chí bắt buộc phải đạt và Delta = 0. Kết quả ổn định không chứng minh không còn lỗi ngữ nghĩa. Không bỏ qua cảnh báo/lỗi ngoài bảng tổng kết.\n- **Tag và build:** lỗi phải trả mã thoát khác 0; không dùng `assert` làm chốt duy nhất. Đối chiếu tag với nguồn vanilla đích, kiểm JSON/nhãn, đọc ngược MSBT/SARC/Zstd trước khi công bố output. `.sarc.zs` trong quy trình này dùng **Zstd**, không phải Yaz0. Giữ dữ liệu nguồn bất biến.\n- **Phát hành:** build đủ 11 archive, vá RSTC, kiểm dung lượng và manifest/hash của staging. Không dùng archive cũ còn sót sau lần build lỗi. Nạp thành công chỉ chứng minh đã truyền file.\n- **Thiết bị:** kiểm các tình huống đã sửa và nhánh liên quan trên iPhone: tên động, màu, ngắt nhịp, xuống dòng, lựa chọn, nối ý và giọng nhân vật. Lưu phạm vi đã kiểm và chưa kiểm; không suy game khởi chạy được là toàn bộ thoại đúng.\n- **Milestone:** cập nhật [trạng thái](../engineering/IMPLEMENTATION_STATUS.md) và [work item](../work-items/active/translation-quality-audit-2026-10-25.md), commit và push đúng phạm vi. Thay đổi chỉ tài liệu/tool kiểm tra theo phạm vi đó, không cần deploy dữ liệu game chưa đổi.\n- **Điều kiện đóng audit toàn game:** mọi nhãn trong inventory hiện tại có lần duyệt còn hiệu lực; mọi ứng viên/nghi vấn đã có kết luận kèm lý do; không còn lỗi bắt buộc; kiểm kỹ thuật đạt và có bằng chứng nghiệm thu thiết bị theo phạm vi đã công bố. Không tuyên bố “100% dịch đúng” chỉ từ số bản dịch khác nguồn, scanner hết kết quả, điểm QA hoặc hai vòng chạy giống nhau. Nếu còn nhánh chưa xác minh, audit vẫn đang thực hiện.\n\n## 7. Nhật ký thay đổi\n\n**1.1 — 2026-10-26:** giữ lựa chọn xưng hô đã chốt; làm rõ phạm vi người nghe và mã Wilbur `doc` có bằng chứng trong nguồn cục bộ; bỏ suy luận mọi TalkObj/TalkFtr là độc thoại; chuyển ví dụ thành ngữ thành hướng dẫn theo ngữ cảnh; sửa ví dụ làm tăng nghĩa; sửa Yaz0 thành Zstd; bổ sung ngữ cảnh, nguồn/vùng, giới hạn scanner, sổ duyệt và bằng chứng nghiệm thu. Các mapping NPC còn mơ hồ chưa được xác nhận đầy đủ trong lần audit tài liệu này.\n",
+  "instructions": "Translate by meaning and persona. Preserve exact ordered tags. Neighbors are storage adjacency, NOT proven dialogue flow. Identify speaker/listener and cite context evidence before approval. Idiom examples are not fixed replacements. Source metadata may differ from target region: verify against target binary before release.",
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} I'm {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nYou're {TAG:0e006e0001000000}, right?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Nice to meet you, {TAG:0e006e0006000000}.",
+      "before": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} Tớ là {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nCậu là {TAG:0e006e0001000000}, đúng không?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Rất vui được gặp cậu, {TAG:0e006e0006000000}.",
+      "proposal": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} Tớ là {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nCậu là {TAG:0e006e0001000000}, đúng không?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Rất vui được gặp cậu, {TAG:0e006e0006000000}.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 001: {TAG:0e0028002200040000cd0000}Yo!{TAG:0e",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "002",
+          "src": "{TAG:0e0028002400040000cd0000}Did you already get a {TAG:0e000000030002000100}tent{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}If not, {TAG:0e000a0002000000}you should totally head back\nto the plaza to get one.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}You're gonna\nneed it out here.",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã nhận {TAG:0e000000030002000100}lều{TAG:0e00000003000200ffff} chưa đấy?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Nếu chưa,{TAG:0e000a0002000000} cậu nên quay lại quảng trường nhận một cái đi.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Ở ngoài hoang đảo này là bắt buộc phải có đấy nhé."
+        },
+        {
+          "label": "003",
+          "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}find a good place for a tent?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm lookin' to pitch mine somewhere\nclose to nature so I can train my\nbody AND my soul, {TAG:0e006e0005000000}!",
+          "dst": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!"
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?"
+        }
+      ]
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028002400040000cd0000}Did you already get a {TAG:0e000000030002000100}tent{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}If not, {TAG:0e000a0002000000}you should totally head back\nto the plaza to get one.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}You're gonna\nneed it out here.",
+      "before": "{TAG:0e0028002400040000cd0000}Cậu đã nhận {TAG:0e000000030002000100}lều{TAG:0e00000003000200ffff} chưa đấy?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Nếu chưa,{TAG:0e000a0002000000} cậu nên quay lại quảng trường nhận một cái đi.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Ở ngoài hoang đảo này là bắt buộc phải có đấy nhé.",
+      "proposal": "{TAG:0e0028002400040000cd0000}Cậu đã nhận {TAG:0e000000030002000100}lều{TAG:0e00000003000200ffff} chưa đấy?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Nếu chưa,{TAG:0e000a0002000000} cậu nên quay lại quảng trường nhận một cái đi.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Ở ngoài hoang đảo này là bắt buộc phải có đấy nhé.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 002: {TAG:0e0028002400040000cd0000}Did you al",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "001",
+          "src": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} I'm {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nYou're {TAG:0e006e0001000000}, right?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Nice to meet you, {TAG:0e006e0006000000}.",
+          "dst": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} Tớ là {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nCậu là {TAG:0e006e0001000000}, đúng không?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Rất vui được gặp cậu, {TAG:0e006e0006000000}."
+        },
+        {
+          "label": "003",
+          "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}find a good place for a tent?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm lookin' to pitch mine somewhere\nclose to nature so I can train my\nbody AND my soul, {TAG:0e006e0005000000}!",
+          "dst": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!"
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "004_a",
+          "src": "Looks good to me!",
+          "dst": "Trông ổn đấy chứ!"
+        }
+      ]
+    },
+    {
+      "label": "003",
+      "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}find a good place for a tent?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm lookin' to pitch mine somewhere\nclose to nature so I can train my\nbody AND my soul, {TAG:0e006e0005000000}!",
+      "before": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!",
+      "proposal": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 003: So{TAG:0e006e0000000000}{TAG:0e000a00020",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "001",
+          "src": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} I'm {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nYou're {TAG:0e006e0001000000}, right?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Nice to meet you, {TAG:0e006e0006000000}.",
+          "dst": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} Tớ là {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nCậu là {TAG:0e006e0001000000}, đúng không?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Rất vui được gặp cậu, {TAG:0e006e0006000000}."
+        },
+        {
+          "label": "002",
+          "src": "{TAG:0e0028002400040000cd0000}Did you already get a {TAG:0e000000030002000100}tent{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}If not, {TAG:0e000a0002000000}you should totally head back\nto the plaza to get one.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}You're gonna\nneed it out here.",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã nhận {TAG:0e000000030002000100}lều{TAG:0e00000003000200ffff} chưa đấy?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Nếu chưa,{TAG:0e000a0002000000} cậu nên quay lại quảng trường nhận một cái đi.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Ở ngoài hoang đảo này là bắt buộc phải có đấy nhé."
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "004_a",
+          "src": "Looks good to me!",
+          "dst": "Trông ổn đấy chứ!"
+        },
+        {
+          "label": "004_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        }
+      ]
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+      "before": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+      "proposal": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 004: {TAG:0e0028002400040000cd0000}You alread",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "001",
+          "src": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} I'm {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nYou're {TAG:0e006e0001000000}, right?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Nice to meet you, {TAG:0e006e0006000000}.",
+          "dst": "{TAG:0e0028002200040000cd0000}Yo!{TAG:0e000a0002000000} Tớ là {TAG:0e006e000a000000}!{TAG:0e000a0002000000}\nCậu là {TAG:0e006e0001000000}, đúng không?{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Rất vui được gặp cậu, {TAG:0e006e0006000000}."
+        },
+        {
+          "label": "002",
+          "src": "{TAG:0e0028002400040000cd0000}Did you already get a {TAG:0e000000030002000100}tent{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}If not, {TAG:0e000a0002000000}you should totally head back\nto the plaza to get one.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}You're gonna\nneed it out here.",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã nhận {TAG:0e000000030002000100}lều{TAG:0e00000003000200ffff} chưa đấy?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Nếu chưa,{TAG:0e000a0002000000} cậu nên quay lại quảng trường nhận một cái đi.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Ở ngoài hoang đảo này là bắt buộc phải có đấy nhé."
+        },
+        {
+          "label": "003",
+          "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}find a good place for a tent?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm lookin' to pitch mine somewhere\nclose to nature so I can train my\nbody AND my soul, {TAG:0e006e0005000000}!",
+          "dst": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!"
+        },
+        {
+          "label": "004_a",
+          "src": "Looks good to me!",
+          "dst": "Trông ổn đấy chứ!"
+        },
+        {
+          "label": "004_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "004_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        }
+      ]
+    },
+    {
+      "label": "004_a",
+      "src": "Looks good to me!",
+      "before": "Trông ổn đấy chứ!",
+      "proposal": "Trông ổn đấy chứ!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 004_a: Looks good to me!",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "002",
+          "src": "{TAG:0e0028002400040000cd0000}Did you already get a {TAG:0e000000030002000100}tent{TAG:0e00000003000200ffff}?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}If not, {TAG:0e000a0002000000}you should totally head back\nto the plaza to get one.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}You're gonna\nneed it out here.",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã nhận {TAG:0e000000030002000100}lều{TAG:0e00000003000200ffff} chưa đấy?{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Nếu chưa,{TAG:0e000a0002000000} cậu nên quay lại quảng trường nhận một cái đi.{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Ở ngoài hoang đảo này là bắt buộc phải có đấy nhé."
+        },
+        {
+          "label": "003",
+          "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}find a good place for a tent?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm lookin' to pitch mine somewhere\nclose to nature so I can train my\nbody AND my soul, {TAG:0e006e0005000000}!",
+          "dst": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!"
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "004_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "004_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+          "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}"
+        }
+      ]
+    },
+    {
+      "label": "004_b",
+      "src": "I'll find you a spot!",
+      "before": "Để tớ tìm chỗ cho cậu nhé!",
+      "proposal": "Để tớ tìm chỗ cho cậu nhé!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 004_b: I'll find you a spot!",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "003",
+          "src": "So{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000}find a good place for a tent?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I'm lookin' to pitch mine somewhere\nclose to nature so I can train my\nbody AND my soul, {TAG:0e006e0005000000}!",
+          "dst": "Này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002400040000cd0000} đã tìm được chỗ nào đẹp để dựng lều chưa?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ thì đang tính cắm lều ở nơi gần gũi với thiên nhiên để rèn luyện cả thể xác LẪN tâm hồn đây, {TAG:0e006e0005000000}!"
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "004_a",
+          "src": "Looks good to me!",
+          "dst": "Trông ổn đấy chứ!"
+        },
+        {
+          "label": "004_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+          "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}"
+        },
+        {
+          "label": "006",
+          "src": "Pretty cool, right?",
+          "dst": "Trông cũng xịn xò đấy chứ, nhỉ?"
+        }
+      ]
+    },
+    {
+      "label": "004_c",
+      "src": "Maybe reconsider?",
+      "before": "Nên suy nghĩ lại xem sao?",
+      "proposal": "Nên suy nghĩ lại xem sao?",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 004_c: Maybe reconsider?",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002400040000cd0000}You already set up your tent,\neh?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}I'm still tryin' to find the\nperfect spot.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}I'll be doin' some serious cardio,\nso it's gotta have lots of fresh air.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}I think this spot'll do the trick,{TAG:0e000a0002000000}\nbut I dunno{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}What do you think,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028002400040000cd0000}Cậu đã dựng lều xong rồi đấy à?{TAG:0e000a00000002002800} {TAG:0e0028002500040000cd0000}Tớ thì vẫn đang mải tìm một vị trí thật chuẩn đây.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Tớ tính sẽ tập cardio ra trò đấy, nên chỗ này phải thật thoáng đãng và nhiều không khí trong lành.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Tớ thấy chỗ này có vẻ ổn áp đấy,{TAG:0e000a0002000000}\nnhưng chưa dám chắc{TAG:0e006e0000000000}{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Cậu thấy sao hả,\n{TAG:0e000a0001000000}{TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "004_a",
+          "src": "Looks good to me!",
+          "dst": "Trông ổn đấy chứ!"
+        },
+        {
+          "label": "004_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+          "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}"
+        },
+        {
+          "label": "006",
+          "src": "Pretty cool, right?",
+          "dst": "Trông cũng xịn xò đấy chứ, nhỉ?"
+        },
+        {
+          "label": "006_a",
+          "src": "Looks great!",
+          "dst": "Trông tuyệt lắm!"
+        }
+      ]
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "before": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "proposal": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 005: {TAG:0e0028001b00040000cd0000}{TAG:0e000",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "004_a",
+          "src": "Looks good to me!",
+          "dst": "Trông ổn đấy chứ!"
+        },
+        {
+          "label": "004_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "004_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "006",
+          "src": "Pretty cool, right?",
+          "dst": "Trông cũng xịn xò đấy chứ, nhỉ?"
+        },
+        {
+          "label": "006_a",
+          "src": "Looks great!",
+          "dst": "Trông tuyệt lắm!"
+        },
+        {
+          "label": "006_b",
+          "src": "Something seems off.",
+          "dst": "Có gì đó chưa ổn lắm."
+        }
+      ]
+    },
+    {
+      "label": "006",
+      "src": "Pretty cool, right?",
+      "before": "Trông cũng xịn xò đấy chứ, nhỉ?",
+      "proposal": "Trông cũng xịn xò đấy chứ, nhỉ?",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 006: Pretty cool, right?",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "004_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "004_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+          "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}"
+        },
+        {
+          "label": "006_a",
+          "src": "Looks great!",
+          "dst": "Trông tuyệt lắm!"
+        },
+        {
+          "label": "006_b",
+          "src": "Something seems off.",
+          "dst": "Có gì đó chưa ổn lắm."
+        },
+        {
+          "label": "007",
+          "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+          "dst": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!"
+        }
+      ]
+    },
+    {
+      "label": "006_a",
+      "src": "Looks great!",
+      "before": "Trông tuyệt lắm!",
+      "proposal": "Trông tuyệt lắm!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 006_a: Looks great!",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "004_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+          "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}"
+        },
+        {
+          "label": "006",
+          "src": "Pretty cool, right?",
+          "dst": "Trông cũng xịn xò đấy chứ, nhỉ?"
+        },
+        {
+          "label": "006_b",
+          "src": "Something seems off.",
+          "dst": "Có gì đó chưa ổn lắm."
+        },
+        {
+          "label": "007",
+          "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+          "dst": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_01",
+          "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+          "dst": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!"
+        }
+      ]
+    },
+    {
+      "label": "006_b",
+      "src": "Something seems off.",
+      "before": "Có gì đó chưa ổn lắm.",
+      "proposal": "Có gì đó chưa ổn lắm.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 006_b: Something seems off.",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "005",
+          "src": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}You think so?{TAG:0e000a0002000000} Awesome!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}OK then, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}how about we do a little\nvisualization exercise together.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}If I put my tent here{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}",
+          "dst": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Cậu thấy thế thật sao?{TAG:0e000a0002000000} Tuyệt cú mèo!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Được rồi,{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} hay là chúng mình cùng tập bài tập hình dung thử xem nhé.{TAG:0e000a0002000000}\n{TAG:0e0028003100040000cd0000}Nếu tớ đặt lều ở đây{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}"
+        },
+        {
+          "label": "006",
+          "src": "Pretty cool, right?",
+          "dst": "Trông cũng xịn xò đấy chứ, nhỉ?"
+        },
+        {
+          "label": "006_a",
+          "src": "Looks great!",
+          "dst": "Trông tuyệt lắm!"
+        },
+        {
+          "label": "007",
+          "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+          "dst": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_01",
+          "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+          "dst": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!"
+        },
+        {
+          "label": "008_02",
+          "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+          "dst": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!"
+        }
+      ]
+    },
+    {
+      "label": "007",
+      "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+      "before": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!",
+      "proposal": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 007: Alright! {TAG:0e000a0002000000}Looks lik",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "006",
+          "src": "Pretty cool, right?",
+          "dst": "Trông cũng xịn xò đấy chứ, nhỉ?"
+        },
+        {
+          "label": "006_a",
+          "src": "Looks great!",
+          "dst": "Trông tuyệt lắm!"
+        },
+        {
+          "label": "006_b",
+          "src": "Something seems off.",
+          "dst": "Có gì đó chưa ổn lắm."
+        },
+        {
+          "label": "008_01",
+          "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+          "dst": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!"
+        },
+        {
+          "label": "008_02",
+          "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+          "dst": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_03",
+          "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+          "dst": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé."
+        }
+      ]
+    },
+    {
+      "label": "008_01",
+      "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+      "before": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!",
+      "proposal": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 008_01: {TAG:0e0028003700040000cd0000}That was a",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "006_a",
+          "src": "Looks great!",
+          "dst": "Trông tuyệt lắm!"
+        },
+        {
+          "label": "006_b",
+          "src": "Something seems off.",
+          "dst": "Có gì đó chưa ổn lắm."
+        },
+        {
+          "label": "007",
+          "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+          "dst": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_02",
+          "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+          "dst": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_03",
+          "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+          "dst": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé."
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+          "dst": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được."
+        }
+      ]
+    },
+    {
+      "label": "008_02",
+      "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+      "before": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!",
+      "proposal": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 008_02: {TAG:0e0028002000040000cd0000}Don't tell",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "006_b",
+          "src": "Something seems off.",
+          "dst": "Có gì đó chưa ổn lắm."
+        },
+        {
+          "label": "007",
+          "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+          "dst": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_01",
+          "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+          "dst": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!"
+        },
+        {
+          "label": "008_03",
+          "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+          "dst": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé."
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+          "dst": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được."
+        },
+        {
+          "label": "010",
+          "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+          "dst": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}"
+        }
+      ]
+    },
+    {
+      "label": "008_03",
+      "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+      "before": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé.",
+      "proposal": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 008_03: {TAG:0e0028000d00040000cd0000}I wonder h",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "007",
+          "src": "Alright! {TAG:0e000a0002000000}Looks like we have a winner!{TAG:0e000a0002000000}\nI'm gonna put down stakes right here\nand never look back, {TAG:0e006e0006000000}!",
+          "dst": "Được rồi! {TAG:0e000a0002000000}Chốt hạ luôn vị trí đắc địa này nhé!{TAG:0e000a0002000000}\nTớ sẽ cắm cọc dựng lều ngay tại đây luôn, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_01",
+          "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+          "dst": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!"
+        },
+        {
+          "label": "008_02",
+          "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+          "dst": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+          "dst": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được."
+        },
+        {
+          "label": "010",
+          "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+          "dst": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}"
+        },
+        {
+          "label": "011",
+          "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+          "dst": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!"
+        }
+      ]
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+      "before": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được.",
+      "proposal": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 009: {TAG:0e0028002500040000cd0000}Yeah, you'",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "008_01",
+          "src": "{TAG:0e0028003700040000cd0000}That was a tough decision.{TAG:0e000a0002000000}\nYou totally saved my glutes!",
+          "dst": "{TAG:0e0028003700040000cd0000}Đúng là một quyết định cân não mà.{TAG:0e000a0002000000}\nCậu đã cứu nguy cho tớ một bàn trông thấy đấy!"
+        },
+        {
+          "label": "008_02",
+          "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+          "dst": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_03",
+          "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+          "dst": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé."
+        },
+        {
+          "label": "010",
+          "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+          "dst": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}"
+        },
+        {
+          "label": "011",
+          "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+          "dst": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!"
+        },
+        {
+          "label": "012",
+          "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+          "dst": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé."
+        }
+      ]
+    },
+    {
+      "label": "010",
+      "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+      "before": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}",
+      "proposal": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 010: Oh?{TAG:0e000a0002000000} Not what you p",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "008_02",
+          "src": "{TAG:0e0028002000040000cd0000}Don't tell me you already helped\n{TAG:0e0073000100020000cd} out too?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}You're like{TAG:0e006e0000000000}{TAG:0e000a0002000000}like{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}a true champion!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I just got here, so I don't have\nanything ready, {TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000}but I'm gonna reward\nyou for this once I'm settled in.\n{TAG:0e0028000200040000cd0000}Well,{TAG:0e000a0002000000} looks like it's time to sprint\nback to the {TAG:0e000000030002000100}plaza{TAG:0e00000003000200ffff}, {TAG:0e006e0006000000}!",
+          "dst": "{TAG:0e0028002000040000cd0000}Đừng nói là cậu cũng vừa giúp {TAG:0e0073000100020000cd} xong đấy nhé?{TAG:0e00000004000000}{TAG:0e0028003a00040000cd0000}{TAG:0e000a0001000000}Cậu đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}đúng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e000a00000002001900}{TAG:0e0028000300040000cd0000}{TAG:0e000a0001000000}nhà vô địch thực thụ!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tớ cũng mới chân ướt chân ráo tới đây nên chưa chuẩn bị được quà gì,{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} nhưng khi nào ổn định chỗ ở tớ nhất định sẽ hậu tạ cậu chu đáo nhé.\n{TAG:0e0028000200040000cd0000}Giờ thì,{TAG:0e000a0002000000} đến lúc chạy nước rút quay về {TAG:0e000000030002000100}quảng trường{TAG:0e00000003000200ffff} thôi nào, {TAG:0e006e0006000000}!"
+        },
+        {
+          "label": "008_03",
+          "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+          "dst": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé."
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+          "dst": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được."
+        },
+        {
+          "label": "011",
+          "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+          "dst": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!"
+        },
+        {
+          "label": "012",
+          "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+          "dst": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé."
+        },
+        {
+          "label": "013",
+          "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+          "dst": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu."
+        }
+      ]
+    },
+    {
+      "label": "011",
+      "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+      "before": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!",
+      "proposal": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 011: {TAG:0e0028001c00040000cd0000}What?{TAG:",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "008_03",
+          "src": "{TAG:0e0028000d00040000cd0000}I wonder how that {TAG:0e0073000100020000cd}\nis doing?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}She might be having as much trouble\nas I was, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}so maybe you should go\nsee if she needs help.",
+          "dst": "{TAG:0e0028000d00040000cd0000}Không biết {TAG:0e0073000100020000cd}\ndạo này thế nào rồi nhỉ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chắc cậu ấy cũng đang gặp khó khăn giống tớ lúc nãy, {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}nên có khi cậu thử qua xem cậu ấy có cần giúp gì không nhé."
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+          "dst": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được."
+        },
+        {
+          "label": "010",
+          "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+          "dst": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}"
+        },
+        {
+          "label": "012",
+          "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+          "dst": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé."
+        },
+        {
+          "label": "013",
+          "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+          "dst": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu."
+        },
+        {
+          "label": "014",
+          "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?"
+        }
+      ]
+    },
+    {
+      "label": "012",
+      "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+      "before": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé.",
+      "proposal": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 012: {TAG:0e0028002500040000cd0000}My tent is",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002500040000cd0000}Yeah, you're right. {TAG:0e000a0002000000}This is important.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}I should flex my brain and think real\nhard about where I want to live.",
+          "dst": "{TAG:0e0028002500040000cd0000}Ừ, cậu nói chí phải.{TAG:0e000a0002000000} Chuyện này quan trọng thật đấy.\n{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Tớ nên vận động cơ não và suy nghĩ thật kỹ xem mình muốn sống ở đâu mới được."
+        },
+        {
+          "label": "010",
+          "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+          "dst": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}"
+        },
+        {
+          "label": "011",
+          "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+          "dst": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!"
+        },
+        {
+          "label": "013",
+          "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+          "dst": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu."
+        },
+        {
+          "label": "014",
+          "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "014_a",
+          "src": "This looks good.",
+          "dst": "Chỗ này trông ổn đấy!"
+        }
+      ]
+    },
+    {
+      "label": "013",
+      "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+      "before": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu.",
+      "proposal": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 013: {TAG:0e0028001800040000cd0000}You're gon",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "010",
+          "src": "Oh?{TAG:0e000a0002000000} Not what you pictured?{TAG:0e00000004000000}Guess I shouldn't rush a big\ndecision like this. {TAG:0e000a0002000000}I'll think it\nover some more{TAG:0e006e0000000000}",
+          "dst": "Ồ?{TAG:0e000a0002000000} Trông không như cậu hình dung à?{TAG:0e00000004000000}Chắc tớ không nên nóng vội với một quyết định lớn thế này.{TAG:0e000a0002000000} Tớ sẽ suy nghĩ kỹ thêm chút nữa{TAG:0e006e0000000000}"
+        },
+        {
+          "label": "011",
+          "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+          "dst": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!"
+        },
+        {
+          "label": "012",
+          "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+          "dst": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé."
+        },
+        {
+          "label": "014",
+          "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "014_a",
+          "src": "This looks good.",
+          "dst": "Chỗ này trông ổn đấy!"
+        },
+        {
+          "label": "014_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        }
+      ]
+    },
+    {
+      "label": "014",
+      "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+      "before": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+      "proposal": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 014: {TAG:0e0028000d00040000cd0000}My gut tel",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "011",
+          "src": "{TAG:0e0028001c00040000cd0000}What?{TAG:0e000a0002000000} You'll help me find a sweet\nspot to put this tent?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Seriously?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Wow!{TAG:0e000a0002000000} We just met and you're already\ndoing some heavy lifting on our\nfriendship, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nOK, then{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Can't wait to see the\nepic spot you pick for me!",
+          "dst": "{TAG:0e0028001c00040000cd0000}Gì cơ?{TAG:0e000a0002000000} Cậu sẽ giúp tớ tìm một vị trí ngon lành để dựng cái lều này ư?{TAG:0e000a00000002002800}{TAG:0e0028002600040000cd0000} Thật luôn á?{TAG:0e00000004000000}{TAG:0e0028003200040000cd0000}Oa!{TAG:0e000a0002000000} Chúng mình vừa mới gặp nhau mà cậu đã gánh vác việc lớn để vun đắp tình bạn rồi đấy, {TAG:0e000a0001000000}{TAG:0e006e0001000000}.\nĐược thôi{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Tớ nóng lòng muốn thấy vị trí siêu phẩm mà cậu chọn cho tớ lắm đấy nhé!"
+        },
+        {
+          "label": "012",
+          "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+          "dst": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé."
+        },
+        {
+          "label": "013",
+          "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+          "dst": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu."
+        },
+        {
+          "label": "014_a",
+          "src": "This looks good.",
+          "dst": "Chỗ này trông ổn đấy!"
+        },
+        {
+          "label": "014_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "014_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        }
+      ]
+    },
+    {
+      "label": "014_a",
+      "src": "This looks good.",
+      "before": "Chỗ này trông ổn đấy!",
+      "proposal": "Chỗ này trông ổn đấy!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 014_a: This looks good.",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "012",
+          "src": "{TAG:0e0028002500040000cd0000}My tent is in your hands,\n{TAG:0e006e0005000000}.{TAG:0e000a0002000000} You got this.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}If you need me, {TAG:0e000a0002000000}I'll be over at the\nplaza visualizing how awesome\nisland life is gonna be.",
+          "dst": "{TAG:0e0028002500040000cd0000}Chuyện dựng lều của tớ trông cậy cả vào cậu đấy,\n{TAG:0e006e0005000000}!{TAG:0e000a0002000000} Cậu làm được mà.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nếu cần tớ,{TAG:0e000a0002000000} tớ sẽ ở quanh khu quảng trường để mường tượng xem cuộc sống trên đảo tuyệt vời cỡ nào nhé."
+        },
+        {
+          "label": "013",
+          "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+          "dst": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu."
+        },
+        {
+          "label": "014",
+          "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "014_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "014_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "021",
+          "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+          "dst": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé."
+        }
+      ]
+    },
+    {
+      "label": "014_b",
+      "src": "I'll find you a spot!",
+      "before": "Để tớ tìm chỗ cho cậu nhé!",
+      "proposal": "Để tớ tìm chỗ cho cậu nhé!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 014_b: I'll find you a spot!",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "013",
+          "src": "{TAG:0e0028001800040000cd0000}You're gonna decide where I live,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I totally trust you on this, bud.{TAG:0e000a0002000000}\nNo matter what you decide,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\nI promise not to whine about it.",
+          "dst": "{TAG:0e0028001800040000cd0000}Cậu sẽ là người quyết định nơi ở cho tớ,{TAG:0e000a0002000000}\n{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tớ hoàn toàn tin tưởng vào cậu đấy, người anh em.{TAG:0e000a0002000000}\nDù cậu quyết định thế nào đi nữa,{TAG:0e000a0002000000}{TAG:0e0028003600040000cd0000}\ntớ hứa sẽ không càu nhàu nửa lời đâu."
+        },
+        {
+          "label": "014",
+          "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "014_a",
+          "src": "This looks good.",
+          "dst": "Chỗ này trông ổn đấy!"
+        },
+        {
+          "label": "014_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "021",
+          "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+          "dst": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "022",
+          "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+          "dst": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?"
+        }
+      ]
+    },
+    {
+      "label": "014_c",
+      "src": "Maybe reconsider?",
+      "before": "Nên suy nghĩ lại xem sao?",
+      "proposal": "Nên suy nghĩ lại xem sao?",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 014_c: Maybe reconsider?",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "014",
+          "src": "{TAG:0e0028000d00040000cd0000}My gut tells me this spot is pretty\nawesome{TAG:0e006e0000000000}{TAG:0e000a0002000000}and my gut IS the\nsmartest part of my bod.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}But do I trust it?{TAG:0e000a0002000000} Or should I pick\nsomewhere else? {TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000}What do you\nthink,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?",
+          "dst": "{TAG:0e0028000d00040000cd0000}Trực giác mách bảo tớ chỗ này chuẩn không cần chỉnh{TAG:0e006e0000000000}{TAG:0e000a0002000000} mà trực giác của tớ LÀ thứ nhạy bén nhất trên cơ thể tớ đấy.{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Nhưng liệu tớ có nên tin không nhỉ?{TAG:0e000a0002000000} Hay nên chọn chỗ khác?{TAG:0e000a00000002002800}{TAG:0e0028002200040000cd0000} Cậu thấy sao hả,{TAG:0e000a0001000000} {TAG:0e006e0001000000}?"
+        },
+        {
+          "label": "014_a",
+          "src": "This looks good.",
+          "dst": "Chỗ này trông ổn đấy!"
+        },
+        {
+          "label": "014_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "021",
+          "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+          "dst": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "022",
+          "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+          "dst": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?"
+        },
+        {
+          "label": "022_a",
+          "src": "You know it!",
+          "dst": "Có chỗ chuẩn bài rồi!"
+        }
+      ]
+    },
+    {
+      "label": "021",
+      "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+      "before": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé.",
+      "proposal": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 021: {TAG:0e0028000300040000cd0000}This place",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "014_a",
+          "src": "This looks good.",
+          "dst": "Chỗ này trông ổn đấy!"
+        },
+        {
+          "label": "014_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "014_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "022",
+          "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+          "dst": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?"
+        },
+        {
+          "label": "022_a",
+          "src": "You know it!",
+          "dst": "Có chỗ chuẩn bài rồi!"
+        },
+        {
+          "label": "022_b",
+          "src": "I put up the tent!",
+          "dst": "Tớ đã dựng lều xong rồi!"
+        }
+      ]
+    },
+    {
+      "label": "022",
+      "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+      "before": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?",
+      "proposal": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 022: {TAG:0e0028002400040000cd0000}{TAG:0e000",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "014_b",
+          "src": "I'll find you a spot!",
+          "dst": "Để tớ tìm chỗ cho cậu nhé!"
+        },
+        {
+          "label": "014_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "021",
+          "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+          "dst": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "022_a",
+          "src": "You know it!",
+          "dst": "Có chỗ chuẩn bài rồi!"
+        },
+        {
+          "label": "022_b",
+          "src": "I put up the tent!",
+          "dst": "Tớ đã dựng lều xong rồi!"
+        },
+        {
+          "label": "023",
+          "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!"
+        }
+      ]
+    },
+    {
+      "label": "022_a",
+      "src": "You know it!",
+      "before": "Có chỗ chuẩn bài rồi!",
+      "proposal": "Có chỗ chuẩn bài rồi!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 022_a: You know it!",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "014_c",
+          "src": "Maybe reconsider?",
+          "dst": "Nên suy nghĩ lại xem sao?"
+        },
+        {
+          "label": "021",
+          "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+          "dst": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "022",
+          "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+          "dst": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?"
+        },
+        {
+          "label": "022_b",
+          "src": "I put up the tent!",
+          "dst": "Tớ đã dựng lều xong rồi!"
+        },
+        {
+          "label": "023",
+          "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "024",
+          "src": "{TAG:0e0028003700040000cd0000}Finding me a place to live{TAG:0e006e0000000000}{TAG:0e000a0002000000}wow,\nthanks for spotting for me,\n{TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!"
+        }
+      ]
+    },
+    {
+      "label": "022_b",
+      "src": "I put up the tent!",
+      "before": "Tớ đã dựng lều xong rồi!",
+      "proposal": "Tớ đã dựng lều xong rồi!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 022_b: I put up the tent!",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "021",
+          "src": "{TAG:0e0028000300040000cd0000}This place is perfect!{TAG:0e000a0001000000} I can already\nimagine how my home gym's gonna\nlook.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Thanks, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Oh—hey,{TAG:0e000a0002000000} if {TAG:0e0073000100020000cd} needs\nhelp, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should go over\nand give her a hand.",
+          "dst": "{TAG:0e0028000300040000cd0000}Chỗ này chuẩn bài luôn!{TAG:0e000a0001000000} Tớ đã có thể mường tượng ra phòng gym tại gia của tớ trông ngầu thế nào rồi.{TAG:0e000a00000002002800}{TAG:0e0028000600040000cd0000} Cảm ơn cậu nhé, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}À mà này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng cần giúp,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua đỡ cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "022",
+          "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+          "dst": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?"
+        },
+        {
+          "label": "022_a",
+          "src": "You know it!",
+          "dst": "Có chỗ chuẩn bài rồi!"
+        },
+        {
+          "label": "023",
+          "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "024",
+          "src": "{TAG:0e0028003700040000cd0000}Finding me a place to live{TAG:0e006e0000000000}{TAG:0e000a0002000000}wow,\nthanks for spotting for me,\n{TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "025_01",
+          "src": "{TAG:0e0028000000040000cd0000}Hey, {TAG:0e000a0002000000}if {TAG:0e0073000100020000cd} needs help\nlike I did, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should give\nher a hand too.",
+          "dst": "{TAG:0e0028000000040000cd0000}Này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng gặp khó khăn như tớ lúc nãy,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua giúp cậu ấy một tay xem sao nhé."
+        }
+      ]
+    },
+    {
+      "label": "023",
+      "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+      "before": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!",
+      "proposal": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 023: {TAG:0e0028001500040000cd0000}Awesome!{T",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "022",
+          "src": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Hey, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Find me a\ngood place yet?",
+          "dst": "{TAG:0e0028002400040000cd0000}{TAG:0e000a0002000000}Ê này, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800} {TAG:0e0028002600040000cd0000}Đã tìm được chỗ nào ngon lành cho tớ chưa đấy?"
+        },
+        {
+          "label": "022_a",
+          "src": "You know it!",
+          "dst": "Có chỗ chuẩn bài rồi!"
+        },
+        {
+          "label": "022_b",
+          "src": "I put up the tent!",
+          "dst": "Tớ đã dựng lều xong rồi!"
+        },
+        {
+          "label": "024",
+          "src": "{TAG:0e0028003700040000cd0000}Finding me a place to live{TAG:0e006e0000000000}{TAG:0e000a0002000000}wow,\nthanks for spotting for me,\n{TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "025_01",
+          "src": "{TAG:0e0028000000040000cd0000}Hey, {TAG:0e000a0002000000}if {TAG:0e0073000100020000cd} needs help\nlike I did, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should give\nher a hand too.",
+          "dst": "{TAG:0e0028000000040000cd0000}Này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng gặp khó khăn như tớ lúc nãy,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua giúp cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "025_02",
+          "src": "{TAG:0e0028000200040000cd0000}I hope {TAG:0e0073000100020000cd} ends up\nwith a spot at least half as\nmighty as mine!",
+          "dst": "{TAG:0e0028000200040000cd0000}Tớ hy vọng {TAG:0e0073000100020000cd} cũng chọn được một vị trí ngon lành chí ít bằng một nửa của tớ nhé!"
+        }
+      ]
+    },
+    {
+      "label": "024",
+      "src": "{TAG:0e0028003700040000cd0000}Finding me a place to live{TAG:0e006e0000000000}{TAG:0e000a0002000000}wow,\nthanks for spotting for me,\n{TAG:0e006e0001000000}!",
+      "before": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!",
+      "proposal": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 024: {TAG:0e0028003700040000cd0000}Finding me",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "022_a",
+          "src": "You know it!",
+          "dst": "Có chỗ chuẩn bài rồi!"
+        },
+        {
+          "label": "022_b",
+          "src": "I put up the tent!",
+          "dst": "Tớ đã dựng lều xong rồi!"
+        },
+        {
+          "label": "023",
+          "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "025_01",
+          "src": "{TAG:0e0028000000040000cd0000}Hey, {TAG:0e000a0002000000}if {TAG:0e0073000100020000cd} needs help\nlike I did, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should give\nher a hand too.",
+          "dst": "{TAG:0e0028000000040000cd0000}Này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng gặp khó khăn như tớ lúc nãy,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua giúp cậu ấy một tay xem sao nhé."
+        },
+        {
+          "label": "025_02",
+          "src": "{TAG:0e0028000200040000cd0000}I hope {TAG:0e0073000100020000cd} ends up\nwith a spot at least half as\nmighty as mine!",
+          "dst": "{TAG:0e0028000200040000cd0000}Tớ hy vọng {TAG:0e0073000100020000cd} cũng chọn được một vị trí ngon lành chí ít bằng một nửa của tớ nhé!"
+        }
+      ]
+    },
+    {
+      "label": "025_01",
+      "src": "{TAG:0e0028000000040000cd0000}Hey, {TAG:0e000a0002000000}if {TAG:0e0073000100020000cd} needs help\nlike I did, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should give\nher a hand too.",
+      "before": "{TAG:0e0028000000040000cd0000}Này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng gặp khó khăn như tớ lúc nãy,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua giúp cậu ấy một tay xem sao nhé.",
+      "proposal": "{TAG:0e0028000000040000cd0000}Này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng gặp khó khăn như tớ lúc nãy,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua giúp cậu ấy một tay xem sao nhé.",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 025_01: {TAG:0e0028000000040000cd0000}Hey, {TAG:",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "022_b",
+          "src": "I put up the tent!",
+          "dst": "Tớ đã dựng lều xong rồi!"
+        },
+        {
+          "label": "023",
+          "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "024",
+          "src": "{TAG:0e0028003700040000cd0000}Finding me a place to live{TAG:0e006e0000000000}{TAG:0e000a0002000000}wow,\nthanks for spotting for me,\n{TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "025_02",
+          "src": "{TAG:0e0028000200040000cd0000}I hope {TAG:0e0073000100020000cd} ends up\nwith a spot at least half as\nmighty as mine!",
+          "dst": "{TAG:0e0028000200040000cd0000}Tớ hy vọng {TAG:0e0073000100020000cd} cũng chọn được một vị trí ngon lành chí ít bằng một nửa của tớ nhé!"
+        }
+      ]
+    },
+    {
+      "label": "025_02",
+      "src": "{TAG:0e0028000200040000cd0000}I hope {TAG:0e0073000100020000cd} ends up\nwith a spot at least half as\nmighty as mine!",
+      "before": "{TAG:0e0028000200040000cd0000}Tớ hy vọng {TAG:0e0073000100020000cd} cũng chọn được một vị trí ngon lành chí ít bằng một nửa của tớ nhé!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Tớ hy vọng {TAG:0e0073000100020000cd} cũng chọn được một vị trí ngon lành chí ít bằng một nửa của tớ nhé!",
+      "reviewer": "ai-pair",
+      "speaker": "Jock neighbor B2_Ha",
+      "listener": "Player",
+      "situation": "Prologue4 Orientation2 tent placement",
+      "context_evidence": "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json label 025_02: {TAG:0e0028000200040000cd0000}I hope {TA",
+      "notes": "Duyet cau thoai Jock B2_Ha: xung ho to - cau, phong cach the thao, giu nguyen tag/glyph.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "023",
+          "src": "{TAG:0e0028001500040000cd0000}Awesome!{TAG:0e000a0002000000} I can't wait to see it!{TAG:0e000a0002000000}\nThanks, {TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028001500040000cd0000}Tuyệt vời!{TAG:0e000a0002000000} Tớ nóng lòng muốn ra xem ngay quá!{TAG:0e000a0002000000}\nCảm ơn cậu nhiều nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "024",
+          "src": "{TAG:0e0028003700040000cd0000}Finding me a place to live{TAG:0e006e0000000000}{TAG:0e000a0002000000}wow,\nthanks for spotting for me,\n{TAG:0e006e0001000000}!",
+          "dst": "{TAG:0e0028003700040000cd0000}Tìm giúp tớ một nơi để an cư lạc nghiệp{TAG:0e006e0000000000}{TAG:0e000a0002000000} oa, cảm ơn cậu đã hỗ trợ tớ hết mình nhé, {TAG:0e006e0001000000}!"
+        },
+        {
+          "label": "025_01",
+          "src": "{TAG:0e0028000000040000cd0000}Hey, {TAG:0e000a0002000000}if {TAG:0e0073000100020000cd} needs help\nlike I did, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}you should give\nher a hand too.",
+          "dst": "{TAG:0e0028000000040000cd0000}Này,{TAG:0e000a0002000000} nếu {TAG:0e0073000100020000cd} cũng gặp khó khăn như tớ lúc nãy,{TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000} cậu thử qua giúp cậu ấy một tay xem sao nhé."
+        }
+      ]
+    }
+  ],
+  "batch": {
+    "id": "b000001",
+    "worker": 1,
+    "reasons": {
+      "001": [],
+      "002": [],
+      "003": [],
+      "004": [],
+      "004_a": [],
+      "004_b": [],
+      "004_c": [],
+      "005": [],
+      "006": [],
+      "006_a": [],
+      "006_b": [],
+      "007": [],
+      "008_01": [],
+      "008_02": [],
+      "008_03": [],
+      "009": [],
+      "010": [],
+      "011": [],
+      "012": [],
+      "013": [],
+      "014": [],
+      "014_a": [],
+      "014_b": [],
+      "014_c": [],
+      "021": [],
+      "022": [],
+      "022_a": [],
+      "022_b": [],
+      "023": [],
+      "024": [],
+      "025_01": [],
+      "025_02": []
+    }
+  },
+  "context_files": {
+    "Tutorials_USen/Tutorials_Prologue4_Orientation2_HA.msbt.json": "da4ca408dfa7905126de7db1dd1772a253e8964ea292548844dfb3ac88f8a8c9"
+  },
+  "linked_context": []
+}
