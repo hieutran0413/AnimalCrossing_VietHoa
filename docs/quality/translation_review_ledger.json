@@ -6145,15 +6145,35 @@
   },
   "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json:002": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Hạ cánh đảo)",
-    "listener": "Người chơi",
-    "situation": "Máy bay đáp xuống hoang đảo, chào mừng mọi người bước xuống.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 11 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy & Tommy (rcm & rct)",
+    "listener": "Người chơi (mình)",
+    "situation": "Prologue 2 Arrival - Máy bay thủy phi cơ hạ cánh xuống đảo hoang, Timmy Tommy đón người chơi.",
+    "context_evidence": "Bản dịch hiện tại đã khớp persona Timmy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại đã khớp persona Timmy và bảo toàn thẻ.",
     "src_sha256": "883307bde0f11c13c4a11eb89b555e4ca512bd7e870e96da7b5102d149f1ef5a",
-    "dst_sha256": "0025ec5f76b1d05acc0c6511c846e259e8322e569958944f868f251e8b7446c8",
+    "dst_sha256": "612a8d81a9e6b06c8808a93f7f7ad01576224a784525e45b10948811703ad17c",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "001",
+        "src_sha256": "c6396a36c5010f76f6b054ab343069ad360264b9b0362667ccf0551fe3b8b50d",
+        "dst_sha256": "dd84530a9dde4ff3401817050eace3a23cd8d8d63c497c6e5db3c9bce67cb620"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "003",
+        "src_sha256": "980822d6edf9b6563b26718a02c0038562866a851028088c117dbfec6e499e70",
+        "dst_sha256": "5b3a3075777455ca4d1d9cc74a66d3ad94763b4f1e077ec81fd2fd1b2039a5d7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "004",
+        "src_sha256": "9d245b877101e1cfabc9cb5ffd00ef1861791bade8d7dd30352af4e66c5311e7",
+        "dst_sha256": "76f5c68277385138f22ecbe7b4b6c5b91992a8702543ad8be538292d4518101b"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue3_Orientation1.msbt.json:001": {
     "reviewer": "Hiếu & Antigravity (Audited)",
@@ -102204,6 +102224,1194 @@
         "label": "2052",
         "src_sha256": "afe11077ed85ccd989f47d4b748d177272584b2999ca0b24661a1d2c29cf3e3f",
         "dst_sha256": "cc89165824b1822860425f56d519307321a88f7e4861163db91caeee86b952b2"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json:001": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy & Tommy (rcm & rct)",
+    "listener": "Người chơi (mình)",
+    "situation": "Prologue 2 Arrival - Máy bay thủy phi cơ hạ cánh xuống đảo hoang, Timmy Tommy đón người chơi.",
+    "context_evidence": "Thêm kính ngữ ạ và bỏ khoảng trắng thừa.",
+    "notes": "Thêm kính ngữ ạ và bỏ khoảng trắng thừa.",
+    "src_sha256": "c6396a36c5010f76f6b054ab343069ad360264b9b0362667ccf0551fe3b8b50d",
+    "dst_sha256": "dd84530a9dde4ff3401817050eace3a23cd8d8d63c497c6e5db3c9bce67cb620",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "002",
+        "src_sha256": "883307bde0f11c13c4a11eb89b555e4ca512bd7e870e96da7b5102d149f1ef5a",
+        "dst_sha256": "612a8d81a9e6b06c8808a93f7f7ad01576224a784525e45b10948811703ad17c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "003",
+        "src_sha256": "980822d6edf9b6563b26718a02c0038562866a851028088c117dbfec6e499e70",
+        "dst_sha256": "5b3a3075777455ca4d1d9cc74a66d3ad94763b4f1e077ec81fd2fd1b2039a5d7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "004",
+        "src_sha256": "9d245b877101e1cfabc9cb5ffd00ef1861791bade8d7dd30352af4e66c5311e7",
+        "dst_sha256": "76f5c68277385138f22ecbe7b4b6c5b91992a8702543ad8be538292d4518101b"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json:003": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy & Tommy (rcm & rct)",
+    "listener": "Người chơi (mình)",
+    "situation": "Prologue 2 Arrival - Máy bay thủy phi cơ hạ cánh xuống đảo hoang, Timmy Tommy đón người chơi.",
+    "context_evidence": "Bản dịch hiện tại đã khớp persona Timmy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại đã khớp persona Timmy và bảo toàn thẻ.",
+    "src_sha256": "980822d6edf9b6563b26718a02c0038562866a851028088c117dbfec6e499e70",
+    "dst_sha256": "5b3a3075777455ca4d1d9cc74a66d3ad94763b4f1e077ec81fd2fd1b2039a5d7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "001",
+        "src_sha256": "c6396a36c5010f76f6b054ab343069ad360264b9b0362667ccf0551fe3b8b50d",
+        "dst_sha256": "dd84530a9dde4ff3401817050eace3a23cd8d8d63c497c6e5db3c9bce67cb620"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "002",
+        "src_sha256": "883307bde0f11c13c4a11eb89b555e4ca512bd7e870e96da7b5102d149f1ef5a",
+        "dst_sha256": "612a8d81a9e6b06c8808a93f7f7ad01576224a784525e45b10948811703ad17c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "004",
+        "src_sha256": "9d245b877101e1cfabc9cb5ffd00ef1861791bade8d7dd30352af4e66c5311e7",
+        "dst_sha256": "76f5c68277385138f22ecbe7b4b6c5b91992a8702543ad8be538292d4518101b"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json:004": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy & Tommy (rcm & rct)",
+    "listener": "Người chơi (mình)",
+    "situation": "Prologue 2 Arrival - Máy bay thủy phi cơ hạ cánh xuống đảo hoang, Timmy Tommy đón người chơi.",
+    "context_evidence": "Dịch sát nghĩa hài hước \"Our fearless leader\" thành \"vị thủ lĩnh can trường của tụi em\".",
+    "notes": "Dịch sát nghĩa hài hước \"Our fearless leader\" thành \"vị thủ lĩnh can trường của tụi em\".",
+    "src_sha256": "9d245b877101e1cfabc9cb5ffd00ef1861791bade8d7dd30352af4e66c5311e7",
+    "dst_sha256": "76f5c68277385138f22ecbe7b4b6c5b91992a8702543ad8be538292d4518101b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "001",
+        "src_sha256": "c6396a36c5010f76f6b054ab343069ad360264b9b0362667ccf0551fe3b8b50d",
+        "dst_sha256": "dd84530a9dde4ff3401817050eace3a23cd8d8d63c497c6e5db3c9bce67cb620"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "002",
+        "src_sha256": "883307bde0f11c13c4a11eb89b555e4ca512bd7e870e96da7b5102d149f1ef5a",
+        "dst_sha256": "612a8d81a9e6b06c8808a93f7f7ad01576224a784525e45b10948811703ad17c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json",
+        "label": "003",
+        "src_sha256": "980822d6edf9b6563b26718a02c0038562866a851028088c117dbfec6e499e70",
+        "dst_sha256": "5b3a3075777455ca4d1d9cc74a66d3ad94763b4f1e077ec81fd2fd1b2039a5d7"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:000_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "4970930a2a9ec3b0f5b93d2d7d91abcb9f9619136ba8ea3d3e4498c32ccabb32",
+    "dst_sha256": "69e6298f28ddd82ff87acd9099e73329bd399d5820f8a274013b3fa67beb3876",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_02",
+        "src_sha256": "4d798b49b96b9d27b84d8c1052154b2f9999680bd001a97fa3433cd9a2563b79",
+        "dst_sha256": "7d9066256cbc46da18099ac15d9c4bd53677297b33dff4bf6fc0e1610a667c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_03",
+        "src_sha256": "bae9551b572beddc30bceadbde59995a290da54f529e5cc7edd2097f84c0e14a",
+        "dst_sha256": "dd6e6da57affe1aff6f59980411347c7b288466db8088a48c320a6f8465d852c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:000_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "4d798b49b96b9d27b84d8c1052154b2f9999680bd001a97fa3433cd9a2563b79",
+    "dst_sha256": "7d9066256cbc46da18099ac15d9c4bd53677297b33dff4bf6fc0e1610a667c64",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_01",
+        "src_sha256": "4970930a2a9ec3b0f5b93d2d7d91abcb9f9619136ba8ea3d3e4498c32ccabb32",
+        "dst_sha256": "69e6298f28ddd82ff87acd9099e73329bd399d5820f8a274013b3fa67beb3876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_03",
+        "src_sha256": "bae9551b572beddc30bceadbde59995a290da54f529e5cc7edd2097f84c0e14a",
+        "dst_sha256": "dd6e6da57affe1aff6f59980411347c7b288466db8088a48c320a6f8465d852c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_01",
+        "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+        "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:000_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Dịch tự nhiên cho câu thoại Jock vội vã chạy theo người hướng dẫn.",
+    "notes": "Dịch tự nhiên cho câu thoại Jock vội vã chạy theo người hướng dẫn.",
+    "src_sha256": "bae9551b572beddc30bceadbde59995a290da54f529e5cc7edd2097f84c0e14a",
+    "dst_sha256": "dd6e6da57affe1aff6f59980411347c7b288466db8088a48c320a6f8465d852c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_01",
+        "src_sha256": "4970930a2a9ec3b0f5b93d2d7d91abcb9f9619136ba8ea3d3e4498c32ccabb32",
+        "dst_sha256": "69e6298f28ddd82ff87acd9099e73329bd399d5820f8a274013b3fa67beb3876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_02",
+        "src_sha256": "4d798b49b96b9d27b84d8c1052154b2f9999680bd001a97fa3433cd9a2563b79",
+        "dst_sha256": "7d9066256cbc46da18099ac15d9c4bd53677297b33dff4bf6fc0e1610a667c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_01",
+        "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+        "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_02",
+        "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+        "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:001": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_01",
+        "src_sha256": "4970930a2a9ec3b0f5b93d2d7d91abcb9f9619136ba8ea3d3e4498c32ccabb32",
+        "dst_sha256": "69e6298f28ddd82ff87acd9099e73329bd399d5820f8a274013b3fa67beb3876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_02",
+        "src_sha256": "4d798b49b96b9d27b84d8c1052154b2f9999680bd001a97fa3433cd9a2563b79",
+        "dst_sha256": "7d9066256cbc46da18099ac15d9c4bd53677297b33dff4bf6fc0e1610a667c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_03",
+        "src_sha256": "bae9551b572beddc30bceadbde59995a290da54f529e5cc7edd2097f84c0e14a",
+        "dst_sha256": "dd6e6da57affe1aff6f59980411347c7b288466db8088a48c320a6f8465d852c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_01",
+        "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+        "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_02",
+        "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+        "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_03",
+        "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+        "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:001_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+    "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_02",
+        "src_sha256": "4d798b49b96b9d27b84d8c1052154b2f9999680bd001a97fa3433cd9a2563b79",
+        "dst_sha256": "7d9066256cbc46da18099ac15d9c4bd53677297b33dff4bf6fc0e1610a667c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_03",
+        "src_sha256": "bae9551b572beddc30bceadbde59995a290da54f529e5cc7edd2097f84c0e14a",
+        "dst_sha256": "dd6e6da57affe1aff6f59980411347c7b288466db8088a48c320a6f8465d852c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_02",
+        "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+        "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_03",
+        "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+        "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "002",
+        "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+        "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:001_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+    "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "000_03",
+        "src_sha256": "bae9551b572beddc30bceadbde59995a290da54f529e5cc7edd2097f84c0e14a",
+        "dst_sha256": "dd6e6da57affe1aff6f59980411347c7b288466db8088a48c320a6f8465d852c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_01",
+        "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+        "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_03",
+        "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+        "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "002",
+        "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+        "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:001_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+    "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_01",
+        "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+        "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_02",
+        "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+        "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "002",
+        "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+        "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_01",
+        "src_sha256": "38b778f7e89cd395f5dd08e396fffc0a15300fda8a1becfc67f472dbb54b3449",
+        "dst_sha256": "031313ac837c5e96e13a7fe6aed2e02258bef702d0608351c59b0b26115674ba"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:002": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+    "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_01",
+        "src_sha256": "101f15a5676dd7fb287d26bfb14dfa200db2421895305ac0a136c28176884ec7",
+        "dst_sha256": "f97c128f36dc35f9cd27046eb4f50e80607ec9632bc26ed69e546b75fd1b333a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_02",
+        "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+        "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_03",
+        "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+        "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_01",
+        "src_sha256": "38b778f7e89cd395f5dd08e396fffc0a15300fda8a1becfc67f472dbb54b3449",
+        "dst_sha256": "031313ac837c5e96e13a7fe6aed2e02258bef702d0608351c59b0b26115674ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_02",
+        "src_sha256": "fd69a7e9821ecdba8c04e418e3c1ac165de2636873448e8ebf8e55090238c2dd",
+        "dst_sha256": "51da6e892bb9c9825c38af113cc53a43431a110f82b02eafa0b10b5785789114"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:101": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_02",
+        "src_sha256": "8d01dde23452509acb137f37a715b28aa8483f73e7e7302e4ba4fc749af01ed7",
+        "dst_sha256": "31c80ca5bd476becbd7a505b3e93106f8a5496246141dc7eef4360708ed8d469"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_03",
+        "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+        "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "002",
+        "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+        "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_01",
+        "src_sha256": "38b778f7e89cd395f5dd08e396fffc0a15300fda8a1becfc67f472dbb54b3449",
+        "dst_sha256": "031313ac837c5e96e13a7fe6aed2e02258bef702d0608351c59b0b26115674ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_02",
+        "src_sha256": "fd69a7e9821ecdba8c04e418e3c1ac165de2636873448e8ebf8e55090238c2dd",
+        "dst_sha256": "51da6e892bb9c9825c38af113cc53a43431a110f82b02eafa0b10b5785789114"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_03",
+        "src_sha256": "5f8b1d2f55f4ad371ac3f7f7222908f3ceb1f7962c1ae0afe99cca6421ad9ef9",
+        "dst_sha256": "ed3d621bb58f18ae462187fd15dd271360b90977b514e212fecf3e34263c50aa"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:101_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "38b778f7e89cd395f5dd08e396fffc0a15300fda8a1becfc67f472dbb54b3449",
+    "dst_sha256": "031313ac837c5e96e13a7fe6aed2e02258bef702d0608351c59b0b26115674ba",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "001_03",
+        "src_sha256": "8712cf324a841194e9da3d1c92553838b2fa61fb5445d861c1ec051691031adc",
+        "dst_sha256": "27428ba56a20268bd5271cc38a943eaa47ed05c999046cb4f5810192db375ff8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "002",
+        "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+        "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_02",
+        "src_sha256": "fd69a7e9821ecdba8c04e418e3c1ac165de2636873448e8ebf8e55090238c2dd",
+        "dst_sha256": "51da6e892bb9c9825c38af113cc53a43431a110f82b02eafa0b10b5785789114"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_03",
+        "src_sha256": "5f8b1d2f55f4ad371ac3f7f7222908f3ceb1f7962c1ae0afe99cca6421ad9ef9",
+        "dst_sha256": "ed3d621bb58f18ae462187fd15dd271360b90977b514e212fecf3e34263c50aa"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:101_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Dịch tự nhiên thân mật cho thoại bên lửa trại.",
+    "notes": "Dịch tự nhiên thân mật cho thoại bên lửa trại.",
+    "src_sha256": "fd69a7e9821ecdba8c04e418e3c1ac165de2636873448e8ebf8e55090238c2dd",
+    "dst_sha256": "51da6e892bb9c9825c38af113cc53a43431a110f82b02eafa0b10b5785789114",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "002",
+        "src_sha256": "dfbc7f8d9ebb632ccc8d541d99e60afb34e96581b68d7dcf325328af5fd8da97",
+        "dst_sha256": "94e4f3cce0c514c04a892c554ff10d7b2f742fe7a380d1830c47035b673246bd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_01",
+        "src_sha256": "38b778f7e89cd395f5dd08e396fffc0a15300fda8a1becfc67f472dbb54b3449",
+        "dst_sha256": "031313ac837c5e96e13a7fe6aed2e02258bef702d0608351c59b0b26115674ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_03",
+        "src_sha256": "5f8b1d2f55f4ad371ac3f7f7222908f3ceb1f7962c1ae0afe99cca6421ad9ef9",
+        "dst_sha256": "ed3d621bb58f18ae462187fd15dd271360b90977b514e212fecf3e34263c50aa"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json:101_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng thể thao ban đầu (B2_Ha - Jock)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Jock nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Jock (B2_Ha) xưng tớ - cậu và bảo toàn thẻ.",
+    "src_sha256": "5f8b1d2f55f4ad371ac3f7f7222908f3ceb1f7962c1ae0afe99cca6421ad9ef9",
+    "dst_sha256": "ed3d621bb58f18ae462187fd15dd271360b90977b514e212fecf3e34263c50aa",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_01",
+        "src_sha256": "38b778f7e89cd395f5dd08e396fffc0a15300fda8a1becfc67f472dbb54b3449",
+        "dst_sha256": "031313ac837c5e96e13a7fe6aed2e02258bef702d0608351c59b0b26115674ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_HA.msbt.json",
+        "label": "101_02",
+        "src_sha256": "fd69a7e9821ecdba8c04e418e3c1ac165de2636873448e8ebf8e55090238c2dd",
+        "dst_sha256": "51da6e892bb9c9825c38af113cc53a43431a110f82b02eafa0b10b5785789114"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:000_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "cf2e0b5552ad9b11bc5bff21c3475c12867972ac223bd49ea3f13b63faa1f32e",
+    "dst_sha256": "b0378ca9d4dd4a2edf70861800c380abcc0434d9a4938ff58971f996ebbfb06b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_02",
+        "src_sha256": "b4740223fc90d38ead74ff89564c6e169f31d94be578f4d632341f3c10668355",
+        "dst_sha256": "350cb795c6de47208d3876155810e53f4400bd1cfecd76b552e08b993dad78bf"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_03",
+        "src_sha256": "c9292c408b53e552c2297ed6c041ca54b97b3a7b36c7c5b68d68d83657aff0d2",
+        "dst_sha256": "0f05db7253fc4fe704a9387807699d39cfd5f5084c60266bc60e928cb6ee6fbb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:000_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "b4740223fc90d38ead74ff89564c6e169f31d94be578f4d632341f3c10668355",
+    "dst_sha256": "350cb795c6de47208d3876155810e53f4400bd1cfecd76b552e08b993dad78bf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_01",
+        "src_sha256": "cf2e0b5552ad9b11bc5bff21c3475c12867972ac223bd49ea3f13b63faa1f32e",
+        "dst_sha256": "b0378ca9d4dd4a2edf70861800c380abcc0434d9a4938ff58971f996ebbfb06b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_03",
+        "src_sha256": "c9292c408b53e552c2297ed6c041ca54b97b3a7b36c7c5b68d68d83657aff0d2",
+        "dst_sha256": "0f05db7253fc4fe704a9387807699d39cfd5f5084c60266bc60e928cb6ee6fbb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_01",
+        "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+        "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:000_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "c9292c408b53e552c2297ed6c041ca54b97b3a7b36c7c5b68d68d83657aff0d2",
+    "dst_sha256": "0f05db7253fc4fe704a9387807699d39cfd5f5084c60266bc60e928cb6ee6fbb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_01",
+        "src_sha256": "cf2e0b5552ad9b11bc5bff21c3475c12867972ac223bd49ea3f13b63faa1f32e",
+        "dst_sha256": "b0378ca9d4dd4a2edf70861800c380abcc0434d9a4938ff58971f996ebbfb06b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_02",
+        "src_sha256": "b4740223fc90d38ead74ff89564c6e169f31d94be578f4d632341f3c10668355",
+        "dst_sha256": "350cb795c6de47208d3876155810e53f4400bd1cfecd76b552e08b993dad78bf"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_01",
+        "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+        "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_02",
+        "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+        "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:001": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_01",
+        "src_sha256": "cf2e0b5552ad9b11bc5bff21c3475c12867972ac223bd49ea3f13b63faa1f32e",
+        "dst_sha256": "b0378ca9d4dd4a2edf70861800c380abcc0434d9a4938ff58971f996ebbfb06b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_02",
+        "src_sha256": "b4740223fc90d38ead74ff89564c6e169f31d94be578f4d632341f3c10668355",
+        "dst_sha256": "350cb795c6de47208d3876155810e53f4400bd1cfecd76b552e08b993dad78bf"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_03",
+        "src_sha256": "c9292c408b53e552c2297ed6c041ca54b97b3a7b36c7c5b68d68d83657aff0d2",
+        "dst_sha256": "0f05db7253fc4fe704a9387807699d39cfd5f5084c60266bc60e928cb6ee6fbb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_01",
+        "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+        "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_02",
+        "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+        "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_03",
+        "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+        "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:001_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+    "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_02",
+        "src_sha256": "b4740223fc90d38ead74ff89564c6e169f31d94be578f4d632341f3c10668355",
+        "dst_sha256": "350cb795c6de47208d3876155810e53f4400bd1cfecd76b552e08b993dad78bf"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_03",
+        "src_sha256": "c9292c408b53e552c2297ed6c041ca54b97b3a7b36c7c5b68d68d83657aff0d2",
+        "dst_sha256": "0f05db7253fc4fe704a9387807699d39cfd5f5084c60266bc60e928cb6ee6fbb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_02",
+        "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+        "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_03",
+        "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+        "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "002",
+        "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+        "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:001_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Chuẩn hóa xưng hô G4_An: chị em mình.",
+    "notes": "Chuẩn hóa xưng hô G4_An: chị em mình.",
+    "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+    "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "000_03",
+        "src_sha256": "c9292c408b53e552c2297ed6c041ca54b97b3a7b36c7c5b68d68d83657aff0d2",
+        "dst_sha256": "0f05db7253fc4fe704a9387807699d39cfd5f5084c60266bc60e928cb6ee6fbb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_01",
+        "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+        "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_03",
+        "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+        "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "002",
+        "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+        "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:001_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+    "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_01",
+        "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+        "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_02",
+        "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+        "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "002",
+        "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+        "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_01",
+        "src_sha256": "180744dd302653d9b31d7557ebd74ab7cb16a60526e97988adb2dc2c087668eb",
+        "dst_sha256": "29225ba4037e230851c3f778fdad5f56e9bf4931c1ae493d6f2f88d3b32fec9d"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:002": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+    "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_01",
+        "src_sha256": "b82a4c3fe8c4c55d148bfc5c190b4fddd7c3c774f969fc637eb0192cc19c89bb",
+        "dst_sha256": "1b1b5ddcc6ff5cbf83e53543a94d0290183246594d5e40e72647e8e16600897c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_02",
+        "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+        "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_03",
+        "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+        "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_01",
+        "src_sha256": "180744dd302653d9b31d7557ebd74ab7cb16a60526e97988adb2dc2c087668eb",
+        "dst_sha256": "29225ba4037e230851c3f778fdad5f56e9bf4931c1ae493d6f2f88d3b32fec9d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_02",
+        "src_sha256": "d85cb07ae3c20ca2d7db1b01ba89a9bb5bab0e71c44f0dd99b148c4c6a82a95e",
+        "dst_sha256": "c7e854f77ca7ca6fa61c6897d8362ce63dc150144c6d850e9dbb7f1b5e5604e7"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:101": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_02",
+        "src_sha256": "279940056da5454cefb1b9b8d6ad8f2fc15a5191c3d59e7e220112a8d7b729a9",
+        "dst_sha256": "79d18a70db40162d2e10becb7570907de02b3189305f27610cba6a353b6cf4fd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_03",
+        "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+        "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "002",
+        "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+        "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_01",
+        "src_sha256": "180744dd302653d9b31d7557ebd74ab7cb16a60526e97988adb2dc2c087668eb",
+        "dst_sha256": "29225ba4037e230851c3f778fdad5f56e9bf4931c1ae493d6f2f88d3b32fec9d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_02",
+        "src_sha256": "d85cb07ae3c20ca2d7db1b01ba89a9bb5bab0e71c44f0dd99b148c4c6a82a95e",
+        "dst_sha256": "c7e854f77ca7ca6fa61c6897d8362ce63dc150144c6d850e9dbb7f1b5e5604e7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_03",
+        "src_sha256": "fa745aa5247459adbfd84139c48405d49dd6d0dfbbe3b597ac22ed1fd869849f",
+        "dst_sha256": "d48f2a662c74b8a5daef1803b9a3943e2ce4121a0772eecbb92ef293ee3d7bce"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:101_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "180744dd302653d9b31d7557ebd74ab7cb16a60526e97988adb2dc2c087668eb",
+    "dst_sha256": "29225ba4037e230851c3f778fdad5f56e9bf4931c1ae493d6f2f88d3b32fec9d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "001_03",
+        "src_sha256": "139d0367c5a6f9ae617390a7edb29800519ca0ee17cdc6acf7d42590681354d9",
+        "dst_sha256": "318b7373d36c9c123a7b8ce7226c8e2238e77143f5ede5879cfbe725d96b81d5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "002",
+        "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+        "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_02",
+        "src_sha256": "d85cb07ae3c20ca2d7db1b01ba89a9bb5bab0e71c44f0dd99b148c4c6a82a95e",
+        "dst_sha256": "c7e854f77ca7ca6fa61c6897d8362ce63dc150144c6d850e9dbb7f1b5e5604e7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_03",
+        "src_sha256": "fa745aa5247459adbfd84139c48405d49dd6d0dfbbe3b597ac22ed1fd869849f",
+        "dst_sha256": "d48f2a662c74b8a5daef1803b9a3943e2ce4121a0772eecbb92ef293ee3d7bce"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:101_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn persona Sisterly (G4_An) xưng chị - nhóc và bảo toàn thẻ.",
+    "src_sha256": "d85cb07ae3c20ca2d7db1b01ba89a9bb5bab0e71c44f0dd99b148c4c6a82a95e",
+    "dst_sha256": "c7e854f77ca7ca6fa61c6897d8362ce63dc150144c6d850e9dbb7f1b5e5604e7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "002",
+        "src_sha256": "045c57a9951f9d5909e4fcb250e704aaaffbd91fa1660951831a1e7f44f40909",
+        "dst_sha256": "b80f781f2caaf4c78f850fcb6fca7a50c108a0eb5838a7de34a0e2f25aaf88c0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_01",
+        "src_sha256": "180744dd302653d9b31d7557ebd74ab7cb16a60526e97988adb2dc2c087668eb",
+        "dst_sha256": "29225ba4037e230851c3f778fdad5f56e9bf4931c1ae493d6f2f88d3b32fec9d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_03",
+        "src_sha256": "fa745aa5247459adbfd84139c48405d49dd6d0dfbbe3b597ac22ed1fd869849f",
+        "dst_sha256": "d48f2a662c74b8a5daef1803b9a3943e2ce4121a0772eecbb92ef293ee3d7bce"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json:101_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Dân làng chị đại ban đầu (G4_An - Sisterly)",
+    "listener": "Người chơi",
+    "situation": "Prologue FreeTalk - Dân làng Sisterly nói chuyện tự do khi đi theo Timmy/Tommy hoặc bên lửa trại.",
+    "context_evidence": "Chuẩn hóa xưng hô G4_An: chị em mình.",
+    "notes": "Chuẩn hóa xưng hô G4_An: chị em mình.",
+    "src_sha256": "fa745aa5247459adbfd84139c48405d49dd6d0dfbbe3b597ac22ed1fd869849f",
+    "dst_sha256": "d48f2a662c74b8a5daef1803b9a3943e2ce4121a0772eecbb92ef293ee3d7bce",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_01",
+        "src_sha256": "180744dd302653d9b31d7557ebd74ab7cb16a60526e97988adb2dc2c087668eb",
+        "dst_sha256": "29225ba4037e230851c3f778fdad5f56e9bf4931c1ae493d6f2f88d3b32fec9d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue_FreeTalk_AN.msbt.json",
+        "label": "101_02",
+        "src_sha256": "d85cb07ae3c20ca2d7db1b01ba89a9bb5bab0e71c44f0dd99b148c4c6a82a95e",
+        "dst_sha256": "c7e854f77ca7ca6fa61c6897d8362ce63dc150144c6d850e9dbb7f1b5e5604e7"
       }
     ]
   }
