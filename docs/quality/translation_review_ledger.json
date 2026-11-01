@@ -135578,5 +135578,2133 @@
         "dst_sha256": "4bf298c8cec5090ea55d9db109f9c568ee1d681b55fa174d6f571c494a8d1da1"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:001": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "80de52114160518a8ba1ab82b6eebb1881e220ef08ede159d2eaff55bb3bf8f9",
+    "dst_sha256": "f3e02988c300ca70ed2a14122bd7e53dce980722ea3266f7014ac5a261633376",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "6c7ae3ec2da683b740473b590aaefe5c039879e4fc2498f5bc7d83e7b33795bd",
+        "dst_sha256": "24c7ddc64a33c64d3f5067b9f3042b42f7d5fc0f42c747f7221cede5ce60115e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "7f361dca2fe2d8160b736825dfd877fb822b9006a50dd2a6fe4aba6333615e3e",
+        "dst_sha256": "dfc0a593873b17a7c97b35be9843c90a4dbd4487323f2564259d0b94daf46b51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+        "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:002": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "6c7ae3ec2da683b740473b590aaefe5c039879e4fc2498f5bc7d83e7b33795bd",
+    "dst_sha256": "24c7ddc64a33c64d3f5067b9f3042b42f7d5fc0f42c747f7221cede5ce60115e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "001",
+        "src_sha256": "80de52114160518a8ba1ab82b6eebb1881e220ef08ede159d2eaff55bb3bf8f9",
+        "dst_sha256": "f3e02988c300ca70ed2a14122bd7e53dce980722ea3266f7014ac5a261633376"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "7f361dca2fe2d8160b736825dfd877fb822b9006a50dd2a6fe4aba6333615e3e",
+        "dst_sha256": "dfc0a593873b17a7c97b35be9843c90a4dbd4487323f2564259d0b94daf46b51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+        "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "004",
+        "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+        "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:002_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "7f361dca2fe2d8160b736825dfd877fb822b9006a50dd2a6fe4aba6333615e3e",
+    "dst_sha256": "dfc0a593873b17a7c97b35be9843c90a4dbd4487323f2564259d0b94daf46b51",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "001",
+        "src_sha256": "80de52114160518a8ba1ab82b6eebb1881e220ef08ede159d2eaff55bb3bf8f9",
+        "dst_sha256": "f3e02988c300ca70ed2a14122bd7e53dce980722ea3266f7014ac5a261633376"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "6c7ae3ec2da683b740473b590aaefe5c039879e4fc2498f5bc7d83e7b33795bd",
+        "dst_sha256": "24c7ddc64a33c64d3f5067b9f3042b42f7d5fc0f42c747f7221cede5ce60115e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+        "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "004",
+        "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+        "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_01",
+        "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+        "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:003": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+    "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "001",
+        "src_sha256": "80de52114160518a8ba1ab82b6eebb1881e220ef08ede159d2eaff55bb3bf8f9",
+        "dst_sha256": "f3e02988c300ca70ed2a14122bd7e53dce980722ea3266f7014ac5a261633376"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "6c7ae3ec2da683b740473b590aaefe5c039879e4fc2498f5bc7d83e7b33795bd",
+        "dst_sha256": "24c7ddc64a33c64d3f5067b9f3042b42f7d5fc0f42c747f7221cede5ce60115e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "7f361dca2fe2d8160b736825dfd877fb822b9006a50dd2a6fe4aba6333615e3e",
+        "dst_sha256": "dfc0a593873b17a7c97b35be9843c90a4dbd4487323f2564259d0b94daf46b51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "004",
+        "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+        "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_01",
+        "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+        "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_02",
+        "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+        "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:004": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+    "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002",
+        "src_sha256": "6c7ae3ec2da683b740473b590aaefe5c039879e4fc2498f5bc7d83e7b33795bd",
+        "dst_sha256": "24c7ddc64a33c64d3f5067b9f3042b42f7d5fc0f42c747f7221cede5ce60115e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "7f361dca2fe2d8160b736825dfd877fb822b9006a50dd2a6fe4aba6333615e3e",
+        "dst_sha256": "dfc0a593873b17a7c97b35be9843c90a4dbd4487323f2564259d0b94daf46b51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+        "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_01",
+        "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+        "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_02",
+        "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+        "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_03",
+        "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+        "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:005_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+    "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "002_01",
+        "src_sha256": "7f361dca2fe2d8160b736825dfd877fb822b9006a50dd2a6fe4aba6333615e3e",
+        "dst_sha256": "dfc0a593873b17a7c97b35be9843c90a4dbd4487323f2564259d0b94daf46b51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+        "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "004",
+        "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+        "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_02",
+        "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+        "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_03",
+        "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+        "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006",
+        "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+        "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:005_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+    "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "003",
+        "src_sha256": "58b9ad87ee41a9ee3b814b18c9ec3205a777478d83548cb0c119b1cb6f5d339e",
+        "dst_sha256": "a75beb1cfe0ea37661c6f0e03f950e735d988af8de63b9f06cfd13ba7a5acd5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "004",
+        "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+        "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_01",
+        "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+        "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_03",
+        "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+        "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006",
+        "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+        "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_01",
+        "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+        "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:005_03": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+    "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "004",
+        "src_sha256": "7d0539e6c3a28e8ed0c6d451999d64829e03fa971ac557f6bcba891de276fdf0",
+        "dst_sha256": "7e6309efc990adca7610c84e5d140b05df7dc4c138c2582a55384208acb1f7fe"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_01",
+        "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+        "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_02",
+        "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+        "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006",
+        "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+        "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_01",
+        "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+        "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_02",
+        "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+        "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:006": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+    "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_01",
+        "src_sha256": "8cf32daeb252cda4b916ec7b5552af3ff88fd77e9230c110c026d28dc3b63f49",
+        "dst_sha256": "ed9bceaee2cb29e5f993f3f86a0e6f301f13669562eb0c5ade15234d13d1774e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_02",
+        "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+        "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_03",
+        "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+        "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_01",
+        "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+        "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_02",
+        "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+        "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "007",
+        "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+        "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:006_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+    "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_02",
+        "src_sha256": "e6f290ab4361b814902cde20b68ba05cf66b5268c2cefd943a2f89031076d51e",
+        "dst_sha256": "50b83e1f2ce296d7f51a3084933f3ca2e89ec4f059248325694ab2fceef7e086"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_03",
+        "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+        "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006",
+        "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+        "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_02",
+        "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+        "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "007",
+        "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+        "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_01",
+        "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+        "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:006_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+    "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "005_03",
+        "src_sha256": "6ef5568b7bff5f2c96938b5a18ede2c079bfaaf400249b0156f5ecd297e4a74b",
+        "dst_sha256": "ab01cc32c458947c356af75e1f7813e02b9229311c0fb53bdc0df8175d8fb4c7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006",
+        "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+        "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_01",
+        "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+        "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "007",
+        "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+        "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_01",
+        "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+        "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_02",
+        "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+        "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:007": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+    "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006",
+        "src_sha256": "ab8d5df50c4139af554782c161179979d840b630f16548c2eac6ef3b7da5578e",
+        "dst_sha256": "0800f3f7a120fc6cb4e1d5124d4c960545fe7be44b486c5479c4d2beab679b5b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_01",
+        "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+        "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_02",
+        "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+        "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_01",
+        "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+        "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_02",
+        "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+        "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "009",
+        "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+        "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:008_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+    "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_01",
+        "src_sha256": "1ab21fbc5410b6a4a36b477902e5a839b71c9bfb62220240c4d375be35acc3c0",
+        "dst_sha256": "baeb729a01853a457f665a49c0ad870bf35af023a9e010e0b187d5b6b06b06fa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_02",
+        "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+        "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "007",
+        "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+        "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_02",
+        "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+        "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "009",
+        "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+        "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_01",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:008_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+    "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "006_02",
+        "src_sha256": "bf3a1742a9ff580ef6e95f7f1dedc22b31b4b08881f589884c07deb5e011adfd",
+        "dst_sha256": "5990e4e0d4dc31c85fc87635d06c4ce6e12b35e28ede7a0ed1f3594b2a1fa1ea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "007",
+        "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+        "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_01",
+        "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+        "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "009",
+        "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+        "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_01",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_02",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:009": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+    "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "007",
+        "src_sha256": "fce3fe3402ffc7533c8cb5da3397e85e8b1e8bfc3a33427a36bc4ccd115ee8d8",
+        "dst_sha256": "7ec8656e43d29562c77be96cc57e32b210bf0f3288cd224f54f5c2f355f99b65"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_01",
+        "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+        "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_02",
+        "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+        "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_01",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_02",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_01",
+        "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+        "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:011_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+    "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_01",
+        "src_sha256": "95ff1f9e1f27e6099221ccc020101998f66016f644d04643be5846cafcd7dfd2",
+        "dst_sha256": "6dc2a8881607a27e77729dc76851ebbe439342fa186bed4e53ecefb550d2be97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_02",
+        "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+        "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "009",
+        "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+        "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_02",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_01",
+        "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+        "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02",
+        "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+        "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:011_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+    "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "008_02",
+        "src_sha256": "95957e8e2195cdb2ee03c765da89fc08b1f3929ec45f7e778d4f8c770cb9fd0f",
+        "dst_sha256": "d3873ffc354fba2035288486b65a0b9ffe1cf0e27f488d60a088c71ba0f7aece"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "009",
+        "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+        "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_01",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_01",
+        "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+        "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02",
+        "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+        "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02_01",
+        "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+        "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:012_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+    "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "009",
+        "src_sha256": "f1e08407997073ee0a49b41ce9ee060a8803ba62192906efc01f0d08ea33ad92",
+        "dst_sha256": "68de80b859f66a3d2911946a7ad94fa2d7d285a9c1779f120e5344e7e4098f26"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_01",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_02",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02",
+        "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+        "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02_01",
+        "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+        "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_03",
+        "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+        "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:012_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+    "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_01",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_02",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_01",
+        "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+        "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02_01",
+        "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+        "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_03",
+        "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+        "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:012_02_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+    "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "011_02",
+        "src_sha256": "e5b71aa8ed01e443c7c20e752a7de5eb20ff44fc1de517091c563249ca7678f6",
+        "dst_sha256": "7e2059fa04f72b398c2649510251d6bddb03e93f7586a5aeb90a73f12999d0eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_01",
+        "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+        "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02",
+        "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+        "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_03",
+        "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+        "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:012_03": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+    "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_01",
+        "src_sha256": "7827bb2790b04c80807f5b47e828e5ef208868d9cec7aef2736469b957957482",
+        "dst_sha256": "dc174457d563decc95343189d8d366164eeb014226a1312adb8d069e9c8a2ccd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02",
+        "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+        "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02_01",
+        "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+        "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_b",
+        "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+        "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+    "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02",
+        "src_sha256": "12aeb530934eae802827101c3ad8e02d472b821b2eb99363230a5b7aa8f6b905",
+        "dst_sha256": "5a47ab442f1895ffb27bfffb65aaa87ed358e698e16ae1aae057869bb1b20a88"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02_01",
+        "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+        "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_03",
+        "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+        "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_b",
+        "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+        "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_c",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_01_a": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+    "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_02_01",
+        "src_sha256": "c865e362852ec478a5d684650f6944156414577b15b60dd5e324ddf4442a51f9",
+        "dst_sha256": "0a3d062fefa18bb030d6fa98b5a5803c95a92fdc055a0b3e9f1e5d67ffba7836"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_03",
+        "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+        "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_b",
+        "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+        "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_c",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_01_b": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+    "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "012_03",
+        "src_sha256": "a529aeba1bb3b92cdfe4cad1b71ca573ea460d03af781bd9e92022941f5f03a9",
+        "dst_sha256": "1dadd43969fad346c8624df8f0aa0a2c36558b7e739735bc3ad2ad8d649ac503"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_c",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_01_c": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+    "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_b",
+        "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+        "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+    "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_b",
+        "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+        "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_c",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_01",
+        "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+        "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_02_a": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+    "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_b",
+        "src_sha256": "868dcffe4f2d467555e998aac65eed00178ac96580b4ba3bd2d9877c935d68b2",
+        "dst_sha256": "4b7a9cecdd17205b1c757a7988e4259d46d40001689ffa0df814411ffc43da51"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_c",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_01",
+        "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+        "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_02",
+        "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+        "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:013_02_b": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+    "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_01_c",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_01",
+        "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+        "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_02",
+        "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+        "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_01",
+        "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+        "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:014_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+    "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02",
+        "src_sha256": "cd3eff142b3d211dadb7ffc6ea6be4bdf7644e0c657dca04b49d9d646e8160f8",
+        "dst_sha256": "66864813848a08b6134f3df18259877882c73ceb88d76ef92b62809bcb4fac08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_02",
+        "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+        "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_01",
+        "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+        "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_02",
+        "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+        "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:014_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+    "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_a",
+        "src_sha256": "569944c7c3476edf74be18993a8c87844e3a937931c8a16d9ce8a0dd75430150",
+        "dst_sha256": "0efa545babb5a5adeb6f09ed9440bea0f3d8606c3ed8e4ebc2d5b4ba9620bee6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_01",
+        "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+        "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_01",
+        "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+        "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_02",
+        "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+        "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "100",
+        "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+        "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:015_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+    "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "013_02_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "67772a17a4977278950033f01592327292bac29216988116f70ddbb91b01b8ff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_01",
+        "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+        "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_02",
+        "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+        "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_02",
+        "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+        "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "100",
+        "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+        "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201",
+        "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+        "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:015_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+    "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_01",
+        "src_sha256": "167a6ecc00b3cf0f88b2811c7bf3b68a8daf0d9793a9925cf07044e032a91da8",
+        "dst_sha256": "6d5acd1672b62de181099d760ca14d57e21a9a89f7a843dea8f899e4760d6a4c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_02",
+        "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+        "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_01",
+        "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+        "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "100",
+        "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+        "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201",
+        "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+        "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_a",
+        "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+        "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:100": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+    "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "014_02",
+        "src_sha256": "51c2647c71c1b14ebeee449c5b6ffbd72d1d8d16c6a61e75220c181845a618c3",
+        "dst_sha256": "ab67e7e74aaf7dee0cdfe493596320ff2cba3f6b8b9c42191fdd5aecd9059423"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_01",
+        "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+        "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_02",
+        "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+        "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201",
+        "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+        "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_a",
+        "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+        "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:201": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+    "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_01",
+        "src_sha256": "e7f7a3c76d7255ded3e877cf5c466ad81ba1b809dc01c8f8088b12e1d3168bf9",
+        "dst_sha256": "b7725dc274c325378b49f348dbf899e3764b08b573193a1f98d5c45d866cdca0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_02",
+        "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+        "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "100",
+        "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+        "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_a",
+        "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+        "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "202",
+        "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+        "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:201_a": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+    "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "015_02",
+        "src_sha256": "3a2b9a5be637d2949a6d00a6fdb19344fa6907ce38d3b173bacb9190d66428dd",
+        "dst_sha256": "f2e72d776ceb37995de3624ba28731d971d2c60ad18d16ec206954e65fbb2cb3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "100",
+        "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+        "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201",
+        "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+        "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "202",
+        "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+        "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "203",
+        "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+        "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:201_b": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+    "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "100",
+        "src_sha256": "ae123f226788352e76f37a3aee721c737f798eb0db4492879da197adc9ca9528",
+        "dst_sha256": "d1f9963541481150de8bf7236981d78826aa22a6fa20d4117bd136f58112bdc6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201",
+        "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+        "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_a",
+        "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+        "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "202",
+        "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+        "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "203",
+        "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+        "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "204",
+        "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+        "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:202": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+    "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201",
+        "src_sha256": "68b61979183f744438d8a587d0c7a7eeaf3b9078827386090a220f087d13ee63",
+        "dst_sha256": "549acae5273a3e8a576ce3a64e60f24da3ed05ccf4e233bac2ad7e7c9cd72c64"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_a",
+        "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+        "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "203",
+        "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+        "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "204",
+        "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+        "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_01",
+        "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+        "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:203": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+    "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_a",
+        "src_sha256": "2bb0cf1095dbfdcbf33e47272a782e794b91537a5f3a7d388e200e848752b5e2",
+        "dst_sha256": "fd2d431b802a7a5b3406f58d7f07ebc1efc33809cbc9e7e0e67254f2ca616b90"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "202",
+        "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+        "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "204",
+        "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+        "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_01",
+        "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+        "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_02",
+        "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+        "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:204": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+    "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "201_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "ec03229bf78bd7ace7aa5cbc0e0aa2e42e7408bba769e8ad1b18c66ea7a84887"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "202",
+        "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+        "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "203",
+        "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+        "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_01",
+        "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+        "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_02",
+        "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+        "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "206",
+        "src_sha256": "9e855fc0649885ffc8203c3f322d3675bd06572191425db88702bf149906cd62",
+        "dst_sha256": "bf42f2db8e9ffdd617b2d521bc2f7e6ccf3ef27f8438716a39e94880d957e7d1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:205_01": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+    "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "202",
+        "src_sha256": "9f094c945b5c3b091fe074c60863cd9e1417eaf28cdebb377f5847cfda6b21fb",
+        "dst_sha256": "b11612c50357bce0d6e1cd9ef98de53a2da6ae089067b00aafc936623c2dab79"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "203",
+        "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+        "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "204",
+        "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+        "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_02",
+        "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+        "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "206",
+        "src_sha256": "9e855fc0649885ffc8203c3f322d3675bd06572191425db88702bf149906cd62",
+        "dst_sha256": "bf42f2db8e9ffdd617b2d521bc2f7e6ccf3ef27f8438716a39e94880d957e7d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "207",
+        "src_sha256": "f62600c86d35977e449ac13f26b4ea74b49b93046eeffefe1751059a689eb63b",
+        "dst_sha256": "4b750ddca83d6c10325d1a3ec7d7c79733689f8c4120a7f0ad97fc0f65d4df55"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:205_02": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+    "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "203",
+        "src_sha256": "2d84f3f19618296de94289ca2d14e85c19c0d156f4a85cc9ef5015411b051555",
+        "dst_sha256": "2e756810c378d5dc33a0f7e4ba447a1569b1eb5f5faf8b9a66e9a8d116b65542"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "204",
+        "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+        "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_01",
+        "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+        "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "206",
+        "src_sha256": "9e855fc0649885ffc8203c3f322d3675bd06572191425db88702bf149906cd62",
+        "dst_sha256": "bf42f2db8e9ffdd617b2d521bc2f7e6ccf3ef27f8438716a39e94880d957e7d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "207",
+        "src_sha256": "f62600c86d35977e449ac13f26b4ea74b49b93046eeffefe1751059a689eb63b",
+        "dst_sha256": "4b750ddca83d6c10325d1a3ec7d7c79733689f8c4120a7f0ad97fc0f65d4df55"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "208",
+        "src_sha256": "bfc6e4ac65bd235f51426653da42b793dbf9aeaf9aeb35d81c8f2baedbdc2128",
+        "dst_sha256": "e09a7e6fe034187af86888ee6dc005a504cb31121fa1b7a365a9e36411efe47c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:206": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "9e855fc0649885ffc8203c3f322d3675bd06572191425db88702bf149906cd62",
+    "dst_sha256": "bf42f2db8e9ffdd617b2d521bc2f7e6ccf3ef27f8438716a39e94880d957e7d1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "204",
+        "src_sha256": "86e27f6ccf16be20449726db257c1dae921f2f4953beae02571871c8063ea45a",
+        "dst_sha256": "59861280486b1d8825e46d00bdee12b468b8d8fd17be1318aabc0ed4e2eb9a0a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_01",
+        "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+        "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_02",
+        "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+        "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "207",
+        "src_sha256": "f62600c86d35977e449ac13f26b4ea74b49b93046eeffefe1751059a689eb63b",
+        "dst_sha256": "4b750ddca83d6c10325d1a3ec7d7c79733689f8c4120a7f0ad97fc0f65d4df55"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "208",
+        "src_sha256": "bfc6e4ac65bd235f51426653da42b793dbf9aeaf9aeb35d81c8f2baedbdc2128",
+        "dst_sha256": "e09a7e6fe034187af86888ee6dc005a504cb31121fa1b7a365a9e36411efe47c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:207": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "f62600c86d35977e449ac13f26b4ea74b49b93046eeffefe1751059a689eb63b",
+    "dst_sha256": "4b750ddca83d6c10325d1a3ec7d7c79733689f8c4120a7f0ad97fc0f65d4df55",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_01",
+        "src_sha256": "29712c551dcbae491ff5c29336e453beccd0fb2169cc8e283743959218f2cde8",
+        "dst_sha256": "2985719dad1d75d8c203c3ea5702294ee184c094f2b24a34bfb4505cdf2ad504"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_02",
+        "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+        "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "206",
+        "src_sha256": "9e855fc0649885ffc8203c3f322d3675bd06572191425db88702bf149906cd62",
+        "dst_sha256": "bf42f2db8e9ffdd617b2d521bc2f7e6ccf3ef27f8438716a39e94880d957e7d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "208",
+        "src_sha256": "bfc6e4ac65bd235f51426653da42b793dbf9aeaf9aeb35d81c8f2baedbdc2128",
+        "dst_sha256": "e09a7e6fe034187af86888ee6dc005a504cb31121fa1b7a365a9e36411efe47c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json:208": {
+    "reviewer": "AI",
+    "speaker": "rco/Isabelle",
+    "listener": "player",
+    "situation": "Upgraded Resident Services office introduction and Project K kickoff",
+    "context_evidence": "In-game dialogue sequence for Resident Services town hall upgrade and new counter responsibilities",
+    "notes": "",
+    "src_sha256": "bfc6e4ac65bd235f51426653da42b793dbf9aeaf9aeb35d81c8f2baedbdc2128",
+    "dst_sha256": "e09a7e6fe034187af86888ee6dc005a504cb31121fa1b7a365a9e36411efe47c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "205_02",
+        "src_sha256": "6744a958f2f72c418f9bb56e146d5d678a1b65843d102a2b93ac2933430844e2",
+        "dst_sha256": "d045e14848d779fde15b0552d7810bb11b5555aeb801402913b25a216d016995"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "206",
+        "src_sha256": "9e855fc0649885ffc8203c3f322d3675bd06572191425db88702bf149906cd62",
+        "dst_sha256": "bf42f2db8e9ffdd617b2d521bc2f7e6ccf3ef27f8438716a39e94880d957e7d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_06_Office.msbt.json",
+        "label": "207",
+        "src_sha256": "f62600c86d35977e449ac13f26b4ea74b49b93046eeffefe1751059a689eb63b",
+        "dst_sha256": "4b750ddca83d6c10325d1a3ec7d7c79733689f8c4120a7f0ad97fc0f65d4df55"
+      }
+    ]
   }
 }
