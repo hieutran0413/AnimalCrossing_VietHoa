@@ -165198,5 +165198,1573 @@
         "dst_sha256": "cff178e9c13d26571398379c71d2d5fd84e80151197038477520fddc02203957"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Player scans Tom Nook amiibo card at Nook Stop or hotel phone",
+    "context_evidence": "Tom Nook amiibo dialogue",
+    "notes": "",
+    "src_sha256": "e0b6bfcbc6c5e2e8649e18333de3f544b0c73cf91dcc554a668f866e7b501139",
+    "dst_sha256": "1e0c0858abbd548fe2a548a97e7bb14b68a1b4acdfe42efc8ab03b11eedd0aaf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "002",
+        "src_sha256": "008f2f04a9b06f47ce0f664a877a31a7d214e464174b80eb12029c54e470e470",
+        "dst_sha256": "29f77326a1b05b92007ee768f9013e1fd65becf650c87180cd61d30c2c485b97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "101",
+        "src_sha256": "3a4a935adb3c40f247bfc0b29d5ed3cdfd75ce913f23ccf999ed3b28ca0efcfc",
+        "dst_sha256": "343c986131c242b6969392c1958fde1624aafde61b5599b2cf4b8e595006bf94"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "301",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json:002": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Player scans Tom Nook amiibo card at Nook Stop or hotel phone",
+    "context_evidence": "Tom Nook amiibo dialogue",
+    "notes": "",
+    "src_sha256": "008f2f04a9b06f47ce0f664a877a31a7d214e464174b80eb12029c54e470e470",
+    "dst_sha256": "29f77326a1b05b92007ee768f9013e1fd65becf650c87180cd61d30c2c485b97",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "001",
+        "src_sha256": "e0b6bfcbc6c5e2e8649e18333de3f544b0c73cf91dcc554a668f866e7b501139",
+        "dst_sha256": "1e0c0858abbd548fe2a548a97e7bb14b68a1b4acdfe42efc8ab03b11eedd0aaf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "101",
+        "src_sha256": "3a4a935adb3c40f247bfc0b29d5ed3cdfd75ce913f23ccf999ed3b28ca0efcfc",
+        "dst_sha256": "343c986131c242b6969392c1958fde1624aafde61b5599b2cf4b8e595006bf94"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "301",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "302",
+        "src_sha256": "2384c8d79c325b82453b1ad15a945930b353c64900ad219ca612f3364a71bfba",
+        "dst_sha256": "446c22e4df2d4636f9eadac86dcdd15710f1e25696d0e8eaf036088c62ada316"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json:101": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Player scans Tom Nook amiibo card at Nook Stop or hotel phone",
+    "context_evidence": "Tom Nook amiibo dialogue",
+    "notes": "",
+    "src_sha256": "3a4a935adb3c40f247bfc0b29d5ed3cdfd75ce913f23ccf999ed3b28ca0efcfc",
+    "dst_sha256": "343c986131c242b6969392c1958fde1624aafde61b5599b2cf4b8e595006bf94",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "001",
+        "src_sha256": "e0b6bfcbc6c5e2e8649e18333de3f544b0c73cf91dcc554a668f866e7b501139",
+        "dst_sha256": "1e0c0858abbd548fe2a548a97e7bb14b68a1b4acdfe42efc8ab03b11eedd0aaf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "002",
+        "src_sha256": "008f2f04a9b06f47ce0f664a877a31a7d214e464174b80eb12029c54e470e470",
+        "dst_sha256": "29f77326a1b05b92007ee768f9013e1fd65becf650c87180cd61d30c2c485b97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "301",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "302",
+        "src_sha256": "2384c8d79c325b82453b1ad15a945930b353c64900ad219ca612f3364a71bfba",
+        "dst_sha256": "446c22e4df2d4636f9eadac86dcdd15710f1e25696d0e8eaf036088c62ada316"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json:302": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Player scans Tom Nook amiibo card at Nook Stop or hotel phone",
+    "context_evidence": "Tom Nook amiibo dialogue",
+    "notes": "",
+    "src_sha256": "2384c8d79c325b82453b1ad15a945930b353c64900ad219ca612f3364a71bfba",
+    "dst_sha256": "446c22e4df2d4636f9eadac86dcdd15710f1e25696d0e8eaf036088c62ada316",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "002",
+        "src_sha256": "008f2f04a9b06f47ce0f664a877a31a7d214e464174b80eb12029c54e470e470",
+        "dst_sha256": "29f77326a1b05b92007ee768f9013e1fd65becf650c87180cd61d30c2c485b97"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "101",
+        "src_sha256": "3a4a935adb3c40f247bfc0b29d5ed3cdfd75ce913f23ccf999ed3b28ca0efcfc",
+        "dst_sha256": "343c986131c242b6969392c1958fde1624aafde61b5599b2cf4b8e595006bf94"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_Amiibo.msbt.json",
+        "label": "301",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "f29ebdcc02dac5591400433a01f83907f56cb411d49a96c50a6841278d24e752",
+    "dst_sha256": "05e7e98944def983ac36a788f75a6e4e9e2fdd062db153a2568437a6c4fbc8f7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010",
+        "src_sha256": "03b723157b0c929a44225c514f5481f00dc7d113cbdef17db9c58ef488d29a7d",
+        "dst_sha256": "5ca9888ef46a68cb0feef5f6d59367427a535c7e1345a7541b1d139d7b1f0770"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_b",
+        "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+        "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:010": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "03b723157b0c929a44225c514f5481f00dc7d113cbdef17db9c58ef488d29a7d",
+    "dst_sha256": "5ca9888ef46a68cb0feef5f6d59367427a535c7e1345a7541b1d139d7b1f0770",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "001",
+        "src_sha256": "f29ebdcc02dac5591400433a01f83907f56cb411d49a96c50a6841278d24e752",
+        "dst_sha256": "05e7e98944def983ac36a788f75a6e4e9e2fdd062db153a2568437a6c4fbc8f7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_b",
+        "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+        "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:010_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+    "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "001",
+        "src_sha256": "f29ebdcc02dac5591400433a01f83907f56cb411d49a96c50a6841278d24e752",
+        "dst_sha256": "05e7e98944def983ac36a788f75a6e4e9e2fdd062db153a2568437a6c4fbc8f7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010",
+        "src_sha256": "03b723157b0c929a44225c514f5481f00dc7d113cbdef17db9c58ef488d29a7d",
+        "dst_sha256": "5ca9888ef46a68cb0feef5f6d59367427a535c7e1345a7541b1d139d7b1f0770"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_b",
+        "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+        "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015",
+        "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+        "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:010_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+    "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "001",
+        "src_sha256": "f29ebdcc02dac5591400433a01f83907f56cb411d49a96c50a6841278d24e752",
+        "dst_sha256": "05e7e98944def983ac36a788f75a6e4e9e2fdd062db153a2568437a6c4fbc8f7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010",
+        "src_sha256": "03b723157b0c929a44225c514f5481f00dc7d113cbdef17db9c58ef488d29a7d",
+        "dst_sha256": "5ca9888ef46a68cb0feef5f6d59367427a535c7e1345a7541b1d139d7b1f0770"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015",
+        "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+        "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_a",
+        "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+        "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:010_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+    "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010",
+        "src_sha256": "03b723157b0c929a44225c514f5481f00dc7d113cbdef17db9c58ef488d29a7d",
+        "dst_sha256": "5ca9888ef46a68cb0feef5f6d59367427a535c7e1345a7541b1d139d7b1f0770"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_b",
+        "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+        "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015",
+        "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+        "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_a",
+        "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+        "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:015": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+    "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_b",
+        "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+        "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_a",
+        "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+        "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016",
+        "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+        "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:015_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+    "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_b",
+        "src_sha256": "6a4a383a1a21b5791ced08d7415874e22269fb45035181da5cd2f8838d41a789",
+        "dst_sha256": "98e6188366f6c092ed02a2bbccee41161a9a8e8b01a4fef3e462912b4662bcf5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015",
+        "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+        "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016",
+        "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+        "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_a",
+        "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+        "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:015_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+    "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "010_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015",
+        "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+        "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_a",
+        "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+        "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016",
+        "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+        "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_a",
+        "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+        "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_b",
+        "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+        "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:016": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+    "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015",
+        "src_sha256": "a9c19f4f49afe3b27141be7314d4013fc19d93c9bfdfe516964dd6e35895cde8",
+        "dst_sha256": "655a1c64fda3d1b237b71ff03e60014de8fb7474d814690573ca36545f5070db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_a",
+        "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+        "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_a",
+        "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+        "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_b",
+        "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+        "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_c",
+        "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+        "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:016_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+    "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_a",
+        "src_sha256": "89b5333f75177126ac65da13d38de9d5e90252cb7c55dc2045b59f49be331e0e",
+        "dst_sha256": "0947ea27c7e0451d78fb970c0d1a3ae338007ad1999d9f2b6e3299313ec45321"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016",
+        "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+        "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_b",
+        "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+        "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_c",
+        "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+        "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020",
+        "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+        "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:016_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+    "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "015_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016",
+        "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+        "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_a",
+        "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+        "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_c",
+        "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+        "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020",
+        "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+        "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:016_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+    "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016",
+        "src_sha256": "d343789aca65af953a8cc50f5c45ff7edd2600372505f15924cbc57c7aca9270",
+        "dst_sha256": "9439710120c16500c344e6081fc1bf6730600fd907d27391cee030f8f52de534"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_a",
+        "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+        "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_b",
+        "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+        "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020",
+        "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+        "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_b",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:020": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+    "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_a",
+        "src_sha256": "fbaef14e290e37fe3303bf67105cc6331b2c22e4de35184d067651d81470df88",
+        "dst_sha256": "6bfbcfb7b8ec607062d4a891d7e5279ff6b335091101402facd462b0e921d5dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_b",
+        "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+        "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_c",
+        "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+        "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_b",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:020_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+    "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_b",
+        "src_sha256": "dcda630ec90d116a3c336098198581196c2e0a4611381aacc94a01ff60e25a58",
+        "dst_sha256": "a9b92c3f4dbe2f1c0ed1404f5d40a1f79dae67b9e8df01a4b7da5adef1808a5f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_c",
+        "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+        "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020",
+        "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+        "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_b",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021",
+        "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+        "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:020_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+    "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "016_c",
+        "src_sha256": "ff0caff3ed6c93aef422d226ecd170a0a85a052a946e8a36e0c388721635a9f8",
+        "dst_sha256": "db7f48c6b83644dd988e32e4f99a32c568fb7c4c9c6af48b4ab92e680199b1aa"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020",
+        "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+        "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021",
+        "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+        "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_a",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:020_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+    "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020",
+        "src_sha256": "cba7ced521b54d858115cee051da42308c108b33424dab7b0764bb59b13c360d",
+        "dst_sha256": "dd3c30930ed273766dee8f56a609a4e878be3a43cd7c15a825c9440c8fbf4ca1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_b",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021",
+        "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+        "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_a",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:021": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+    "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_b",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_a",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "100",
+        "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+        "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:021_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+    "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_b",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021",
+        "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+        "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "100",
+        "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+        "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "120",
+        "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+        "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:021_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+    "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "020_c",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021",
+        "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+        "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_a",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "100",
+        "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+        "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "120",
+        "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+        "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150",
+        "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+        "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:100": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+    "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021",
+        "src_sha256": "38dddbb392531949aec0a489dc6de67c60c86095dcaeffeca8b7db8ba0d9cda5",
+        "dst_sha256": "502495ac5aee6e77e847f63c925d1478398d1d60f805bccba79b88c404e7f38d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_a",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "120",
+        "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+        "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150",
+        "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+        "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_a",
+        "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:120": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+    "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_a",
+        "src_sha256": "271f66928fc6fc432442a64ca6cecc02b2b98a4f1983c935875ca5b48e727663",
+        "dst_sha256": "2249e7f1445dd80a902d73bbcd043029a636f979bf74532cbe8ff5da0a913b08"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "100",
+        "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+        "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150",
+        "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+        "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_a",
+        "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:150": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+    "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "021_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "100",
+        "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+        "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "120",
+        "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+        "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_a",
+        "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "151",
+        "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+        "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:150_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+    "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "100",
+        "src_sha256": "a3ca92051ab1ecbe29538e718469481fb1b30023aad7493a9597b6e205c2270c",
+        "dst_sha256": "d1be75efb9e27d693f3587e63470da7c3e21e97ed503fa49093d2a6bc954f912"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "120",
+        "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+        "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150",
+        "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+        "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "151",
+        "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+        "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160",
+        "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+        "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:150_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+    "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "120",
+        "src_sha256": "e304afaff0e09a00ca7c9c0286eb499551f8511597a2c390a253e48d028059f8",
+        "dst_sha256": "da0f2b94115818fb5e3172dea815291dfd12772ee531032d1ef6ad17f92153f1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150",
+        "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+        "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_a",
+        "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "151",
+        "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+        "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160",
+        "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+        "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:151": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+    "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150",
+        "src_sha256": "d8b755764411950db758d142693323ebaff203c736c172b5ec265c8b65caf251",
+        "dst_sha256": "24317459150885f96af42f57cc4a2bcedb60c3146719e98c668d6db012e0b6a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_a",
+        "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160",
+        "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+        "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:160": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+    "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_a",
+        "src_sha256": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "dst_sha256": "01a9ddfd66d028bfa6c39a204c79cae34f690a7c3904f936bd92181df3863b3e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "151",
+        "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+        "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "161",
+        "src_sha256": "dc0b0c44b1fdd95fa70d1679d4eb0a09109a6ea1d44ff2db135f151648d98026",
+        "dst_sha256": "bec3802912c7f129c2187de6fac7f6517157ea6d37674603970694663aaccea0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:160_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+    "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "150_b",
+        "src_sha256": "e83993de50bf131980f4f9155d7724388be014a922a618487951e482d4c33df3",
+        "dst_sha256": "090e3bd1bb2a8c6d20b2411d2fdf5ce0b430559dd44d341dd431039eedcf782e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "151",
+        "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+        "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160",
+        "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+        "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "161",
+        "src_sha256": "dc0b0c44b1fdd95fa70d1679d4eb0a09109a6ea1d44ff2db135f151648d98026",
+        "dst_sha256": "bec3802912c7f129c2187de6fac7f6517157ea6d37674603970694663aaccea0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "200",
+        "src_sha256": "8e81c0f1c5fdce11015bbfd6d7e9fd8f3a461d7cb1b3f87fa953bbfa261a71fb",
+        "dst_sha256": "91d6c5bf41cd9b7028544e78a6e78c29b666da951544da0a476c6142698087e0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:160_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player selection menu in NookLink settings",
+    "context_evidence": "Title screen settings choice",
+    "notes": "",
+    "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+    "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "151",
+        "src_sha256": "e241a53f8865048a2ff2b56af7ad383e4425241685f68be32c0906d87076fc1e",
+        "dst_sha256": "5c999165d7023451dfdf7699591ee68422b6050b0bfa582e6d4f53a3efc545e8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160",
+        "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+        "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "161",
+        "src_sha256": "dc0b0c44b1fdd95fa70d1679d4eb0a09109a6ea1d44ff2db135f151648d98026",
+        "dst_sha256": "bec3802912c7f129c2187de6fac7f6517157ea6d37674603970694663aaccea0"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "200",
+        "src_sha256": "8e81c0f1c5fdce11015bbfd6d7e9fd8f3a461d7cb1b3f87fa953bbfa261a71fb",
+        "dst_sha256": "91d6c5bf41cd9b7028544e78a6e78c29b666da951544da0a476c6142698087e0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:161": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "dc0b0c44b1fdd95fa70d1679d4eb0a09109a6ea1d44ff2db135f151648d98026",
+    "dst_sha256": "bec3802912c7f129c2187de6fac7f6517157ea6d37674603970694663aaccea0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160",
+        "src_sha256": "cdc160b8296d9c31a0af353e701d0343eb3901b34b1cce20de99fbfaf5eade47",
+        "dst_sha256": "05e188241d726743b7c7f7d2d025f94ce70c07dab1e4b9d740478693c3bddead"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "200",
+        "src_sha256": "8e81c0f1c5fdce11015bbfd6d7e9fd8f3a461d7cb1b3f87fa953bbfa261a71fb",
+        "dst_sha256": "91d6c5bf41cd9b7028544e78a6e78c29b666da951544da0a476c6142698087e0"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json:200": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Title screen NookLink / Blanco settings dialogue",
+    "context_evidence": "Tom Nook settings dialogue",
+    "notes": "",
+    "src_sha256": "8e81c0f1c5fdce11015bbfd6d7e9fd8f3a461d7cb1b3f87fa953bbfa261a71fb",
+    "dst_sha256": "91d6c5bf41cd9b7028544e78a6e78c29b666da951544da0a476c6142698087e0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "d4bdd0e4f30d1c26163efe984f60e94353700bfef3baf1edab73407eaba39794"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "160_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "20271cfa9091da5072f6d30e196949509471862369c1d3bf5bd8af1a72e465ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_93_BlancoSettings.msbt.json",
+        "label": "161",
+        "src_sha256": "dc0b0c44b1fdd95fa70d1679d4eb0a09109a6ea1d44ff2db135f151648d98026",
+        "dst_sha256": "bec3802912c7f129c2187de6fac7f6517157ea6d37674603970694663aaccea0"
+      }
+    ]
   }
 }
