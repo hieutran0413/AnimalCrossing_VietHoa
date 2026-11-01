@@ -157552,5 +157552,2211 @@
         "dst_sha256": "be62b3c1fc3a56993d634f6b091247252a5caac9045898445514916c3fb64146"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "eef3efeb8ed053be377094fee740165a05d5474a379c786cd34289a05ec50a37",
+    "dst_sha256": "b653e34641760fd0faed6d544d2d750b5ac877de3dd4e27a009226c7c7627bce",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001_01",
+        "src_sha256": "17340b33b65b103f9dbf8303e0a0c2f7f6a6d1c453bf4b436655deb3dec77d40",
+        "dst_sha256": "c0201d09ee02579c0df30a856b423f243c856b35eddc1d2109727e5cc33fa736"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "56851d12a8fafc7c897f7da9ada67321a0c0f88b45eb7b45bd252949c3a2882d",
+        "dst_sha256": "daea2356fc0379c19e9578d7bc5d34235241b083babc7f72cd3900d8ce00d039"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_01",
+        "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+        "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:001_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "17340b33b65b103f9dbf8303e0a0c2f7f6a6d1c453bf4b436655deb3dec77d40",
+    "dst_sha256": "c0201d09ee02579c0df30a856b423f243c856b35eddc1d2109727e5cc33fa736",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001",
+        "src_sha256": "eef3efeb8ed053be377094fee740165a05d5474a379c786cd34289a05ec50a37",
+        "dst_sha256": "b653e34641760fd0faed6d544d2d750b5ac877de3dd4e27a009226c7c7627bce"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "56851d12a8fafc7c897f7da9ada67321a0c0f88b45eb7b45bd252949c3a2882d",
+        "dst_sha256": "daea2356fc0379c19e9578d7bc5d34235241b083babc7f72cd3900d8ce00d039"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_01",
+        "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+        "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_02",
+        "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+        "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:002": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "56851d12a8fafc7c897f7da9ada67321a0c0f88b45eb7b45bd252949c3a2882d",
+    "dst_sha256": "daea2356fc0379c19e9578d7bc5d34235241b083babc7f72cd3900d8ce00d039",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001",
+        "src_sha256": "eef3efeb8ed053be377094fee740165a05d5474a379c786cd34289a05ec50a37",
+        "dst_sha256": "b653e34641760fd0faed6d544d2d750b5ac877de3dd4e27a009226c7c7627bce"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001_01",
+        "src_sha256": "17340b33b65b103f9dbf8303e0a0c2f7f6a6d1c453bf4b436655deb3dec77d40",
+        "dst_sha256": "c0201d09ee02579c0df30a856b423f243c856b35eddc1d2109727e5cc33fa736"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_01",
+        "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+        "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_02",
+        "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+        "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+        "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:002_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+    "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001",
+        "src_sha256": "eef3efeb8ed053be377094fee740165a05d5474a379c786cd34289a05ec50a37",
+        "dst_sha256": "b653e34641760fd0faed6d544d2d750b5ac877de3dd4e27a009226c7c7627bce"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001_01",
+        "src_sha256": "17340b33b65b103f9dbf8303e0a0c2f7f6a6d1c453bf4b436655deb3dec77d40",
+        "dst_sha256": "c0201d09ee02579c0df30a856b423f243c856b35eddc1d2109727e5cc33fa736"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "56851d12a8fafc7c897f7da9ada67321a0c0f88b45eb7b45bd252949c3a2882d",
+        "dst_sha256": "daea2356fc0379c19e9578d7bc5d34235241b083babc7f72cd3900d8ce00d039"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_02",
+        "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+        "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+        "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01",
+        "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+        "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:002_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+    "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "001_01",
+        "src_sha256": "17340b33b65b103f9dbf8303e0a0c2f7f6a6d1c453bf4b436655deb3dec77d40",
+        "dst_sha256": "c0201d09ee02579c0df30a856b423f243c856b35eddc1d2109727e5cc33fa736"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "56851d12a8fafc7c897f7da9ada67321a0c0f88b45eb7b45bd252949c3a2882d",
+        "dst_sha256": "daea2356fc0379c19e9578d7bc5d34235241b083babc7f72cd3900d8ce00d039"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_01",
+        "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+        "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+        "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01",
+        "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+        "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_01",
+        "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+        "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+    "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "56851d12a8fafc7c897f7da9ada67321a0c0f88b45eb7b45bd252949c3a2882d",
+        "dst_sha256": "daea2356fc0379c19e9578d7bc5d34235241b083babc7f72cd3900d8ce00d039"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_01",
+        "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+        "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_02",
+        "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+        "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01",
+        "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+        "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_01",
+        "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+        "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_02",
+        "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+        "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+    "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_01",
+        "src_sha256": "41f73ff77347576bb929d372003c9879ab6f43a86e06dc757be7338a9c895af1",
+        "dst_sha256": "8f25226759faa2a047b1c25caba5ce3a2a1aac72cdae30541df9b808e1b05945"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_02",
+        "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+        "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+        "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_01",
+        "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+        "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_02",
+        "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+        "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_03",
+        "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+        "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_01_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+    "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "002_02",
+        "src_sha256": "abd4d478c2daf6f33dae40ac5ee44c54ab2f5cc10b70f8a3a842ae80512c1716",
+        "dst_sha256": "a001b35d07dfffcb21a52c497860a8228101b79e36ae4e233517b04913ac561b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+        "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01",
+        "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+        "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_02",
+        "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+        "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_03",
+        "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+        "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_02",
+        "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+        "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_01_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+    "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "cc4ee3766a9d2387d983b35afceb8f59a5a1320a1dd51968ea9065326ddff86b",
+        "dst_sha256": "7d74964810df61125a5c4e29da8bbe0dbf8aa71835a6f5f89b9494c3922fad52"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01",
+        "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+        "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_01",
+        "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+        "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_03",
+        "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+        "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_02",
+        "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+        "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03",
+        "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+        "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_01_03": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+    "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01",
+        "src_sha256": "8ebf544e85ff2090796ee3da1295e5055674647740ccab8abe0dd942ff4b5086",
+        "dst_sha256": "c0c699ff88236515bf7169c88e283674a1ab4fd2a54e6e02a462bac0743af1a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_01",
+        "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+        "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_02",
+        "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+        "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_02",
+        "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+        "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03",
+        "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+        "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03_01",
+        "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+        "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+    "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_01",
+        "src_sha256": "f92a35ebbfce57d03ffbfb2588a2506619e3d5b6831c6a319e57fde8f56ba1e9",
+        "dst_sha256": "208651f98c90d918b7e9c410aad19b2f65842827efb397f8971853dbc607d5a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_02",
+        "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+        "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_03",
+        "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+        "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03",
+        "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+        "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03_01",
+        "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+        "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_07",
+        "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+        "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_03": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+    "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_02",
+        "src_sha256": "d094bf81ea6cb36c103611d4398c38540d190726c3369043fc8dafdae1cadf3c",
+        "dst_sha256": "da319cad27eb314b323ae4b6823d4840aba5dc5975fea5da7137ae069b3f404b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_03",
+        "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+        "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_02",
+        "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+        "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03_01",
+        "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+        "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_07",
+        "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+        "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_08",
+        "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+        "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_03_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+    "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_01_03",
+        "src_sha256": "af8246c496e4f2633bd31224f53ddc772036ba7c142a094111c62e259d32431e",
+        "dst_sha256": "0116fd4bdaf40d040803b16e9476062d79bfa8d7312141863c443a22eff4ad83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_02",
+        "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+        "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03",
+        "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+        "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_07",
+        "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+        "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_08",
+        "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+        "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+        "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_07": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+    "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_02",
+        "src_sha256": "742102ef70ffd57fa6afde320e32ee87cea5dffcb18491396c98ad09e5eaf8f0",
+        "dst_sha256": "c8883ef5d2420ac3ce9742415387f1cb9670a6b50abba2821b57e8c4f260b13e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03",
+        "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+        "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03_01",
+        "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+        "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_08",
+        "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+        "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+        "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_01",
+        "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+        "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:003_08": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+    "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03",
+        "src_sha256": "5de25d9754edd7f0ee3060305c9499ca6b4628fdc3da3ea3c20e0b96980127f3",
+        "dst_sha256": "e688b6645e1b99952c578eff7fdab1df009102cdfbfc37069feb0cb9bc2146ca"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03_01",
+        "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+        "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_07",
+        "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+        "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+        "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_01",
+        "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+        "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_02",
+        "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+        "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:004": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+    "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_03_01",
+        "src_sha256": "0d4d4524a319d30533b3128c04652ded7983d18c0541449d088de71ff7278ff9",
+        "dst_sha256": "f804aaa8d2e24e87479fdb37bd8dd640564a219bc7f98a9b4d24d246bd991959"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_07",
+        "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+        "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_08",
+        "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+        "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_01",
+        "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+        "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_02",
+        "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+        "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_03",
+        "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+        "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:004_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+    "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_07",
+        "src_sha256": "90a4aee3cd5e693f8efd37ffd0e8cf597a5ca02b745ea6ded84f96be2d7c25d0",
+        "dst_sha256": "f534af0fbd20f0cc5cc45fb9aa7b119203e6e448489c27c84521847747a7eede"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_08",
+        "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+        "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+        "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_02",
+        "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+        "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_03",
+        "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+        "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+        "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:004_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+    "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "003_08",
+        "src_sha256": "ec2aafd1abd701b5eec5604f7674ef0381215e828b63d64f0a6c65b113b6eaf9",
+        "dst_sha256": "3ff7cddedd3133a2a6d979f0af254838a1c80f8b97f05ce9bb68a3360ecb1458"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+        "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_01",
+        "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+        "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_03",
+        "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+        "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+        "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01",
+        "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+        "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:004_03": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+    "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "cbb38f6183b97fbdd0ccb2bf3d9cd1aa78c11d336b1b20a20fc33b000dca212d",
+        "dst_sha256": "09a046e5ccf14212d4a5a7d693858e8e23af3692651832996d004770be332bac"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_01",
+        "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+        "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_02",
+        "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+        "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+        "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01",
+        "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+        "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_a",
+        "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+        "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:005": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+    "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_01",
+        "src_sha256": "eb46f8c6abefde836c0fbf9e0eda856239b3fcb76a750f2e2f2ec21090f1857a",
+        "dst_sha256": "616bb644dd4721e2e61ddf6c83d247774b4f60b56fcf6547fdfb959f27ecc7fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_02",
+        "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+        "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_03",
+        "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+        "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01",
+        "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+        "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_a",
+        "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+        "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_b",
+        "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+        "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:005_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+    "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_02",
+        "src_sha256": "d582d2dd8d3224feb9a9e916dd3aee90d44d885894973d9cd916b3e11c5935f7",
+        "dst_sha256": "ed11f9775708a6d9073c4167a140c0f976de183c027de0c6cd253b097ddd4403"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_03",
+        "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+        "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+        "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_a",
+        "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+        "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_b",
+        "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+        "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+        "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:005_01_a": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+    "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "004_03",
+        "src_sha256": "8791eb03a2486ccec3869fc5a469d13f09806d5411880579a715054b08485890",
+        "dst_sha256": "564bdd1d911857bd6c41d04ef976ea7809d6d3d8ccc74d46c5139266569a0cdf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+        "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01",
+        "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+        "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_b",
+        "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+        "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+        "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006_01",
+        "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+        "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:005_01_b": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+    "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "2ca6164066f29e8cff7f1de3102a20f21b09dbb16f39f1a6b7096b9bb455cb2a",
+        "dst_sha256": "811e76c72f69cac7807e7d3e4fe59328945f34e5af8f6482d57fa89756e16f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01",
+        "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+        "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_a",
+        "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+        "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+        "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006_01",
+        "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+        "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "6ff4c40d95bbe909d209aa5f0c8ae7f894be1cd71ac4f52c4c95ca223f8b864f",
+        "dst_sha256": "2776d4264bb63c1ac39a3902f607929e92462cadb8f0196482b0350491ffc2cb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:006": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+    "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01",
+        "src_sha256": "c81b18b067b973933a9ea4fc319c4ef618bf6a7b687257b9c75b3d7ac44d904a",
+        "dst_sha256": "8cf2f2be444a29c75605ac5bfccdee991c229d8c4ada6b6f88e44a29fb040990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_a",
+        "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+        "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_b",
+        "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+        "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006_01",
+        "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+        "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "6ff4c40d95bbe909d209aa5f0c8ae7f894be1cd71ac4f52c4c95ca223f8b864f",
+        "dst_sha256": "2776d4264bb63c1ac39a3902f607929e92462cadb8f0196482b0350491ffc2cb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "4afe7b4d0b027054287b3b4c8014bac3768c3529fceec0ba9df093f06bf4cbd4",
+        "dst_sha256": "f048b8764a58f9069cf3ce9d7e3f3f4e18e8b12b4fb03afc802665ea9bcd3784"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:006_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+    "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_a",
+        "src_sha256": "f2f6817fb49621c29abaf9112544de1758501868bc8faf3e9bed245b71ca2539",
+        "dst_sha256": "1312926e02c6aca82e200870cb3920664c799124bc4966e0e954295b5c5eef1a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_b",
+        "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+        "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+        "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "6ff4c40d95bbe909d209aa5f0c8ae7f894be1cd71ac4f52c4c95ca223f8b864f",
+        "dst_sha256": "2776d4264bb63c1ac39a3902f607929e92462cadb8f0196482b0350491ffc2cb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "4afe7b4d0b027054287b3b4c8014bac3768c3529fceec0ba9df093f06bf4cbd4",
+        "dst_sha256": "f048b8764a58f9069cf3ce9d7e3f3f4e18e8b12b4fb03afc802665ea9bcd3784"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "14b0df062dade8e99cd507eca19818b8751d5ac290a7fc41bfa2e55f55764d10",
+        "dst_sha256": "b63e3563e8906df88f468f4c82642fb7eb00406e2a7e5e03bfb63c6ec6344dc9"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:007": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "6ff4c40d95bbe909d209aa5f0c8ae7f894be1cd71ac4f52c4c95ca223f8b864f",
+    "dst_sha256": "2776d4264bb63c1ac39a3902f607929e92462cadb8f0196482b0350491ffc2cb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "005_01_b",
+        "src_sha256": "d977f67e7030f03508bad5463f4593e7e4ada44563412bd9cfb9dbbcd14a6a98",
+        "dst_sha256": "a0f647ca5f7417df00a9316aefbd5ab97f30d8e35736b251e68ead0875ec2177"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+        "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006_01",
+        "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+        "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "4afe7b4d0b027054287b3b4c8014bac3768c3529fceec0ba9df093f06bf4cbd4",
+        "dst_sha256": "f048b8764a58f9069cf3ce9d7e3f3f4e18e8b12b4fb03afc802665ea9bcd3784"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "14b0df062dade8e99cd507eca19818b8751d5ac290a7fc41bfa2e55f55764d10",
+        "dst_sha256": "b63e3563e8906df88f468f4c82642fb7eb00406e2a7e5e03bfb63c6ec6344dc9"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:008": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "4afe7b4d0b027054287b3b4c8014bac3768c3529fceec0ba9df093f06bf4cbd4",
+    "dst_sha256": "f048b8764a58f9069cf3ce9d7e3f3f4e18e8b12b4fb03afc802665ea9bcd3784",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "a1e9c2dd6ab8063573eda9e03fba71a7089d4f93daffb36f10d338dd54064b99",
+        "dst_sha256": "54e1b7dee93d66b0b5e553c52a98eb81337a94645fc1a53ee21570ae676c435f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006_01",
+        "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+        "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "6ff4c40d95bbe909d209aa5f0c8ae7f894be1cd71ac4f52c4c95ca223f8b864f",
+        "dst_sha256": "2776d4264bb63c1ac39a3902f607929e92462cadb8f0196482b0350491ffc2cb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "14b0df062dade8e99cd507eca19818b8751d5ac290a7fc41bfa2e55f55764d10",
+        "dst_sha256": "b63e3563e8906df88f468f4c82642fb7eb00406e2a7e5e03bfb63c6ec6344dc9"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json:009": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco) / Kapp'n / Leilani",
+    "listener": "Resident Representative (Player)",
+    "situation": "Hotel tutorial and room preparation introduction",
+    "context_evidence": "SP_rco_15_HotelTutorial MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "14b0df062dade8e99cd507eca19818b8751d5ac290a7fc41bfa2e55f55764d10",
+    "dst_sha256": "b63e3563e8906df88f468f4c82642fb7eb00406e2a7e5e03bfb63c6ec6344dc9",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "006_01",
+        "src_sha256": "43c026673c1cd9945c9172c6e81b1a341c35c0e1ca261613bfa96f6214e70b6d",
+        "dst_sha256": "1672f8842a5d0e86e1782f5949c567dc474cc0ffaec2ed5dd8903958c47f122f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "6ff4c40d95bbe909d209aa5f0c8ae7f894be1cd71ac4f52c4c95ca223f8b864f",
+        "dst_sha256": "2776d4264bb63c1ac39a3902f607929e92462cadb8f0196482b0350491ffc2cb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_15_HotelTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "4afe7b4d0b027054287b3b4c8014bac3768c3529fceec0ba9df093f06bf4cbd4",
+        "dst_sha256": "f048b8764a58f9069cf3ce9d7e3f3f4e18e8b12b4fb03afc802665ea9bcd3784"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "3efaa93cc17c06feb1e65dec602214bd4de18bf1ed337a5eee9daa15b34bdd7c",
+    "dst_sha256": "10d6d788fd9e76e8b24e6e78282d7bba5b2869dc3ea6357aac5ce07e7929c084",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "4c407cf5e44e90cf9cee78b227d5fc5d1f9c0947f50cde2cb5e2c607e224a223",
+        "dst_sha256": "7cd90cf93794cc2602381bb100eff1486cbdeea7559acb5fc3d97b6fe0fff77f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "4a1884150cd0307345c3483b937936d6f4f421f58fcc563d3e2d032420e527b1",
+        "dst_sha256": "f0f7626e4b1a7d3934a850719208245fd0d8c9b10b91a422bdaeaf0eb3b34348"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+        "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:002": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "4c407cf5e44e90cf9cee78b227d5fc5d1f9c0947f50cde2cb5e2c607e224a223",
+    "dst_sha256": "7cd90cf93794cc2602381bb100eff1486cbdeea7559acb5fc3d97b6fe0fff77f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "001",
+        "src_sha256": "3efaa93cc17c06feb1e65dec602214bd4de18bf1ed337a5eee9daa15b34bdd7c",
+        "dst_sha256": "10d6d788fd9e76e8b24e6e78282d7bba5b2869dc3ea6357aac5ce07e7929c084"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "4a1884150cd0307345c3483b937936d6f4f421f58fcc563d3e2d032420e527b1",
+        "dst_sha256": "f0f7626e4b1a7d3934a850719208245fd0d8c9b10b91a422bdaeaf0eb3b34348"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+        "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_a",
+        "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+        "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:003": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "4a1884150cd0307345c3483b937936d6f4f421f58fcc563d3e2d032420e527b1",
+    "dst_sha256": "f0f7626e4b1a7d3934a850719208245fd0d8c9b10b91a422bdaeaf0eb3b34348",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "001",
+        "src_sha256": "3efaa93cc17c06feb1e65dec602214bd4de18bf1ed337a5eee9daa15b34bdd7c",
+        "dst_sha256": "10d6d788fd9e76e8b24e6e78282d7bba5b2869dc3ea6357aac5ce07e7929c084"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "4c407cf5e44e90cf9cee78b227d5fc5d1f9c0947f50cde2cb5e2c607e224a223",
+        "dst_sha256": "7cd90cf93794cc2602381bb100eff1486cbdeea7559acb5fc3d97b6fe0fff77f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+        "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_a",
+        "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+        "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_b",
+        "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+        "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:004": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+    "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "001",
+        "src_sha256": "3efaa93cc17c06feb1e65dec602214bd4de18bf1ed337a5eee9daa15b34bdd7c",
+        "dst_sha256": "10d6d788fd9e76e8b24e6e78282d7bba5b2869dc3ea6357aac5ce07e7929c084"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "4c407cf5e44e90cf9cee78b227d5fc5d1f9c0947f50cde2cb5e2c607e224a223",
+        "dst_sha256": "7cd90cf93794cc2602381bb100eff1486cbdeea7559acb5fc3d97b6fe0fff77f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "4a1884150cd0307345c3483b937936d6f4f421f58fcc563d3e2d032420e527b1",
+        "dst_sha256": "f0f7626e4b1a7d3934a850719208245fd0d8c9b10b91a422bdaeaf0eb3b34348"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_a",
+        "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+        "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_b",
+        "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+        "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+        "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:004_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player response option in trade box tutorial dialogue",
+    "context_evidence": "Player interactive choice",
+    "notes": "",
+    "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+    "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "002",
+        "src_sha256": "4c407cf5e44e90cf9cee78b227d5fc5d1f9c0947f50cde2cb5e2c607e224a223",
+        "dst_sha256": "7cd90cf93794cc2602381bb100eff1486cbdeea7559acb5fc3d97b6fe0fff77f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "4a1884150cd0307345c3483b937936d6f4f421f58fcc563d3e2d032420e527b1",
+        "dst_sha256": "f0f7626e4b1a7d3934a850719208245fd0d8c9b10b91a422bdaeaf0eb3b34348"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+        "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_b",
+        "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+        "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+        "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+        "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:004_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player response option in trade box tutorial dialogue",
+    "context_evidence": "Player interactive choice",
+    "notes": "",
+    "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+    "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "003",
+        "src_sha256": "4a1884150cd0307345c3483b937936d6f4f421f58fcc563d3e2d032420e527b1",
+        "dst_sha256": "f0f7626e4b1a7d3934a850719208245fd0d8c9b10b91a422bdaeaf0eb3b34348"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+        "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_a",
+        "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+        "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+        "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+        "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+        "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:005": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+    "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004",
+        "src_sha256": "35264efe28e09ad70789e3baa024d91fb442ac0253ba255c7917c29a34cb9dc3",
+        "dst_sha256": "9875071cf60a3dad9f4b031fdd3af5be7ce84922c2d2f52683bee2fc02bc0f9f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_a",
+        "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+        "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_b",
+        "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+        "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+        "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+        "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+        "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:006": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+    "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_a",
+        "src_sha256": "be4fc23e639ce461170565d2b76e0d0d53fefdc56981987a7d0a4ac1589e18bc",
+        "dst_sha256": "5ef0a6c115311fe34c7893ad6785c805ffdd7e0fc35ae8cb4a8853c16c019c13"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_b",
+        "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+        "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+        "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+        "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+        "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_a",
+        "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+        "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:007": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+    "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "004_b",
+        "src_sha256": "c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867",
+        "dst_sha256": "95a5d9b5fc873b3ca5baf693a4b8b44dcc258d604375a0e0cb1b4f87bdec290d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+        "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+        "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+        "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_a",
+        "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+        "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_b",
+        "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+        "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:008": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+    "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "005",
+        "src_sha256": "eedf728b3d32303c47a614b8c3d57cd7f8ba7b153d225d5c0820eabfe1a66dc8",
+        "dst_sha256": "453cf6caa820c706fb52af765451f5874e4351272a3f20855bc5954e4c4eca24"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+        "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+        "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_a",
+        "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+        "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_b",
+        "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+        "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+        "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:008_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player response option in trade box tutorial dialogue",
+    "context_evidence": "Player interactive choice",
+    "notes": "",
+    "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+    "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "006",
+        "src_sha256": "e134c6766d17370d3981b64191993e7c988b6be5afcfec3f779e3381a8d22952",
+        "dst_sha256": "4bbcf3f87e07ee36696b08b3aa7eb115f5aa3deab9b99759792883c67bb52ac1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+        "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+        "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_b",
+        "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+        "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+        "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "010",
+        "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+        "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:008_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player response option in trade box tutorial dialogue",
+    "context_evidence": "Player interactive choice",
+    "notes": "",
+    "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+    "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "007",
+        "src_sha256": "d9db35c8f26dd860b9e9090d1fdf13ee3ab3be160cf7a7d2ffd872988306ff31",
+        "dst_sha256": "554aea118f78e6edeb379bde42d82dff871902316d149f1e05d3d29a6a1e56b7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+        "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_a",
+        "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+        "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+        "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "010",
+        "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+        "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "011",
+        "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+        "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:009": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+    "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008",
+        "src_sha256": "df1bb12a6c94f3feeb53c26874531a3b0ae667682f098924edd6a692f40ecad3",
+        "dst_sha256": "d2996004e15725c76899a2062d9daafd8ea72b9d58530d33f58d6668ffb050de"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_a",
+        "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+        "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_b",
+        "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+        "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "010",
+        "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+        "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "011",
+        "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+        "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "012",
+        "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+        "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:010": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+    "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_a",
+        "src_sha256": "9a81da3d7449adf4fba3074966c43327c518d31a1df4849d8450e8e37676cbb2",
+        "dst_sha256": "37cc79d2a9ba949128d4c324908c0132a497170112c6c7268dba7a792f1fa040"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_b",
+        "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+        "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+        "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "011",
+        "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+        "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "012",
+        "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+        "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "013",
+        "src_sha256": "05c26bd93dcbf356230f5afc8b4d28cec8d16dc43d02d8e06cec415801124de9",
+        "dst_sha256": "83fb532be04d34079ef463e17789d48d4c852becf63d38cdefe922c822a00a9c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:011": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+    "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "008_b",
+        "src_sha256": "702f90790f984b8c550e4c04f0e7520f180dd457a320000e57129f465ec46924",
+        "dst_sha256": "427e9e369e917dabe6fbbaa422a90e09b21beef7f4e0d2b8bde6b5ce3403a84a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+        "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "010",
+        "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+        "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "012",
+        "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+        "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "013",
+        "src_sha256": "05c26bd93dcbf356230f5afc8b4d28cec8d16dc43d02d8e06cec415801124de9",
+        "dst_sha256": "83fb532be04d34079ef463e17789d48d4c852becf63d38cdefe922c822a00a9c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "014",
+        "src_sha256": "93ca43fe25a3df53b9a708962250fba0c2cb4e06959f9ce34dc34ad2baabb212",
+        "dst_sha256": "4813666e6ae24e8eca83378c42178926dab11088fb5967d9a4415fb3cc3374a6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:012": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+    "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "009",
+        "src_sha256": "d9255bb0394b76d638fb57446090df0d84b10485ee3d259a8be6719646744905",
+        "dst_sha256": "77a73f78b0aae21f8bb893951523db5bad78a64153876aeaba1436a0ee7f99ae"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "010",
+        "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+        "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "011",
+        "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+        "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "013",
+        "src_sha256": "05c26bd93dcbf356230f5afc8b4d28cec8d16dc43d02d8e06cec415801124de9",
+        "dst_sha256": "83fb532be04d34079ef463e17789d48d4c852becf63d38cdefe922c822a00a9c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "014",
+        "src_sha256": "93ca43fe25a3df53b9a708962250fba0c2cb4e06959f9ce34dc34ad2baabb212",
+        "dst_sha256": "4813666e6ae24e8eca83378c42178926dab11088fb5967d9a4415fb3cc3374a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "015",
+        "src_sha256": "ed04e2f93976f4028805c1e0a378369b481ad4009e0c7a20e098a9a9770663f3",
+        "dst_sha256": "8702792c9953a78ae56dcbd88381e0502af26c6bf45cec9377ee7e7800c9a3d5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:013": {
+    "reviewer": "antigravity",
+    "speaker": "Kapp'n",
+    "listener": "Player & Tom Nook",
+    "situation": "Kapp'n chimes in volunteering to transport goods",
+    "context_evidence": "Kapp'n sailor persona and nautical slang",
+    "notes": "",
+    "src_sha256": "05c26bd93dcbf356230f5afc8b4d28cec8d16dc43d02d8e06cec415801124de9",
+    "dst_sha256": "83fb532be04d34079ef463e17789d48d4c852becf63d38cdefe922c822a00a9c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "010",
+        "src_sha256": "1c4e51167c8864ec820457f34e8ed34f42a886be118bee76fa802607ddf1f3de",
+        "dst_sha256": "633293f7c8377dcb934caaf8e229b68142ce4fa19b18a0b780f6d6bab922ccff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "011",
+        "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+        "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "012",
+        "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+        "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "014",
+        "src_sha256": "93ca43fe25a3df53b9a708962250fba0c2cb4e06959f9ce34dc34ad2baabb212",
+        "dst_sha256": "4813666e6ae24e8eca83378c42178926dab11088fb5967d9a4415fb3cc3374a6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "015",
+        "src_sha256": "ed04e2f93976f4028805c1e0a378369b481ad4009e0c7a20e098a9a9770663f3",
+        "dst_sha256": "8702792c9953a78ae56dcbd88381e0502af26c6bf45cec9377ee7e7800c9a3d5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:014": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "93ca43fe25a3df53b9a708962250fba0c2cb4e06959f9ce34dc34ad2baabb212",
+    "dst_sha256": "4813666e6ae24e8eca83378c42178926dab11088fb5967d9a4415fb3cc3374a6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "011",
+        "src_sha256": "43c15be5fec3cfbd7935bbb7c7790484ccbb6444290773220fcccc07afceccc7",
+        "dst_sha256": "f384cf12af9f42e01f0e53042474bfc985bf62822c4e0dc3ca74f7cb153b0b7b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "012",
+        "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+        "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "013",
+        "src_sha256": "05c26bd93dcbf356230f5afc8b4d28cec8d16dc43d02d8e06cec415801124de9",
+        "dst_sha256": "83fb532be04d34079ef463e17789d48d4c852becf63d38cdefe922c822a00a9c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "015",
+        "src_sha256": "ed04e2f93976f4028805c1e0a378369b481ad4009e0c7a20e098a9a9770663f3",
+        "dst_sha256": "8702792c9953a78ae56dcbd88381e0502af26c6bf45cec9377ee7e7800c9a3d5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json:015": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook explains trade box and hotel DIY requests",
+    "context_evidence": "Tom Nook dialogue in trade box tutorial",
+    "notes": "",
+    "src_sha256": "ed04e2f93976f4028805c1e0a378369b481ad4009e0c7a20e098a9a9770663f3",
+    "dst_sha256": "8702792c9953a78ae56dcbd88381e0502af26c6bf45cec9377ee7e7800c9a3d5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "012",
+        "src_sha256": "57f3d3694cef2359b2ec254fda023ceb12f5be0f498ff081eea3f3c0f3f9726b",
+        "dst_sha256": "e3b9422b5463fe48fb994a47a24e9bcf5bcfcc7c7e5d002cd63ab852d9a35d61"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "013",
+        "src_sha256": "05c26bd93dcbf356230f5afc8b4d28cec8d16dc43d02d8e06cec415801124de9",
+        "dst_sha256": "83fb532be04d34079ef463e17789d48d4c852becf63d38cdefe922c822a00a9c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_16_TradeBoxTutorial.msbt.json",
+        "label": "014",
+        "src_sha256": "93ca43fe25a3df53b9a708962250fba0c2cb4e06959f9ce34dc34ad2baabb212",
+        "dst_sha256": "4813666e6ae24e8eca83378c42178926dab11088fb5967d9a4415fb3cc3374a6"
+      }
+    ]
   }
 }
