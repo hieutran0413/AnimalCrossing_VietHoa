@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-11-02T05:21:30Z",
+  "inventory": {
+    "archives": 11,
+    "files": 3086,
+    "total_strings": 120498,
+    "empty_strings": 871,
+    "non_empty_strings": 119627,
+    "reviewed_strings": 2888,
+    "unreviewed_strings": 117610
+  },
+  "current_stage": {
+    "file": "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json",
+    "file_progress": "83/85 reviewed (2 pending Korean glyph check)",
+    "next_file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json"
+  },
+  "active_pending": [
+    {
+      "file": "String_USen/Sp/STR_Favorite.msbt.json",
+      "labels": [
+        "004_BO",
+        "004_HA",
+        "004_GE",
+        "007_BO",
+        "008_BO",
+        "009_BO",
+        "009_HA",
+        "010_BO",
+        "010_HA",
+        "010_GE"
+      ],
+      "reason": "Nguồn tiếng Nhật nguyên bản. Giữ pending chờ cơ chế fallback/quy ước đa ngôn ngữ."
+    },
+    {
+      "file": "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json",
+      "labels": [
+        "047_a",
+        "047_b"
+      ],
+      "reason": "Ký tự Hangul tiếng Hàn (섬, 도). Giữ pending chờ QA font/glyph hiển thị thực tế trên thiết bị."
+    }
+  ],
+  "plan_file": "docs/workbench/inventory_plan.json",
+  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json --out /tmp/plan-airport.json"
+}

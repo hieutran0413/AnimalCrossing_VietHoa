@@ -10,13 +10,13 @@
       "label": "045",
       "src": "{TAG:0e0028000700040000cd0000}Splendid! {TAG:0e000a0002000000}Then, from now\non, this island will be known\nas {TAG:0e006e0009000000}.{TAG:0e0028000600040000cd0000}",
       "before": "{TAG:0e0028000700040000cd0000}Tuyệt vời! Vậy là {TAG:0e000a0002000000}kể từ giây phút này, hòn đảo của chúng ta sẽ mang tên là {TAG:0e006e0009000000}!{TAG:0e0028000600040000cd0000}",
-      "proposal": "{TAG:0e0028000700040000cd0000}Tuyệt vời! {TAG:0e000a0002000000}Vậy là kể từ giờ trở đi, hòn đảo này sẽ mang tên là {TAG:0e006e0009000000}!{TAG:0e0028000600040000cd0000}",
+      "proposal": "{TAG:0e0028000700040000cd0000}Tuyệt vời! {TAG:0e000a0002000000}Kể từ giờ trở đi, hòn đảo này sẽ mang tên {TAG:0e006e0009000000}!{TAG:0e0028000600040000cd0000}",
       "reviewer": "Hiếu & Antigravity (Audited)",
       "speaker": "Tom Nook (rco)",
       "listener": "Người chơi (Tên)",
       "situation": "Orientation 3 - Tom Nook thông báo kết quả đặt tên đảo, bổ nhiệm Đại diện Cư dân và mời người chơi nghỉ ngơi.",
       "context_evidence": "Chỉnh sửa thứ tự chữ khớp vị trí ngắt câu {TAG:0e000a0002000000} sau Splendid!.",
-      "notes": "Chỉnh sửa thứ tự chữ khớp vị trí ngắt câu {TAG:0e000a0002000000} sau Splendid!.",
+      "notes": "Sửa theo báo cáo audit: bỏ \"Vậy là\", ngắt câu đúng sau Tuyệt vời!.",
       "approved": true,
       "neighbors": [
         {
@@ -235,13 +235,13 @@
       "label": "045_01",
       "src": "Sounds good!{TAG:0e000a0002000000} Then, as of today,\nthis island will be known as\n{TAG:0e006e0022000000}!",
       "before": "Nghe {TAG:0e000a0002000000}hay đấy! Vậy, kể từ\nhôm nay, hòn đảo này sẽ được {TAG:0e006e0022000000} biết đến\nlà! ",
-      "proposal": "Nghe hay đấy!{TAG:0e000a0002000000} Vậy thì kể từ hôm nay,\nhòn đảo này sẽ chính thức mang tên là\n{TAG:0e006e0022000000}!",
+      "proposal": "Nghe hay đấy!{TAG:0e000a0002000000} Vậy thì kể từ hôm nay,\nhòn đảo này sẽ mang tên\n{TAG:0e006e0022000000}!",
       "reviewer": "Hiếu & Antigravity (Audited)",
       "speaker": "Tom Nook (rco)",
       "listener": "Người chơi (Tên)",
       "situation": "Orientation 3 - Tom Nook thông báo kết quả đặt tên đảo, bổ nhiệm Đại diện Cư dân và mời người chơi nghỉ ngơi.",
       "context_evidence": "Sửa lỗi dịch đảo lộn cấu trúc (\"được {Tên} biết đến là!\") và dời tag {TAG:0e000a0002000000} về đúng sau Sounds good!.",
-      "notes": "Sửa lỗi dịch đảo lộn cấu trúc (\"được {Tên} biết đến là!\") và dời tag {TAG:0e000a0002000000} về đúng sau Sounds good!.",
+      "notes": "Sửa theo báo cáo audit: bỏ từ \"chính thức\" không có trong nguồn, đặt tag ngắt câu đúng sau Nghe hay đấy!.",
       "approved": true,
       "neighbors": [
         {
@@ -415,13 +415,13 @@
       "label": "045_02_b",
       "src": "A word or two!",
       "before": "Một vài lời! ",
-      "proposal": "Một vài lời!",
+      "proposal": "Phát biểu đôi lời!",
       "reviewer": "Hiếu & Antigravity (Audited)",
       "speaker": "Người chơi (Lựa chọn trả lời)",
       "listener": "Tom Nook (rco)",
       "situation": "Orientation 3 - Người chơi chọn cách đọc hậu tố tên đảo hoặc phát biểu/trả lời Tom Nook.",
       "context_evidence": "Bỏ khoảng trắng thừa cuối câu.",
-      "notes": "Bỏ khoảng trắng thừa cuối câu.",
+      "notes": "Sửa theo báo cáo audit: sửa câu cụt \"Một vài lời!\" thành \"Phát biểu đôi lời!\" khớp lời mời của Tom Nook.",
       "approved": true,
       "neighbors": [
         {
@@ -736,8 +736,8 @@
       "listener": "Tom Nook (rco)",
       "situation": "Orientation 3 - Người chơi chọn cách đọc hậu tố tên đảo hoặc phát biểu/trả lời Tom Nook.",
       "context_evidence": "Lựa chọn chữ Hàn seom (섬). Giữ nguyên ký tự nguồn để hiển thị đúng lựa chọn cách đọc tên đảo.",
-      "notes": "Lựa chọn chữ Hàn seom (섬). Giữ nguyên ký tự nguồn để hiển thị đúng lựa chọn cách đọc tên đảo.",
-      "approved": true,
+      "notes": "Giữ ký tự Hangul 섬; để pending chờ QA hiển thị font/glyph thực tế trên thiết bị.",
+      "approved": false,
       "neighbors": [
         {
           "label": "045_04_03",
@@ -781,8 +781,8 @@
       "listener": "Tom Nook (rco)",
       "situation": "Orientation 3 - Người chơi chọn cách đọc hậu tố tên đảo hoặc phát biểu/trả lời Tom Nook.",
       "context_evidence": "Sửa lỗi dịch máy tai hại: chữ Hàn \"도\" (do - đảo/hòn đảo) bị máy dịch thành \"Đường \"! Giữ nguyên ký tự nguồn tiếng Hàn.",
-      "notes": "Sửa lỗi dịch máy tai hại: chữ Hàn \"도\" (do - đảo/hòn đảo) bị máy dịch thành \"Đường \"! Giữ nguyên ký tự nguồn tiếng Hàn.",
-      "approved": true,
+      "notes": "Giữ ký tự Hangul 도; để pending chờ QA hiển thị font/glyph thực tế trên thiết bị.",
+      "approved": false,
       "neighbors": [
         {
           "label": "045_05",
@@ -820,13 +820,13 @@
       "label": "051",
       "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}. {TAG:0e000a0002000000}Having a\ngood time, yes?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I know this is all a bit much, so if\nyou feel like taking a short nap in\nyour tent, by all means, go ahead!\n{TAG:0e0028000600040000cd0000}We'll keep the fire burning.",
       "before": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}, cậu có đang tận hưởng bữa tiệc không, đúng vậy, đúng vậy?{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tôi biết hôm nay cậu đã vất vả nhiều rồi, nên nếu muốn vào lều nghỉ ngơi sớm thì cứ tự nhiên nhé!{TAG:0e0028000600040000cd0000}\nChúng tôi sẽ trông nom đống lửa trại cho.",
-      "proposal": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}, cậu có đang tận hưởng bữa tiệc không, phải không nào?{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tôi biết hôm nay cậu đã vất vả nhiều rồi, nên nếu muốn vào lều nghỉ ngơi sớm thì cứ tự nhiên nhé!{TAG:0e0028000600040000cd0000}\nChúng tôi sẽ trông nom đống lửa trại cho.",
+      "proposal": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}. {TAG:0e000a0002000000}Cậu đang vui chứ?{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Tôi biết hôm nay cậu đã vất vả nhiều rồi, nên nếu muốn vào lều nghỉ ngơi sớm thì cứ tự nhiên nhé!\n{TAG:0e0028000600040000cd0000}Chúng tôi sẽ trông nom đống lửa trại cho.",
       "reviewer": "Hiếu & Antigravity (Audited)",
       "speaker": "Tom Nook (rco)",
       "listener": "Người chơi (Tên)",
       "situation": "Orientation 3 - Tom Nook thông báo kết quả đặt tên đảo, bổ nhiệm Đại diện Cư dân và mời người chơi nghỉ ngơi.",
       "context_evidence": "Sửa câu hỏi nghi vấn \"yes?\" ở cuối câu cho tự nhiên, tránh lặp vụng về câu cửa miệng.",
-      "notes": "Sửa câu hỏi nghi vấn \"yes?\" ở cuối câu cho tự nhiên, tránh lặp vụng về câu cửa miệng.",
+      "notes": "Sửa theo báo cáo audit: thay câu hỏi kép gượng bằng câu hỏi tự nhiên \"Cậu đang vui chứ?\".",
       "approved": true,
       "neighbors": [
         {
