@@ -166766,5 +166766,3633 @@
         "dst_sha256": "bec3802912c7f129c2187de6fac7f6517157ea6d37674603970694663aaccea0"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "26bbeba9eb6756dbae35d60963fa28e8a5f592eed2eaefe031c4a89d5d09641f",
+    "dst_sha256": "1b6fd379931ecaad4b7e28ccdc6f896c05b87ecd825c02aa33db21bcc2812c20",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+    "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001",
+        "src_sha256": "26bbeba9eb6756dbae35d60963fa28e8a5f592eed2eaefe031c4a89d5d09641f",
+        "dst_sha256": "1b6fd379931ecaad4b7e28ccdc6f896c05b87ecd825c02aa33db21bcc2812c20"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+        "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+    "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001",
+        "src_sha256": "26bbeba9eb6756dbae35d60963fa28e8a5f592eed2eaefe031c4a89d5d09641f",
+        "dst_sha256": "1b6fd379931ecaad4b7e28ccdc6f896c05b87ecd825c02aa33db21bcc2812c20"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+        "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+    "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001",
+        "src_sha256": "26bbeba9eb6756dbae35d60963fa28e8a5f592eed2eaefe031c4a89d5d09641f",
+        "dst_sha256": "1b6fd379931ecaad4b7e28ccdc6f896c05b87ecd825c02aa33db21bcc2812c20"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+        "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+    "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_01_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+    "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+        "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_01_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+    "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+        "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:001_01_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+    "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8115d2983d13ba793b18cfdeb6d8a48291338f3dc39961ccd7075fd7f8e2ce28",
+        "dst_sha256": "e52fb24101a180f5edb57ac54d3f2e2a0d3083ea61f601b0618dc8802c393fcf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+    "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+    "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+    "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "001_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+    "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+    "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_a",
+        "src_sha256": "327f5508df42b9f921e85166e636c2735ce77d9689464e7200ee23afafa82baa",
+        "dst_sha256": "3a96e4bf47941d17777d8ce712fb225fdb37a22947525263d0a990076d9d3eff"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_01_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+    "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04",
+        "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+        "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_01_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+    "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04",
+        "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+        "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_01_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+    "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01",
+        "src_sha256": "e5db20ca7cccb537d14c00e7bc4fb8ca70367ea1f38139b21f6518d80f820f84",
+        "dst_sha256": "dfdad75c3d88448eb6cf09df76689386a7fc19b73cc43ad973898ad39e5d3a33"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04",
+        "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+        "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_04": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+    "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_a",
+        "src_sha256": "e871148fd0329b8c16f88677efb50dceb563b563a6019621ab85bf309b3bed08",
+        "dst_sha256": "5229ce9f3e0dcbd8049fe3656dd70bb02450e328bb8da4ca613a03f447c4e703"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_04_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+    "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_b",
+        "src_sha256": "cf25038019da48a595763830fe2ebf0aaf623acd2e17b0d42f01ee09578eb55f",
+        "dst_sha256": "8c24e42f68577cbbe1bb35fdb7f4da7c664d80210616fe8a3ed489f7cc8b0a4e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04",
+        "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+        "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_04_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+    "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_01_c",
+        "src_sha256": "280a63e428ffb1ef35e416dd471586f925b8f13df75045c7db3ae9bb8e19f565",
+        "dst_sha256": "370b2699c3d98707a0b8675de2d32d5053e555941b3eb1edb662ae4f9f33c460"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04",
+        "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+        "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_04_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+    "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04",
+        "src_sha256": "cade9e2ac000f435921606371df8f36adcdc04141917f5fb8e5a33064e28d1f3",
+        "dst_sha256": "5d2516878304879c00eb2ab1e9f28a893574ad03b3cb9e28b70395bb29e2975c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_05",
+        "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+        "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_04_d": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+    "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_05",
+        "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+        "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_06",
+        "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+        "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_04_e": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+    "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_05",
+        "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+        "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_06",
+        "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+        "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_07",
+        "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+        "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_05": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+    "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_06",
+        "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+        "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_07",
+        "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+        "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_08",
+        "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+        "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_06": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+    "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_05",
+        "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+        "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_07",
+        "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+        "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_08",
+        "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+        "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09",
+        "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+        "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_07": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+    "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_04_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_05",
+        "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+        "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_06",
+        "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+        "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_08",
+        "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+        "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09",
+        "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+        "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_08": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+    "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_05",
+        "src_sha256": "21776a2ce2a3e419d0f0405f14426b6b6039b6af72ea990fb28adc56335265b1",
+        "dst_sha256": "f06cf154ae0f297a3b08a25f81c1cd50f5999f515dc6d8a106ac086d42e72edc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_06",
+        "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+        "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_07",
+        "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+        "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09",
+        "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+        "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_09": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+    "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_06",
+        "src_sha256": "dc6291d8aaf3d7197d30c89f4f3e8a6130c1c4c101c6e3ed8d0a8d9d88b9dc9a",
+        "dst_sha256": "a1ad55f3a2c7e94e95617024660b675cdbf22d877af74fc1d5375ba585593deb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_07",
+        "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+        "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_08",
+        "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+        "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_09_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+    "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_07",
+        "src_sha256": "0fef06940cc4061344b65598ef52d2f9a1d29ee02eaae88d63024d3275d9a12a",
+        "dst_sha256": "444c834966244155657b333aece9dd2881b75334f679386063685f834dd1104f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_08",
+        "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+        "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09",
+        "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+        "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_09_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+    "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_08",
+        "src_sha256": "cfeb99936e849108e3e825ae19f066337c7b86d62e5bef33aec71465ddecfd12",
+        "dst_sha256": "2522da285c0c29e229cade1a8fc21e062a802ff5d27c6deed1a0d3acfd172f49"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09",
+        "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+        "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_09_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+    "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09",
+        "src_sha256": "728ef629e3a3183f7bf9ed7113c1882bbe34248bd4df7831cc86f88a020773d1",
+        "dst_sha256": "d0691dc497f28cdd22f9449184446e6349d11cb2a1d38ab47b9f54947a5c43ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003",
+        "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+        "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_09_d": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+    "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_a",
+        "src_sha256": "125f3b93a42575e9b3fb4407be7b7e844b48aaaf20bb8e816abf5c9f295fe1bc",
+        "dst_sha256": "016855cb80be90ab8dfda40ea6c3be588a2f35e2e5af44367a50fb6f27ce90c6"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003",
+        "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+        "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_a",
+        "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+        "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:002_09_e": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+    "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_b",
+        "src_sha256": "f0f51526c47cd40232244fc87f2250735f9c9f42c3ee3d5df09ea4f41d4ba28d",
+        "dst_sha256": "f34902833f5be5a7e51b05fad5176caef504b68eb71671c1a7c0c69fe4c379a2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003",
+        "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+        "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_a",
+        "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+        "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_b",
+        "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+        "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:003": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+    "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_c",
+        "src_sha256": "90583472e8ea12d1d7b0914af90725e71323ea21ed644c86b356a19325af6608",
+        "dst_sha256": "af4d5d26299fbe9eb07733786ef5e699a3be0d49174ba9849f037d40e88d8c21"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_01",
+        "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+        "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_a",
+        "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+        "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_b",
+        "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+        "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:003_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+    "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_d",
+        "src_sha256": "4410553c16683a30939393ab46b8f8e0d5e6e1d02373cff1e9764f89796a13de",
+        "dst_sha256": "f335740ffcc702044c84aba1c32001350c235ea7eca114f2b477df6a60acc173"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003",
+        "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+        "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_01",
+        "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+        "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_02",
+        "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+        "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_b",
+        "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+        "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:003_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+    "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "002_09_e",
+        "src_sha256": "8bb523888834dc962138ad1b19ad3a40317574843329213e1f83f6f142914207",
+        "dst_sha256": "824666babebbf0fcd22ea84b65916a1911f2a1eb7d1033e5aa2672c7a4b52f39"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003",
+        "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+        "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_01",
+        "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+        "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_02",
+        "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+        "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_a",
+        "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+        "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004",
+        "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+        "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:003_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+    "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003",
+        "src_sha256": "d667b070793d90f89fd3810db7710a54caaeb097ee7775f36ac30b05752cbed7",
+        "dst_sha256": "cdbe6f8e2715a228c7917b6f563410ca1f5925215be3e902787a8138cb655b86"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_02",
+        "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+        "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_a",
+        "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+        "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_b",
+        "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+        "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004",
+        "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+        "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_a",
+        "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+        "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:003_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+    "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_01",
+        "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+        "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_a",
+        "src_sha256": "255cdb9bebe38d7137ce4c48f4b295b7ced486173eda5dea36951bcce591f23f",
+        "dst_sha256": "ad4019d2c37d7f7c520ba3f61b3c2f950f178320f6a856513aa6701b2d250e35"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_b",
+        "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+        "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004",
+        "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+        "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_a",
+        "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+        "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_b",
+        "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+        "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:004": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+    "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_01",
+        "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+        "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_02",
+        "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+        "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_b",
+        "src_sha256": "f9c4f31bccf9b955d72fdb2fa62c312ca4141b14155ca4a2c86eade33826d24d",
+        "dst_sha256": "848208cbabd4e145a8f2707086d3ca4273821a83973630896ca3c7668a7497db"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_a",
+        "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+        "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_b",
+        "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+        "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "005_01",
+        "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+        "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:004_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+    "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_01",
+        "src_sha256": "b9519eb86d4f234c09ee77986a90eeda7789d79b6b62a2778c2c9b8bbf5b6db3",
+        "dst_sha256": "37257ed5fa35bf79b3f14a175b7e9ca388ead4624253691fd7c25b573e466240"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_02",
+        "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+        "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004",
+        "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+        "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_b",
+        "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+        "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "005_01",
+        "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+        "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "006",
+        "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+        "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:004_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+    "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "003_02",
+        "src_sha256": "729412b971796206bc9d6bc319cae41231d7b75bbf9e72f42baff3eb409507d8",
+        "dst_sha256": "7fd225347330096d013414d956a3586a997d59bbc82928b2edf9cce16334b8e5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004",
+        "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+        "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_a",
+        "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+        "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "005_01",
+        "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+        "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "006",
+        "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+        "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "007",
+        "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+        "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:005_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+    "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004",
+        "src_sha256": "562e249a52e64ba8a10a42facba9d4624ed8efad84a3dcfabf06675037fb92d0",
+        "dst_sha256": "e430e2c97f49ffb4a8ba4f553ca71d6cf6629c7368d10861b8c600f33a7ce046"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_a",
+        "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+        "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_b",
+        "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+        "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "006",
+        "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+        "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "007",
+        "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+        "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "008",
+        "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+        "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:006": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+    "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_a",
+        "src_sha256": "75c2e154d0c0ba7b1396d934bf82041b0b4b7d45f2c47b6de50cc0e73abc2313",
+        "dst_sha256": "84e6a172ef2d36494e9e097348b239a6f75dd1af618be5eb8b3c9ce12be47584"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_b",
+        "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+        "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "005_01",
+        "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+        "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "007",
+        "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+        "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "008",
+        "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+        "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_01",
+        "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+        "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:007": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+    "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "004_b",
+        "src_sha256": "174da15cab549cf879d0536ab4bf0d2f253cef13b84c3d172dde94c2492b0373",
+        "dst_sha256": "40eccae752d63ba0cc3362b3fa98c948ea4ad9e747e6e6dcc971c8945b5ff72e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "005_01",
+        "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+        "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "006",
+        "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+        "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "008",
+        "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+        "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_01",
+        "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+        "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03",
+        "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+        "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:008": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+    "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "005_01",
+        "src_sha256": "95d7a4aa0c77c3137a9858a732df2080c19b84d2d4a3ce00eaaf9249a843e6dc",
+        "dst_sha256": "3c6d7a040f4da803e1fc7d2d62f70adeaab84bcdd46f8b66b0fc2f745d2cb081"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "006",
+        "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+        "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "007",
+        "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+        "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_01",
+        "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+        "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03",
+        "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+        "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:100_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+    "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "006",
+        "src_sha256": "0367f019453e5fddcdca3827f392864ad383e4e471fea39ff7007b9bc2d9bba5",
+        "dst_sha256": "f88f0a423978c404aef9728b6a9784e6f99007be730463bc6451ac4319010e1c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "007",
+        "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+        "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "008",
+        "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+        "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03",
+        "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+        "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:100_03": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+    "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "007",
+        "src_sha256": "34a546ddd2857c6df8892d5e3ec980f0c5614d9fbc30de14f2779e04139eb3f3",
+        "dst_sha256": "ea44fcd4763f8651a1d95872e219f1d40ca974e26a5715d7a04e4df5705083a7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "008",
+        "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+        "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_01",
+        "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+        "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_04",
+        "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+        "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:100_03_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+    "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "008",
+        "src_sha256": "34a20f3404463f7bb4ad361d26550d409265132cb9aed19474b7feefb425bb8c",
+        "dst_sha256": "5fd9c758369c36f9e9b605e90362f57cb7a21ceed6ecc3d0fb71de24f8adddea"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_01",
+        "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+        "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03",
+        "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+        "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_04",
+        "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+        "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "103",
+        "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+        "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:100_03_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+    "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_01",
+        "src_sha256": "ffae8f250617fccc1e8e7ab0386f0f40e5c3f82a0e3d96196b1272b7b3b87e9e",
+        "dst_sha256": "19a283b811e27ab2b726259cc710c523d50d539349b9f116bd7a6b30da01cfab"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03",
+        "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+        "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_04",
+        "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+        "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "103",
+        "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+        "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "105",
+        "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+        "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:100_04": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+    "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03",
+        "src_sha256": "53015cc7d4f9814726a86b6b91c333f5d7c11e0c3b0d977ec462156440310d01",
+        "dst_sha256": "35411a1b7688a8163906163ea960a2eb21e33556ec16b1c9032789e5c675a4d1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "103",
+        "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+        "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "105",
+        "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+        "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106",
+        "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+        "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:103": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+    "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_04",
+        "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+        "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "105",
+        "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+        "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106",
+        "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+        "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_a",
+        "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+        "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:105": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+    "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_03_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "2e0fa3dff30698ef4629a868d0d45b05260b51b92cabdcf39ae8fa26994151e7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_04",
+        "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+        "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "103",
+        "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+        "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106",
+        "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+        "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_a",
+        "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+        "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_b",
+        "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+        "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:106": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+    "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "100_04",
+        "src_sha256": "08795a7618b9a9596c6f3ce44b14ce8f0e4c5fa0ebf97aeda76bf3ca921f9980",
+        "dst_sha256": "8d6985d41979e12ddd2226b95736f615f92334e122e6df0be3baffef1fe5f3dd"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "103",
+        "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+        "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "105",
+        "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+        "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_a",
+        "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+        "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_b",
+        "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+        "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_c",
+        "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+        "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:106_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+    "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "103",
+        "src_sha256": "f7c77dded5b32f03ceed2c28d7b4edc513cd0dd8b092860ce58adea811dce2d5",
+        "dst_sha256": "c9328c6db8dfdff9606677f158e52351744491fb9befdc0aa1a82fcb3b5b74eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "105",
+        "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+        "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106",
+        "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+        "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_b",
+        "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+        "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_c",
+        "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+        "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_d",
+        "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+        "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:106_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+    "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "105",
+        "src_sha256": "07150eaddc923588dfdc7c553142762b49d32f8c1038b383501cd96da3b2a13b",
+        "dst_sha256": "4e4ec94b6caa6b4d48a495901c7eb7d5271fa5723e2b782cdadadb6ad9d8ec42"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106",
+        "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+        "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_a",
+        "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+        "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_c",
+        "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+        "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_d",
+        "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+        "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_e",
+        "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+        "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:106_c": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+    "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106",
+        "src_sha256": "7bab8c403ee2aaa07bdfb40ce5c75a586f0a59473ae69b320e385a6142b12393",
+        "dst_sha256": "0dc74cd58c4faa687530c524d983b36ccb988943902e0869bc960650ef4ec266"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_a",
+        "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+        "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_b",
+        "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+        "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_d",
+        "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+        "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_e",
+        "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+        "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107",
+        "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+        "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:106_d": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+    "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_a",
+        "src_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c",
+        "dst_sha256": "c0fe9cb64ee8df25eaf4b6be167f0ecdc825978d6b6d58a58c544dd49506036c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_b",
+        "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+        "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_c",
+        "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+        "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_e",
+        "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+        "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107",
+        "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+        "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_a",
+        "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+        "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:106_e": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+    "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_b",
+        "src_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c",
+        "dst_sha256": "ca8b68af97c20cae3f16017e479b1e22325fc982c1a3778aeb680c4f28d43f3c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_c",
+        "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+        "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_d",
+        "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+        "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107",
+        "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+        "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_a",
+        "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+        "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_b",
+        "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:107": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+    "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_c",
+        "src_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7",
+        "dst_sha256": "856907569f2a842c7e1388bec44ed772393ba87b400de23b8d1e86a8e7e98bf7"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_d",
+        "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+        "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_e",
+        "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+        "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_01",
+        "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+        "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_a",
+        "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+        "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_b",
+        "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:107_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+    "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_d",
+        "src_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc",
+        "dst_sha256": "71933a18603abca57ae4765933a2404cf0e4c3feda05051a92201d14c0fd3cfc"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_e",
+        "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+        "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107",
+        "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+        "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_01",
+        "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+        "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_b",
+        "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108",
+        "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+        "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:107_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+    "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "106_e",
+        "src_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261",
+        "dst_sha256": "b80014192693366d6a62601a28082a817a778cb47b4f47384face64c523b6261"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107",
+        "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+        "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_01",
+        "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+        "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_a",
+        "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+        "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108",
+        "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+        "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:107_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+    "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107",
+        "src_sha256": "9cb4f9e2ebabda9c322ed82ad8fa83572c93db2bfa06b5633a5ee8c13df65d8b",
+        "dst_sha256": "1add60c83fa9f07f6dbe6befc9fe826d9ee736a1e381ee83bb116a46de8673b4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_a",
+        "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+        "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_b",
+        "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108",
+        "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+        "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:108": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+    "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_01",
+        "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+        "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_a",
+        "src_sha256": "2fa98e4d3bdb2c5d0c5bfc3d0da3126aab14ae1c8676a538b6098883e0e71ec8",
+        "dst_sha256": "181cf83b6b4919fd4eafa7fcc2433a18651ab202d089d6a9c083a38a97e0e2f5"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_b",
+        "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "110",
+        "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+        "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:108_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+    "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_01",
+        "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+        "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_b",
+        "src_sha256": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "dst_sha256": "0a3ae5dea293c887cd06dbe4262a28a49b6858e54df9a1ce5b93e82be809775c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108",
+        "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+        "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "110",
+        "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+        "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_01",
+        "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+        "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:108_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+    "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "107_01",
+        "src_sha256": "c0e891e8563e08a144eb7875eb92a756e4b40278ccb0c3a232bb983ca6cfd3ae",
+        "dst_sha256": "bc8f31f7769a33bd12ae92c7b157626b817222b36ba948753913a592403f5414"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108",
+        "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+        "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "110",
+        "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+        "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_01",
+        "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+        "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_02",
+        "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+        "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:110": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+    "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108",
+        "src_sha256": "a70358c5e24880ce7cff1e8f3f8354ef0637493312e60c764e6587cd43db3d48",
+        "dst_sha256": "62188c2147cb87829c05d2c90aacfa74f137f9fe0118c3e61655a4bd0c5e46b2"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_01",
+        "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+        "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_02",
+        "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+        "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "123",
+        "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+        "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:122_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+    "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "110",
+        "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+        "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_02",
+        "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+        "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "123",
+        "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+        "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "124",
+        "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+        "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:122_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+    "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "108_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "110",
+        "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+        "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_01",
+        "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+        "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "123",
+        "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+        "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "124",
+        "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+        "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "125",
+        "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+        "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:123": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+    "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "110",
+        "src_sha256": "32d2e56d5182e641ac22ece9e163616ce79101352e6f46078c2ca57e148480ac",
+        "dst_sha256": "627bbc2dedcb643477213ee504c0ac56ede9ea80e6da6ae91098608d760e78a4"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_01",
+        "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+        "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_02",
+        "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+        "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "124",
+        "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+        "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "125",
+        "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+        "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "126",
+        "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+        "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:124": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+    "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_01",
+        "src_sha256": "a5debb2172d85b2bae537494e98268e2051e77f8929d4d370dd5837200099a52",
+        "dst_sha256": "6eab079f163d65b6e6670214b4b083a6bed93eaa6e32b7bc6e906761e093655c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_02",
+        "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+        "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "123",
+        "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+        "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "125",
+        "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+        "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "126",
+        "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+        "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131",
+        "src_sha256": "9991d7d8491915824e61c7ae90c5b94ba4838d1df81b6da94b6e191062b5fef4",
+        "dst_sha256": "0635037f97ad501c18a8ae414547eb7c97f2e5150422b4b88337a99d0ffcd93a"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:125": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+    "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "122_02",
+        "src_sha256": "a8f842c0d4a9cc8122efc3df5cf69e133edcf05783823130bca3cd6e33e7f154",
+        "dst_sha256": "2c220ff09d2df75a7c9c2db0f8f593b0f94aafe6a1c46847f3063d783f366ee8"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "123",
+        "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+        "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "124",
+        "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+        "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "126",
+        "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+        "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131",
+        "src_sha256": "9991d7d8491915824e61c7ae90c5b94ba4838d1df81b6da94b6e191062b5fef4",
+        "dst_sha256": "0635037f97ad501c18a8ae414547eb7c97f2e5150422b4b88337a99d0ffcd93a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:126": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+    "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "123",
+        "src_sha256": "21032f1be921e71f24179cf943622deb97aed854759fd6f9300c98d5962f3f8f",
+        "dst_sha256": "cf091619391697093eb43e26076eb95a0dbda1711d7e1664fdc9ff6f1e2789a3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "124",
+        "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+        "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "125",
+        "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+        "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131",
+        "src_sha256": "9991d7d8491915824e61c7ae90c5b94ba4838d1df81b6da94b6e191062b5fef4",
+        "dst_sha256": "0635037f97ad501c18a8ae414547eb7c97f2e5150422b4b88337a99d0ffcd93a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:131": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook",
+    "listener": "Player",
+    "situation": "Tom Nook guides player through island backup settings or disaster recovery",
+    "context_evidence": "Title screen save data recovery / backup dialogue",
+    "notes": "",
+    "src_sha256": "9991d7d8491915824e61c7ae90c5b94ba4838d1df81b6da94b6e191062b5fef4",
+    "dst_sha256": "0635037f97ad501c18a8ae414547eb7c97f2e5150422b4b88337a99d0ffcd93a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "124",
+        "src_sha256": "d4c3a6adac3a5c6a361b0867f3806461df784d5ebfbcaba9eed2b6aa0d37efc8",
+        "dst_sha256": "4f7716e7273f0d5b0886f06399c9aa440d000ebb150b955fd68eeeb092f1f2fb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "125",
+        "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+        "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "126",
+        "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+        "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:131_a": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+    "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "125",
+        "src_sha256": "faedfc981ada77034ecca306f43721c2fd328d5007ae728cc0fe7ad8e71cc072",
+        "dst_sha256": "49330d71a155c9bcc5c23e7c78310a591d5fb23038c06edcea10f3c35338e184"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "126",
+        "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+        "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131",
+        "src_sha256": "9991d7d8491915824e61c7ae90c5b94ba4838d1df81b6da94b6e191062b5fef4",
+        "dst_sha256": "0635037f97ad501c18a8ae414547eb7c97f2e5150422b4b88337a99d0ffcd93a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_b",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json:131_b": {
+    "reviewer": "antigravity",
+    "speaker": "Player",
+    "listener": "Tom Nook",
+    "situation": "Player menu choice in save data restoring/backup settings",
+    "context_evidence": "Title screen save data restoring interactive choice",
+    "notes": "",
+    "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+    "dst_sha256": "d93e1abd2be98e85c257b23808488b6df5c624715f8661d37a54a53dce5f9daf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "126",
+        "src_sha256": "664f90915519b704b34d98b836b37b461d4de0d704f98aca898c149d59b454db",
+        "dst_sha256": "158c96d8e1a25ad413f0f5a31d60dd68227e16481ab92ef09b5035369748c94a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131",
+        "src_sha256": "9991d7d8491915824e61c7ae90c5b94ba4838d1df81b6da94b6e191062b5fef4",
+        "dst_sha256": "0635037f97ad501c18a8ae414547eb7c97f2e5150422b4b88337a99d0ffcd93a"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_94_SavedataRestoring.msbt.json",
+        "label": "131_a",
+        "src_sha256": "977140663c32f006aaca3f311b7d778c60c120d8116f109b4b5c308b11958edc",
+        "dst_sha256": "d9b396d05211a93c413f466c8808e8cdf9f98283dc1205d212100fed910f941c"
+      }
+    ]
   }
 }
