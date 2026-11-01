@@ -5537,27 +5537,103 @@
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:023": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 13 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
-    "dst_sha256": "98ccc094ab4fc90ff66a491173252e16b92fc739bb6cb2611558e24c38f257ae",
+    "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "007",
+        "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+        "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "021",
+        "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+        "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "022",
+        "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+        "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_a",
+        "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+        "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_b",
+        "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+        "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_c",
+        "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+        "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:024": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 10 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "ba65bc66b824ced6dddb6b336cde9ef377ca9c2eb0aa11fdb6aebc9836ea60b5",
-    "dst_sha256": "9875b0a1b634f83c5cd1ee837df139c0d65c27bbd51180817d989d1f21cc8e10",
+    "dst_sha256": "a36b77eb25528c2e9a60d1150f11077c686457bb8df683939a5d81c842467724",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_b",
+        "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+        "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_c",
+        "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+        "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_d",
+        "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+        "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025",
+        "src_sha256": "dc0b6e36e2d2c970bd31717b909c0fa9b5084efcbca018405d679f546ba3e25a",
+        "dst_sha256": "cb43d3502baf6d8df5654cf5150c9b74b449ac6af88bf26dd6e00af1e561f9c6"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_01",
+        "src_sha256": "99f0c43895a7d9bdb44fc56bfd5e401e074f905eacf692b1cbf9b98e3c39eb4b",
+        "dst_sha256": "2e130cc2641d688660faa71adff4c1abd04c1fa0738f58503c78e5f80c83c035"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_02",
+        "src_sha256": "eed796e0fe9a2d6888a75b9a89960c7bd7c9da24912e8444afd0127a07ee50bf",
+        "dst_sha256": "78290c7ccaeef6915542e5d558d71782d825fe1e05298c1d3ff2a50d4308629b"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:025_02": {
     "reviewer": "Hiếu & Antigravity (Audited)",
@@ -5597,99 +5673,403 @@
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:101": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 16 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "f3fa00113895a24c97f7b8d497b54343d6e3ca6f0644d70b3b9c597f6961dadd",
-    "dst_sha256": "3eae906241c5efb8c6f713568a24c4f4e0b6a7d54e097afd1b2858e159e7de64",
+    "dst_sha256": "84a6c676d8c30fb912c921027f928f141996ac01558cb3257c883739589799b4",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_03",
+        "src_sha256": "5ecc75282b7d5a4b719ae7301dbbb931fa72c97d4ee62fd3bcbd6d97aca4b153",
+        "dst_sha256": "6770e8da5ada1a592203fa59f1a41e9ce9e3b86a45226b23de82098d632d5fac"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028",
+        "src_sha256": "8641dc7b72112b48005164b6867baaed97d48ed9d0dd75af5b7ab3aa3acf9ba2",
+        "dst_sha256": "b731eb7868f3dea1e497f5bb0a6fa09ccb2361e87c844c0c3ec181b3f1b2fff4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028_01",
+        "src_sha256": "d98e1b16ca4ceafea8d5b96b6424ec9121d3a15d9655a20bfd288aaf8a66eabc",
+        "dst_sha256": "0b73c37f8f2324a41c4d947e12c238be365104f9ac4690cd0d6bc5a71f9ef631"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102",
+        "src_sha256": "a3e852c572847f622d9851f697b01122b76a6070d176afdd99235f99e799c960",
+        "dst_sha256": "85bbc646d3ccd24e12cabebdf01a5f475cb704b5f56f277a009f8a5888fc8a71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102_02",
+        "src_sha256": "4920e7b268982bfdb7d95574e65bbc6c31a396a33de5cda61d9695d59b48aceb",
+        "dst_sha256": "e360dbb9dbb3c83fc79ab2f3267ab442acb6ac331d70ebdc21ca2f36b80fad59"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "103",
+        "src_sha256": "c5552f19ae064b07aabe716cafe7738b7669aa6329a1639df2b9825dbd08a635",
+        "dst_sha256": "099737a0bac884d9b6df4938af11267280cb506dda8d08ffc17cb4e15aea13ed"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:102": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 16 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "a3e852c572847f622d9851f697b01122b76a6070d176afdd99235f99e799c960",
-    "dst_sha256": "34aaec436bd1e1035b70c2df9127611d89ed996e0801c1eb1b8fa6a543be65c5",
+    "dst_sha256": "85bbc646d3ccd24e12cabebdf01a5f475cb704b5f56f277a009f8a5888fc8a71",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028",
+        "src_sha256": "8641dc7b72112b48005164b6867baaed97d48ed9d0dd75af5b7ab3aa3acf9ba2",
+        "dst_sha256": "b731eb7868f3dea1e497f5bb0a6fa09ccb2361e87c844c0c3ec181b3f1b2fff4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028_01",
+        "src_sha256": "d98e1b16ca4ceafea8d5b96b6424ec9121d3a15d9655a20bfd288aaf8a66eabc",
+        "dst_sha256": "0b73c37f8f2324a41c4d947e12c238be365104f9ac4690cd0d6bc5a71f9ef631"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "101",
+        "src_sha256": "f3fa00113895a24c97f7b8d497b54343d6e3ca6f0644d70b3b9c597f6961dadd",
+        "dst_sha256": "84a6c676d8c30fb912c921027f928f141996ac01558cb3257c883739589799b4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102_02",
+        "src_sha256": "4920e7b268982bfdb7d95574e65bbc6c31a396a33de5cda61d9695d59b48aceb",
+        "dst_sha256": "e360dbb9dbb3c83fc79ab2f3267ab442acb6ac331d70ebdc21ca2f36b80fad59"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "103",
+        "src_sha256": "c5552f19ae064b07aabe716cafe7738b7669aa6329a1639df2b9825dbd08a635",
+        "dst_sha256": "099737a0bac884d9b6df4938af11267280cb506dda8d08ffc17cb4e15aea13ed"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_02",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:103": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 13 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "c5552f19ae064b07aabe716cafe7738b7669aa6329a1639df2b9825dbd08a635",
-    "dst_sha256": "457db5d2e2d8d37af55e0ec3c610cc34bcf24e1f21e9580ef4d075f04b5ea273",
+    "dst_sha256": "099737a0bac884d9b6df4938af11267280cb506dda8d08ffc17cb4e15aea13ed",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "101",
+        "src_sha256": "f3fa00113895a24c97f7b8d497b54343d6e3ca6f0644d70b3b9c597f6961dadd",
+        "dst_sha256": "84a6c676d8c30fb912c921027f928f141996ac01558cb3257c883739589799b4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102",
+        "src_sha256": "a3e852c572847f622d9851f697b01122b76a6070d176afdd99235f99e799c960",
+        "dst_sha256": "85bbc646d3ccd24e12cabebdf01a5f475cb704b5f56f277a009f8a5888fc8a71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102_02",
+        "src_sha256": "4920e7b268982bfdb7d95574e65bbc6c31a396a33de5cda61d9695d59b48aceb",
+        "dst_sha256": "e360dbb9dbb3c83fc79ab2f3267ab442acb6ac331d70ebdc21ca2f36b80fad59"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_02",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_03",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_04",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:1003_02_01": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 21 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
-    "dst_sha256": "7fbee25875304099e72e3574d5dbe1d925bccd4e2a3510f5d0bd664787dffb81",
+    "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02",
+        "src_sha256": "e0640269cb48ade82950b7d7de816f50d025d0b59a0dba6789ea29327a814036",
+        "dst_sha256": "eaf5dcaace7572984ee9cf672c41b02e3d5be5e89e13b9b99765c5a8d079e5cb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_a",
+        "src_sha256": "599367cf6b5d9b9ed54f60d935cb547f5c25c4b5a45e24e7172a2cfb5adeb9b3",
+        "dst_sha256": "29c84e2d15db89d3e68aa4b4943cfbad97a97fe42f1eb622316a812a8c4b5023"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_b",
+        "src_sha256": "eec78c644ace317f6c91ee202654999122c79ef03d158c20dd0446a92881ec26",
+        "dst_sha256": "b17996be7f54219bfcfa9f7e547e0abc7840c4a0d1fd39872ab73562e1c715ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001",
+        "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+        "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001_01",
+        "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+        "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002",
+        "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+        "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002_01": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 14 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
-    "dst_sha256": "6a67bb276a318cc76ded412da91a6e5a8d5c2e1f05d28be7acb89c9c27d093c7",
+    "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_a",
+        "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+        "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_a",
+        "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+        "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_b",
+        "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+        "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_c",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004",
+        "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+        "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2008": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 18 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
-    "dst_sha256": "1cfb00eaf412af9809ac6dac278e7214a04884876152385e0a36a317eb66734d",
+    "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2005",
+        "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+        "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2006",
+        "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+        "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2007",
+        "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+        "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009",
+        "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
+        "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_b",
+        "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+        "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2009": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 8 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
-    "dst_sha256": "ba229e6d51326d3bca3cc0c21a95ad3cc8af85a3e5c1ff676382fb5bb2c85fab",
+    "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2006",
+        "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+        "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2007",
+        "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+        "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2008",
+        "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
+        "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_b",
+        "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+        "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_c",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2010": {
     "reviewer": "Hiếu & Antigravity (Audited)",
-    "speaker": "Timmy & Tommy (Sân bay Nook Inc.)",
-    "listener": "Người chơi",
-    "situation": "Thủ tục đăng ký gói du lịch hoang đảo tại quầy sân bay.",
-    "context_evidence": "Đối chiếu toàn vẹn 100% 9 thẻ tag với raw vanilla. Khắc phục dứt điểm nguy cơ drop translation về tiếng Anh và chuẩn hóa xưng hô theo contract.",
-    "notes": "Milestone 15: Sửa dứt điểm lỗi tag và rớt tiếng Anh trong Prologue/Tutorials_USen. Khớp 100% tag raw.",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
     "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
-    "dst_sha256": "9701118554d99e606651733ab75bbf6cf6ccf817fb232b56d5570ce64e3ee216",
+    "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64",
     "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
-    "status": "context_reviewed"
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_b",
+        "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+        "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_c",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021",
+        "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+        "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_a",
+        "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+        "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_b",
+        "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+        "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc"
+      }
+    ]
   },
   "Tutorials_USen/Tutorials_Prologue1_AreaSelect.msbt.json:111": {
     "reviewer": "Hiếu & Antigravity (Audited)",
@@ -99046,6 +99426,2784 @@
         "label": "111_20",
         "src_sha256": "e0efb9867fdc05a7fef8f608ef076b0b8552f5feaf4e8e79faf7b7cfb8ba368e",
         "dst_sha256": "20b72f412702bbea01a1490270befa8635c19f60ae0fb06ce33f05375bf30ba0"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:001_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "8194ac61261b039be57ab81b023ac4aec951d960655ecb742325d0ff188050ff",
+    "dst_sha256": "d5464d0d9b57eda7e55a9702a314e5a91fc01060964a985338ad4c3713b96fd0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_02",
+        "src_sha256": "f7c1d502151bedfad899b1c03c0e9630fbfc4c121d951f984e4b110659085183",
+        "dst_sha256": "61082349aff7f09898924dc4b35e203fcecc7f6b051870a5f2ec5cb4801b0d99"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_03",
+        "src_sha256": "dc8dbe16cb7e18f6a871e72da2733c1372b2da3957fa01fff5a0909d8b6a958a",
+        "dst_sha256": "dec7dba4037de6e85fb87326242fdac1806dae0cc9e49f70fc0d1efc526bdd37"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_01",
+        "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+        "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:001_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "f7c1d502151bedfad899b1c03c0e9630fbfc4c121d951f984e4b110659085183",
+    "dst_sha256": "61082349aff7f09898924dc4b35e203fcecc7f6b051870a5f2ec5cb4801b0d99",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8194ac61261b039be57ab81b023ac4aec951d960655ecb742325d0ff188050ff",
+        "dst_sha256": "d5464d0d9b57eda7e55a9702a314e5a91fc01060964a985338ad4c3713b96fd0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_03",
+        "src_sha256": "dc8dbe16cb7e18f6a871e72da2733c1372b2da3957fa01fff5a0909d8b6a958a",
+        "dst_sha256": "dec7dba4037de6e85fb87326242fdac1806dae0cc9e49f70fc0d1efc526bdd37"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_01",
+        "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+        "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_02",
+        "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+        "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:001_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "dc8dbe16cb7e18f6a871e72da2733c1372b2da3957fa01fff5a0909d8b6a958a",
+    "dst_sha256": "dec7dba4037de6e85fb87326242fdac1806dae0cc9e49f70fc0d1efc526bdd37",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8194ac61261b039be57ab81b023ac4aec951d960655ecb742325d0ff188050ff",
+        "dst_sha256": "d5464d0d9b57eda7e55a9702a314e5a91fc01060964a985338ad4c3713b96fd0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_02",
+        "src_sha256": "f7c1d502151bedfad899b1c03c0e9630fbfc4c121d951f984e4b110659085183",
+        "dst_sha256": "61082349aff7f09898924dc4b35e203fcecc7f6b051870a5f2ec5cb4801b0d99"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_01",
+        "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+        "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_02",
+        "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+        "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_01",
+        "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+        "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:002_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+    "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_01",
+        "src_sha256": "8194ac61261b039be57ab81b023ac4aec951d960655ecb742325d0ff188050ff",
+        "dst_sha256": "d5464d0d9b57eda7e55a9702a314e5a91fc01060964a985338ad4c3713b96fd0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_02",
+        "src_sha256": "f7c1d502151bedfad899b1c03c0e9630fbfc4c121d951f984e4b110659085183",
+        "dst_sha256": "61082349aff7f09898924dc4b35e203fcecc7f6b051870a5f2ec5cb4801b0d99"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_03",
+        "src_sha256": "dc8dbe16cb7e18f6a871e72da2733c1372b2da3957fa01fff5a0909d8b6a958a",
+        "dst_sha256": "dec7dba4037de6e85fb87326242fdac1806dae0cc9e49f70fc0d1efc526bdd37"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_02",
+        "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+        "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_01",
+        "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+        "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_02",
+        "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+        "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:002_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Tommy (rct)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Tommy nhắc lại lời Timmy với tiếng vang ...ạ!",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+    "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_02",
+        "src_sha256": "f7c1d502151bedfad899b1c03c0e9630fbfc4c121d951f984e4b110659085183",
+        "dst_sha256": "61082349aff7f09898924dc4b35e203fcecc7f6b051870a5f2ec5cb4801b0d99"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_03",
+        "src_sha256": "dc8dbe16cb7e18f6a871e72da2733c1372b2da3957fa01fff5a0909d8b6a958a",
+        "dst_sha256": "dec7dba4037de6e85fb87326242fdac1806dae0cc9e49f70fc0d1efc526bdd37"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_01",
+        "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+        "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_01",
+        "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+        "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_02",
+        "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+        "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_03",
+        "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+        "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:003_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+    "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "001_03",
+        "src_sha256": "dc8dbe16cb7e18f6a871e72da2733c1372b2da3957fa01fff5a0909d8b6a958a",
+        "dst_sha256": "dec7dba4037de6e85fb87326242fdac1806dae0cc9e49f70fc0d1efc526bdd37"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_01",
+        "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+        "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_02",
+        "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+        "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_02",
+        "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+        "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_03",
+        "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+        "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_05",
+        "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+        "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:003_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+    "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_01",
+        "src_sha256": "fb56539cd9936f104f41633165e2e51404a7b6765cb9bca71b936c21e7e1cf2c",
+        "dst_sha256": "7706f5d56741d5f4017d25b13df3924821a86e20201cbbf4556fa918c7552d7e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_02",
+        "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+        "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_01",
+        "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+        "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_03",
+        "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+        "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_05",
+        "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+        "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_01",
+        "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+        "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:003_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+    "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "002_02",
+        "src_sha256": "866353773a54eb6127090663b98bed5708d4ea645843a399d64a76b280768ea2",
+        "dst_sha256": "d96ea2b50c3693d2a8e319e789d8f78948b2c9a91ca8b2e1ad94e339e172afa9"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_01",
+        "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+        "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_02",
+        "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+        "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_05",
+        "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+        "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_01",
+        "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+        "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_02",
+        "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+        "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:003_05": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+    "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_01",
+        "src_sha256": "99cbf62c36f22d53f548240c3c0f47b3cf9914fee9f37d3e7e7ca06d7949f03d",
+        "dst_sha256": "76e39b79033045274777a89c2b2f762e1e4a6cf023e53f58ba3e9525d52e1d71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_02",
+        "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+        "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_03",
+        "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+        "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_01",
+        "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+        "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_02",
+        "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+        "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "006",
+        "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+        "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:005_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+    "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_02",
+        "src_sha256": "b2c17979956aefa03c4d37c285f136ebc01b847428c035a8743081ece3c8bf6b",
+        "dst_sha256": "bd808e42103c8e908b9b0fe54227aeef468b39bfeae2fd0c95c11896944a0b35"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_03",
+        "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+        "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_05",
+        "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+        "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_02",
+        "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+        "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "006",
+        "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+        "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "007",
+        "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+        "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:005_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+    "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_03",
+        "src_sha256": "365dec4f4b0214cf7720c03d3849101330a8a0b58bec211eaebe6f52f9bbc41d",
+        "dst_sha256": "4b0878f40da134fdee05b23918418fa59dddf46c652b23e85ceacb570fc04d5d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_05",
+        "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+        "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_01",
+        "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+        "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "006",
+        "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+        "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "007",
+        "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+        "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "021",
+        "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+        "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:006": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+    "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "003_05",
+        "src_sha256": "60ce49acd1c988b090f4bc6c8723459bd308d16ccf70522ed380d8181386b19e",
+        "dst_sha256": "6c7c0113b42fb37f18ed684eff2807e9bf5f93c7022e7981bef3ac35719da48e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_01",
+        "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+        "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_02",
+        "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+        "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "007",
+        "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+        "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "021",
+        "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+        "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "022",
+        "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+        "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:007": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+    "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_01",
+        "src_sha256": "a41ca320ad941c7d6e0d1c4d1935f71420519e9d3725aecebc06e258d4eacfac",
+        "dst_sha256": "aa148413c7acc5e5ded2bd63aade0a5501d434005982db496b79b8793fd647bb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_02",
+        "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+        "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "006",
+        "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+        "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "021",
+        "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+        "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "022",
+        "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+        "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023",
+        "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
+        "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:021": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+    "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "005_02",
+        "src_sha256": "f511dac33b897a2422eb395514ad01265637df625dfae1d64b5560cbc45abc4d",
+        "dst_sha256": "a7ad4d0cbbaa02c85e63344d9798b2c5f4fbaeb2cee4efa25e2db8d88fc30426"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "006",
+        "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+        "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "007",
+        "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+        "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "022",
+        "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+        "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023",
+        "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
+        "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_a",
+        "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+        "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:022": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+    "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "006",
+        "src_sha256": "fd106ea8174e8afe8c7096603eaa33cf98eec43d1c833a0c3a5ef3ccb7d306fe",
+        "dst_sha256": "c539a4d77c903ac5333cb9350cff3d45653f28a4035aba194d96f99bc695663a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "007",
+        "src_sha256": "c187c3bc9a03e9687e6235a514b53fd2f965d9476e692eb21dfeff210beed68c",
+        "dst_sha256": "12f88fa3d29282e39d1ba8e4c0752cde1799310705ca64a753a39d38a85075a7"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "021",
+        "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+        "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023",
+        "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
+        "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_a",
+        "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+        "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_b",
+        "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+        "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:023_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+    "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "021",
+        "src_sha256": "3f585bf57a82ca3b29e242071ee120a15f278c52591d7b035057429e25962174",
+        "dst_sha256": "4d63e2ba1ee7750b17b954b2df02a897a26933eb00bf7c900c843e560d243f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "022",
+        "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+        "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023",
+        "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
+        "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_b",
+        "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+        "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_c",
+        "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+        "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_d",
+        "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+        "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:023_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Dịch chính xác lamp thành đèn bàn (không phải đèn pin/flashlight).",
+    "notes": "Dịch chính xác lamp thành đèn bàn (không phải đèn pin/flashlight).",
+    "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+    "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "022",
+        "src_sha256": "d5359dd06932f00a1c4f96ce54f3a0061f20c1b2266f03315945b4cb7d11c128",
+        "dst_sha256": "4f8bfab3ed4b768bd6f261063a12a1c2f486cc20b80f141b152af42a1ef787ab"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023",
+        "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
+        "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_a",
+        "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+        "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_c",
+        "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+        "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_d",
+        "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+        "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "024",
+        "src_sha256": "ba65bc66b824ced6dddb6b336cde9ef377ca9c2eb0aa11fdb6aebc9836ea60b5",
+        "dst_sha256": "a36b77eb25528c2e9a60d1150f11077c686457bb8df683939a5d81c842467724"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:023_c": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Nguồn chỉ là Some food, bỏ từ thêm \"ngon\".",
+    "notes": "Nguồn chỉ là Some food, bỏ từ thêm \"ngon\".",
+    "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+    "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023",
+        "src_sha256": "5dc740e4e2bef63ce69bccb472a5b31b96f6f3d27755414b93e29c6930d492a8",
+        "dst_sha256": "3c8dda39876983c2ef3208c2b26d106343231bd71f2fb6aebc3fbe05d3cbbbad"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_a",
+        "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+        "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_b",
+        "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+        "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_d",
+        "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+        "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "024",
+        "src_sha256": "ba65bc66b824ced6dddb6b336cde9ef377ca9c2eb0aa11fdb6aebc9836ea60b5",
+        "dst_sha256": "a36b77eb25528c2e9a60d1150f11077c686457bb8df683939a5d81c842467724"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025",
+        "src_sha256": "dc0b6e36e2d2c970bd31717b909c0fa9b5084efcbca018405d679f546ba3e25a",
+        "dst_sha256": "cb43d3502baf6d8df5654cf5150c9b74b449ac6af88bf26dd6e00af1e561f9c6"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:023_d": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Dịch thoát nghĩa tự nhiên cho thành ngữ \"kill time\".",
+    "notes": "Dịch thoát nghĩa tự nhiên cho thành ngữ \"kill time\".",
+    "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+    "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_a",
+        "src_sha256": "767d0897b62fe008ebe408ea7ac17b9069b2ab28b398fc60c664e772bfae6183",
+        "dst_sha256": "95bca6ace1c5ac1b7cc050b668a9ca0cfbd05a86b4b1728ce3e6020688c0e532"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_b",
+        "src_sha256": "c68a25922c02d459b8992b08f3f2df9b57fbb1fe614443d4e2e89e6303bb59a1",
+        "dst_sha256": "8caf58d22381ef2579ce42f1ec4054eb286f6554cbb17b82c29ab05a106c3ec2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_c",
+        "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+        "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "024",
+        "src_sha256": "ba65bc66b824ced6dddb6b336cde9ef377ca9c2eb0aa11fdb6aebc9836ea60b5",
+        "dst_sha256": "a36b77eb25528c2e9a60d1150f11077c686457bb8df683939a5d81c842467724"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025",
+        "src_sha256": "dc0b6e36e2d2c970bd31717b909c0fa9b5084efcbca018405d679f546ba3e25a",
+        "dst_sha256": "cb43d3502baf6d8df5654cf5150c9b74b449ac6af88bf26dd6e00af1e561f9c6"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_01",
+        "src_sha256": "99f0c43895a7d9bdb44fc56bfd5e401e074f905eacf692b1cbf9b98e3c39eb4b",
+        "dst_sha256": "2e130cc2641d688660faa71adff4c1abd04c1fa0738f58503c78e5f80c83c035"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:025": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Hệ thống phát thanh sân bay (Airport P.A.)",
+    "listener": "Hành khách / Quý khách",
+    "situation": "Prologue 1 Airport - Thông báo loa phát thanh chuyến bay Nook Inc. chuẩn bị khởi hành.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "dc0b6e36e2d2c970bd31717b909c0fa9b5084efcbca018405d679f546ba3e25a",
+    "dst_sha256": "cb43d3502baf6d8df5654cf5150c9b74b449ac6af88bf26dd6e00af1e561f9c6",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_c",
+        "src_sha256": "64a6e6a06d843b24493cf0254483aa54827a7ed06e5eb34cfdbeedc955ba2052",
+        "dst_sha256": "e63db00129b27ce743b52b3843431c87c6455c0f83fdc44721087d5e73aec58a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_d",
+        "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+        "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "024",
+        "src_sha256": "ba65bc66b824ced6dddb6b336cde9ef377ca9c2eb0aa11fdb6aebc9836ea60b5",
+        "dst_sha256": "a36b77eb25528c2e9a60d1150f11077c686457bb8df683939a5d81c842467724"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_01",
+        "src_sha256": "99f0c43895a7d9bdb44fc56bfd5e401e074f905eacf692b1cbf9b98e3c39eb4b",
+        "dst_sha256": "2e130cc2641d688660faa71adff4c1abd04c1fa0738f58503c78e5f80c83c035"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_02",
+        "src_sha256": "eed796e0fe9a2d6888a75b9a89960c7bd7c9da24912e8444afd0127a07ee50bf",
+        "dst_sha256": "78290c7ccaeef6915542e5d558d71782d825fe1e05298c1d3ff2a50d4308629b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "026",
+        "src_sha256": "2fd86f3aa2379e58c18f4a6ce6385d1bf4f3783cd32759dfe6229532cbe9c5d9",
+        "dst_sha256": "09dba5e54e8c162ffa96a222f6f57f6b03694567017c746b807665dd9c4cc32e"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:025_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Hệ thống phát thanh sân bay (Airport P.A.)",
+    "listener": "Hành khách / Quý khách",
+    "situation": "Prologue 1 Airport - Thông báo loa phát thanh chuyến bay Nook Inc. chuẩn bị khởi hành.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "99f0c43895a7d9bdb44fc56bfd5e401e074f905eacf692b1cbf9b98e3c39eb4b",
+    "dst_sha256": "2e130cc2641d688660faa71adff4c1abd04c1fa0738f58503c78e5f80c83c035",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "023_d",
+        "src_sha256": "6ec54427fe2dd5f7636b29ad33d684515180f696d93b835c356b9a492dc6d09b",
+        "dst_sha256": "6aa724f370763955961883255012b005b08c7c770177874020122640a9e9069a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "024",
+        "src_sha256": "ba65bc66b824ced6dddb6b336cde9ef377ca9c2eb0aa11fdb6aebc9836ea60b5",
+        "dst_sha256": "a36b77eb25528c2e9a60d1150f11077c686457bb8df683939a5d81c842467724"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025",
+        "src_sha256": "dc0b6e36e2d2c970bd31717b909c0fa9b5084efcbca018405d679f546ba3e25a",
+        "dst_sha256": "cb43d3502baf6d8df5654cf5150c9b74b449ac6af88bf26dd6e00af1e561f9c6"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_02",
+        "src_sha256": "eed796e0fe9a2d6888a75b9a89960c7bd7c9da24912e8444afd0127a07ee50bf",
+        "dst_sha256": "78290c7ccaeef6915542e5d558d71782d825fe1e05298c1d3ff2a50d4308629b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "026",
+        "src_sha256": "2fd86f3aa2379e58c18f4a6ce6385d1bf4f3783cd32759dfe6229532cbe9c5d9",
+        "dst_sha256": "09dba5e54e8c162ffa96a222f6f57f6b03694567017c746b807665dd9c4cc32e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_01",
+        "src_sha256": "6604035ac2510cf04f6a45d5d94c2bf24ec19e41fd9b97d5000979cc0fd6f714",
+        "dst_sha256": "c55a5551dc5b3e5a1debeba85294f3febe5233d6edf0ef85990eb5fb8a3c4da4"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:027_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Hệ thống phát thanh sân bay (Airport P.A.)",
+    "listener": "Hành khách / Quý khách",
+    "situation": "Prologue 1 Airport - Thông báo loa phát thanh chuyến bay Nook Inc. chuẩn bị khởi hành.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "6604035ac2510cf04f6a45d5d94c2bf24ec19e41fd9b97d5000979cc0fd6f714",
+    "dst_sha256": "c55a5551dc5b3e5a1debeba85294f3febe5233d6edf0ef85990eb5fb8a3c4da4",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_01",
+        "src_sha256": "99f0c43895a7d9bdb44fc56bfd5e401e074f905eacf692b1cbf9b98e3c39eb4b",
+        "dst_sha256": "2e130cc2641d688660faa71adff4c1abd04c1fa0738f58503c78e5f80c83c035"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_02",
+        "src_sha256": "eed796e0fe9a2d6888a75b9a89960c7bd7c9da24912e8444afd0127a07ee50bf",
+        "dst_sha256": "78290c7ccaeef6915542e5d558d71782d825fe1e05298c1d3ff2a50d4308629b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "026",
+        "src_sha256": "2fd86f3aa2379e58c18f4a6ce6385d1bf4f3783cd32759dfe6229532cbe9c5d9",
+        "dst_sha256": "09dba5e54e8c162ffa96a222f6f57f6b03694567017c746b807665dd9c4cc32e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_02",
+        "src_sha256": "e505ed916793eac217f4c2c0a2aac57cd3146f38efd5656de6a0a73baf1c5c1f",
+        "dst_sha256": "1c6e3eaaa64c35552ba96ad12986ef2df183754ee6771c3b27bc6f8b7c68396d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_03",
+        "src_sha256": "5ecc75282b7d5a4b719ae7301dbbb931fa72c97d4ee62fd3bcbd6d97aca4b153",
+        "dst_sha256": "6770e8da5ada1a592203fa59f1a41e9ce9e3b86a45226b23de82098d632d5fac"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028",
+        "src_sha256": "8641dc7b72112b48005164b6867baaed97d48ed9d0dd75af5b7ab3aa3acf9ba2",
+        "dst_sha256": "b731eb7868f3dea1e497f5bb0a6fa09ccb2361e87c844c0c3ec181b3f1b2fff4"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:027_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Hệ thống phát thanh sân bay (Airport P.A.)",
+    "listener": "Hành khách / Quý khách",
+    "situation": "Prologue 1 Airport - Thông báo loa phát thanh chuyến bay Nook Inc. chuẩn bị khởi hành.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "e505ed916793eac217f4c2c0a2aac57cd3146f38efd5656de6a0a73baf1c5c1f",
+    "dst_sha256": "1c6e3eaaa64c35552ba96ad12986ef2df183754ee6771c3b27bc6f8b7c68396d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "025_02",
+        "src_sha256": "eed796e0fe9a2d6888a75b9a89960c7bd7c9da24912e8444afd0127a07ee50bf",
+        "dst_sha256": "78290c7ccaeef6915542e5d558d71782d825fe1e05298c1d3ff2a50d4308629b"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "026",
+        "src_sha256": "2fd86f3aa2379e58c18f4a6ce6385d1bf4f3783cd32759dfe6229532cbe9c5d9",
+        "dst_sha256": "09dba5e54e8c162ffa96a222f6f57f6b03694567017c746b807665dd9c4cc32e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_01",
+        "src_sha256": "6604035ac2510cf04f6a45d5d94c2bf24ec19e41fd9b97d5000979cc0fd6f714",
+        "dst_sha256": "c55a5551dc5b3e5a1debeba85294f3febe5233d6edf0ef85990eb5fb8a3c4da4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_03",
+        "src_sha256": "5ecc75282b7d5a4b719ae7301dbbb931fa72c97d4ee62fd3bcbd6d97aca4b153",
+        "dst_sha256": "6770e8da5ada1a592203fa59f1a41e9ce9e3b86a45226b23de82098d632d5fac"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028",
+        "src_sha256": "8641dc7b72112b48005164b6867baaed97d48ed9d0dd75af5b7ab3aa3acf9ba2",
+        "dst_sha256": "b731eb7868f3dea1e497f5bb0a6fa09ccb2361e87c844c0c3ec181b3f1b2fff4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028_01",
+        "src_sha256": "d98e1b16ca4ceafea8d5b96b6424ec9121d3a15d9655a20bfd288aaf8a66eabc",
+        "dst_sha256": "0b73c37f8f2324a41c4d947e12c238be365104f9ac4690cd0d6bc5a71f9ef631"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:027_03": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Hệ thống phát thanh sân bay (Airport P.A.)",
+    "listener": "Hành khách / Quý khách",
+    "situation": "Prologue 1 Airport - Thông báo loa phát thanh chuyến bay Nook Inc. chuẩn bị khởi hành.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "5ecc75282b7d5a4b719ae7301dbbb931fa72c97d4ee62fd3bcbd6d97aca4b153",
+    "dst_sha256": "6770e8da5ada1a592203fa59f1a41e9ce9e3b86a45226b23de82098d632d5fac",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "026",
+        "src_sha256": "2fd86f3aa2379e58c18f4a6ce6385d1bf4f3783cd32759dfe6229532cbe9c5d9",
+        "dst_sha256": "09dba5e54e8c162ffa96a222f6f57f6b03694567017c746b807665dd9c4cc32e"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_01",
+        "src_sha256": "6604035ac2510cf04f6a45d5d94c2bf24ec19e41fd9b97d5000979cc0fd6f714",
+        "dst_sha256": "c55a5551dc5b3e5a1debeba85294f3febe5233d6edf0ef85990eb5fb8a3c4da4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_02",
+        "src_sha256": "e505ed916793eac217f4c2c0a2aac57cd3146f38efd5656de6a0a73baf1c5c1f",
+        "dst_sha256": "1c6e3eaaa64c35552ba96ad12986ef2df183754ee6771c3b27bc6f8b7c68396d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028",
+        "src_sha256": "8641dc7b72112b48005164b6867baaed97d48ed9d0dd75af5b7ab3aa3acf9ba2",
+        "dst_sha256": "b731eb7868f3dea1e497f5bb0a6fa09ccb2361e87c844c0c3ec181b3f1b2fff4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028_01",
+        "src_sha256": "d98e1b16ca4ceafea8d5b96b6424ec9121d3a15d9655a20bfd288aaf8a66eabc",
+        "dst_sha256": "0b73c37f8f2324a41c4d947e12c238be365104f9ac4690cd0d6bc5a71f9ef631"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "101",
+        "src_sha256": "f3fa00113895a24c97f7b8d497b54343d6e3ca6f0644d70b3b9c597f6961dadd",
+        "dst_sha256": "84a6c676d8c30fb912c921027f928f141996ac01558cb3257c883739589799b4"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:028": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Hệ thống phát thanh sân bay (Airport P.A.)",
+    "listener": "Hành khách / Quý khách",
+    "situation": "Prologue 1 Airport - Thông báo loa phát thanh chuyến bay Nook Inc. chuẩn bị khởi hành.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "8641dc7b72112b48005164b6867baaed97d48ed9d0dd75af5b7ab3aa3acf9ba2",
+    "dst_sha256": "b731eb7868f3dea1e497f5bb0a6fa09ccb2361e87c844c0c3ec181b3f1b2fff4",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_01",
+        "src_sha256": "6604035ac2510cf04f6a45d5d94c2bf24ec19e41fd9b97d5000979cc0fd6f714",
+        "dst_sha256": "c55a5551dc5b3e5a1debeba85294f3febe5233d6edf0ef85990eb5fb8a3c4da4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_02",
+        "src_sha256": "e505ed916793eac217f4c2c0a2aac57cd3146f38efd5656de6a0a73baf1c5c1f",
+        "dst_sha256": "1c6e3eaaa64c35552ba96ad12986ef2df183754ee6771c3b27bc6f8b7c68396d"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "027_03",
+        "src_sha256": "5ecc75282b7d5a4b719ae7301dbbb931fa72c97d4ee62fd3bcbd6d97aca4b153",
+        "dst_sha256": "6770e8da5ada1a592203fa59f1a41e9ce9e3b86a45226b23de82098d632d5fac"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028_01",
+        "src_sha256": "d98e1b16ca4ceafea8d5b96b6424ec9121d3a15d9655a20bfd288aaf8a66eabc",
+        "dst_sha256": "0b73c37f8f2324a41c4d947e12c238be365104f9ac4690cd0d6bc5a71f9ef631"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "101",
+        "src_sha256": "f3fa00113895a24c97f7b8d497b54343d6e3ca6f0644d70b3b9c597f6961dadd",
+        "dst_sha256": "84a6c676d8c30fb912c921027f928f141996ac01558cb3257c883739589799b4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102",
+        "src_sha256": "a3e852c572847f622d9851f697b01122b76a6070d176afdd99235f99e799c960",
+        "dst_sha256": "85bbc646d3ccd24e12cabebdf01a5f475cb704b5f56f277a009f8a5888fc8a71"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:102_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "4920e7b268982bfdb7d95574e65bbc6c31a396a33de5cda61d9695d59b48aceb",
+    "dst_sha256": "e360dbb9dbb3c83fc79ab2f3267ab442acb6ac331d70ebdc21ca2f36b80fad59",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "028_01",
+        "src_sha256": "d98e1b16ca4ceafea8d5b96b6424ec9121d3a15d9655a20bfd288aaf8a66eabc",
+        "dst_sha256": "0b73c37f8f2324a41c4d947e12c238be365104f9ac4690cd0d6bc5a71f9ef631"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "101",
+        "src_sha256": "f3fa00113895a24c97f7b8d497b54343d6e3ca6f0644d70b3b9c597f6961dadd",
+        "dst_sha256": "84a6c676d8c30fb912c921027f928f141996ac01558cb3257c883739589799b4"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "102",
+        "src_sha256": "a3e852c572847f622d9851f697b01122b76a6070d176afdd99235f99e799c960",
+        "dst_sha256": "85bbc646d3ccd24e12cabebdf01a5f475cb704b5f56f277a009f8a5888fc8a71"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "103",
+        "src_sha256": "c5552f19ae064b07aabe716cafe7738b7669aa6329a1639df2b9825dbd08a635",
+        "dst_sha256": "099737a0bac884d9b6df4938af11267280cb506dda8d08ffc17cb4e15aea13ed"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_02",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_03",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:1003_02": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "e0640269cb48ade82950b7d7de816f50d025d0b59a0dba6789ea29327a814036",
+    "dst_sha256": "eaf5dcaace7572984ee9cf672c41b02e3d5be5e89e13b9b99765c5a8d079e5cb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_01",
+        "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
+        "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_a",
+        "src_sha256": "599367cf6b5d9b9ed54f60d935cb547f5c25c4b5a45e24e7172a2cfb5adeb9b3",
+        "dst_sha256": "29c84e2d15db89d3e68aa4b4943cfbad97a97fe42f1eb622316a812a8c4b5023"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_b",
+        "src_sha256": "eec78c644ace317f6c91ee202654999122c79ef03d158c20dd0446a92881ec26",
+        "dst_sha256": "b17996be7f54219bfcfa9f7e547e0abc7840c4a0d1fd39872ab73562e1c715ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_02",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_03",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_04",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:1003_02_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "599367cf6b5d9b9ed54f60d935cb547f5c25c4b5a45e24e7172a2cfb5adeb9b3",
+    "dst_sha256": "29c84e2d15db89d3e68aa4b4943cfbad97a97fe42f1eb622316a812a8c4b5023",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02",
+        "src_sha256": "e0640269cb48ade82950b7d7de816f50d025d0b59a0dba6789ea29327a814036",
+        "dst_sha256": "eaf5dcaace7572984ee9cf672c41b02e3d5be5e89e13b9b99765c5a8d079e5cb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_01",
+        "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
+        "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_b",
+        "src_sha256": "eec78c644ace317f6c91ee202654999122c79ef03d158c20dd0446a92881ec26",
+        "dst_sha256": "b17996be7f54219bfcfa9f7e547e0abc7840c4a0d1fd39872ab73562e1c715ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001",
+        "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+        "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_03",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_04",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:1003_02_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "eec78c644ace317f6c91ee202654999122c79ef03d158c20dd0446a92881ec26",
+    "dst_sha256": "b17996be7f54219bfcfa9f7e547e0abc7840c4a0d1fd39872ab73562e1c715ba",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02",
+        "src_sha256": "e0640269cb48ade82950b7d7de816f50d025d0b59a0dba6789ea29327a814036",
+        "dst_sha256": "eaf5dcaace7572984ee9cf672c41b02e3d5be5e89e13b9b99765c5a8d079e5cb"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_01",
+        "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
+        "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_a",
+        "src_sha256": "599367cf6b5d9b9ed54f60d935cb547f5c25c4b5a45e24e7172a2cfb5adeb9b3",
+        "dst_sha256": "29c84e2d15db89d3e68aa4b4943cfbad97a97fe42f1eb622316a812a8c4b5023"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001",
+        "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+        "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001_01",
+        "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+        "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "203_04",
+        "src_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dst_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2001": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+    "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_01",
+        "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
+        "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_a",
+        "src_sha256": "599367cf6b5d9b9ed54f60d935cb547f5c25c4b5a45e24e7172a2cfb5adeb9b3",
+        "dst_sha256": "29c84e2d15db89d3e68aa4b4943cfbad97a97fe42f1eb622316a812a8c4b5023"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_b",
+        "src_sha256": "eec78c644ace317f6c91ee202654999122c79ef03d158c20dd0446a92881ec26",
+        "dst_sha256": "b17996be7f54219bfcfa9f7e547e0abc7840c4a0d1fd39872ab73562e1c715ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001_01",
+        "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+        "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002",
+        "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+        "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_a",
+        "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+        "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2001_01": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+    "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_01",
+        "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
+        "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_b",
+        "src_sha256": "eec78c644ace317f6c91ee202654999122c79ef03d158c20dd0446a92881ec26",
+        "dst_sha256": "b17996be7f54219bfcfa9f7e547e0abc7840c4a0d1fd39872ab73562e1c715ba"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001",
+        "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+        "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002",
+        "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+        "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_a",
+        "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+        "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_b",
+        "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+        "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+    "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "1003_02_01",
+        "src_sha256": "44da831784b156c7514122472878efd324710c1b4c2605f0df3879294bcfb44e",
+        "dst_sha256": "7d558b588eac85b78f9f70c851e17ec29605aec331eb2b6dc4138f9227830e75"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001",
+        "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+        "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001_01",
+        "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+        "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_a",
+        "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+        "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_b",
+        "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+        "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_c",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Sửa câu trả lời tự nhiên của người chơi.",
+    "notes": "Sửa câu trả lời tự nhiên của người chơi.",
+    "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+    "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001",
+        "src_sha256": "faa3d101a42cddd6f2a4c164021fc5542629ebfa17356ea2bc4cdf4aac3cd834",
+        "dst_sha256": "f0ad02fd26bf03ae270dac24002df18b14dffabf7eb6b1b5c1d92d2b2f600ca5"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001_01",
+        "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+        "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002",
+        "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+        "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01",
+        "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
+        "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_b",
+        "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+        "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_c",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+    "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2001_01",
+        "src_sha256": "fd29aac0d6b5b4bce24b51d2351e94f5baf9a33a7190c74fda744d7e9f441b81",
+        "dst_sha256": "3d269a45e33cce3053d732d2700a330cffa42273d4a5d6bdac2553eb4dc9505f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002",
+        "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+        "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01",
+        "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
+        "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_a",
+        "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+        "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_a",
+        "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+        "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_c",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002_c": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+    "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002",
+        "src_sha256": "2138722d830dd14ffcd29664dbfe7b638b4b75168edf28f13160c9e9bf943107",
+        "dst_sha256": "fd7954f4199a3c1a32f4f2348445f837f0fa9f17e603550a42aed6ac0574c001"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01",
+        "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
+        "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_a",
+        "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+        "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_a",
+        "src_sha256": "357adf48bffcc75782a4a27a5fd2140622fb71d32ae2698baa79bc7d95a0f071",
+        "dst_sha256": "fa320ff338faaba5e015c9cc267a9c54e4579976fc867e211cf09c8a66d3b191"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_b",
+        "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+        "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002_01_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+    "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01",
+        "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
+        "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_b",
+        "src_sha256": "03827b8476389c4cb866e08feff51c58f1f72b5944b92e9ac470de3e3523f318",
+        "dst_sha256": "11367073bd3275c1ab5ed1765e9896e35f84c17811386c1839ec0e05ad52a30a"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_c",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004",
+        "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+        "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_a",
+        "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+        "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2002_01_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+    "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01",
+        "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
+        "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_a",
+        "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+        "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_c",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004",
+        "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+        "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_a",
+        "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+        "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2004": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+    "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01",
+        "src_sha256": "04d1f9603cd02adbec78cdaaf89a529dd472259ae15ff4f188b109dc713f08b1",
+        "dst_sha256": "59b5a57badf23f6cfb7d255b134deafcd9102b8cb414e64d0658a02a4586cb12"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_a",
+        "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+        "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_a",
+        "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+        "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2005",
+        "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+        "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2004_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ kính ngữ ạ trong lựa chọn của người chơi.",
+    "notes": "Bỏ kính ngữ ạ trong lựa chọn của người chơi.",
+    "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+    "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_a",
+        "src_sha256": "c9b9565c787f0d14aa1451e5114fb88a69a82b62e222f9f4b1400c4cc2a5cfdd",
+        "dst_sha256": "dfc875c542fec3af44bf0ed460fb4580b5294f2fcb5e6af258621b8f46ed80e0"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004",
+        "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+        "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2005",
+        "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+        "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2006",
+        "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+        "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2004_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+    "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2002_01_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004",
+        "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+        "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_a",
+        "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+        "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2005",
+        "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+        "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2006",
+        "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+        "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2007",
+        "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+        "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2005": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+    "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004",
+        "src_sha256": "981dc3f5a4fe2ad4e8858d6dce8b1245198d91104b979abda6a83c399bf2f25e",
+        "dst_sha256": "66b04d66d5dcf7e7f2b78775c07ba7bcc75f402325c26b39b6c017b4ad1b6b29"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_a",
+        "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+        "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2006",
+        "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+        "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2007",
+        "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+        "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2008",
+        "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
+        "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2006": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+    "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_a",
+        "src_sha256": "9f5eb1cd3890ebc3c2c6283f8f4f2d4acbeaec7166ae1a124920f6dcf0835eae",
+        "dst_sha256": "1de33d7344d64a3c21e6e9e915e434ab066859d995d247937c352a25a8bd729f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2005",
+        "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+        "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2007",
+        "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+        "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2008",
+        "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
+        "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009",
+        "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
+        "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2007": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+    "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2004_b",
+        "src_sha256": "a5df87ffd04efd14d7a3e5fa9619f63e18761ff042d6c28c92cfcf3f7c9cf017",
+        "dst_sha256": "1a6d2992e4d862a42d6c3ba211b8d1a02c0905a74a6dd4739a107e2da9c9f524"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2005",
+        "src_sha256": "b1b95bbd0198c7a35e6b882cd6dacc287cfb0706123094624e9ce850b1ba1a42",
+        "dst_sha256": "18b45802172061214445608047a4323167b57c30b96a18eaab930b500c4269c8"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2006",
+        "src_sha256": "83a9dba14953ec8a15260f83706a64f0b9755e840ee03f346fcbdbc347969038",
+        "dst_sha256": "58a48a2a64313d564c4fce3503ff53e2e5e135383a34b56262f4d2c15fdda0fc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2008",
+        "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
+        "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009",
+        "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
+        "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2009_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+    "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2007",
+        "src_sha256": "1da57d208a93f48db7678a4e698171dececaf10994aa2b00f4190a882779f227",
+        "dst_sha256": "3b334a512bda312ad39d361d9466df7b509496e3d78019c1b2b932a16bff10cd"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2008",
+        "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
+        "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009",
+        "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
+        "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_b",
+        "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+        "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_c",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2010",
+        "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
+        "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2009_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+    "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2008",
+        "src_sha256": "fedbeab6425845b94cca519379150e7af81015fd3daa77f4dd64ea1df4306ddc",
+        "dst_sha256": "c76b89d5855e12406e8dd9edf579f2489e4473e9d21c970602a46a66867d60de"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009",
+        "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
+        "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_c",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2010",
+        "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
+        "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021",
+        "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+        "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2009_c": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+    "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009",
+        "src_sha256": "ea200c807f71bd5b22855eb4e6bf7d90df12fb9ac07e34f42bdb1ef252df0691",
+        "dst_sha256": "85dfc6d4101a554b3bda02ac459d38b224e1d3bae0d9f2fd72e5bb05f308faaa"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_a",
+        "src_sha256": "446a7b646ee46dc220eb4aebd6ab3439537ac999f4a9ff77784fed96dbbb1868",
+        "dst_sha256": "0b16a386c425c65d228f7fb5bac54bf5bcbd5952497cb0dcd4d3f00f0016b8c3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_b",
+        "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+        "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2010",
+        "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
+        "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021",
+        "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+        "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_a",
+        "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+        "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2021": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+    "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_b",
+        "src_sha256": "c086b846cb869a0ee7ccc8ab3b3c6ccf9e4fcb551a991437e8e80755598a96b1",
+        "dst_sha256": "72e5b235c322b0829270ec5299907223ee13d2158f77b46690f9681af7ce9773"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_c",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2010",
+        "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
+        "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_a",
+        "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+        "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_b",
+        "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+        "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2023",
+        "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+        "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2021_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+    "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2009_c",
+        "src_sha256": "706e11f145b65c257a937646841680cecc24ad88748a7a7a14944731987702b6",
+        "dst_sha256": "33d1748957d8055e6133fc40e207147b628945f34d9a3f3589d6953af004edc2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2010",
+        "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
+        "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021",
+        "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+        "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_b",
+        "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+        "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2023",
+        "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+        "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024",
+        "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+        "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2021_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+    "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2010",
+        "src_sha256": "dd1b5153c40ce0e03e7866ae2c19d818bb493b2c93b09ed97f6c7124ab7a9982",
+        "dst_sha256": "f9436fa5aa4e7127457341a430047b5d5169d04184e201b71e9a4f412dd27c64"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021",
+        "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+        "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_a",
+        "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+        "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2023",
+        "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+        "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024",
+        "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+        "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_a",
+        "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+        "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2023": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+    "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021",
+        "src_sha256": "f2742c7fdacf47f05f2a486096dba2615ead6dbd83671e49b67bce3665befad0",
+        "dst_sha256": "681cae425657f032902a824e560152ca5ce7138fc46a76cef98db1666dcf8330"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_a",
+        "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+        "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_b",
+        "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+        "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024",
+        "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+        "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_a",
+        "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+        "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2024": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+    "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_a",
+        "src_sha256": "7c8b721fbe1d670a6b8a1c255ade75b38320857d3f870a200ba002df70773114",
+        "dst_sha256": "29b1939c81d332d6f92fa3ee31f2c676f92b112811bfbe2fe67bd1c5888d444f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_b",
+        "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+        "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2023",
+        "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+        "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_a",
+        "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+        "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2025",
+        "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+        "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2024_a": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+    "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2021_b",
+        "src_sha256": "8fc6411ffc04a8f3561a621f7d2a957332ecfd357643c78eecf950dab867df01",
+        "dst_sha256": "a7143ac61f854b22e96acc44c06376de1714a3ab52ce55e462e694dd77bc10bc"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2023",
+        "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+        "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024",
+        "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+        "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2025",
+        "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+        "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2051",
+        "src_sha256": "8208b71251b0c6a663755575be113bec1e1707b2a1a3a411ec99c671aaa9279b",
+        "dst_sha256": "d8579a48d3406c621d27d9b9b5dcb7acdfa1cb6733d0fc5969164bef7d589585"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2024_b": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Người chơi (Lựa chọn trả lời)",
+    "listener": "Timmy & Tommy (rcm & rct)",
+    "situation": "Prologue 1 Airport - Người chơi chọn câu trả lời tại quầy làm thủ tục.",
+    "context_evidence": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "notes": "Bỏ khoảng trắng thừa cuối câu lựa chọn.",
+    "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+    "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2023",
+        "src_sha256": "01cf8304b128c6c3228974ed03acfc59b0a04cf38fe2ec47d3711bfb82edd2cb",
+        "dst_sha256": "0f91c0e5ee95a121e7e6dc6f566b48d8e764a35feec4fda7c8ae585e5a748d91"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024",
+        "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+        "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_a",
+        "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+        "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2025",
+        "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+        "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2051",
+        "src_sha256": "8208b71251b0c6a663755575be113bec1e1707b2a1a3a411ec99c671aaa9279b",
+        "dst_sha256": "d8579a48d3406c621d27d9b9b5dcb7acdfa1cb6733d0fc5969164bef7d589585"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2052",
+        "src_sha256": "afe11077ed85ccd989f47d4b748d177272584b2999ca0b24661a1d2c29cf3e3f",
+        "dst_sha256": "cc89165824b1822860425f56d519307321a88f7e4861163db91caeee86b952b2"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2025": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+    "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024",
+        "src_sha256": "290fe44089285950527c01e5b45ffb7cd5e09be9adc5c052158068099192b410",
+        "dst_sha256": "bf05f26da4ddba3f4fff6d841ab5a50282cba481356cc362fd26cabd3deb615c"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_a",
+        "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+        "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2051",
+        "src_sha256": "8208b71251b0c6a663755575be113bec1e1707b2a1a3a411ec99c671aaa9279b",
+        "dst_sha256": "d8579a48d3406c621d27d9b9b5dcb7acdfa1cb6733d0fc5969164bef7d589585"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2052",
+        "src_sha256": "afe11077ed85ccd989f47d4b748d177272584b2999ca0b24661a1d2c29cf3e3f",
+        "dst_sha256": "cc89165824b1822860425f56d519307321a88f7e4861163db91caeee86b952b2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2053",
+        "src_sha256": "9a16351a5851c2e39f9ff11aa060c01c9734e4008c6f68862fb15b948b09225d",
+        "dst_sha256": "dbc52bc27cbea1889cf373d94afccbe8258f427bac2a3113a4b4fa4e66bd3192"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2051": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "8208b71251b0c6a663755575be113bec1e1707b2a1a3a411ec99c671aaa9279b",
+    "dst_sha256": "d8579a48d3406c621d27d9b9b5dcb7acdfa1cb6733d0fc5969164bef7d589585",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_a",
+        "src_sha256": "5d6cad0312546eb741c5bdc1cafc6508ece5698f2bb57c958fed484e3375b69a",
+        "dst_sha256": "0aeae357244df4a48df451af515a58b7d662fd5618f990e7b1375621b0345876"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2025",
+        "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+        "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2052",
+        "src_sha256": "afe11077ed85ccd989f47d4b748d177272584b2999ca0b24661a1d2c29cf3e3f",
+        "dst_sha256": "cc89165824b1822860425f56d519307321a88f7e4861163db91caeee86b952b2"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2053",
+        "src_sha256": "9a16351a5851c2e39f9ff11aa060c01c9734e4008c6f68862fb15b948b09225d",
+        "dst_sha256": "dbc52bc27cbea1889cf373d94afccbe8258f427bac2a3113a4b4fa4e66bd3192"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2052": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "afe11077ed85ccd989f47d4b748d177272584b2999ca0b24661a1d2c29cf3e3f",
+    "dst_sha256": "cc89165824b1822860425f56d519307321a88f7e4861163db91caeee86b952b2",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2024_b",
+        "src_sha256": "428c7f109e54dac67c84d19233434edbe5b98ab1167db8aa1fd3bd51310cb1fa",
+        "dst_sha256": "786a664fa2cd733cc7b3dd6421f75ca51e382793f0fa2315d85471956fcc2f5f"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2025",
+        "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+        "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2051",
+        "src_sha256": "8208b71251b0c6a663755575be113bec1e1707b2a1a3a411ec99c671aaa9279b",
+        "dst_sha256": "d8579a48d3406c621d27d9b9b5dcb7acdfa1cb6733d0fc5969164bef7d589585"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2053",
+        "src_sha256": "9a16351a5851c2e39f9ff11aa060c01c9734e4008c6f68862fb15b948b09225d",
+        "dst_sha256": "dbc52bc27cbea1889cf373d94afccbe8258f427bac2a3113a4b4fa4e66bd3192"
+      }
+    ]
+  },
+  "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json:2053": {
+    "reviewer": "Hiếu & Antigravity (Audited)",
+    "speaker": "Timmy (rcm)",
+    "listener": "Người chơi (mình / quý khách)",
+    "situation": "Prologue 1 Airport - Timmy làm thủ tục đăng ký Gói Nghỉ Dưỡng Đảo Hoang cho người chơi.",
+    "context_evidence": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "notes": "Bản dịch hiện tại khớp chuẩn nhân vật Timmy/Tommy và bảo toàn thẻ.",
+    "src_sha256": "9a16351a5851c2e39f9ff11aa060c01c9734e4008c6f68862fb15b948b09225d",
+    "dst_sha256": "dbc52bc27cbea1889cf373d94afccbe8258f427bac2a3113a4b4fa4e66bd3192",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2025",
+        "src_sha256": "a3e9f430d8126f01b2686347142b5f865b83c6aa8f9b5dd72e7004928671376e",
+        "dst_sha256": "3f73ac448640a6408789ddcc5cd6149c0104bb18839f638f05ffcbf2f48c3ec3"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2051",
+        "src_sha256": "8208b71251b0c6a663755575be113bec1e1707b2a1a3a411ec99c671aaa9279b",
+        "dst_sha256": "d8579a48d3406c621d27d9b9b5dcb7acdfa1cb6733d0fc5969164bef7d589585"
+      },
+      {
+        "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+        "label": "2052",
+        "src_sha256": "afe11077ed85ccd989f47d4b748d177272584b2999ca0b24661a1d2c29cf3e3f",
+        "dst_sha256": "cc89165824b1822860425f56d519307321a88f7e4861163db91caeee86b952b2"
       }
     ]
   }

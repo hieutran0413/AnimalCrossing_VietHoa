@@ -1,19 +1,18 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T05:21:30Z",
+  "last_updated": "2026-11-02T05:23:00Z",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 2888,
-    "unreviewed_strings": 117610
+    "reviewed_strings": 2945,
+    "unreviewed_strings": 117553
   },
   "current_stage": {
-    "file": "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json",
-    "file_progress": "83/85 reviewed (2 pending Korean glyph check)",
-    "next_file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json"
+    "completed_file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json (70/73 reviewed, 3 empty-source pending)",
+    "next_file": "Tutorials_USen/Tutorials_Prologue2_Arrival.msbt.json"
   },
   "active_pending": [
     {
@@ -39,6 +38,15 @@
         "047_b"
       ],
       "reason": "Ký tự Hangul tiếng Hàn (섬, 도). Giữ pending chờ QA font/glyph hiển thị thực tế trên thiết bị."
+    },
+    {
+      "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
+      "labels": [
+        "203_02",
+        "203_03",
+        "203_04"
+      ],
+      "reason": "Nguồn tiếng Anh rỗng trong vanilla (empty-source records). Giữ pending phân loại thủ công."
     }
   ],
   "plan_file": "docs/workbench/inventory_plan.json",
