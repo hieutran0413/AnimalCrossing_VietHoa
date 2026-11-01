@@ -141884,5 +141884,2683 @@
         "dst_sha256": "fa44d366d979e0561eef66089fea0a7cf155d85c36a620c04901d3bc013d0bb8"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:101": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "e0b19b91572d5c0c4d66772a22063d86b24b497bc2b6297e0680a51f104c1f9e",
+    "dst_sha256": "2bc0f79b8d0df5e961750a9d20989ea3757775d56c778d0e1b2fdb896d20ce44",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01",
+        "src_sha256": "a8d8b4e6fc4111c35215ce68121071dd5414b5a1b7ba42c640b39e8fa720f9fe",
+        "dst_sha256": "2dec3c7640ca307b29194876cb2034147ed93a4c7a6b1f24e7db847f04b15c00"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_01": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "a8d8b4e6fc4111c35215ce68121071dd5414b5a1b7ba42c640b39e8fa720f9fe",
+    "dst_sha256": "2dec3c7640ca307b29194876cb2034147ed93a4c7a6b1f24e7db847f04b15c00",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "101",
+        "src_sha256": "e0b19b91572d5c0c4d66772a22063d86b24b497bc2b6297e0680a51f104c1f9e",
+        "dst_sha256": "2bc0f79b8d0df5e961750a9d20989ea3757775d56c778d0e1b2fdb896d20ce44"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02",
+        "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+        "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_01_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "101",
+        "src_sha256": "e0b19b91572d5c0c4d66772a22063d86b24b497bc2b6297e0680a51f104c1f9e",
+        "dst_sha256": "2bc0f79b8d0df5e961750a9d20989ea3757775d56c778d0e1b2fdb896d20ce44"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01",
+        "src_sha256": "a8d8b4e6fc4111c35215ce68121071dd5414b5a1b7ba42c640b39e8fa720f9fe",
+        "dst_sha256": "2dec3c7640ca307b29194876cb2034147ed93a4c7a6b1f24e7db847f04b15c00"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02",
+        "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+        "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_01_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "101",
+        "src_sha256": "e0b19b91572d5c0c4d66772a22063d86b24b497bc2b6297e0680a51f104c1f9e",
+        "dst_sha256": "2bc0f79b8d0df5e961750a9d20989ea3757775d56c778d0e1b2fdb896d20ce44"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01",
+        "src_sha256": "a8d8b4e6fc4111c35215ce68121071dd5414b5a1b7ba42c640b39e8fa720f9fe",
+        "dst_sha256": "2dec3c7640ca307b29194876cb2034147ed93a4c7a6b1f24e7db847f04b15c00"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02",
+        "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+        "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_02": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+    "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01",
+        "src_sha256": "a8d8b4e6fc4111c35215ce68121071dd5414b5a1b7ba42c640b39e8fa720f9fe",
+        "dst_sha256": "2dec3c7640ca307b29194876cb2034147ed93a4c7a6b1f24e7db847f04b15c00"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03",
+        "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+        "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_02_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02",
+        "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+        "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03",
+        "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+        "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_02_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_01_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02",
+        "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+        "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03",
+        "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+        "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_03": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+    "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02",
+        "src_sha256": "583408d1b1ec671e106a4fd8783f7e7d9126e3b4ed27530aea64a62f1ddb6a3f",
+        "dst_sha256": "403794afb92236bac7e7a20ee5542b71fa2e9c158c05b4a006bb04da2e50fe62"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04",
+        "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+        "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_03_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03",
+        "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+        "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04",
+        "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+        "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_03_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_02_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03",
+        "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+        "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04",
+        "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+        "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_04": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+    "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03",
+        "src_sha256": "3fcc661a34be3baf6d798bc1fa97df9fe5d450fadc153bc765c4390b35d96354",
+        "dst_sha256": "d34ec364e1cfe54eee6c1deeee575eb6cfbb64a5f87f998ef7d27dd143babae1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05",
+        "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+        "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_04_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04",
+        "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+        "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05",
+        "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+        "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_04_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_03_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04",
+        "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+        "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05",
+        "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+        "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_05": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+    "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04",
+        "src_sha256": "d42828cdc3fc8d4830aee4fa64533d6addafadf8b206f01da1c03962d77f0c1e",
+        "dst_sha256": "0e4f5e5dfdb8949e9af73ad70857f327cef3c8448e76c986a15d0d594dedaccb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06",
+        "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+        "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_05_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05",
+        "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+        "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06",
+        "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+        "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_05_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_04_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05",
+        "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+        "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06",
+        "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+        "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_06": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+    "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05",
+        "src_sha256": "baa29388d4d538234614f17a0f415a091d799daedd7ba47a12801134a59823a1",
+        "dst_sha256": "7ed09eee1a5614f9134d627b3e42bcc5ff76b45679e41cb11d5e08af0e3ce4ad"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07",
+        "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+        "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_06_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06",
+        "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+        "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07",
+        "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+        "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_06_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_05_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06",
+        "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+        "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07",
+        "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+        "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_07": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+    "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06",
+        "src_sha256": "17243b0ccd4fa772f497fbc2c477d73d8f606080f8cadafcae8c0594bc4c48e2",
+        "dst_sha256": "ffe2b9669a5aab4fa2fda4104eda55171750b0b3604933a65e4994c9e5317f02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08",
+        "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+        "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_07_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07",
+        "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+        "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08",
+        "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+        "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_07_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_06_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07",
+        "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+        "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08",
+        "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+        "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_08": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+    "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07",
+        "src_sha256": "ae0ec7a9b90276ff3304668df23fd5aad4353e782eb427ea62c503945ee70051",
+        "dst_sha256": "42033d3564153e410acedec36f80d49285d034a7883588eba600bdf7522e0d02"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09",
+        "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+        "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_08_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08",
+        "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+        "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09",
+        "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+        "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_08_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_07_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08",
+        "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+        "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09",
+        "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+        "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_09": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+    "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08",
+        "src_sha256": "7f59d8b268604662c3c2e9b9bbfe10fb4fbaaacaf58b015cd015710862532338",
+        "dst_sha256": "ca6e17b514a7050852798bbca8457a2a56d555b81555266c4c3478c82c46ec6d"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10",
+        "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+        "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_09_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09",
+        "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+        "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10",
+        "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+        "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_09_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_08_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09",
+        "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+        "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10",
+        "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+        "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_10": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+    "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09",
+        "src_sha256": "82846d063879e1e0b5a6ffb0866b195e36284c708fd21b23b9bf9933436c2914",
+        "dst_sha256": "adac444562d2b72947f57a8ba71cb3717816dd9b58096ec49aeb74b3524d056f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "111",
+        "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+        "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_10_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10",
+        "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+        "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "111",
+        "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+        "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112",
+        "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+        "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:102_10_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_09_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10",
+        "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+        "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "111",
+        "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+        "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112",
+        "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+        "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:111": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+    "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10",
+        "src_sha256": "888428c7cdc20f6bb9622c53676b365a3cce06a02031a8423bf13dd0eb5e1116",
+        "dst_sha256": "326a3e9ff3e6eae3a1102bad35782ee38e441cf31a13cc65638137836931ba83"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112",
+        "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+        "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_b",
+        "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+        "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:112": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+    "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "111",
+        "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+        "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_b",
+        "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+        "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_c",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:112_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+    "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "102_10_b",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "111",
+        "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+        "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112",
+        "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+        "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_b",
+        "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+        "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_c",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:112_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+    "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "111",
+        "src_sha256": "4e5deea936731fde861f5942101cbf2790e24b841ac36e23dab1b94f094a82b7",
+        "dst_sha256": "f38ec855c8e384f2c965e3fc123de3f5403f07161442054df0d057a0e4a3e011"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112",
+        "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+        "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_c",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:112_c": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112",
+        "src_sha256": "925f299a21375bf851e06b8a65881377677fb475a35bab05b0ca590598214f6d",
+        "dst_sha256": "92142f803bf2bc5767b72363b5778da5193bdeb5f961542a263e4a6d15af2c2b"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_b",
+        "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+        "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+    "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_a",
+        "src_sha256": "c51a39d6a5c5abc7e4b60afa726279622987f2b0c094370cfcd518a008f7ece3",
+        "dst_sha256": "6516413717083fe64e976e5de0ca6af4fefbaa0d7dd31741bf36fdd9f7618f9e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_b",
+        "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+        "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_c",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+    "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_b",
+        "src_sha256": "825dddfbbb8eb3098aada36e7df22b5a88f89b1487495e062981a9f75137b1a5",
+        "dst_sha256": "0be9fcb335a4c835461869511ea21d48e421824bec1a11bd523f77bc251cc717"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_c",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+    "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "112_c",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_e",
+        "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+        "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113_c": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+    "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_e",
+        "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+        "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113_d": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+    "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_e",
+        "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+        "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113_e": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+    "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:113_f": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_e",
+        "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+        "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+    "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_e",
+        "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+        "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114_a": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+    "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_e",
+        "src_sha256": "2e619283db505d8708bf95e95e7bda4fbc25d2244b5e9c3830f0f7bc16539a31",
+        "dst_sha256": "f772f404758d6b91d0f13f5588e9b1efce3e76c1e132cb99ff5353d140f4de29"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114_b": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+    "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "113_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_e",
+        "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+        "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114_c": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+    "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114",
+        "src_sha256": "cb337bb6b37ba3f6df15e80561b4e85b7a8259ee3365196d65f93bd034fb8dbd",
+        "dst_sha256": "f9505f499b84042d38b2f4dc6fc18e247b23fe046f391339a096bbe41e880f91"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_e",
+        "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+        "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114_d": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+    "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_a",
+        "src_sha256": "25cc12b42b4c845578069cbd60a63ff67f7b7812de4c50fc42583399ccc10fdb",
+        "dst_sha256": "c4af04ee0c0f13a8720397c78f5202f19afffe74c7c54ce22cb176c0a5bf85cf"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_e",
+        "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+        "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "202",
+        "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+        "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114_e": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+    "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_b",
+        "src_sha256": "75b0d3fe90f716238c7724c038fecb00d8fdee9c67a0507178c554e2acdb25eb",
+        "dst_sha256": "d5ee44fea5acd18f45a145c5292fc0ebd153fe3a28398b63f1ab18f3dcf7f808"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "202",
+        "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+        "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_01",
+        "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+        "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:114_f": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+    "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_c",
+        "src_sha256": "a75d710dea4e9e088f36d2d0563eb1d06d64d56c1b0abd813ca6f1acde283cd2",
+        "dst_sha256": "7615ed16a35b2315a2ddf089256096894522a910da65aa07a457ae46a6277436"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_e",
+        "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+        "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "202",
+        "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+        "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_01",
+        "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+        "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_02",
+        "src_sha256": "926cfa37b74b8dc66fcf0a2dba3364aa852cf5c0569b6b35583a9f57dd8ed691",
+        "dst_sha256": "1dd6fce75a37ed0305223267f1feff6b0b9f72d79ce6683f2e3cac020d210191"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:202": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+    "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_d",
+        "src_sha256": "11f5e75d6d2e2913549821de21f49acccf6d6b9e5226a2fe1324eec7a477e3be",
+        "dst_sha256": "85bbd5c4827604f0edfdcf1d97805b568c7a1ffb3f428f73502c7f0f4a4cc11f"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_e",
+        "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+        "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_01",
+        "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+        "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_02",
+        "src_sha256": "926cfa37b74b8dc66fcf0a2dba3364aa852cf5c0569b6b35583a9f57dd8ed691",
+        "dst_sha256": "1dd6fce75a37ed0305223267f1feff6b0b9f72d79ce6683f2e3cac020d210191"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_03",
+        "src_sha256": "a441cf3b842fd57ad37c4039bd3048689528ed59605c5a829858a4077023ba22",
+        "dst_sha256": "7b352aa51d8dba850585d0efb128dbd94ddc0ba4c3723f39a62b98b71ffceba1"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:203_01": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+    "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_e",
+        "src_sha256": "157194050bf909c27da962dea3a33c45b5725e4c2ac0a7f95c5a39ac455974b1",
+        "dst_sha256": "addd51a13f0191a869c9c0a87c4ffe4de8b8816c6e7e29f77057c4b683f2b990"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "202",
+        "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+        "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_02",
+        "src_sha256": "926cfa37b74b8dc66fcf0a2dba3364aa852cf5c0569b6b35583a9f57dd8ed691",
+        "dst_sha256": "1dd6fce75a37ed0305223267f1feff6b0b9f72d79ce6683f2e3cac020d210191"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_03",
+        "src_sha256": "a441cf3b842fd57ad37c4039bd3048689528ed59605c5a829858a4077023ba22",
+        "dst_sha256": "7b352aa51d8dba850585d0efb128dbd94ddc0ba4c3723f39a62b98b71ffceba1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "300",
+        "src_sha256": "9dfc9e20d0302765c77d4e1d14dcaf6c3bc3cd8b79e54333c3a42abced4a2a20",
+        "dst_sha256": "2a08276dc749433d10ee208c9306d32d08a93da80d50e6dfcec18ca4a80d23a9"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:203_02": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "926cfa37b74b8dc66fcf0a2dba3364aa852cf5c0569b6b35583a9f57dd8ed691",
+    "dst_sha256": "1dd6fce75a37ed0305223267f1feff6b0b9f72d79ce6683f2e3cac020d210191",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "114_f",
+        "src_sha256": "01a19a3c67a08bdc27800d1ec29a47eeb35486badac20402136118a26e628bdf",
+        "dst_sha256": "44791aa521e0359b3f4f9fe15de6c592c597e24b702c3dc5696f6282e8870640"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "202",
+        "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+        "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_01",
+        "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+        "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_03",
+        "src_sha256": "a441cf3b842fd57ad37c4039bd3048689528ed59605c5a829858a4077023ba22",
+        "dst_sha256": "7b352aa51d8dba850585d0efb128dbd94ddc0ba4c3723f39a62b98b71ffceba1"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "300",
+        "src_sha256": "9dfc9e20d0302765c77d4e1d14dcaf6c3bc3cd8b79e54333c3a42abced4a2a20",
+        "dst_sha256": "2a08276dc749433d10ee208c9306d32d08a93da80d50e6dfcec18ca4a80d23a9"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:203_03": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "a441cf3b842fd57ad37c4039bd3048689528ed59605c5a829858a4077023ba22",
+    "dst_sha256": "7b352aa51d8dba850585d0efb128dbd94ddc0ba4c3723f39a62b98b71ffceba1",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "202",
+        "src_sha256": "2ab376707013936bee70360fb77f3157bf35fb1ed8f79b3d1104ae8434d0a717",
+        "dst_sha256": "0110ee8bccc4b347786ab89e02b15029466e90e84bb1df448832f85753270105"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_01",
+        "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+        "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_02",
+        "src_sha256": "926cfa37b74b8dc66fcf0a2dba3364aa852cf5c0569b6b35583a9f57dd8ed691",
+        "dst_sha256": "1dd6fce75a37ed0305223267f1feff6b0b9f72d79ce6683f2e3cac020d210191"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "300",
+        "src_sha256": "9dfc9e20d0302765c77d4e1d14dcaf6c3bc3cd8b79e54333c3a42abced4a2a20",
+        "dst_sha256": "2a08276dc749433d10ee208c9306d32d08a93da80d50e6dfcec18ca4a80d23a9"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json:300": {
+    "reviewer": "AI",
+    "speaker": "rco",
+    "listener": "player",
+    "situation": "Tom Nook facility completion ceremonies",
+    "context_evidence": "In-game dialogue sequence for island construction ceremonies",
+    "notes": "",
+    "src_sha256": "9dfc9e20d0302765c77d4e1d14dcaf6c3bc3cd8b79e54333c3a42abced4a2a20",
+    "dst_sha256": "2a08276dc749433d10ee208c9306d32d08a93da80d50e6dfcec18ca4a80d23a9",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_01",
+        "src_sha256": "bff052d4db0eb50f0acb9a10d0e568cb86ef006e95434fdf0497f37c00339d70",
+        "dst_sha256": "50f46820acaecc51d1492a6b7d77592a366ba2ecd47e80c0f17b0560e6f5b8e3"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_02",
+        "src_sha256": "926cfa37b74b8dc66fcf0a2dba3364aa852cf5c0569b6b35583a9f57dd8ed691",
+        "dst_sha256": "1dd6fce75a37ed0305223267f1feff6b0b9f72d79ce6683f2e3cac020d210191"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_08_Ceremony.msbt.json",
+        "label": "203_03",
+        "src_sha256": "a441cf3b842fd57ad37c4039bd3048689528ed59605c5a829858a4077023ba22",
+        "dst_sha256": "7b352aa51d8dba850585d0efb128dbd94ddc0ba4c3723f39a62b98b71ffceba1"
+      }
+    ]
   }
 }
