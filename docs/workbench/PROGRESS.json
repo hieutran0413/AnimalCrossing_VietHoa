@@ -7,10 +7,10 @@
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 5590,
-    "unreviewed_strings": 114908
+    "reviewed_strings": 6061,
+    "unreviewed_strings": 114437
   },
-  "current_stage": "TalkSNpc_USen sza (Isabelle) progress: 4/12 files completed (122 labels in sza reviewed)",
+  "current_stage": "TalkSNpc_USen sza (Isabelle) 100% COMPLETED (12/12 files, 607 reviewed, 6 empty pending)",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -63,6 +63,28 @@
       "file": "TalkSNpc_USen/sza/SP_sza_Amiibo.msbt.json",
       "labels": [
         "301"
+      ],
+      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/sza/v2_0_0/SP_sza_0_common_v2.msbt.json",
+      "labels": [
+        "103"
+      ],
+      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/sza/SP_sza_50_IslandEvaluation.msbt.json",
+      "labels": [
+        "000_03",
+        "513_02"
+      ],
+      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source records). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/sza/SP_sza_0_common.msbt.json",
+      "labels": [
+        "019_01"
       ],
       "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
     }
