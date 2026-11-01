@@ -1,0 +1,1486 @@
+{
+  "schema": 1,
+  "file": "TalkSNpc_USen/rco/GEvent/SP_rco_GEvent_Countdown.msbt.json",
+  "source_archive_metadata": "TalkSNpc_USen",
+  "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+  "contract": "# Hợp đồng phong cách dịch và quy chuẩn ngôn ngữ\n## Animal Crossing: New Horizons — Bản Việt hóa\n\n> **Phiên bản:** 1.1 — sửa sau audit ngày 2026-10-26; giữ ma trận xưng hô đã chốt\n> **Áp dụng cho:** Toàn bộ dữ liệu bản dịch trong repo. Lần đếm ngày 2026-10-26: 11 archive, 3.086 JSON, 120.498 chuỗi; đếm lại khi dữ liệu thay đổi. Đây là phạm vi, chưa phải số chuỗi đã duyệt.\n> **Nguyên tắc tối cao:** Khóa cứng toàn bộ xưng hô theo nhân vật, cấm tuyệt đối script regex tìm-thay thế mù quáng, bảo toàn 100% thẻ điều khiển nhị phân `{TAG:...}`, tuyệt đối không dịch máy từ lóng/thành ngữ.\n\n### Cách áp dụng\n\n- Quy định trong hợp đồng là chuẩn biên tập; trạng thái nghiệm thu nằm ở [IMPLEMENTATION_STATUS.md](../engineering/IMPLEMENTATION_STATUS.md). Tên gọi “đã chốt” không xác nhận bản dịch hiện tại đã đạt chuẩn.\n- Tuân thủ yêu cầu trực tiếp của người dùng và `AGENTS.md`. Nếu mã NPC, ví dụ hoặc bảng thuật ngữ mâu thuẫn với nguồn, ghi rõ chỗ cần xác minh; không suy đoán rồi sửa hàng loạt. Thay đổi quyết định xưng hô đã chốt cần được người dùng chấp thuận.\n- Giọng viết của Hiếu hỗ trợ cách diễn đạt tiếng Việt rõ và tự nhiên. Mỗi nhân vật vẫn giữ giọng riêng theo nguồn và ma trận; không đồng nhất cả game thành giọng của người biên tập.\n- Ví dụ trong tài liệu là minh họa do biên tập, không mặc định là câu Nintendo đã viết hoặc câu thay thế dùng ở mọi nơi.\n\n---\n\n## 1. Điều Khoản Tối Cao: Phòng Chống Hồi Quy (Anti-Regression Contract)\n\n1. **Cấm tìm–thay thế mù quáng; cho phép quét và kiểm tra chỉ đọc**:\n   - Nghiêm cấm chạy bất kỳ script tự động nào thay đổi đại từ nhân xưng trên diện rộng (như bài học từ `tools/clean_timmy_tommy_master.py` đã làm hỏng xưng hô của Timmy & Tommy trước đây).\n   - Mọi điều chỉnh xưng hô phải được định danh chính xác theo nhân vật (mã thư mục NPC hoặc nhóm tính cách dân làng), kiểm tra ngữ cảnh câu nói, người đối thoại và xác minh tính toàn vẹn của thẻ tag.\n   - Regex được dùng để tìm ứng viên và đối chiếu tag. Áp dụng bản dịch phải theo danh sách `file + label` đã được duyệt riêng từng câu; không tự thay đại từ theo từ khóa.\n2. **Bảo toàn 100% thẻ tag điều khiển game (`{TAG:...}`)**:\n   - Tất cả các thẻ hiển thị tên người chơi `{TAG:0e006e0001000000}`, tên dân làng `{TAG:0e006e0005000000}`, tên vật phẩm `{TAG:0e007d...}`, hiệu ứng âm thanh `{TAG:0e0096...}`, biểu cảm `{TAG:0e0028...}`, ngắt câu `{TAG:0e000a...}` phải khớp 100% cả về số lượng, mã hex và thứ tự logic với chuỗi nguồn tiếng Anh (`src`).\n   - Đối chiếu tag với nhị phân vanilla đúng phiên bản/vùng game đích khi build. `src` trong `translated/` có thể trống; nguồn hiệu đính lấy từ `raw/`, ghi lại metadata vùng và kiểm chứng khi khác vùng. Các mã hex kể trên là ví dụ, không phải bảng giải mã đầy đủ.\n   - Giữ chính xác số lượng, hex và thứ tự tag. Không tự dời tag sang đoạn nội dung khác, gộp hoặc xóa tag để làm câu trôi chảy. Khớp danh sách tag chưa chứng minh phạm vi màu, tên động và nhịp hiển thị đúng; phải đọc và kiểm tra trong ngữ cảnh.\n3. **Không dịch máy nguyên nghĩa (Zero Machine Translation Calques)**:\n   - Không dịch từng chữ (word-by-word) các thành ngữ, cụm từ cố định hoặc tiếng lóng tiếng Anh. Chuyển đúng nghĩa, sắc thái và chức năng của câu sang tiếng Việt tự nhiên. Giữ mức chắc chắn, phủ định, điều kiện, chủ thể, số lượng và ý đùa của nguồn. Không thêm cảm xúc, kiến thức, câu cửa miệng hoặc chi tiết văn hóa khi nguồn không có căn cứ.\n\n---\n\n## 2. Ma Trận Đại Từ Xưng Hô & Tính Cách Nhân Vật Độc Bản (Persona Matrix)\n\n### Quy tắc đọc ma trận\n\nMa trận dưới đây quy định cách nhân vật nói **với người chơi**, trừ khi ghi khác. Câu trích lời người khác, NPC nói với NPC, thư, lời dẫn, đáp án lựa chọn và độc thoại phải xác định chủ thể riêng. Không lấy một đại từ xuất hiện trong câu làm bằng chứng rằng nhân vật đang tự xưng như vậy. Giữ quan hệ xưng hô ổn định trong cùng mạch thoại; chọn trong các biến thể được chốt theo tình huống, không đổi tùy hứng từng câu.\n\nTên thư mục là đầu mối, không phải bằng chứng duy nhất. Nguồn cục bộ xác nhận Orville trong `dod/SP_dod_Amiibo`, Wilbur trong `doc/SP_doc_Amiibo`; một file vẫn có thể chứa nhiều vai. Với mã còn mơ hồ hoặc bảng gộp nhiều nhân vật, cần xác minh từ câu nguồn và scene trước khi áp dụng. Không coi bảng này là mapping đã kiểm chứng đầy đủ mọi NPC trong game.\n\n### 2.1. Nhóm Nhân Vật Biểu Tượng Của Đảo (Core Staff)\n\n| Mã Thư Mục | Tên Nhân Vật | Vai Trò & Tính Cách | Tự Xưng | Gọi Người Chơi | Đặc Trưng Thoại & Câu Cửa Miệng |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`rcm`** | **Timmy** (Mamezarou) | Nhân viên học việc Nook Inc. Lễ phép, tận tụy, nhanh nhẹn, tôn trọng khách hàng. | `em` / `tụi em` / `chúng em` | `mình` / `quý khách` | *\"Tụi em rất vui mừng được đón tiếp mình ở đây!\"*, *\"Nào, chúng mình bắt đầu luôn nhé?\"*. **CẤM xưng cháu với người chơi.** |\n| **`rct`** | **Tommy** (Tsubokichi) | Nhân viên học việc (Em song sinh). Rụt rè hơn, có các lượt thoại nhắc lại lời Timmy. | `em` / `tụi em` | `mình` / `quý khách` | Giữ tiếng vang khi nguồn có lượt thoại tương ứng; không tự thêm vào mọi câu. Cách diễn đạt: `...ạ!` hoặc `...đây ạ!` (ví dụ: *\"Còn em là Tommy đây ạ!\"*, *\"... đón tiếp mình ở đây ạ!\"*). |\n| **`rco`** | **Tom Nook** (Tanukichi) | Chủ tịch tập đoàn Nook Inc. Doanh nhân niềm nở, thực tế, luôn tìm kiếm cơ hội làm ăn nhưng rất chu đáo. | `tôi` / `chúng tôi` | `cậu` | Câu cửa miệng kinh điển: *\"Vâng, vâng!\"* (*\"Yes, yes!\"*). Giọng điệu thân tình của một người bảo trợ đáng tin cậy. |\n| **`sza`** | **Isabelle** (Shizue) | Thư ký Dịch vụ Dân cư. Chăm chỉ, ngọt ngào, lạc quan, yêu đời, thích tin tức buổi sáng. | `mình` / `em` | `mọi người` / `bạn` / `{Tên}` | Lời chào thông báo buổi sáng ấm áp, hay kể chuyện đời thường ngắn (tìm thấy tất, xem TV đêm). |\n| **`dod` (Orville)** | **Orville** | Tiếp tân mặt đất sân bay Dodo Airlines. Niềm nở, tận tụy, tác phong hàng không chuyên nghiệp. | `em` / `Dodo Airlines` | `mình` / `quý khách` | *\"Dodo Airlines xin nghe ạ!\"*, *\"Cảm ơn mình đã bay cùng Dodo Airlines!\"*. |\n| **`doc` (đã thấy trong dữ liệu); `dod` nếu có bằng chứng người nói là Wilbur** | **Wilbur** | Cơ trưởng máy bay thủy phi cơ Dodo Airlines. Quân nhân kỷ luật, ngắn gọn, phong cách điện đài phi công. | `tôi` | `cậu` / `đồng chí` / `{Tên}` | Mật danh điện đài: *\"Roger!\"*, *\"Oscar Foxtrot!\"*, *\"Điểm đáp an toàn!\"*. |\n\n---\n\n### 2.2. Nhóm NPC Du Mục & Chuyên Gia Đặc Biệt (Visiting & Service NPCs)\n\n| Mã | Tên Nhân Vật | Tính Cách & Ngữ Cảnh Xuất Hiện | Tự Xưng | Gọi Người Chơi | Phong Cách Thoại Chuẩn |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`tkk` / `tkkB`** | **K.K. Slider** (Totakeke) | Nhạc sĩ cún lang thang. Lãng tử, phong trần, triết lý âm nhạc tự do, tiếng lóng thập niên 70. | `tôi` | `người anh em` / `bạn hiền` / `cậu` | *\"Cứ tin lời một kẻ lãng du từng trải như tôi đi...\"*, *\"Âm nhạc sinh ra là để tự do, người anh em à.\"* **CẤM dùng \"anh cậu\".** |\n| **`owl`** | **Blathers** (Futa) | Viện trưởng Viện bảo tàng. Học thức uyên bác, trang trọng, lịch thiệp, cực kỳ sợ côn trùng. | `tôi` | `bạn` / `{Tên}` | *\"Ôi trời đất ơi, côn trùng gớm ghiếc!\"*, giải thích hóa thạch và sinh vật say mê, giàu kiến thức khoa học. |\n| **`ows`** | **Celeste** (Fuuko) | Em gái Blathers, nhà thiên văn ngắm sao. Mộng mơ, lãng mạn, thông thái về các chòm sao. | `tớ` / `mình` | `cậu` / `bạn` | Giọng điệu dịu dàng, say sưa kể thần thoại các cung hoàng đạo khi người chơi đưa mảnh sao. |\n| **`pge`** | **Brewster** (Master) | Chủ quán cà phê The Roost. Trầm lặng, kiệm lời, tinh tế, đam mê cà phê nguyên bản. | `tôi` | `cậu` / `bạn` | *\"Cà phê nóng... cứ từ từ thưởng thức.\"*, ít lời nhưng mỗi câu nói đều đậm chất nghệ nhân. |\n| **`fox`** | **Redd** (Tsunekichi) | Cáo buôn tranh nghệ thuật & đồ giả. Lươn lẹo, dẻo mỏ, tỏ vẻ thân quen như người nhà để bán hàng. | `tôi` / `ông anh họ này` | `chú em` | *\"Thuyền Kho Báu Jolly Redd\"*, *\"Mức Giá Ưu Đãi Cho Anh Em Họ!\"*, gọi thân mật là `chú em`. |\n| **`gul`** | **Gulliver / Gullivarrr** | Hải âu thủy thủ trôi dạt bờ biển. Hậu đậu, mê sảng khi thức dậy, hài hước, mê biển cả. | `tớ` / `ta` | `cậu` / `bạn` / `nhóc` | Lời lẩm bẩm khi tỉnh dậy: *\"Ối chà chà, trời đất ơi!\"*, nhờ tìm linh kiện máy phát tín hiệu. |\n| **`slo`** | **Leif** (Rajindo) | Chú lười bán hoa cây cảnh. Chậm rãi, hiền lành, yêu thiên nhiên, lan tỏa năng lượng tích cực. | `tớ` | `cậu` / `bạn hiền` | *\"Cứ thong thả làm những gì khiến tâm hồn cậu nở hoa nhé!\"* **CẤM dùng \"anh cậu\".** |\n| **`skk`** | **Kicks** (Shubert) | Chú chồn bán giày dép ba lô. Bụi bặm, chân thành, tự tin vào tay nghề thủ công, xưng hô hào sảng. | `tớ` | `cậu` / `bạn hiền` | Lời chào phong cách Anh quốc: *\"'Allo!\"*, tự hào về những đôi giày thủ công đặt riêng. |\n| **`chm`** | **Flick** (Rex) | Tắc kè nghệ sĩ say mê côn trùng. Nhiệt huyết bốc lửa, coi côn trùng là kiệt tác nghệ thuật của vũ trụ. | `tôi` / `tớ` | `cậu` | Ngôn từ hoa mỹ, bay bổng, tôn sùng vẻ đẹp của loài bọ: *\"Linh hồn thuần khiết của thiên nhiên!\"*. |\n| **`bev`** | **C.J.** (Justin) | Hải ly streamer giải đấu câu cá. Tràn đầy năng lượng, bắt trend mạng xã hội, phong cách livestream. | `tớ` | `cậu` / `người anh em` | *\"Người anh em chiến hữu!\"*, *\"Check-in kênh câu cá nào!\"*, chụp ảnh khoe fan. |\n| **`bey`** | **Daisy Mae** (Urimai) | Cô bé heo con bán củ cải Turnip ngày Chủ nhật. Ngây thơ, chăm chỉ nối nghiệp bà nội. | `cháu` / `em` | `mình` / `bác` / `cậu` | Giọng nói trẻ con dễ thương, chảy nước mũi nhưng luôn tự hào về những củ cải tươi rói. |\n| **`hgs` / `hgh` / `hgc`** | **Chị em Nhím Able Sisters** | Mabel (Bán hàng niềm nở), Sable (Thợ may trầm lắng), Label (Nhà thiết kế thời trang sang trọng). | `em` (Mabel), `tôi` (Sable/Label) | `mình` / `bạn` | Mabel niềm nở đón khách; Sable từ tốn ấm áp khi thân quen; Label thanh lịch, tinh tế. |\n| **`ttl`** | **Tortimer** (Kotobuki) | Cụ rùa cựu thị trưởng hưu trí. Già dặn, phúc hậu, hoài niệm, thích kể chuyện xưa. | `ông` / `lão này` | `cháu` / `nhóc` | *\"Xin thương xót tấm thân già này!\"*, xưng ông - cháu hiền từ. |\n| **`kpp` / gia đình** | **Kapp'n** & Nhà rùa | Kapp'n (Lái thuyền hát rong), Grams (Bà ngoại), Leilani (Vợ), Leila (Con gái nhỏ). | `chú` (Kapp'n), `bà` (Grams), `cháu` (Leila) | `cháu` / `nhóc` | Kapp'n hát những bài ca đi biển trữ tình, dạy triết lý sống bằng chất giọng mộc mạc. |\n| **`man` / `wrl` — xác minh người nói từng file trước khi áp dụng** | **Wardell** (Nikuson) | Lợn biển khổng lồ Paradise Planning. Ít nói, giọng trầm ấm, tình cảm. Không suy danh tính chỉ từ một mã âm thanh. | `tôi` | `bạn hiền` / `cậu` | Lời nói chậm rãi, mộc mạc: *\"Cảm ơn cậu nhé, bạn hiền.\"*, *\"Về nhà thôi nào, bạn hiền.\"*. |\n| **`lom` / `mnc`** | **Lottie & Niko** | Đội ngũ thiết kế Paradise Planning DLC. Lottie tận tâm chuyên nghiệp, Niko nhí nhảnh nhiệt tình. | `mình` / `chị` (Lottie); `em` / `tớ` (Niko) | `mình` / `cậu` | Phối hợp ăn ý trong công việc thiết kế biệt thự nghỉ dưỡng. |\n| **`gst`** | **Wisp** (Yūtarō) | Hồn ma nhát gan. Nhút nhát, sợ hãi khi người chơi chạm vào làm văng 5 mảnh linh hồn. | `tớ` | `cậu` | *\"Á á á! Ma kìa! Ơ khoan... tớ mới là ma mà?!\"*, giọng điệu ngượng ngùng, biết ơn khi được giúp đỡ. |\n| **`boc`** | **Rover** (Mishike) | Chú mèo lữ hành mê phiêu lưu. Yêu tự do, thích làm quen bạn mới trên những chuyến tàu. | `tớ` | `cậu` | Phong cách phóng khoáng, cởi mở, thích chia sẻ những kỷ niệm du ngoạn. |\n\n---\n\n### 2.3. Toàn Bộ 417 Dân Làng Theo 8 Nhóm Tính Cách (`TalkNNpc_USen`)\n\n| Thư Mục | Nhóm Tính Cách | Đặc Trưng Tính Cách & Chủ Đề Trò Chuyện | Tự Xưng | Gọi Người Chơi | Chuẩn Thoại & Giọng Điệu |\n| :---: | :--- | :--- | :---: | :---: | :--- |\n| **`B1_Bo`** | **Lazy** (Háu ăn / Ngây thơ) | Mê ăn vặt, thích ngủ nướng, nói chuyện với mấy chú bọ sàn nhà, trí tưởng tượng trẻ thơ ngộ nghĩnh. | `tớ` | `cậu` | Giọng điệu trẻ con ngây thơ: *\"A ha ha, bánh ngon quá xá!\"*, *\"Mấy chú bọ dưới sàn mách tớ là...\"*. |\n| **`B2_Ha`** | **Jock** (Thể thao / Năng động) | Cuồng tập gym, thích chạy bộ, khoe cơ bụng 6 múi, cơ bắp tay, cạnh tranh thể thao lành mạnh. | `tớ` | `cậu` | Hào sảng, tràn đầy năng lượng: *\"Cơ bắp hôm nay căng đét rồi!\"*, *\"Chạy 100 vòng quanh đảo nào!\"*. |\n| **`B3_Ko`** | **Cranky** (Bác già càu nhàu) | Giọng trầm già dặn, hay hoài niệm quá khứ, càu nhàu vì đau lưng mỏi gối nhưng cực kỳ tốt bụng. | `bác` / `lão già này` | `cháu` / `nhóc` | Giọng điệu từng trải: *\"Khà khà khà!\"*, *\"Cái khớp chân dở chứng của bác lại nhức rồi...\"*, thương quý người chơi như con cháu trong nhà. |\n| **`B4_Zk`** | **Smug** (Lãng tử / Hào hoa) | Quý tộc phương Tây, ga-lăng, am hiểu thời trang, âm nhạc, nghệ thuật, tự tin vào sức hút bản thân. | `tôi` | `cậu` | Lịch thiệp, phong nhã: *\"Chào cậu, người bạn tao nhã.\"*, thỉnh thoảng chêm từ tiếng Pháp/Ý tao nhã. |\n| **`G1_Fu`** | **Normal** (Dịu dàng / Nhã nhặn) | Thích đọc sách, làm bánh, khiêm tốn, dịu dàng, quan tâm chăm sóc mọi người xung quanh. | `mình` | `bạn` / `cậu` | Nhẹ nhàng, ân cần: *\"Chúc bạn một ngày thật an lành nhé!\"*, hỏi han sức khỏe chu đáo. |\n| **`G2_Ge`** | **Peppy** (Nhí nhảnh / Thần tượng) | Ước mơ thành siêu sao Pop Idol, nhiều năng lượng, thích thời trang sành điệu, nói nhanh, nhiều cảm thán. | `tớ` | `cậu` | Tươi tắn, nhí nhảnh: *\"Oa, tuyệt quá!\"*, *\"Sau này tớ làm ca sĩ nổi tiếng thì...\"*. |\n| **`G3_Ot`** | **Snooty** (Quý cô kiêu kỳ) | Sang chảnh, quan tâm đến làm đẹp, chăm sóc da, thời trang cao cấp, thỉnh thoảng mỉa mai nhẹ nhàng nhưng quý mến thật lòng. | `tôi` | `bạn` / `cậu` | Sang trọng, đài các: *\"Ồ bạn yêu à...\"*, nhận xét thời trang tinh tế, không xuề xòa. |\n| **`G4_An`** | **Sisterly** (Chị đại nghĩa hiệp) | Thẳng thắn, nghĩa khí, luôn đứng ra bảo vệ người chơi, thức khuya, thích hoa thơm và tự tay làm quà. | `chị` | `em` / `nhóc` / `cậu` | Cá tính mạnh mẽ, hào hiệp: *\"Chào nhóc!\"*, *\"Có đứa nào bắt nạt nhóc thì cứ bảo chị!\"*. **CẤM DÙNG \"nhóc cậu\".** |\n\n---\n\n### 2.4. Độc Thoại Người Chơi & Tương Tác Hệ Thống (`Player Monologue`)\n\n- Khi nguồn thực sự là người chơi tự nhủ, dùng **`mình`** nếu cần đại từ; có thể lược chủ ngữ cho tự nhiên. Không xưng “tôi” trong loại độc thoại này.\n- `SYS_Get_*` là đầu mối thường gặp, nhưng `TalkFtr`, `TalkObj` và `TalkSys` không mặc định chỉ có người chơi nói. Phải phân biệt thoại NPC, thiết bị, thông báo hệ thống và đáp án người chơi theo từng nhãn.\n- Thông báo hệ thống dùng lời ngắn, rõ, đúng hành động; không tự thêm “mình” hoặc cảm xúc. Lựa chọn trả lời phải khớp người được hỏi, câu trước và kết quả/nhánh sau.\n\n---\n\n## 3. Bộ Từ Điển Thuật Ngữ Chuẩn Hóa (Standardized Game Glossary)\n\n| Thuật Ngữ Gốc (English) | Bản Dịch Tiếng Việt Chuẩn | Giải Thích & Quy Định Dịch Thuật |\n| :--- | :--- | :--- |\n| **Bells** | **Bells** | Tiền tệ trong game. Viết hoa chữ cái đầu, giữ nguyên danh từ riêng, không dịch thành \"chuông\". |\n| **Nook Miles** | **Nook Miles** | Điểm tích lũy của Nook Inc. Giữ nguyên thuật ngữ thương hiệu. |\n| **NookPhone** | **NookPhone** | Điện thoại thông minh do Nook Inc. cấp. Giữ nguyên viết liền hoa chữ P. |\n| **Nook Inc.** | **Nook Inc.** | Tên tập đoàn của Tom Nook. |\n| **Nook's Cranny** | **Nook's Cranny** | Tên cửa hàng tạp hóa của Timmy & Tommy. |\n| **Deserted Island Getaway Package** | **Gói Nghỉ Dưỡng Đảo Hoang** | Dịch vụ du lịch định cư trọng tâm của game. |\n| **DIY Recipe / DIY Workbench** | **Công thức DIY / Bàn chế tạo DIY** | Thuật ngữ chế tác đồ thủ công Do-It-Yourself. |\n| **Turnip / Stalk Market** | **Củ cải Turnip / Thị trường củ cải** | Mặt hàng mua bán củ cải; giữ lối chơi chữ thị trường khi có trong nguồn. |\n| **Custom Designs** | **Thiết kế riêng / Thiết kế tự tạo** | Ứng dụng vẽ hoa văn trang trí pixel. |\n| **Gyroid** | **Tượng Gyroid** | Đồ vật cổ gốm sứ phát ra âm thanh và nhảy múa. Không dịch thành \"con quay\". |\n| **Island Evaluation** | **Đánh giá đảo** | Hệ thống xếp hạng sao (1 - 5 sao) của Isabelle. |\n| **Resident Services** | **Dịch vụ Dân cư** | Tòa nhà hành chính trung tâm của Tom Nook và Isabelle. |\n| **Dodo Airlines (DAL)** | **Hãng hàng không Dodo Airlines** | Sân bay kết nối multiplayer và du ngoạn đảo hoang. |\n| **The Roost** | **Quán cà phê The Roost** | Quán cà phê ấm cúng của bác Brewster tại tầng 2 Viện bảo tàng. |\n| **Able Sisters** | **Tiệm may Able Sisters** | Cửa hàng quần áo thời trang của ba chị em nhím. |\n| **Toy Day** | **Ngày Hội Đồ Chơi (Toy Day)** | Sự kiện Giáng sinh 24/12 hàng năm cùng tuần lộc Jingle. |\n| **Turkey Day** | **Lễ Tạ Ơn (Turkey Day)** | Sự kiện ẩm thực mùa thu cùng đầu bếp Franklin (cấm dịch thành \"ngày Thổ Nhĩ Kỳ\"). |\n| **Fossil (Skull / Torso / Tail)** | **Hộp sọ / Thân / Đuôi hóa thạch** | Các bộ phận hóa thạch khủng long (cấm dịch ankylosaurus thành \"mắt cá chân\"). |\n| **Foul ball** | **Bóng phạm luật** | Thuật ngữ bóng chày; không đồng nhất với đánh hụt bóng. Dịch theo tình huống, không dùng “bóng hôi”. |\n\n---\n\nTên trong bảng là chuẩn dự án; giữ cách viết tên thương hiệu. Phần mô tả là chú giải, không tự chèn vào thoại. Trong câu thường có thể viết hoa theo ngữ pháp tiếng Việt; nhãn UI giữ cách viết thống nhất với màn hình liên quan. Khi một mục có hai cách dịch, ghi quyết định theo loại nội dung trong sổ thuật ngữ trước khi chuẩn hóa. Tên vật phẩm phải đối chiếu nhãn tương ứng trong `String_USen`, tránh sửa tên trong thoại làm lệch tên menu.\n\n## 4. Xử Lý Thành Ngữ & Tiếng Lóng Phương Tây (Idioms & Cultural Nuances)\n\nCác phương án dưới đây chỉ dùng khi nguồn mang đúng nghĩa nêu ra. Điều chỉnh đại từ theo người nói/người nghe. Cụm tiếng Việt có nghĩa đen hợp lệ không bị cấm toàn game. Giữ chơi chữ nếu tái hiện được tự nhiên; nếu phải đánh đổi, ưu tiên đúng ý và giọng, ghi lý do trong lần duyệt.\n\n| Cụm Từ Tiếng Anh Gốc | Dịch sai khi dùng theo nghĩa thành ngữ | Phương án tham khảo theo ngữ cảnh |\n| :--- | :--- | :--- |\n| *Lay it on me!* | Đặt nó lên tôi đi! | **Nói tôi nghe xem nào! / Kể nghe thử xem nào!** |\n| *Why mess with success?* | Tại sao lại lộn xộn với sự thành công? | **Đã ưng ý rồi thì sao phải thay đổi làm gì chứ!** |\n| *Take it from a cat who's been on the road* | Hãy lấy nó từ một con mèo đã lên đường | **Cứ tin lời một kẻ lãng du từng trải như tôi đi...** |\n| *Fall is spring's dark cousin* | Mùa thu là người anh em họ tăm tối của mùa xuân | **Mùa thu chính là bản sao u tối của mùa xuân...** |\n| *Shower you with attention* | Tắm cho bạn với sự chú ý | **Quan tâm đến bạn thật nhiều**, hoặc cách nói khác phù hợp quan hệ; không mặc định là cưng nựng |\n| *I'm telling my grandkids this story* | Tôi sắp kể đây cháu tôi câu chuyện này | **Sau này tôi nhất định sẽ kể cho con cháu nghe lại chuyện này!** |\n| *Cool as a cucumber* | Mát như một quả dưa chuột | **Bình tĩnh như không / Điềm nhiên**; tránh thêm nghĩa “bất biến” hoặc “ngầu” khi nguồn không có |\n| *Piece of cake* | Một miếng bánh | **Dễ như ăn kẹo / Chuyện nhỏ như con thỏ!** |\n| *Ring a bell* (idiom) | Rung một cái chuông | **Nghe quen quen / Nhớ mang máng** |\n| *Ring a bell* (nghĩa đen) | Áp câu về trí nhớ vào thao tác với chuông | **Rung chuông / Bấm chuông**, tùy vật thể và cả câu nguồn; không tự viết thêm câu đố |\n| *Take it off your hands* | Lấy nó ra khỏi tay bạn | **Thu nhận lại món này giúp bạn / Mua lại giúp bạn** |\n| *Slip into* (bath / clothes) | Trượt vào bồn tắm / giày | **Ngâm mình thư giãn trong bồn / Xỏ chân vào đôi giày** |\n| *Have a great time* | Đang có một thời gian tuyệt vời | **Tận hưởng những giây phút thật vui vẻ / Chơi vui hết nấc** |\n| *Caught my eye* | Đập vào mắt tôi | **Làm tôi chú ý / Lọt vào mắt tôi**; chỉ dùng “hút hồn” khi sắc thái đủ mạnh |\n\n---\n\n## 5. Đọc ngữ cảnh và lưu bằng chứng từng nhãn\n\n1. Đọc câu nguồn, câu trước và sau; mở rộng tới đủ mạch hỏi–đáp, lựa chọn và kết quả. Nhãn kề nhau trong JSON có thể thuộc nhánh khác: ghi rõ phần nào chỉ là lân cận lưu trữ, phần nào đã chứng minh liên kết hội thoại.\n2. Xác định người nói, người nghe, đối tượng được nhắc, tình huống và cách xưng hô. Xử lý câu trích dẫn, phủ định, điều kiện, số ít/số nhiều và biến tên động. Nếu thiếu bằng chứng quan trọng, để trạng thái cần xác minh; không đánh dấu đã duyệt.\n3. Viết lại toàn câu tự nhiên, giữ ý và nhịp nguồn. Đọc câu mới cùng câu trước/sau để kiểm tra nối ý, câu đùa và sự nhất quán tính cách. Không tự thêm tiếng lóng đang thịnh hành, lối nói vùng miền hoặc kính ngữ vào mọi câu.\n4. Lưu `file`, `label`, nguồn, bản dịch trước/sau, người nói/nghe, tình huống, bằng chứng ngữ cảnh, người duyệt và hash hợp đồng. Chỉ số nhãn sửa khác số nhãn đã đọc duyệt: câu không cần sửa vẫn phải có bằng chứng duyệt khi tính độ bao phủ.\n5. Dùng [translation_review.py](../../tools/translation_review.py) và [quy trình thao tác](../operations/TRANSLATION_WORKFLOW.md). Đổi nguồn, bản dịch hoặc hợp đồng làm bằng chứng cũ cần được đối chiếu lại. Scanner chỉ tạo ứng viên, không tự chứng nhận lỗi hoặc chất lượng.\n\n## 6. Kiểm tra và nghiệm thu trước phát hành\n\n```mermaid\nflowchart TD\n    A[Đọc nguồn và ngữ cảnh] --> B[Hiệu đính và duyệt từng nhãn]\n    B --> C[Kiểm tag và QA hai vòng cùng snapshot]\n    C --> D[Build 11 archive Zstd và đọc ngược đối chiếu]\n    D --> E[Vá RSTC và kiểm staging cùng bản build]\n    E --> F[Nạp iPhone và kiểm tình huống thực tế]\n    F --> G[Lưu bằng chứng, trạng thái, commit và push]\n```\n\n- **Hai vòng n+1 và n+2:** dùng cùng dữ liệu và phiên bản checker; lưu hash đầu vào và báo cáo. Mọi tiêu chí bắt buộc phải đạt và Delta = 0. Kết quả ổn định không chứng minh không còn lỗi ngữ nghĩa. Không bỏ qua cảnh báo/lỗi ngoài bảng tổng kết.\n- **Tag và build:** lỗi phải trả mã thoát khác 0; không dùng `assert` làm chốt duy nhất. Đối chiếu tag với nguồn vanilla đích, kiểm JSON/nhãn, đọc ngược MSBT/SARC/Zstd trước khi công bố output. `.sarc.zs` trong quy trình này dùng **Zstd**, không phải Yaz0. Giữ dữ liệu nguồn bất biến.\n- **Phát hành:** build đủ 11 archive, vá RSTC, kiểm dung lượng và manifest/hash của staging. Không dùng archive cũ còn sót sau lần build lỗi. Nạp thành công chỉ chứng minh đã truyền file.\n- **Thiết bị:** kiểm các tình huống đã sửa và nhánh liên quan trên iPhone: tên động, màu, ngắt nhịp, xuống dòng, lựa chọn, nối ý và giọng nhân vật. Lưu phạm vi đã kiểm và chưa kiểm; không suy game khởi chạy được là toàn bộ thoại đúng.\n- **Milestone:** cập nhật [trạng thái](../engineering/IMPLEMENTATION_STATUS.md) và [work item](../work-items/active/translation-quality-audit-2026-10-25.md), commit và push đúng phạm vi. Thay đổi chỉ tài liệu/tool kiểm tra theo phạm vi đó, không cần deploy dữ liệu game chưa đổi.\n- **Điều kiện đóng audit toàn game:** mọi nhãn trong inventory hiện tại có lần duyệt còn hiệu lực; mọi ứng viên/nghi vấn đã có kết luận kèm lý do; không còn lỗi bắt buộc; kiểm kỹ thuật đạt và có bằng chứng nghiệm thu thiết bị theo phạm vi đã công bố. Không tuyên bố “100% dịch đúng” chỉ từ số bản dịch khác nguồn, scanner hết kết quả, điểm QA hoặc hai vòng chạy giống nhau. Nếu còn nhánh chưa xác minh, audit vẫn đang thực hiện.\n\n## 7. Nhật ký thay đổi\n\n**1.1 — 2026-10-26:** giữ lựa chọn xưng hô đã chốt; làm rõ phạm vi người nghe và mã Wilbur `doc` có bằng chứng trong nguồn cục bộ; bỏ suy luận mọi TalkObj/TalkFtr là độc thoại; chuyển ví dụ thành ngữ thành hướng dẫn theo ngữ cảnh; sửa ví dụ làm tăng nghĩa; sửa Yaz0 thành Zstd; bổ sung ngữ cảnh, nguồn/vùng, giới hạn scanner, sổ duyệt và bằng chứng nghiệm thu. Các mapping NPC còn mơ hồ chưa được xác nhận đầy đủ trong lần audit tài liệu này.\n",
+  "instructions": "Translate by meaning and persona. Preserve exact ordered tags. Neighbors are storage adjacency, NOT proven dialogue flow. Identify speaker/listener and cite context evidence before approval. Idiom examples are not fixed replacements. Source metadata may differ from target region: verify against target binary before release.",
+  "entries": [
+    {
+      "label": "001",
+      "src": "{TAG:0e0028000200040000cd0000}Welcome, welcome!{TAG:0e000a0002000000} Need any party\ngoods {TAG:0e000a0001000000}to spice up your Countdown?",
+      "before": "{TAG:0e0028000200040000cd0000} Chào mừng, chào mừng! {TAG:0e000a0002000000}Cần bất cứ bữa tiệc nào\nhàng {TAG:0e000a0001000000}để thêm gia vị cho Countdown của cậu?",
+      "proposal": "{TAG:0e0028000200040000cd0000}Chào mừng, chào mừng!{TAG:0e000a0002000000} Cậu có cần món đồ tiệc tùng nào {TAG:0e000a0001000000}để khuấy động không khí Đếm Ngược Giao Thừa không?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 001 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "002",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0002000000} Can I interest you\nin some party goods to kick off the\nnew year?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0002000000}Tôi có thể quan tâm đến cậu không\ntrong một số hàng hóa của bữa tiệc để khởi động\nnăm mới?"
+        },
+        {
+          "label": "003",
+          "src": "It's {TAG:0e005a00140002000000} for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff},\nand today only it's {TAG:0e005a00140002000100} for a\nfive-pack of{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!",
+          "dst": "Đó là {TAG:0e005a00140002000000} cho chiếc mũ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd} Năm mới {TAG:0e00000003000200ffff},\nvà hôm nay chỉ có {TAG:0e005a00140002000100} thôi\nnăm gói {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}poppers bên {TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "003_a",
+          "src": "One New Year's hat.",
+          "dst": "Một chiếc mũ năm mới."
+        }
+      ]
+    },
+    {
+      "label": "002",
+      "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0002000000} Can I interest you\nin some party goods to kick off the\nnew year?",
+      "before": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0002000000}Tôi có thể quan tâm đến cậu không\ntrong một số hàng hóa của bữa tiệc để khởi động\nnăm mới?",
+      "proposal": "{TAG:0e0028000200040000cd0000}Chúc mừng năm mới!{TAG:0e000a0002000000} Cậu có hứng thú với vài món đồ tiệc tùng để khởi động một năm mới rộn ràng không?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 002 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "001",
+          "src": "{TAG:0e0028000200040000cd0000}Welcome, welcome!{TAG:0e000a0002000000} Need any party\ngoods {TAG:0e000a0001000000}to spice up your Countdown?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chào mừng, chào mừng! {TAG:0e000a0002000000}Cần bất cứ bữa tiệc nào\nhàng {TAG:0e000a0001000000}để thêm gia vị cho Countdown của cậu?"
+        },
+        {
+          "label": "003",
+          "src": "It's {TAG:0e005a00140002000000} for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff},\nand today only it's {TAG:0e005a00140002000100} for a\nfive-pack of{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!",
+          "dst": "Đó là {TAG:0e005a00140002000000} cho chiếc mũ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd} Năm mới {TAG:0e00000003000200ffff},\nvà hôm nay chỉ có {TAG:0e005a00140002000100} thôi\nnăm gói {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}poppers bên {TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "003_a",
+          "src": "One New Year's hat.",
+          "dst": "Một chiếc mũ năm mới."
+        },
+        {
+          "label": "003_b",
+          "src": "I'll take party poppers.",
+          "dst": "Mình sẽ mang theo những bữa tiệc poppers."
+        }
+      ]
+    },
+    {
+      "label": "003",
+      "src": "It's {TAG:0e005a00140002000000} for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff},\nand today only it's {TAG:0e005a00140002000100} for a\nfive-pack of{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!",
+      "before": "Đó là {TAG:0e005a00140002000000} cho chiếc mũ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd} Năm mới {TAG:0e00000003000200ffff},\nvà hôm nay chỉ có {TAG:0e005a00140002000100} thôi\nnăm gói {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}poppers bên {TAG:0e00000003000200ffff}!",
+      "proposal": "Chỉ {TAG:0e005a00140002000000} cho một chiếc {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mũ Năm Mới{TAG:0e00000003000200ffff}, và duy nhất hôm nay chỉ {TAG:0e005a00140002000100} cho một lốc 5 ống {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pháo bông giấy{TAG:0e00000003000200ffff}!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 003 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "001",
+          "src": "{TAG:0e0028000200040000cd0000}Welcome, welcome!{TAG:0e000a0002000000} Need any party\ngoods {TAG:0e000a0001000000}to spice up your Countdown?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chào mừng, chào mừng! {TAG:0e000a0002000000}Cần bất cứ bữa tiệc nào\nhàng {TAG:0e000a0001000000}để thêm gia vị cho Countdown của cậu?"
+        },
+        {
+          "label": "002",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0002000000} Can I interest you\nin some party goods to kick off the\nnew year?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0002000000}Tôi có thể quan tâm đến cậu không\ntrong một số hàng hóa của bữa tiệc để khởi động\nnăm mới?"
+        },
+        {
+          "label": "003_a",
+          "src": "One New Year's hat.",
+          "dst": "Một chiếc mũ năm mới."
+        },
+        {
+          "label": "003_b",
+          "src": "I'll take party poppers.",
+          "dst": "Mình sẽ mang theo những bữa tiệc poppers."
+        },
+        {
+          "label": "003_c",
+          "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả."
+        }
+      ]
+    },
+    {
+      "label": "003_a",
+      "src": "One New Year's hat.",
+      "before": "Một chiếc mũ năm mới.",
+      "proposal": "Một chiếc mũ Năm Mới.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 003_a khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "001",
+          "src": "{TAG:0e0028000200040000cd0000}Welcome, welcome!{TAG:0e000a0002000000} Need any party\ngoods {TAG:0e000a0001000000}to spice up your Countdown?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chào mừng, chào mừng! {TAG:0e000a0002000000}Cần bất cứ bữa tiệc nào\nhàng {TAG:0e000a0001000000}để thêm gia vị cho Countdown của cậu?"
+        },
+        {
+          "label": "002",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0002000000} Can I interest you\nin some party goods to kick off the\nnew year?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0002000000}Tôi có thể quan tâm đến cậu không\ntrong một số hàng hóa của bữa tiệc để khởi động\nnăm mới?"
+        },
+        {
+          "label": "003",
+          "src": "It's {TAG:0e005a00140002000000} for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff},\nand today only it's {TAG:0e005a00140002000100} for a\nfive-pack of{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!",
+          "dst": "Đó là {TAG:0e005a00140002000000} cho chiếc mũ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd} Năm mới {TAG:0e00000003000200ffff},\nvà hôm nay chỉ có {TAG:0e005a00140002000100} thôi\nnăm gói {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}poppers bên {TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "003_b",
+          "src": "I'll take party poppers.",
+          "dst": "Mình sẽ mang theo những bữa tiệc poppers."
+        },
+        {
+          "label": "003_c",
+          "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả."
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+          "dst": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!"
+        }
+      ]
+    },
+    {
+      "label": "003_b",
+      "src": "I'll take party poppers.",
+      "before": "Mình sẽ mang theo những bữa tiệc poppers.",
+      "proposal": "Tôi lấy pháo bông giấy.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 003_b khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "002",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0002000000} Can I interest you\nin some party goods to kick off the\nnew year?",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0002000000}Tôi có thể quan tâm đến cậu không\ntrong một số hàng hóa của bữa tiệc để khởi động\nnăm mới?"
+        },
+        {
+          "label": "003",
+          "src": "It's {TAG:0e005a00140002000000} for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff},\nand today only it's {TAG:0e005a00140002000100} for a\nfive-pack of{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!",
+          "dst": "Đó là {TAG:0e005a00140002000000} cho chiếc mũ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd} Năm mới {TAG:0e00000003000200ffff},\nvà hôm nay chỉ có {TAG:0e005a00140002000100} thôi\nnăm gói {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}poppers bên {TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "003_a",
+          "src": "One New Year's hat.",
+          "dst": "Một chiếc mũ năm mới."
+        },
+        {
+          "label": "003_c",
+          "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả."
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+          "dst": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé."
+        }
+      ]
+    },
+    {
+      "label": "003_c",
+      "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+      "before": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả.",
+      "proposal": "{TAG:0e0028002700040000cd0000}Tôi không cần gì cả.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 003_c khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "003",
+          "src": "It's {TAG:0e005a00140002000000} for a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff},\nand today only it's {TAG:0e005a00140002000100} for a\nfive-pack of{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!",
+          "dst": "Đó là {TAG:0e005a00140002000000} cho chiếc mũ {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd} Năm mới {TAG:0e00000003000200ffff},\nvà hôm nay chỉ có {TAG:0e005a00140002000100} thôi\nnăm gói {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}poppers bên {TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "003_a",
+          "src": "One New Year's hat.",
+          "dst": "Một chiếc mũ năm mới."
+        },
+        {
+          "label": "003_b",
+          "src": "I'll take party poppers.",
+          "dst": "Mình sẽ mang theo những bữa tiệc poppers."
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+          "dst": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé."
+        },
+        {
+          "label": "006",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ."
+        }
+      ]
+    },
+    {
+      "label": "004",
+      "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+      "before": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!",
+      "proposal": "{TAG:0e0028002600040000cd0000}Không sao?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hừm, được thôi, nếu chút nữa muốn hòa vào không khí tiệc tùng và mua thứ gì đó, cứ ghé tìm tôi nhé!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 004 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "003_a",
+          "src": "One New Year's hat.",
+          "dst": "Một chiếc mũ năm mới."
+        },
+        {
+          "label": "003_b",
+          "src": "I'll take party poppers.",
+          "dst": "Mình sẽ mang theo những bữa tiệc poppers."
+        },
+        {
+          "label": "003_c",
+          "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả."
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé."
+        },
+        {
+          "label": "006",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ."
+        },
+        {
+          "label": "007",
+          "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+          "dst": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!"
+        }
+      ]
+    },
+    {
+      "label": "005",
+      "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+      "before": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé.",
+      "proposal": "{TAG:0e0028000600040000cd0000}Cảm ơn cậu vì đã{TAG:0e006e0000000000}...{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Chờ một chút{TAG:0e006e0000000000}...{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra là mình đang không đủ tiền để mua món này không, hả?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Nhưng không sao đâu! Cứ quay lại tìm tôi bất cứ khi nào cậu gom đủ Bells nhé.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 005 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "003_b",
+          "src": "I'll take party poppers.",
+          "dst": "Mình sẽ mang theo những bữa tiệc poppers."
+        },
+        {
+          "label": "003_c",
+          "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả."
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+          "dst": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!"
+        },
+        {
+          "label": "006",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ."
+        },
+        {
+          "label": "007",
+          "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+          "dst": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!"
+        },
+        {
+          "label": "008",
+          "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+          "dst": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!"
+        }
+      ]
+    },
+    {
+      "label": "006",
+      "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+      "before": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ.",
+      "proposal": "{TAG:0e0028000600040000cd0000}Cảm ơn cậu vì đã{TAG:0e006e0000000000}... Khoan đã nào{TAG:0e006e0000000000}...{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết là túi đồ của mình đã chật cứng rồi không?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hả?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không sao cả! Hãy ghé tìm tôi sau khi cậu đã sắp xếp lại túi đồ nhé.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 006 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "003_c",
+          "src": "{TAG:0e0028002700040000cd0000}I don't need anything.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không cần gì cả."
+        },
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+          "dst": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé."
+        },
+        {
+          "label": "007",
+          "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+          "dst": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!"
+        },
+        {
+          "label": "008",
+          "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+          "dst": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!"
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+          "dst": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?"
+        }
+      ]
+    },
+    {
+      "label": "007",
+      "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+      "before": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu nhé!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 007 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "004",
+          "src": "{TAG:0e0028002600040000cd0000}No?{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Hm, well, if the party mood hits\nand you want to buy something later,\ncome see me!",
+          "dst": "{TAG:0e0028002600040000cd0000}Không? {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Hm, à, nếu tâm trạng bữa tiệc đã đến\nvà sau này cậu muốn mua thứ gì đó,\nđến gặp tôi!"
+        },
+        {
+          "label": "005",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé."
+        },
+        {
+          "label": "006",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ."
+        },
+        {
+          "label": "008",
+          "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+          "dst": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!"
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+          "dst": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?"
+        },
+        {
+          "label": "009_a",
+          "src": "{TAG:0e008c000a00020000cd}.",
+          "dst": "{TAG:0e008c000a00020000cd}."
+        }
+      ]
+    },
+    {
+      "label": "008",
+      "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+      "before": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Rất hân hạnh được phục vụ cậu!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 008 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "005",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} One moment{TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You do realize you're lacking the\nfunds for this purchase, hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No worries, though! Just come and\nsee me when you have the Bells.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002600040000cd0000} Một khoảnh khắc {TAG:0e006e0000000000}{TAG:0e000a0003000000}{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Cậu có nhận ra mình đang thiếu\nquỹ cho việc mua hàng này, hm? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000} Nhưng đừng lo lắng! Chỉ cần đến và\ngặp tôi khi cậu có Bells nhé."
+        },
+        {
+          "label": "006",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ."
+        },
+        {
+          "label": "007",
+          "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+          "dst": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!"
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+          "dst": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?"
+        },
+        {
+          "label": "009_a",
+          "src": "{TAG:0e008c000a00020000cd}.",
+          "dst": "{TAG:0e008c000a00020000cd}."
+        },
+        {
+          "label": "009_b",
+          "src": "{TAG:0e008c000a00020001cd}.",
+          "dst": "{TAG:0e008c000a00020001cd}."
+        }
+      ]
+    },
+    {
+      "label": "009",
+      "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+      "before": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?",
+      "proposal": "{TAG:0e0028002600040000cd0000}Cậu thích chiếc {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}mũ Năm Mới{TAG:0e00000003000200ffff} màu gì nào?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 009 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "006",
+          "src": "{TAG:0e0028000600040000cd0000}Thank you for{TAG:0e006e0000000000} Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Did you know that your pockets are\nfull?{TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000} Hm?{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}No problem, though! Come see me\nwhen you get your things organized.",
+          "dst": "{TAG:0e0028000600040000cd0000}Cảm ơn vì {TAG:0e006e0000000000} Cố lên {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028002600040000cd0000}Cậu có biết rằng túi của cậu là\nđầy đủ? {TAG:0e000a0003000000}{TAG:0e0028000000040000cd0000}Hả? {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Không vấn đề gì cả! Hãy đến gặp tôi\nkhi cậu sắp xếp được mọi thứ."
+        },
+        {
+          "label": "007",
+          "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+          "dst": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!"
+        },
+        {
+          "label": "008",
+          "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+          "dst": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!"
+        },
+        {
+          "label": "009_a",
+          "src": "{TAG:0e008c000a00020000cd}.",
+          "dst": "{TAG:0e008c000a00020000cd}."
+        },
+        {
+          "label": "009_b",
+          "src": "{TAG:0e008c000a00020001cd}.",
+          "dst": "{TAG:0e008c000a00020001cd}."
+        },
+        {
+          "label": "009_c",
+          "src": "{TAG:0e008c000a00020002cd}.",
+          "dst": "{TAG:0e008c000a00020002cd}."
+        }
+      ]
+    },
+    {
+      "label": "009_a",
+      "src": "{TAG:0e008c000a00020000cd}.",
+      "before": "{TAG:0e008c000a00020000cd}.",
+      "proposal": "{TAG:0e008c000a00020000cd}.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 009_a khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "007",
+          "src": "{TAG:0e0028000200040000cd0000}Thank you!",
+          "dst": "{TAG:0e0028000200040000cd0000}Cảm ơn cậu!"
+        },
+        {
+          "label": "008",
+          "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+          "dst": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!"
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+          "dst": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?"
+        },
+        {
+          "label": "009_b",
+          "src": "{TAG:0e008c000a00020001cd}.",
+          "dst": "{TAG:0e008c000a00020001cd}."
+        },
+        {
+          "label": "009_c",
+          "src": "{TAG:0e008c000a00020002cd}.",
+          "dst": "{TAG:0e008c000a00020002cd}."
+        },
+        {
+          "label": "009_d",
+          "src": "{TAG:0e008c000a00020003cd}.",
+          "dst": "{TAG:0e008c000a00020003cd}."
+        }
+      ]
+    },
+    {
+      "label": "009_b",
+      "src": "{TAG:0e008c000a00020001cd}.",
+      "before": "{TAG:0e008c000a00020001cd}.",
+      "proposal": "{TAG:0e008c000a00020001cd}.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 009_b khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "008",
+          "src": "{TAG:0e0028000200040000cd0000}Always a pleasure!",
+          "dst": "{TAG:0e0028000200040000cd0000}Luôn là niềm vui!"
+        },
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+          "dst": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?"
+        },
+        {
+          "label": "009_a",
+          "src": "{TAG:0e008c000a00020000cd}.",
+          "dst": "{TAG:0e008c000a00020000cd}."
+        },
+        {
+          "label": "009_c",
+          "src": "{TAG:0e008c000a00020002cd}.",
+          "dst": "{TAG:0e008c000a00020002cd}."
+        },
+        {
+          "label": "009_d",
+          "src": "{TAG:0e008c000a00020003cd}.",
+          "dst": "{TAG:0e008c000a00020003cd}."
+        },
+        {
+          "label": "009_e",
+          "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái."
+        }
+      ]
+    },
+    {
+      "label": "009_c",
+      "src": "{TAG:0e008c000a00020002cd}.",
+      "before": "{TAG:0e008c000a00020002cd}.",
+      "proposal": "{TAG:0e008c000a00020002cd}.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 009_c khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009",
+          "src": "{TAG:0e0028002600040000cd0000}What color of {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}New Year's hat{TAG:0e00000003000200ffff} would\nyou like?",
+          "dst": "{TAG:0e0028002600040000cd0000}Mũ năm mới {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Màu gì {TAG:0e00000003000200ffff} cậu thích?"
+        },
+        {
+          "label": "009_a",
+          "src": "{TAG:0e008c000a00020000cd}.",
+          "dst": "{TAG:0e008c000a00020000cd}."
+        },
+        {
+          "label": "009_b",
+          "src": "{TAG:0e008c000a00020001cd}.",
+          "dst": "{TAG:0e008c000a00020001cd}."
+        },
+        {
+          "label": "009_d",
+          "src": "{TAG:0e008c000a00020003cd}.",
+          "dst": "{TAG:0e008c000a00020003cd}."
+        },
+        {
+          "label": "009_e",
+          "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái."
+        },
+        {
+          "label": "010",
+          "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+          "dst": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}"
+        }
+      ]
+    },
+    {
+      "label": "009_d",
+      "src": "{TAG:0e008c000a00020003cd}.",
+      "before": "{TAG:0e008c000a00020003cd}.",
+      "proposal": "{TAG:0e008c000a00020003cd}.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 009_d khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009_a",
+          "src": "{TAG:0e008c000a00020000cd}.",
+          "dst": "{TAG:0e008c000a00020000cd}."
+        },
+        {
+          "label": "009_b",
+          "src": "{TAG:0e008c000a00020001cd}.",
+          "dst": "{TAG:0e008c000a00020001cd}."
+        },
+        {
+          "label": "009_c",
+          "src": "{TAG:0e008c000a00020002cd}.",
+          "dst": "{TAG:0e008c000a00020002cd}."
+        },
+        {
+          "label": "009_e",
+          "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái."
+        },
+        {
+          "label": "010",
+          "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+          "dst": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}"
+        },
+        {
+          "label": "100",
+          "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?"
+        }
+      ]
+    },
+    {
+      "label": "009_e",
+      "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+      "before": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái.",
+      "proposal": "{TAG:0e0028002700040000cd0000}Tôi không muốn lấy mũ.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 009_e khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009_b",
+          "src": "{TAG:0e008c000a00020001cd}.",
+          "dst": "{TAG:0e008c000a00020001cd}."
+        },
+        {
+          "label": "009_c",
+          "src": "{TAG:0e008c000a00020002cd}.",
+          "dst": "{TAG:0e008c000a00020002cd}."
+        },
+        {
+          "label": "009_d",
+          "src": "{TAG:0e008c000a00020003cd}.",
+          "dst": "{TAG:0e008c000a00020003cd}."
+        },
+        {
+          "label": "010",
+          "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+          "dst": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}"
+        },
+        {
+          "label": "100",
+          "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?"
+        },
+        {
+          "label": "101",
+          "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?"
+        }
+      ]
+    },
+    {
+      "label": "010",
+      "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+      "before": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}",
+      "proposal": "{TAG:0e0028000f00040000cd0000}Năm mới sắp điểm rồi!{TAG:0e000a00070004001e000000}",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 010 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009_c",
+          "src": "{TAG:0e008c000a00020002cd}.",
+          "dst": "{TAG:0e008c000a00020002cd}."
+        },
+        {
+          "label": "009_d",
+          "src": "{TAG:0e008c000a00020003cd}.",
+          "dst": "{TAG:0e008c000a00020003cd}."
+        },
+        {
+          "label": "009_e",
+          "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái."
+        },
+        {
+          "label": "100",
+          "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?"
+        },
+        {
+          "label": "101",
+          "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?"
+        },
+        {
+          "label": "102",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown."
+        }
+      ]
+    },
+    {
+      "label": "100",
+      "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+      "before": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?",
+      "proposal": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay tôi đang hỗ trợ mọi người chuẩn bị cho sự kiện Đếm Ngược Giao Thừa đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất thú vị để đón mừng năm mới, cậu xem qua nhé, hả?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 100 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009_d",
+          "src": "{TAG:0e008c000a00020003cd}.",
+          "dst": "{TAG:0e008c000a00020003cd}."
+        },
+        {
+          "label": "009_e",
+          "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái."
+        },
+        {
+          "label": "010",
+          "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+          "dst": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}"
+        },
+        {
+          "label": "101",
+          "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?"
+        },
+        {
+          "label": "102",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown."
+        },
+        {
+          "label": "103",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!"
+        }
+      ]
+    },
+    {
+      "label": "101",
+      "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+      "before": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?",
+      "proposal": "{TAG:0e0028000200040000cd0000}Chúng ta đang cùng nhau đón mừng một năm hoàn toàn mới, và tôi đang góp phần giúp mọi người khởi đầu thật phong cách!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có sẵn đủ loại đồ dùng tiệc tùng ở đây, cậu xem qua nhé, hả?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 101 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "009_e",
+          "src": "{TAG:0e0028002700040000cd0000}I don't want one.",
+          "dst": "{TAG:0e0028002700040000cd0000}Mình không muốn một cái."
+        },
+        {
+          "label": "010",
+          "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+          "dst": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}"
+        },
+        {
+          "label": "100",
+          "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?"
+        },
+        {
+          "label": "102",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown."
+        },
+        {
+          "label": "103",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!"
+        },
+        {
+          "label": "104",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!"
+        }
+      ]
+    },
+    {
+      "label": "102",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+      "before": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown.",
+      "proposal": "{TAG:0e0028001e00040000cd0000}Ồ! Nhắc mới nhớ!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} Tôi cũng có một vài món quà đặc biệt cho sự kiện Đếm Ngược đấy.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 102 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "010",
+          "src": "{TAG:0e0028000f00040000cd0000}The new year is almost here!{TAG:0e000a00070004001e000000}",
+          "dst": "{TAG:0e0028000f00040000cd0000} Năm mới đã đến gần rồi! {TAG:0e000a00070004001e000000}"
+        },
+        {
+          "label": "100",
+          "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?"
+        },
+        {
+          "label": "101",
+          "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?"
+        },
+        {
+          "label": "103",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!"
+        },
+        {
+          "label": "104",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!"
+        },
+        {
+          "label": "105",
+          "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+          "dst": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!"
+        }
+      ]
+    },
+    {
+      "label": "103",
+      "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+      "before": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pháo bông giấy{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} Tôi tin chắc là chúng sẽ mang lại thật nhiều niềm vui và sự phấn khích cho thời khắc Đếm Ngược!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 103 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "100",
+          "src": "{TAG:0e0028000200040000cd0000}Ah, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Hello, hello!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}I'm helping everyone gear up for the\nCountdown event today!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I've got some nifty party goods for\nringing in the new year, so take a\nlook, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}A, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Xin chào, xin chào!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Tôi đang giúp mọi người chuẩn bị cho\nsự kiện Đếm Ngược Giao Thừa hôm nay đấy!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi có vài món đồ tiệc tùng rất xịn sò để chào đón năm mới, bạn hãy xem qua nhé, hm?"
+        },
+        {
+          "label": "101",
+          "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?"
+        },
+        {
+          "label": "102",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown."
+        },
+        {
+          "label": "104",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!"
+        },
+        {
+          "label": "105",
+          "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+          "dst": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!"
+        },
+        {
+          "label": "106",
+          "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+          "dst": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?"
+        }
+      ]
+    },
+    {
+      "label": "104",
+      "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+      "before": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}pháo bông giấy{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} Dù năm mới đã sang rồi, nhưng chúng ta vẫn có thể tiếp tục tận hưởng niềm vui Đếm Ngược mà!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 104 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "101",
+          "src": "{TAG:0e0028000200040000cd0000}We're celebrating a brand-new year,\nand I'm doing my part to help folks\nstart it off with style!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've got all sorts of party goods on\nhand, so take a look, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Chúng tôi đang ăn mừng một năm mới,\nvà tôi đang làm phần việc của mình để giúp đỡ mọi người\nbắt đầu nó với phong cách! {TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi có đủ loại đồ dùng cho tiệc tùng\ntay, vậy hãy nhìn xem, hm?"
+        },
+        {
+          "label": "102",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown."
+        },
+        {
+          "label": "103",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!"
+        },
+        {
+          "label": "105",
+          "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+          "dst": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!"
+        },
+        {
+          "label": "106",
+          "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+          "dst": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?"
+        },
+        {
+          "label": "107",
+          "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+          "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn."
+        }
+      ]
+    },
+    {
+      "label": "105",
+      "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+      "before": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Sự kiện này chỉ diễn ra mỗi năm một lần duy nhất thôi,{TAG:0e000a0002000000} {TAG:0e0028002200040000cd0000}nên hãy tận hưởng hết mình nhé!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 105 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "102",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! That reminds me!{TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000} I also have\nsome Countdown-related gifts.",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! Điều đó nhắc nhở tôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có\nmột số quà tặng liên quan đến Countdown."
+        },
+        {
+          "label": "103",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!"
+        },
+        {
+          "label": "104",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!"
+        },
+        {
+          "label": "106",
+          "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+          "dst": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?"
+        },
+        {
+          "label": "107",
+          "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+          "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn."
+        },
+        {
+          "label": "108",
+          "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!"
+        }
+      ]
+    },
+    {
+      "label": "106",
+      "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+      "before": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?",
+      "proposal": "{TAG:0e0028000000040000cd0000}Ôi trời{TAG:0e006e0000000000}...{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang chật cứng rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy ghé qua nhận quà nhé, được chứ?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 106 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "103",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} I have no\ndoubt they'll bring some fun and\nexcitement to the Countdown!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Tôi không có\nnghi ngờ rằng chúng sẽ mang lại niềm vui và\nsự phấn khích khi đếm ngược!"
+        },
+        {
+          "label": "104",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!"
+        },
+        {
+          "label": "105",
+          "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+          "dst": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!"
+        },
+        {
+          "label": "107",
+          "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+          "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn."
+        },
+        {
+          "label": "108",
+          "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!"
+        },
+        {
+          "label": "111",
+          "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?"
+        }
+      ]
+    },
+    {
+      "label": "107",
+      "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+      "before": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn.",
+      "proposal": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Đây là món quà mà lúc nãy tôi chưa thể trao cho cậu này.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 107 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "104",
+          "src": "{TAG:0e0028000200040000cd0000}Those are{TAG:0e000000030002000100} {TAG:0e00320000000400000403cd}party poppers{TAG:0e00000003000200ffff}!{TAG:0e000a0002000000} The new\nyear is already here, but we can\nstill have some Countdown fun!",
+          "dst": "{TAG:0e0028000200040000cd0000}Đó là {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}những người thích tiệc tùng {TAG:0e00000003000200ffff}! {TAG:0e000a0002000000}Cái mới\nnăm đã đến rồi, nhưng chúng tôi có thể\nvẫn có một số niềm vui đếm ngược!"
+        },
+        {
+          "label": "105",
+          "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+          "dst": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!"
+        },
+        {
+          "label": "106",
+          "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+          "dst": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?"
+        },
+        {
+          "label": "108",
+          "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!"
+        },
+        {
+          "label": "111",
+          "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?"
+        },
+        {
+          "label": "112",
+          "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+          "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian."
+        }
+      ]
+    },
+    {
+      "label": "108",
+      "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+      "before": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Tuyệt lắm, {TAG:0e006e0001000000}!{TAG:0e000a0002000000} Chúc mừng năm mới nhé!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Chúc cho một năm tuyệt vời nữa lại đến, vâng, vâng!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 108 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "105",
+          "src": "{TAG:0e0028000200040000cd0000}This event only happens once a year,{TAG:0e000a0002000000}\n{TAG:0e0028002200040000cd0000}so make the best of it!",
+          "dst": "{TAG:0e0028000200040000cd0000}Sự kiện này mỗi năm chỉ xảy ra một lần thôi, {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}vậy nên hãy cố gắng hết sức nhé!"
+        },
+        {
+          "label": "106",
+          "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+          "dst": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?"
+        },
+        {
+          "label": "107",
+          "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+          "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn."
+        },
+        {
+          "label": "111",
+          "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?"
+        },
+        {
+          "label": "112",
+          "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+          "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian."
+        },
+        {
+          "label": "113",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!"
+        }
+      ]
+    },
+    {
+      "label": "111",
+      "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+      "before": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?",
+      "proposal": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Chào mừng cậu đã ghé thăm đảo {TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện Đếm Ngược Giao Thừa hoành tráng của chúng tôi.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán vài món đồ tiệc tùng để khuấy động không khí, khi rảnh rỗi cậu xem qua nhé, hả?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 111 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "106",
+          "src": "{TAG:0e0028000000040000cd0000}Oh dear{TAG:0e006e0000000000}{TAG:0e000a0002000000}I can't give you a present\nwhen your pockets are full.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Stop by\nto get it later, OK?",
+          "dst": "{TAG:0e0028000000040000cd0000}Ôi trời...{TAG:0e006e0000000000}{TAG:0e000a0002000000}Tôi không thể tặng quà cho cậu khi túi đồ của cậu đang đầy rồi.{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}Lát nữa hãy quay lại nhận quà nhé, được chứ?"
+        },
+        {
+          "label": "107",
+          "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+          "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn."
+        },
+        {
+          "label": "108",
+          "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!"
+        },
+        {
+          "label": "112",
+          "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+          "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian."
+        },
+        {
+          "label": "113",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!"
+        },
+        {
+          "label": "114",
+          "src": "Hello!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I couldn't give\nyou earlier.",
+          "dst": "Xin chào! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Đây là món quà tôi không thể tặng\ncậu trước đó."
+        }
+      ]
+    },
+    {
+      "label": "112",
+      "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+      "before": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian.",
+      "proposal": "{TAG:0e0028000700040000cd0000}Chúng tôi đang tổ chức ăn mừng sự kiện Đếm Ngược Giao Thừa thật tưng bừng!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Những món đồ tiệc tùng tôi đang bán cũng có thể làm không khí Năm Mới của cậu thêm rộn ràng đấy, hãy xem qua khi có thời gian nhé.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 112 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "107",
+          "src": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I\ncouldn't give you earlier.",
+          "dst": "{TAG:0e0028001a00040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Quà của tôi đây\nkhông thể cho cậu sớm hơn."
+        },
+        {
+          "label": "108",
+          "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!"
+        },
+        {
+          "label": "111",
+          "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?"
+        },
+        {
+          "label": "113",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!"
+        },
+        {
+          "label": "114",
+          "src": "Hello!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I couldn't give\nyou earlier.",
+          "dst": "Xin chào! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Đây là món quà tôi không thể tặng\ncậu trước đó."
+        },
+        {
+          "label": "115",
+          "src": "{TAG:0e0028000200040000cd0000}You be sure to enjoy your time on\n{TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} today, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Cậu chắc chắn sẽ tận hưởng thời gian của mình trên\n {TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} hôm nay hả?"
+        }
+      ]
+    },
+    {
+      "label": "113",
+      "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+      "before": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!",
+      "proposal": "{TAG:0e0028001e00040000cd0000}Ồ! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Tôi cũng có quà dành cho những vị khách cùng tham gia Đếm Ngược tại {TAG:0e006e0008000000} đấy. Cậu sẽ thích mê cho mà xem!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 113 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "108",
+          "src": "{TAG:0e0028000200040000cd0000}Alright then, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nHappy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Here's to\nanother good one, yes, yes!",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Đây là\nmột cái tốt khác, vâng, vâng!"
+        },
+        {
+          "label": "111",
+          "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?"
+        },
+        {
+          "label": "112",
+          "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+          "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian."
+        },
+        {
+          "label": "114",
+          "src": "Hello!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I couldn't give\nyou earlier.",
+          "dst": "Xin chào! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Đây là món quà tôi không thể tặng\ncậu trước đó."
+        },
+        {
+          "label": "115",
+          "src": "{TAG:0e0028000200040000cd0000}You be sure to enjoy your time on\n{TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} today, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Cậu chắc chắn sẽ tận hưởng thời gian của mình trên\n {TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} hôm nay hả?"
+        },
+        {
+          "label": "116",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} I do hope you'll put\n{TAG:0e006e0008000000} on your travel list\nthis year too!",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Tôi hy vọng cậu sẽ đặt\n {TAG:0e006e0008000000} trong danh sách du lịch của cậu\nnăm nay cũng vậy!"
+        }
+      ]
+    },
+    {
+      "label": "114",
+      "src": "Hello!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I couldn't give\nyou earlier.",
+      "before": "Xin chào! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Đây là món quà tôi không thể tặng\ncậu trước đó.",
+      "proposal": "Xin chào!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Đây là món quà mà lúc nãy tôi chưa thể trao cho cậu này.",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 114 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "111",
+          "src": "{TAG:0e0028000200040000cd0000}Hello, hello!{TAG:0e000a0002000000} And welcome to\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Today's the day of our big\nCountdown event.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}I'm selling party goods to help liven\nthings up, so look them over when\nyou have time, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Xin chào, xin chào!{TAG:0e000a0002000000} Và chào mừng cậu đến với\n{TAG:0e006e0008000000}!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Hôm nay là ngày diễn ra sự kiện\nĐếm Ngược chào năm mới hoành tráng của chúng ta.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tôi đang bán các món đồ tiệc tùng để làm không khí\nthêm phần sôi động, khi nào rảnh cậu ghé xem qua nhé, hm?"
+        },
+        {
+          "label": "112",
+          "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+          "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian."
+        },
+        {
+          "label": "113",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!"
+        },
+        {
+          "label": "115",
+          "src": "{TAG:0e0028000200040000cd0000}You be sure to enjoy your time on\n{TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} today, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Cậu chắc chắn sẽ tận hưởng thời gian của mình trên\n {TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} hôm nay hả?"
+        },
+        {
+          "label": "116",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} I do hope you'll put\n{TAG:0e006e0008000000} on your travel list\nthis year too!",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Tôi hy vọng cậu sẽ đặt\n {TAG:0e006e0008000000} trong danh sách du lịch của cậu\nnăm nay cũng vậy!"
+        }
+      ]
+    },
+    {
+      "label": "115",
+      "src": "{TAG:0e0028000200040000cd0000}You be sure to enjoy your time on\n{TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} today, hm?",
+      "before": "{TAG:0e0028000200040000cd0000}Cậu chắc chắn sẽ tận hưởng thời gian của mình trên\n {TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} hôm nay hả?",
+      "proposal": "{TAG:0e0028000200040000cd0000}Cậu nhớ tận hưởng trọn vẹn khoảng thời gian trên đảo {TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} hôm nay nhé, hả?",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 115 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "112",
+          "src": "{TAG:0e0028000700040000cd0000}We've been celebrating the big\nCountdown event!{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}The party goods I'm selling can help\nliven up your New Year too, so take a\nlook when you have a moment.",
+          "dst": "{TAG:0e0028000700040000cd0000}Chúng tôi đang ăn mừng sự kiện lớn\nSự kiện đếm ngược! {TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Đồ tiệc tùng tôi đang bán có thể giúp ích\ncũng hãy làm sống động năm mới của cậu nữa, vậy nên hãy\nhãy nhìn khi cậu có thời gian."
+        },
+        {
+          "label": "113",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!"
+        },
+        {
+          "label": "114",
+          "src": "Hello!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I couldn't give\nyou earlier.",
+          "dst": "Xin chào! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Đây là món quà tôi không thể tặng\ncậu trước đó."
+        },
+        {
+          "label": "116",
+          "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} I do hope you'll put\n{TAG:0e006e0008000000} on your travel list\nthis year too!",
+          "dst": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Tôi hy vọng cậu sẽ đặt\n {TAG:0e006e0008000000} trong danh sách du lịch của cậu\nnăm nay cũng vậy!"
+        }
+      ]
+    },
+    {
+      "label": "116",
+      "src": "{TAG:0e0028000200040000cd0000}Happy New Year!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} I do hope you'll put\n{TAG:0e006e0008000000} on your travel list\nthis year too!",
+      "before": "{TAG:0e0028000200040000cd0000} Chúc mừng năm mới! {TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000}Tôi hy vọng cậu sẽ đặt\n {TAG:0e006e0008000000} trong danh sách du lịch của cậu\nnăm nay cũng vậy!",
+      "proposal": "{TAG:0e0028000200040000cd0000}Chúc mừng năm mới!{TAG:0e000a0004000000}{TAG:0e0028000300040000cd0000} Tôi rất hy vọng năm nay cậu cũng sẽ đưa đảo {TAG:0e006e0008000000} vào danh sách các điểm đến du lịch của mình!",
+      "reviewer": "antigravity",
+      "speaker": "Tom Nook (rco)",
+      "listener": "Người chơi",
+      "situation": "Tom Nook tại quầy sự kiện Đếm Ngược Giao Thừa (Countdown event) trên quảng trường.",
+      "context_evidence": "Hội thoại sự kiện Countdown giao thừa đón năm mới của Tom Nook. Nhãn 116 khớp ngữ cảnh.",
+      "notes": "",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "113",
+          "src": "{TAG:0e0028001e00040000cd0000}Oh! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}I also have gifts for folks who are\nparticipating in the Countdown on\n{TAG:0e006e0008000000}. You'll love 'em!",
+          "dst": "{TAG:0e0028001e00040000cd0000}Ôi! {TAG:0e000a0003000000}{TAG:0e0028000600040000cd0000}Mình cũng có quà dành cho những người\ntham gia đếm ngược vào\n {TAG:0e006e0008000000}. Cậu sẽ yêu thích chúng!"
+        },
+        {
+          "label": "114",
+          "src": "Hello!{TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000} Here's the gift I couldn't give\nyou earlier.",
+          "dst": "Xin chào! {TAG:0e000a0002000000}{TAG:0e0028000200040000cd0000}Đây là món quà tôi không thể tặng\ncậu trước đó."
+        },
+        {
+          "label": "115",
+          "src": "{TAG:0e0028000200040000cd0000}You be sure to enjoy your time on\n{TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} today, hm?",
+          "dst": "{TAG:0e0028000200040000cd0000}Cậu chắc chắn sẽ tận hưởng thời gian của mình trên\n {TAG:0e0028002200040000cd0000}{TAG:0e006e0008000000} hôm nay hả?"
+        }
+      ]
+    }
+  ],
+  "batch": {
+    "id": "b000001",
+    "worker": 1,
+    "reasons": {
+      "001": [],
+      "002": [],
+      "003": [],
+      "003_a": [],
+      "003_b": [],
+      "003_c": [],
+      "004": [],
+      "005": [],
+      "006": [],
+      "007": [],
+      "008": [],
+      "009": [],
+      "009_a": [
+        "unchanged_from_source"
+      ],
+      "009_b": [
+        "unchanged_from_source"
+      ],
+      "009_c": [
+        "unchanged_from_source"
+      ],
+      "009_d": [
+        "unchanged_from_source"
+      ],
+      "009_e": [],
+      "010": [],
+      "100": [],
+      "101": [],
+      "102": [],
+      "103": [],
+      "104": [],
+      "105": [],
+      "106": [],
+      "107": [],
+      "108": [],
+      "111": [],
+      "112": [],
+      "113": [],
+      "114": [],
+      "115": [],
+      "116": []
+    }
+  },
+  "context_files": {
+    "TalkSNpc_USen/rco/GEvent/SP_rco_GEvent_Countdown.msbt.json": "ef791dc6d94f049aab08bae53f074a4f4d332d2d5a69124ee823179e18462465"
+  },
+  "linked_context": []
+}
