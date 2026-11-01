@@ -8,7 +8,12 @@ Dự án việt hóa hoàn chỉnh cho Animal Crossing: New Horizons (phiên b�
 3. **Bảo Toàn Control Tag**: Các thẻ định dạng của Nintendo (`\x0e...`, `\x0f...`, biến số, màu sắc, ngắt dòng) được mã hóa dưới dạng token `{TAG:hex}` và bảo toàn nguyên vẹn vị trí ngữ nghĩa.
 4. **Phông Chữ**: Game sử dụng bộ font UTF-16LE có đầy đủ ký tự dấu tiếng Việt (`ScalableFont.sarc.zs`).
 
+## Dịch bằng model AI local
+
+Tool `tools/local_translate.py` dùng Ollama để dịch theo batch, giữ tag/glyph, lưu cache chạy tiếp và áp đúng nhãn kèm backup. Không gọi API trả phí; bản dịch tự sinh không tự được tính là đã nghiệm thu. Xem [hướng dẫn dịch local](docs/operations/LOCAL_TRANSLATION.md).
+
 ## Cấu Trúc Thư Mục
+
 - `tools/`: Các công cụ giải mã và đóng gói bit-perfect (`msbt_sarc.py`, `dump_archive.py`, `build_archive.py`, `translate_phase1.py`, `translate_phase2.py`, `translate_phase3.py`, `translate_phase4.py`).
 - `raw/`: Văn bản gốc tiếng Anh bóc tách trực tiếp từ RomFS (JSON theo từng file `.msbt`, đủ 100% 120.061 chuỗi trên 3.080 file).
 - `translated/`: Văn bản tiếng Việt theo từng file `.msbt.json`.

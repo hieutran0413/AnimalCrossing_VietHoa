@@ -8,6 +8,13 @@ update_rule: verified evidence only
 
 # Feature Status & Localization Progress
 
+## 2026-11-01 — Tool dịch AI local (phạm vi tool, chưa nghiệm thu bản dịch)
+
+- Thêm `tools/local_translate.py`: Ollama loopback, kiểm model local, chia batch theo file/label, nguồn raw + hợp đồng + câu lân cận; model tạo đề xuất dịch thực sự, có thể trả needs_context.
+- Bảo vệ tag/PUA bằng mã giữ chỗ, kiểm đầu ra trước khi lưu; cache batch để tiếp tục. Apply tường minh theo nhãn, kiểm snapshot/contract và backup trước khi ghi. Không tự ghi context_reviewed, build hoặc deploy.
+- Tài liệu: [LOCAL_TRANSLATION.md](../operations/LOCAL_TRANSLATION.md). Test dùng fixture HTTP local; không thay dữ liệu game. Chất lượng và tốc độ model thật phải báo riêng, không suy từ test fixture.
+- Kiểm chứng: 43 test đạt; smoke test Ollama 0.40.13 + Qwen3 4B local sinh đủ 3 đề xuất có glyph/tag, cache chạy tiếp hoạt động. Không áp vào translated/, không ghi ledger hoặc nghiệm thu thiết bị. Còn hạn chế suy luận speaker/ngữ cảnh của model nhỏ; xem ghi nhận trong hướng dẫn.
+
 Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: New Horizons (ACNH).
 
 ## At a glance
