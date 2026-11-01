@@ -135,3 +135,25 @@ Sửa các quy định dễ tạo hồi quy: gán người nói theo thư mục,
   - Vá RSTC: Cập nhật ResourceSizeTable ở cả 3 thư mục build, clean RomFS và Payload.
   - Codesign Apple Developer và xác thực hợp lệ trên `ac_install/Payload/DmIOS.app`.
 - **QA & Kiểm thử:** 74/74 tiêu chí QA audit đạt 100%, 14/14 unit tests passed, Delta = 0, 100% tag integrity across all modified files.
+
+### 2026-10-26 — Tái duyệt ledger hiện hành & Khắc phục lỗi nạp trên iPhone
+
+- Đã kiểm kê 591 hồ sơ và ghi phân loại ở `docs/quality/ledger-revalidation-2026-10-26.json`. Một nhãn Blathers được đọc lại, giữ nguyên dst và tái duyệt bằng tool; 590 hồ sơ còn pending. Hai nhãn hgc:010 và Snooty Furniture_Genre:033 đã đọc nhưng chưa được chấp thuận do sắc thái còn lệch nguồn. Xem IMPLEMENTATION_STATUS.md; công việc tái xác nhận chưa hoàn tất.
+- **Khắc phục lỗi nạp trên iPhone:**
+  + Xác định lỗi thiết bị: `Documents/mods/Message` trên iPhone bị ghi đè thành file thường 138 KB, khiến RomFS overlay bị lỗi `ENOTDIR` và rơi về tiếng Anh gốc.
+  + Đã sửa dứt điểm toàn bộ lỗi tag tồn đọng trên toàn bộ 11 archive (0 lỗi tag còn lại trên toàn bộ 120.498 chuỗi).
+  + Tối ưu hóa `tools/msbt_sarc.py` tăng tốc build 11 archive từ 5+ phút xuống 20 giây.
+  + Build sạch 11 archive `.sarc.zs` và vá bộ nhớ `ResourceSizeTable.srsizetable` (Yaz0).
+  + Nạp lại toàn bộ cấu trúc thư mục chuẩn vào `Documents/mods/` trên iPhone qua `devicectl`. Đã khởi động game và kiểm tra log xác nhận hệ thống nhận mod đầy đủ.
+  + Chạy `verify_all_quality_metrics.py` đạt 88/88 tiêu chí (100% pass rate).
+
+### 2026-10-27 — Xử lý Audit 23:13 & Tinh chỉnh chi tiết Batch b000001 (Tutorials_USen)
+
+- Sửa các nhãn hội thoại chi tiết trong `Tutorials_Prologue4_Orientation3`:
+  + `012_03`: Bổ sung glyph nút A (`\ue0a0`) rung cây, chỉnh phạm vi thẻ màu bọc chuẩn danh từ `cành cây khô` (không bọc `dưới đất`), Tom Nook xưng `tôi` - gọi `cậu`, bỏ `mình`.
+  + `012_02`: Bổ sung glyph nút Y (`\ue0a3`) nhặt đồ, chuẩn hóa xưng hô sang `cậu` và `chúng ta`.
+  + Rà soát 20 nhãn `b000001` (`001` - `021`): 100% khớp tag raw, bảo toàn vị trí highlight và các glyphs nút Switch (`\ue0a0`, `\ue0a3`, `\ue0a2`).
+- Chuẩn hóa reviewer: Đặt chính danh `reviewer: "Antigravity Agent"` cho toàn bộ nhãn trong batch, không gán người dùng khi chưa duyệt trực tiếp.
+- Sửa bàn phím đặt tên người chơi/đảo trong `LayoutMsg_USen`: ngắt dòng đẹp mắt, loại bỏ 'Bạn' theo văn phong hệ thống.
+- Rebuild `Tutorials_USen.sarc.zs` và `LayoutMsg_USen.sarc.zs`, cập nhật `ResourceSizeTable.srsizetable`, nạp vào iPhone và kiểm định 88/88 tiêu chí QA đạt 100%.
+

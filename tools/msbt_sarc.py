@@ -18,7 +18,9 @@ def unpack_sarc(data):
     files = {}
     for name_hash, node_off, start, end in nodes:
         name_offset = (node_off & 0xFFFFFF) * 4
-        name = data[sfnt_start + name_offset:].split(b'\x00')[0].decode('utf-8')
+        start_pos = sfnt_start + name_offset
+        null_pos = data.find(b'\x00', start_pos)
+        name = data[start_pos:null_pos].decode('utf-8')
         files[name] = data[start + data_offset : end + data_offset]
     return files
 

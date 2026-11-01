@@ -26,7 +26,7 @@ def main():
     
     for f in message_files:
         src = f"{STAGING_DIR}/Message/{f}"
-        dst = f"Documents/romfs_mod/Message/{f}"
+        dst = f"Documents/mods/Message/{f}"
         cmd = f'xcrun devicectl device copy to --device {DEVICE_ID} --domain-type appDataContainer --domain-identifier {APP_ID} --source "{src}" --destination "{dst}"'
         if not run_devicectl(cmd):
             print(f"Error copying {f}")
@@ -34,7 +34,7 @@ def main():
             
     # System/Resource/ResourceSizeTable.srsizetable
     src_rstc = f"{STAGING_DIR}/System/Resource/ResourceSizeTable.srsizetable"
-    dst_rstc = "Documents/romfs_mod/System/Resource/ResourceSizeTable.srsizetable"
+    dst_rstc = "Documents/mods/System/Resource/ResourceSizeTable.srsizetable"
     cmd = f'xcrun devicectl device copy to --device {DEVICE_ID} --domain-type appDataContainer --domain-identifier {APP_ID} --source "{src_rstc}" --destination "{dst_rstc}"'
     if not run_devicectl(cmd):
         print("Error copying ResourceSizeTable.srsizetable")

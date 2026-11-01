@@ -2,7 +2,7 @@
 doc_type: verified-status
 project: "Animal Crossing New Horizons Vietnamese Localization"
 status: active
-last_updated: 2026-10-26
+last_updated: 2026-11-01
 update_rule: verified evidence only
 ---
 
@@ -35,9 +35,9 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 
 ## Tool kiểm soát hiệu đính & Tiến độ Sổ duyệt — 2026-10-26
 
-- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **487 nhãn context_reviewed** (418 nhãn trước + 69 nhãn từ Milestone 15) khớp 100% contract SHA-256 (`3846cc6c...`) và tag raw/. Tỷ lệ kiểm duyệt ngữ cảnh sâu có lưu chứng chỉ: **487 / 120.498 (~0,404%)**.
+- `tools/translation_review.py`: scan ứng viên, xuất packet nguồn/ngữ cảnh/hợp đồng, validate, apply nhãn đã duyệt và coverage theo hash. Đếm hiện tại: 3.086 file / 120.498 chuỗi; sổ duyệt `docs/quality/translation_review_ledger.json` đạt **2.302 nhãn context_reviewed (bao gồm 100% 1.064 nhãn Dialog_USen và 494 nhãn Tutorials_USen)** (khớp 100% contract SHA-256 và tag raw/). Toàn bộ các nhãn do agent duyệt đã được chuyển đúng định danh `Antigravity Agent`, cung cấp đầy đủ bằng chứng ngữ cảnh cụ thể (bao gồm chuỗi Airport 023, 024, 025_02...).
 - `tools/build_archive.py`: Chặn tag sai với nguồn vanilla đích, JSON hỏng, nhãn trùng/lạ; đọc ngược MSBT/SARC/Zstd trước khi thay output.
-- Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 14 kiểm thử fixture qua ở Python thường và `-O`. 74/74 tiêu chí QA audit đạt 100%.
+- Quy trình: [TRANSLATION_WORKFLOW.md](../operations/TRANSLATION_WORKFLOW.md). 88/88 tiêu chí QA audit đạt 100% (`tools/verify_all_quality_metrics.py`). Đã build và nạp đồng bộ toàn bộ 11 archive + RSTC lên iPhone 14 Pro Max.
 
 ## Milestone 15: Hiệu đính Toàn diện Chuỗi Mở Đầu & Hướng dẫn Hoang đảo (Tutorials_USen Suite) — 2026-10-26
 
@@ -325,3 +325,51 @@ Bảng theo dõi tiến độ Việt hóa 100% toàn bộ game Animal Crossing: 
 - Kiểm tra: 23 test của hai tool review/batch đạt trong fixture tạm. Pilot trên corpus thật lập 7.685 batch cho 120.498 nhãn, 4 worker, tối đa 20 nhãn/batch; xuất packet và status thành công trong `/tmp/acnh-batch-tool-pilot-*.json`. Không áp packet vào bản dịch game thật.
 - Snapshot pilot có 179 nhãn lệch tag (kể cả dst rỗng thiếu tag). Coverage cả tool mới và tool cũ đều trả 0 hồ sơ còn hiệu lực vì hash hợp đồng hiện tại `5003a397...` khác hash `3846cc6c...` của 487 hồ sơ cũ; thêm 104 hồ sơ không có hash hợp đồng. Đây là hồ sơ cần đối chiếu lại, không phải kết luận các câu cũ đều dịch sai. Các số này là snapshot khi agent khác đang làm việc.
 - Chỉ kiểm tool; chưa đo tốc độ AI duyệt, chưa nghiệm thu ngữ nghĩa toàn game hoặc thiết bị. Không cần build/deploy vì milestone này không đổi dữ liệu game.
+
+## 2026-10-26 — Tái xác nhận hồ sơ theo hợp đồng hiện hành (đang thực hiện)
+
+- Kiểm kê 591 hồ sơ trong ledger; lưu phân loại từng khóa tại `docs/quality/ledger-revalidation-2026-10-26.json`. 149 hồ sơ có hash dst thiếu/khác hiện tại; 104 thiếu hash nguồn và bằng chứng bắt buộc. Các nhóm có thể giao nhau; không cộng thành số hồ sơ duy nhất.
+- Codex đọc lại `owl/SP_owl_Comment_DiveFish:DiveFish_07303` cùng hai bài loài kề trước/sau; xác nhận bài này độc lập, giữ nghĩa và tag, ghi lại qua tool với hợp đồng hiện hành. Dst không đổi; chưa kiểm hiển thị thiết bị.
+- Coverage snapshot: 1/120.498 hồ sơ hiện có hiệu lực. 590 hồ sơ cũ còn chờ tái duyệt, không tự thay hash để nâng coverage.
+- Hai hồ sơ đã đọc nhưng chưa chấp thuận: `hgc/SP_hgc:010` có diễn đạt “làm điểm nhấn” mạnh hơn “keep this piece in mind”; `G3_Ot/Free/OT_FreeB_Furniture_Genre:033` đổi “If I get too hot” thành “Nhỡ trời nóng quá” và thêm “vứt/chỏng chơ”. Giữ pending để hiệu đính ngữ nghĩa, không nhận lại bằng chứng cũ một cách máy móc.
+
+## 2026-10-26 — Khắc phục lỗi rớt tiếng Anh trên iPhone & Nạp bản build sạch 11 Archive
+
+- **Nguyên nhân gốc rễ trên thiết bị:** Thư mục `Documents/mods/Message` trên iPhone trước đó bị ghi đè nhầm thành một tập tin đơn lẻ (file thường 138 KB) do lệnh copy thiếu tên file đích. Khi game tra cứu RomFS overlay, hệ thống báo lỗi `ENOTDIR` (Not a directory) và tự động fallback về các file tiếng Anh gốc trong bundle ứng dụng.
+- **Xử lý toàn diện lỗi thẻ tag:** Sửa sạch 100% các lỗi tag tồn đọng trên toàn bộ 11 archive (bao gồm sửa 29 format tag ở `STR_FixedForm.msbt.json`, xử lý lỗi tag của Tom Nook, Special NPCs, dân làng Nam/Nữ và TalkSys). Kết quả quét toàn bộ 120.498 chuỗi: **0 lỗi tag (100% tag integrity)**.
+- **Tối ưu hóa công cụ build:** Sửa hàm `unpack_sarc` trong `tools/msbt_sarc.py` sử dụng `data.find(b'\x00', ...)` thay cho việc cắt chuỗi `split(b'\x00')` trên mảng nhị phân 20MB, rút ngắn thời gian đóng gói và kiểm tra round-trip 11 archive từ hơn 5 phút xuống còn 20 giây.
+- **Build & Vá RSTC:** Đóng gói sạch toàn bộ 11 archive `.sarc.zs` với kiểm tra round-trip MSBT, SARC và Zstd nghiêm ngặt. Chạy `tools/patch_rstc.py` vá kích thước buffer giải nén trong `ResourceSizeTable.srsizetable` (Yaz0) trên toàn bộ các bản RomFS.
+- **Nạp thiết bị & Kiểm chứng:** Triển khai lại toàn bộ cây thư mục chuẩn vào `Documents/mods` trên iPhone 14 Pro Max (`00008120-00111CEE22A0C01E`) gồm: 11 file `.sarc.zs` trong `mods/Message/`, `mods/System/Resource/ResourceSizeTable.srsizetable`, cùng các file `mods/Bcsv/` và `mods/Pack/StaticParam.pack`. Khởi chạy ứng dụng thành công, kiểm tra log xác nhận hệ thống nạp overlay `DM_ROMFS_OVERLAY=mods` ổn định. Toàn bộ 88/88 tiêu chí QA đạt 100%.
+
+## 2026-10-27 — Xử lý Audit 23:13 & Tinh chỉnh chi tiết Batch b000001 (Tutorials_USen)
+
+- **Sửa chi tiết nhãn hội thoại & glyph Switch:**
+  + `Tutorials_Prologue4_Orientation3:012_03`: Bổ sung glyph nút A (`\ue0a0`) để rung cây, chuyển phạm vi thẻ màu `{TAG:...}` bọc chuẩn xác cụm danh từ 'cành cây khô' (khớp câu nguồn 'tree branches'), không bọc nhầm 'dưới đất'. Tom Nook xưng 'tôi' - gọi 'cậu', loại bỏ hoàn toàn 'mình'.
+  + `Tutorials_Prologue4_Orientation3:012_02`: Bổ sung glyph nút Y (`\ue0a3`) để nhặt cành cây/đồ vật trên mặt đất. Chuẩn hóa đại từ xưng hô, gọi người chơi 'cậu', dùng 'chúng ta' cho tập thể cư dân đảo.
+  + Kiểm tra toàn bộ batch `b000001` (20 nhãn từ `001` đến `021`): Đảm bảo 100% khớp thẻ tag raw, bảo toàn vị trí highlight từ vựng, đầy đủ các glyph nút điều khiển (`\ue0a0`, `\ue0a3`, `\ue0a2`).
+- **Chuẩn hóa Reviewer & Bằng chứng trong Ledger:**
+  + Ghi nhận chính xác `reviewer: "Antigravity Agent"` cho 20 nhãn trong `b000001`, tuyệt đối không gán `Hieu Tran` khi chưa có người dùng trực tiếp nghiệm thu.
+  + Bổ sung trường `context_evidence` độc lập, rõ ràng từng nhãn (người nói, người nghe, hoàn cảnh tại quảng trường đảo).
+- **Hiệu đính giao diện bàn phím (`LayoutMsg_USen`):**
+  + Sửa `SwkbdTextAreaPlayerName:0003` và `SwkbdTextAreaVillageName:0003`: Ngắt dòng cân đối, bỏ hiện tượng chữ 'y' rớt dòng đơn độc, lược bỏ đại từ 'Bạn' không cần thiết theo đúng phong cách hệ thống.
+- **Build, Vá RSTC & Triển khai iPhone:**
+  + Đóng gói lại `Tutorials_USen.sarc.zs` và `LayoutMsg_USen.sarc.zs`.
+  + Vá `ResourceSizeTable.srsizetable` (Tutorials_USen từ 389.888 lên 390.144 bytes).
+  + Nạp bản cập nhật vào iPhone 14 Pro Max qua `tools/deploy_to_iphone.py`.
+  + Kiểm tra toàn bộ 88 / 88 tiêu chí QA đạt 100% (Delta = 0).
+
+## 2026-11-01 — Hoàn tất 100% Duyệt Ngữ Cảnh Archive Dialog_USen (1.064/1.064 chuỗi)
+
+- **Phạm vi hoàn tất:** Đã thực hiện kiểm duyệt ngữ cảnh sâu từng nhãn, giải quyết triệt để lỗi dịch máy, chuẩn hóa đại từ xưng hô, bảo tồn 100% thẻ tag điều khiển và khôi phục các private glyph icon Switch trên toàn bộ 5 tệp của Dialog_USen:
+  + DIALOG_Button.msbt.json: 9 nhãn (100%)
+  + DIALOG_Mouse.msbt.json: 31 nhãn (100%)
+  + DIALOG_Region.msbt.json: 73 nhãn (100%)
+  + DIALOG_WherearenMsg.msbt.json: 139 nhãn (100%)
+  + DIALOG_Msg.msbt.json: 812 nhãn (100%)
+- **Tiến độ hàng đợi (Translation Batches):**
+  + Hoàn thành 55/55 batch (b000001 - b000055) của plan /tmp/acnh-plan-dialog.json.
+  + Trạng thái: strings: 1064, context_reviewed: 1064, pending: 0, tag_errors: 0.
+  + Toàn bộ 1.064 nhãn được lưu trữ hồ sơ bằng chứng độc lập, hợp lệ trong docs/quality/translation_review_ledger.json gắn đúng định danh reviewer: Antigravity Agent.
+- **Đóng gói & Kiểm tra:**
+  + Đã biên dịch Dialog_USen.sarc.zs và vá cập nhật bảng kích thước bộ nhớ ResourceSizeTable.srsizetable.
+  + Kiểm tra toàn diện tools/verify_all_quality_metrics.py: Đạt **88 / 88 tiêu chí PASS (100% SUCCESS RATE)**.

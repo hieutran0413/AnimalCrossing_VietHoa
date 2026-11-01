@@ -601,7 +601,69 @@ def main():
     if check("Context: 'on my vacation home' as 'trên người tôi nhà nghỉ' = 0", len(m) == 0, str(m)):
         passed += 1
 
-    # 75-81: Audit Round 4 Checks (Milestones 13-16 Fixes)
+    # 75-80: Restored Quality Gates (50-Pass Convergence Criteria)
+    total += 1
+    m = count_pattern(r'Em đứng dậy đây', root_subdir="TalkNNpc_USen/B3_Ko")
+    if check("B3_Ko Cranky: 'Em đứng dậy đây' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'Anh sẽ bắt em', root_subdir="TalkNNpc_USen/B1_Bo")
+    if check("B1_Bo Lazy: 'Anh sẽ bắt em' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'cho chúng tớ vào lò vi sóng', root_subdir="TalkNNpc_USen/B2_Ha")
+    if check("B2_Ha Jock: 'cho chúng tớ vào lò vi sóng' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m = count_pattern(r'nóng bỏng và đôi khi lạnh lùng', root_subdir="TalkNNpc_USen/B4_Zk")
+    if check("B4_Zk Smug: 'nóng bỏng và đôi khi lạnh lùng' = 0", len(m) == 0, str(m)):
+        passed += 1
+
+    total += 1
+    m_nguoi_toi = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith(".json"):
+                continue
+            p = os.path.join(root, f)
+            try:
+                with open(p, "r", encoding="utf-8") as fp:
+                    data = json.load(fp)
+            except Exception:
+                continue
+            for e in data.get("entries", []):
+                dst = e.get("dst", "")
+                src = e.get("src", "")
+                if "người tôi" in dst.lower() and "con người tôi" not in dst.lower():
+                    if re.search(r'\b(?<!some)(?<!any)(?<!every)(?<!no)one\b', src, re.I):
+                        m_nguoi_toi.append((f, e.get("label"), dst))
+    if check("Whole game: 'người tôi' from impersonal 'one' = 0", len(m_nguoi_toi) == 0, str(m_nguoi_toi)):
+        passed += 1
+
+    total += 1
+    m_cuke = []
+    for root, dirs, files in os.walk(TRANSLATED_DIR):
+        for f in files:
+            if not f.endswith(".json"):
+                continue
+            p = os.path.join(root, f)
+            try:
+                with open(p, "r", encoding="utf-8") as fp:
+                    data = json.load(fp)
+            except Exception:
+                continue
+            for e in data.get("entries", []):
+                dst = e.get("dst", "")
+                src = e.get("src", "")
+                if "dưa chuột" in dst.lower() and any(w in dst.lower() for w in ["ngầu", "mát"]) and "cucumber" in src.lower():
+                    m_cuke.append((f, e.get("label"), dst))
+    if check("Whole game: 'cool as a cucumber' = 0", len(m_cuke) == 0, str(m_cuke)):
+        passed += 1
+
+    # 81-87: Audit Round 4 Checks (Milestones 13-16 Fixes)
     total += 1
     m = count_pattern(r'\x00')
     if check("Whole game: Zero NUL characters (\\x00) = 0", len(m) == 0, str(m)):
@@ -644,6 +706,15 @@ def main():
     e_sza_054 = get_entry("System_USen/LifeSupport/LifeSupport_sza.msbt.json", "054")
     c_sza = e_sza_054 and "xếp hạng đảo cao nhất" in e_sza_054.get("dst", "") and "đánh giá hình ảnh" not in e_sza_054.get("dst", "")
     if check("System: LifeSupport_sza:054 uses 'xếp hạng đảo cao nhất' (not 'hình ảnh')", c_sza):
+        passed += 1
+
+    # 88: Daisy Mae Player Choices (Milestone Review)
+    total += 1
+    boc_010_a = get_entry("TalkSNpc_USen/boc/SP_boc.msbt.json", "010_a")
+    boc_010_c = get_entry("TalkSNpc_USen/boc/SP_boc.msbt.json", "010_c")
+    c_boc_choices = (boc_010_a and "Mình sẽ" in boc_010_a.get("dst", "") and "Tớ" not in boc_010_a.get("dst", "")) and \
+                    (boc_010_c and "Mình không" in boc_010_c.get("dst", "") and "Tớ" not in boc_010_c.get("dst", ""))
+    if check("TalkSNpc: Daisy Mae (boc) choices keep player voice 'mình' (not 'tớ')", c_boc_choices):
         passed += 1
 
     print("======================================================================")
