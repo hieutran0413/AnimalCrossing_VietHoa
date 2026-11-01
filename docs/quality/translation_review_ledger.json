@@ -146640,5 +146640,133 @@
         "dst_sha256": "2694927af48c474244d06a330a5bb06633cc5041da2631bc603167bf8ff1b114"
       }
     ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json:001": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Visitor",
+    "situation": "Greeting visitor from another island",
+    "context_evidence": "SP_rco_10_ForVisitor MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_01",
+        "src_sha256": "401e2e35411833e1bd950e42d26157f0f263b43cdb43e232ef9d762aebf81b2b",
+        "dst_sha256": "42218676f086d4909c7249f82577609cc4e4729faf1e3a7af7dacc1e0a2dbe8e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_02",
+        "src_sha256": "4a4f6ba2c664f0b0d9b0688724163a03206a738105fa5c14a101d09f1dc0ccb7",
+        "dst_sha256": "c5255fa16feba2067ef081fac243949f54daf110059be85f981871d30f6ee1eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_03",
+        "src_sha256": "70004803c88b2c84aca4994c72e01f254bfd27517c7690b75ea7e620f951a06d",
+        "dst_sha256": "dc29102710ec952eec5561471b1fc71586d7fdc3ce212b9cc4b70826303a41de"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json:001_01": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Visitor",
+    "situation": "Greeting visitor from another island",
+    "context_evidence": "SP_rco_10_ForVisitor MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "401e2e35411833e1bd950e42d26157f0f263b43cdb43e232ef9d762aebf81b2b",
+    "dst_sha256": "42218676f086d4909c7249f82577609cc4e4729faf1e3a7af7dacc1e0a2dbe8e",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_02",
+        "src_sha256": "4a4f6ba2c664f0b0d9b0688724163a03206a738105fa5c14a101d09f1dc0ccb7",
+        "dst_sha256": "c5255fa16feba2067ef081fac243949f54daf110059be85f981871d30f6ee1eb"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_03",
+        "src_sha256": "70004803c88b2c84aca4994c72e01f254bfd27517c7690b75ea7e620f951a06d",
+        "dst_sha256": "dc29102710ec952eec5561471b1fc71586d7fdc3ce212b9cc4b70826303a41de"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json:001_02": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Visitor",
+    "situation": "Greeting visitor from another island",
+    "context_evidence": "SP_rco_10_ForVisitor MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "4a4f6ba2c664f0b0d9b0688724163a03206a738105fa5c14a101d09f1dc0ccb7",
+    "dst_sha256": "c5255fa16feba2067ef081fac243949f54daf110059be85f981871d30f6ee1eb",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_01",
+        "src_sha256": "401e2e35411833e1bd950e42d26157f0f263b43cdb43e232ef9d762aebf81b2b",
+        "dst_sha256": "42218676f086d4909c7249f82577609cc4e4729faf1e3a7af7dacc1e0a2dbe8e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_03",
+        "src_sha256": "70004803c88b2c84aca4994c72e01f254bfd27517c7690b75ea7e620f951a06d",
+        "dst_sha256": "dc29102710ec952eec5561471b1fc71586d7fdc3ce212b9cc4b70826303a41de"
+      }
+    ]
+  },
+  "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json:001_03": {
+    "reviewer": "antigravity",
+    "speaker": "Tom Nook (rco)",
+    "listener": "Visitor",
+    "situation": "Greeting visitor from another island",
+    "context_evidence": "SP_rco_10_ForVisitor MSBT dialogue flow",
+    "notes": "",
+    "src_sha256": "70004803c88b2c84aca4994c72e01f254bfd27517c7690b75ea7e620f951a06d",
+    "dst_sha256": "dc29102710ec952eec5561471b1fc71586d7fdc3ce212b9cc4b70826303a41de",
+    "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+    "status": "context_reviewed",
+    "context_dependencies": [
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001",
+        "src_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078",
+        "dst_sha256": "f14d0e5f7e70e20a8613ac84c3f127c1a2bc14b12738a210fab81474618d7078"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_01",
+        "src_sha256": "401e2e35411833e1bd950e42d26157f0f263b43cdb43e232ef9d762aebf81b2b",
+        "dst_sha256": "42218676f086d4909c7249f82577609cc4e4729faf1e3a7af7dacc1e0a2dbe8e"
+      },
+      {
+        "file": "TalkSNpc_USen/rco/SP_rco_10_ForVisitor.msbt.json",
+        "label": "001_02",
+        "src_sha256": "4a4f6ba2c664f0b0d9b0688724163a03206a738105fa5c14a101d09f1dc0ccb7",
+        "dst_sha256": "c5255fa16feba2067ef081fac243949f54daf110059be85f981871d30f6ee1eb"
+      }
+    ]
   }
 }
