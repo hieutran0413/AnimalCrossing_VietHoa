@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-01T23:41:18.380618+00:00",
+  "last_updated": "2026-11-02T07:11:45+07:00",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 6061,
-    "unreviewed_strings": 114437
+    "reviewed_strings": 6199,
+    "unreviewed_strings": 114299
   },
-  "current_stage": "TalkSNpc_USen sza (Isabelle) 100% COMPLETED (12/12 files, 607 reviewed, 6 empty pending)",
+  "current_stage": "TalkSNpc_USen rct (Tommy) 100% COMPLETED (5/5 files, 138 reviewed, 1 empty pending). Next: rcm (Timmy).",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -87,8 +87,20 @@
         "019_01"
       ],
       "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/rct/SP_rct_Amiibo.msbt.json",
+      "labels": [
+        "301"
+      ],
+      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
+    },
+    {
+      "file": "TalkSNpc_USen/rct/SP_rct_Amiibo.msbt.json",
+      "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
     }
   ],
-  "plan_file": "docs/workbench/inventory_plan.json",
-  "checkpoint_command": "python3 -B tools/translation_batches.py plan --scope TalkSNpc_USen/rco/SP_rco_03_PcHouseTent.msbt.json"
+  "plan_file": "/tmp/plan_rcm.json",
+  "checkpoint_command": "python3 tools/translation_batches.py plan --scope TalkSNpc_USen/rcm/ --out /tmp/plan_rcm.json"
 }
