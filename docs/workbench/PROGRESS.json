@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T07:11:45+07:00",
+  "last_updated": "2026-11-02T07:31:00+07:00",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 6199,
-    "unreviewed_strings": 114299
+    "reviewed_strings": 6822,
+    "unreviewed_strings": 113676
   },
-  "current_stage": "TalkSNpc_USen rct (Tommy) 100% COMPLETED (5/5 files, 138 reviewed, 1 empty pending). Next: rcm (Timmy).",
+  "current_stage": "TalkSNpc_USen rcm (Timmy) 100% COMPLETED (12/12 files, 623 reviewed, 2 empty pending). Next: owl (Blathers).",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -98,6 +98,16 @@
     {
       "file": "TalkSNpc_USen/rct/SP_rct_Amiibo.msbt.json",
       "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/rcm/SP_rcm_Amiibo.msbt.json",
+      "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/rcm/SP_rcm_00_common.msbt.json",
+      "label": "4204",
       "reason": "Empty source string in vanilla MSBT"
     }
   ],

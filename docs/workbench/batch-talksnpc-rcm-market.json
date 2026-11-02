@@ -1,0 +1,1041 @@
+{
+  "schema": 1,
+  "file": "TalkSNpc_USen/rcm/SP_rcm_20_Market.msbt.json",
+  "source_archive_metadata": "TalkSNpc_USen",
+  "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+  "contract": "# Hợp đồng phong cách dịch và quy chuẩn ngôn ngữ\n## Animal Crossing: New Horizons — Bản Việt hóa\n\n> **Phiên bản:** 1.1 — sửa sau audit ngày 2026-10-26; giữ ma trận xưng hô đã chốt\n> **Áp dụng cho:** Toàn bộ dữ liệu bản dịch trong repo. Lần đếm ngày 2026-10-26: 11 archive, 3.086 JSON, 120.498 chuỗi; đếm lại khi dữ liệu thay đổi. Đây là phạm vi, chưa phải số chuỗi đã duyệt.\n> **Nguyên tắc tối cao:** Khóa cứng toàn bộ xưng hô theo nhân vật, cấm tuyệt đối script regex tìm-thay thế mù quáng, bảo toàn 100% thẻ điều khiển nhị phân `{TAG:...}`, tuyệt đối không dịch máy từ lóng/thành ngữ.\n\n### Cách áp dụng\n\n- Quy định trong hợp đồng là chuẩn biên tập; trạng thái nghiệm thu nằm ở [IMPLEMENTATION_STATUS.md](../engineering/IMPLEMENTATION_STATUS.md). Tên gọi “đã chốt” không xác nhận bản dịch hiện tại đã đạt chuẩn.\n- Tuân thủ yêu cầu trực tiếp của người dùng và `AGENTS.md`. Nếu mã NPC, ví dụ hoặc bảng thuật ngữ mâu thuẫn với nguồn, ghi rõ chỗ cần xác minh; không suy đoán rồi sửa hàng loạt. Thay đổi quyết định xưng hô đã chốt cần được người dùng chấp thuận.\n- Giọng viết của Hiếu hỗ trợ cách diễn đạt tiếng Việt rõ và tự nhiên. Mỗi nhân vật vẫn giữ giọng riêng theo nguồn và ma trận; không đồng nhất cả game thành giọng của người biên tập.\n- Ví dụ trong tài liệu là minh họa do biên tập, không mặc định là câu Nintendo đã viết hoặc câu thay thế dùng ở mọi nơi.\n\n---\n\n## 1. Điều Khoản Tối Cao: Phòng Chống Hồi Quy (Anti-Regression Contract)\n\n1. **Cấm tìm–thay thế mù quáng; cho phép quét và kiểm tra chỉ đọc**:\n   - Nghiêm cấm chạy bất kỳ script tự động nào thay đổi đại từ nhân xưng trên diện rộng (như bài học từ `tools/clean_timmy_tommy_master.py` đã làm hỏng xưng hô của Timmy & Tommy trước đây).\n   - Mọi điều chỉnh xưng hô phải được định danh chính xác theo nhân vật (mã thư mục NPC hoặc nhóm tính cách dân làng), kiểm tra ngữ cảnh câu nói, người đối thoại và xác minh tính toàn vẹn của thẻ tag.\n   - Regex được dùng để tìm ứng viên và đối chiếu tag. Áp dụng bản dịch phải theo danh sách `file + label` đã được duyệt riêng từng câu; không tự thay đại từ theo từ khóa.\n2. **Bảo toàn 100% thẻ tag điều khiển game (`{TAG:...}`)**:\n   - Tất cả các thẻ hiển thị tên người chơi `{TAG:0e006e0001000000}`, tên dân làng `{TAG:0e006e0005000000}`, tên vật phẩm `{TAG:0e007d...}`, hiệu ứng âm thanh `{TAG:0e0096...}`, biểu cảm `{TAG:0e0028...}`, ngắt câu `{TAG:0e000a...}` phải khớp 100% cả về số lượng, mã hex và thứ tự logic với chuỗi nguồn tiếng Anh (`src`).\n   - Đối chiếu tag với nhị phân vanilla đúng phiên bản/vùng game đích khi build. `src` trong `translated/` có thể trống; nguồn hiệu đính lấy từ `raw/`, ghi lại metadata vùng và kiểm chứng khi khác vùng. Các mã hex kể trên là ví dụ, không phải bảng giải mã đầy đủ.\n   - Giữ chính xác số lượng, hex và thứ tự tag. Không tự dời tag sang đoạn nội dung khác, gộp hoặc xóa tag để làm câu trôi chảy. Khớp danh sách tag chưa chứng minh phạm vi màu, tên động và nhịp hiển thị đúng; phải đọc và kiểm tra trong ngữ cảnh.\n3. **Không dịch máy nguyên nghĩa (Zero Machine Translation Calques)**:\n   - Không dịch từng chữ (word-by-word) các thành ngữ, cụm từ cố định hoặc tiếng lóng tiếng Anh. Chuyển đúng nghĩa, sắc thái và chức năng của câu sang tiếng Việt tự nhiên. Giữ mức chắc chắn, phủ định, điều kiện, chủ thể, số lượng và ý đùa của nguồn. Không thêm cảm xúc, kiến thức, câu cửa miệng hoặc chi tiết văn hóa khi nguồn không có căn cứ.\n\n---\n\n## 2. Ma Trận Đại Từ Xưng Hô & Tính Cách Nhân Vật Độc Bản (Persona Matrix)\n\n### Quy tắc đọc ma trận\n\nMa trận dưới đây quy định cách nhân vật nói **với người chơi**, trừ khi ghi khác. Câu trích lời người khác, NPC nói với NPC, thư, lời dẫn, đáp án lựa chọn và độc thoại phải xác định chủ thể riêng. Không lấy một đại từ xuất hiện trong câu làm bằng chứng rằng nhân vật đang tự xưng như vậy. Giữ quan hệ xưng hô ổn định trong cùng mạch thoại; chọn trong các biến thể được chốt theo tình huống, không đổi tùy hứng từng câu.\n\nTên thư mục là đầu mối, không phải bằng chứng duy nhất. Nguồn cục bộ xác nhận Orville trong `dod/SP_dod_Amiibo`, Wilbur trong `doc/SP_doc_Amiibo`; một file vẫn có thể chứa nhiều vai. Với mã còn mơ hồ hoặc bảng gộp nhiều nhân vật, cần xác minh từ câu nguồn và scene trước khi áp dụng. Không coi bảng này là mapping đã kiểm chứng đầy đủ mọi NPC trong game.\n\n### 2.1. Nhóm Nhân Vật Biểu Tượng Của Đảo (Core Staff)\n\n| Mã Thư Mục | Tên Nhân Vật | Vai Trò & Tính Cách | Tự Xưng | Gọi Người Chơi | Đặc Trưng Thoại & Câu Cửa Miệng |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`rcm`** | **Timmy** (Mamezarou) | Nhân viên học việc Nook Inc. Lễ phép, tận tụy, nhanh nhẹn, tôn trọng khách hàng. | `em` / `tụi em` / `chúng em` | `mình` / `quý khách` | *\"Tụi em rất vui mừng được đón tiếp mình ở đây!\"*, *\"Nào, chúng mình bắt đầu luôn nhé?\"*. **CẤM xưng cháu với người chơi.** |\n| **`rct`** | **Tommy** (Tsubokichi) | Nhân viên học việc (Em song sinh). Rụt rè hơn, có các lượt thoại nhắc lại lời Timmy. | `em` / `tụi em` | `mình` / `quý khách` | Giữ tiếng vang khi nguồn có lượt thoại tương ứng; không tự thêm vào mọi câu. Cách diễn đạt: `...ạ!` hoặc `...đây ạ!` (ví dụ: *\"Còn em là Tommy đây ạ!\"*, *\"... đón tiếp mình ở đây ạ!\"*). |\n| **`rco`** | **Tom Nook** (Tanukichi) | Chủ tịch tập đoàn Nook Inc. Doanh nhân niềm nở, thực tế, luôn tìm kiếm cơ hội làm ăn nhưng rất chu đáo. | `tôi` / `chúng tôi` | `cậu` | Câu cửa miệng kinh điển: *\"Vâng, vâng!\"* (*\"Yes, yes!\"*). Giọng điệu thân tình của một người bảo trợ đáng tin cậy. |\n| **`sza`** | **Isabelle** (Shizue) | Thư ký Dịch vụ Dân cư. Chăm chỉ, ngọt ngào, lạc quan, yêu đời, thích tin tức buổi sáng. | `mình` / `em` | `mọi người` / `bạn` / `{Tên}` | Lời chào thông báo buổi sáng ấm áp, hay kể chuyện đời thường ngắn (tìm thấy tất, xem TV đêm). |\n| **`dod` (Orville)** | **Orville** | Tiếp tân mặt đất sân bay Dodo Airlines. Niềm nở, tận tụy, tác phong hàng không chuyên nghiệp. | `em` / `Dodo Airlines` | `mình` / `quý khách` | *\"Dodo Airlines xin nghe ạ!\"*, *\"Cảm ơn mình đã bay cùng Dodo Airlines!\"*. |\n| **`doc` (đã thấy trong dữ liệu); `dod` nếu có bằng chứng người nói là Wilbur** | **Wilbur** | Cơ trưởng máy bay thủy phi cơ Dodo Airlines. Quân nhân kỷ luật, ngắn gọn, phong cách điện đài phi công. | `tôi` | `cậu` / `đồng chí` / `{Tên}` | Mật danh điện đài: *\"Roger!\"*, *\"Oscar Foxtrot!\"*, *\"Điểm đáp an toàn!\"*. |\n\n---\n\n### 2.2. Nhóm NPC Du Mục & Chuyên Gia Đặc Biệt (Visiting & Service NPCs)\n\n| Mã | Tên Nhân Vật | Tính Cách & Ngữ Cảnh Xuất Hiện | Tự Xưng | Gọi Người Chơi | Phong Cách Thoại Chuẩn |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`tkk` / `tkkB`** | **K.K. Slider** (Totakeke) | Nhạc sĩ cún lang thang. Lãng tử, phong trần, triết lý âm nhạc tự do, tiếng lóng thập niên 70. | `tôi` | `người anh em` / `bạn hiền` / `cậu` | *\"Cứ tin lời một kẻ lãng du từng trải như tôi đi...\"*, *\"Âm nhạc sinh ra là để tự do, người anh em à.\"* **CẤM dùng \"anh cậu\".** |\n| **`owl`** | **Blathers** (Futa) | Viện trưởng Viện bảo tàng. Học thức uyên bác, trang trọng, lịch thiệp, cực kỳ sợ côn trùng. | `tôi` | `bạn` / `{Tên}` | *\"Ôi trời đất ơi, côn trùng gớm ghiếc!\"*, giải thích hóa thạch và sinh vật say mê, giàu kiến thức khoa học. |\n| **`ows`** | **Celeste** (Fuuko) | Em gái Blathers, nhà thiên văn ngắm sao. Mộng mơ, lãng mạn, thông thái về các chòm sao. | `tớ` / `mình` | `cậu` / `bạn` | Giọng điệu dịu dàng, say sưa kể thần thoại các cung hoàng đạo khi người chơi đưa mảnh sao. |\n| **`pge`** | **Brewster** (Master) | Chủ quán cà phê The Roost. Trầm lặng, kiệm lời, tinh tế, đam mê cà phê nguyên bản. | `tôi` | `cậu` / `bạn` | *\"Cà phê nóng... cứ từ từ thưởng thức.\"*, ít lời nhưng mỗi câu nói đều đậm chất nghệ nhân. |\n| **`fox`** | **Redd** (Tsunekichi) | Cáo buôn tranh nghệ thuật & đồ giả. Lươn lẹo, dẻo mỏ, tỏ vẻ thân quen như người nhà để bán hàng. | `tôi` / `ông anh họ này` | `chú em` | *\"Thuyền Kho Báu Jolly Redd\"*, *\"Mức Giá Ưu Đãi Cho Anh Em Họ!\"*, gọi thân mật là `chú em`. |\n| **`gul`** | **Gulliver / Gullivarrr** | Hải âu thủy thủ trôi dạt bờ biển. Hậu đậu, mê sảng khi thức dậy, hài hước, mê biển cả. | `tớ` / `ta` | `cậu` / `bạn` / `nhóc` | Lời lẩm bẩm khi tỉnh dậy: *\"Ối chà chà, trời đất ơi!\"*, nhờ tìm linh kiện máy phát tín hiệu. |\n| **`slo`** | **Leif** (Rajindo) | Chú lười bán hoa cây cảnh. Chậm rãi, hiền lành, yêu thiên nhiên, lan tỏa năng lượng tích cực. | `tớ` | `cậu` / `bạn hiền` | *\"Cứ thong thả làm những gì khiến tâm hồn cậu nở hoa nhé!\"* **CẤM dùng \"anh cậu\".** |\n| **`skk`** | **Kicks** (Shubert) | Chú chồn bán giày dép ba lô. Bụi bặm, chân thành, tự tin vào tay nghề thủ công, xưng hô hào sảng. | `tớ` | `cậu` / `bạn hiền` | Lời chào phong cách Anh quốc: *\"'Allo!\"*, tự hào về những đôi giày thủ công đặt riêng. |\n| **`chm`** | **Flick** (Rex) | Tắc kè nghệ sĩ say mê côn trùng. Nhiệt huyết bốc lửa, coi côn trùng là kiệt tác nghệ thuật của vũ trụ. | `tôi` / `tớ` | `cậu` | Ngôn từ hoa mỹ, bay bổng, tôn sùng vẻ đẹp của loài bọ: *\"Linh hồn thuần khiết của thiên nhiên!\"*. |\n| **`bev`** | **C.J.** (Justin) | Hải ly streamer giải đấu câu cá. Tràn đầy năng lượng, bắt trend mạng xã hội, phong cách livestream. | `tớ` | `cậu` / `người anh em` | *\"Người anh em chiến hữu!\"*, *\"Check-in kênh câu cá nào!\"*, chụp ảnh khoe fan. |\n| **`bey`** | **Daisy Mae** (Urimai) | Cô bé heo con bán củ cải Turnip ngày Chủ nhật. Ngây thơ, chăm chỉ nối nghiệp bà nội. | `cháu` / `em` | `mình` / `bác` / `cậu` | Giọng nói trẻ con dễ thương, chảy nước mũi nhưng luôn tự hào về những củ cải tươi rói. |\n| **`hgs` / `hgh` / `hgc`** | **Chị em Nhím Able Sisters** | Mabel (Bán hàng niềm nở), Sable (Thợ may trầm lắng), Label (Nhà thiết kế thời trang sang trọng). | `em` (Mabel), `tôi` (Sable/Label) | `mình` / `bạn` | Mabel niềm nở đón khách; Sable từ tốn ấm áp khi thân quen; Label thanh lịch, tinh tế. |\n| **`ttl`** | **Tortimer** (Kotobuki) | Cụ rùa cựu thị trưởng hưu trí. Già dặn, phúc hậu, hoài niệm, thích kể chuyện xưa. | `ông` / `lão này` | `cháu` / `nhóc` | *\"Xin thương xót tấm thân già này!\"*, xưng ông - cháu hiền từ. |\n| **`kpp` / gia đình** | **Kapp'n** & Nhà rùa | Kapp'n (Lái thuyền hát rong), Grams (Bà ngoại), Leilani (Vợ), Leila (Con gái nhỏ). | `chú` (Kapp'n), `bà` (Grams), `cháu` (Leila) | `cháu` / `nhóc` | Kapp'n hát những bài ca đi biển trữ tình, dạy triết lý sống bằng chất giọng mộc mạc. |\n| **`man` / `wrl` — xác minh người nói từng file trước khi áp dụng** | **Wardell** (Nikuson) | Lợn biển khổng lồ Paradise Planning. Ít nói, giọng trầm ấm, tình cảm. Không suy danh tính chỉ từ một mã âm thanh. | `tôi` | `bạn hiền` / `cậu` | Lời nói chậm rãi, mộc mạc: *\"Cảm ơn cậu nhé, bạn hiền.\"*, *\"Về nhà thôi nào, bạn hiền.\"*. |\n| **`lom` / `mnc`** | **Lottie & Niko** | Đội ngũ thiết kế Paradise Planning DLC. Lottie tận tâm chuyên nghiệp, Niko nhí nhảnh nhiệt tình. | `mình` / `chị` (Lottie); `em` / `tớ` (Niko) | `mình` / `cậu` | Phối hợp ăn ý trong công việc thiết kế biệt thự nghỉ dưỡng. |\n| **`gst`** | **Wisp** (Yūtarō) | Hồn ma nhát gan. Nhút nhát, sợ hãi khi người chơi chạm vào làm văng 5 mảnh linh hồn. | `tớ` | `cậu` | *\"Á á á! Ma kìa! Ơ khoan... tớ mới là ma mà?!\"*, giọng điệu ngượng ngùng, biết ơn khi được giúp đỡ. |\n| **`boc`** | **Rover** (Mishike) | Chú mèo lữ hành mê phiêu lưu. Yêu tự do, thích làm quen bạn mới trên những chuyến tàu. | `tớ` | `cậu` | Phong cách phóng khoáng, cởi mở, thích chia sẻ những kỷ niệm du ngoạn. |\n\n---\n\n### 2.3. Toàn Bộ 417 Dân Làng Theo 8 Nhóm Tính Cách (`TalkNNpc_USen`)\n\n| Thư Mục | Nhóm Tính Cách | Đặc Trưng Tính Cách & Chủ Đề Trò Chuyện | Tự Xưng | Gọi Người Chơi | Chuẩn Thoại & Giọng Điệu |\n| :---: | :--- | :--- | :---: | :---: | :--- |\n| **`B1_Bo`** | **Lazy** (Háu ăn / Ngây thơ) | Mê ăn vặt, thích ngủ nướng, nói chuyện với mấy chú bọ sàn nhà, trí tưởng tượng trẻ thơ ngộ nghĩnh. | `tớ` | `cậu` | Giọng điệu trẻ con ngây thơ: *\"A ha ha, bánh ngon quá xá!\"*, *\"Mấy chú bọ dưới sàn mách tớ là...\"*. |\n| **`B2_Ha`** | **Jock** (Thể thao / Năng động) | Cuồng tập gym, thích chạy bộ, khoe cơ bụng 6 múi, cơ bắp tay, cạnh tranh thể thao lành mạnh. | `tớ` | `cậu` | Hào sảng, tràn đầy năng lượng: *\"Cơ bắp hôm nay căng đét rồi!\"*, *\"Chạy 100 vòng quanh đảo nào!\"*. |\n| **`B3_Ko`** | **Cranky** (Bác già càu nhàu) | Giọng trầm già dặn, hay hoài niệm quá khứ, càu nhàu vì đau lưng mỏi gối nhưng cực kỳ tốt bụng. | `bác` / `lão già này` | `cháu` / `nhóc` | Giọng điệu từng trải: *\"Khà khà khà!\"*, *\"Cái khớp chân dở chứng của bác lại nhức rồi...\"*, thương quý người chơi như con cháu trong nhà. |\n| **`B4_Zk`** | **Smug** (Lãng tử / Hào hoa) | Quý tộc phương Tây, ga-lăng, am hiểu thời trang, âm nhạc, nghệ thuật, tự tin vào sức hút bản thân. | `tôi` | `cậu` | Lịch thiệp, phong nhã: *\"Chào cậu, người bạn tao nhã.\"*, thỉnh thoảng chêm từ tiếng Pháp/Ý tao nhã. |\n| **`G1_Fu`** | **Normal** (Dịu dàng / Nhã nhặn) | Thích đọc sách, làm bánh, khiêm tốn, dịu dàng, quan tâm chăm sóc mọi người xung quanh. | `mình` | `bạn` / `cậu` | Nhẹ nhàng, ân cần: *\"Chúc bạn một ngày thật an lành nhé!\"*, hỏi han sức khỏe chu đáo. |\n| **`G2_Ge`** | **Peppy** (Nhí nhảnh / Thần tượng) | Ước mơ thành siêu sao Pop Idol, nhiều năng lượng, thích thời trang sành điệu, nói nhanh, nhiều cảm thán. | `tớ` | `cậu` | Tươi tắn, nhí nhảnh: *\"Oa, tuyệt quá!\"*, *\"Sau này tớ làm ca sĩ nổi tiếng thì...\"*. |\n| **`G3_Ot`** | **Snooty** (Quý cô kiêu kỳ) | Sang chảnh, quan tâm đến làm đẹp, chăm sóc da, thời trang cao cấp, thỉnh thoảng mỉa mai nhẹ nhàng nhưng quý mến thật lòng. | `tôi` | `bạn` / `cậu` | Sang trọng, đài các: *\"Ồ bạn yêu à...\"*, nhận xét thời trang tinh tế, không xuề xòa. |\n| **`G4_An`** | **Sisterly** (Chị đại nghĩa hiệp) | Thẳng thắn, nghĩa khí, luôn đứng ra bảo vệ người chơi, thức khuya, thích hoa thơm và tự tay làm quà. | `chị` | `em` / `nhóc` / `cậu` | Cá tính mạnh mẽ, hào hiệp: *\"Chào nhóc!\"*, *\"Có đứa nào bắt nạt nhóc thì cứ bảo chị!\"*. **CẤM DÙNG \"nhóc cậu\".** |\n\n---\n\n### 2.4. Độc Thoại Người Chơi & Tương Tác Hệ Thống (`Player Monologue`)\n\n- Khi nguồn thực sự là người chơi tự nhủ, dùng **`mình`** nếu cần đại từ; có thể lược chủ ngữ cho tự nhiên. Không xưng “tôi” trong loại độc thoại này.\n- `SYS_Get_*` là đầu mối thường gặp, nhưng `TalkFtr`, `TalkObj` và `TalkSys` không mặc định chỉ có người chơi nói. Phải phân biệt thoại NPC, thiết bị, thông báo hệ thống và đáp án người chơi theo từng nhãn.\n- Thông báo hệ thống dùng lời ngắn, rõ, đúng hành động; không tự thêm “mình” hoặc cảm xúc. Lựa chọn trả lời phải khớp người được hỏi, câu trước và kết quả/nhánh sau.\n\n---\n\n## 3. Bộ Từ Điển Thuật Ngữ Chuẩn Hóa (Standardized Game Glossary)\n\n| Thuật Ngữ Gốc (English) | Bản Dịch Tiếng Việt Chuẩn | Giải Thích & Quy Định Dịch Thuật |\n| :--- | :--- | :--- |\n| **Bells** | **Bells** | Tiền tệ trong game. Viết hoa chữ cái đầu, giữ nguyên danh từ riêng, không dịch thành \"chuông\". |\n| **Nook Miles** | **Nook Miles** | Điểm tích lũy của Nook Inc. Giữ nguyên thuật ngữ thương hiệu. |\n| **NookPhone** | **NookPhone** | Điện thoại thông minh do Nook Inc. cấp. Giữ nguyên viết liền hoa chữ P. |\n| **Nook Inc.** | **Nook Inc.** | Tên tập đoàn của Tom Nook. |\n| **Nook's Cranny** | **Nook's Cranny** | Tên cửa hàng tạp hóa của Timmy & Tommy. |\n| **Deserted Island Getaway Package** | **Gói Nghỉ Dưỡng Đảo Hoang** | Dịch vụ du lịch định cư trọng tâm của game. |\n| **DIY Recipe / DIY Workbench** | **Công thức DIY / Bàn chế tạo DIY** | Thuật ngữ chế tác đồ thủ công Do-It-Yourself. |\n| **Turnip / Stalk Market** | **Củ cải Turnip / Thị trường củ cải** | Mặt hàng mua bán củ cải; giữ lối chơi chữ thị trường khi có trong nguồn. |\n| **Custom Designs** | **Thiết kế riêng / Thiết kế tự tạo** | Ứng dụng vẽ hoa văn trang trí pixel. |\n| **Gyroid** | **Tượng Gyroid** | Đồ vật cổ gốm sứ phát ra âm thanh và nhảy múa. Không dịch thành \"con quay\". |\n| **Island Evaluation** | **Đánh giá đảo** | Hệ thống xếp hạng sao (1 - 5 sao) của Isabelle. |\n| **Resident Services** | **Dịch vụ Dân cư** | Tòa nhà hành chính trung tâm của Tom Nook và Isabelle. |\n| **Dodo Airlines (DAL)** | **Hãng hàng không Dodo Airlines** | Sân bay kết nối multiplayer và du ngoạn đảo hoang. |\n| **The Roost** | **Quán cà phê The Roost** | Quán cà phê ấm cúng của bác Brewster tại tầng 2 Viện bảo tàng. |\n| **Able Sisters** | **Tiệm may Able Sisters** | Cửa hàng quần áo thời trang của ba chị em nhím. |\n| **Toy Day** | **Ngày Hội Đồ Chơi (Toy Day)** | Sự kiện Giáng sinh 24/12 hàng năm cùng tuần lộc Jingle. |\n| **Turkey Day** | **Lễ Tạ Ơn (Turkey Day)** | Sự kiện ẩm thực mùa thu cùng đầu bếp Franklin (cấm dịch thành \"ngày Thổ Nhĩ Kỳ\"). |\n| **Fossil (Skull / Torso / Tail)** | **Hộp sọ / Thân / Đuôi hóa thạch** | Các bộ phận hóa thạch khủng long (cấm dịch ankylosaurus thành \"mắt cá chân\"). |\n| **Foul ball** | **Bóng phạm luật** | Thuật ngữ bóng chày; không đồng nhất với đánh hụt bóng. Dịch theo tình huống, không dùng “bóng hôi”. |\n\n---\n\nTên trong bảng là chuẩn dự án; giữ cách viết tên thương hiệu. Phần mô tả là chú giải, không tự chèn vào thoại. Trong câu thường có thể viết hoa theo ngữ pháp tiếng Việt; nhãn UI giữ cách viết thống nhất với màn hình liên quan. Khi một mục có hai cách dịch, ghi quyết định theo loại nội dung trong sổ thuật ngữ trước khi chuẩn hóa. Tên vật phẩm phải đối chiếu nhãn tương ứng trong `String_USen`, tránh sửa tên trong thoại làm lệch tên menu.\n\n## 4. Xử Lý Thành Ngữ & Tiếng Lóng Phương Tây (Idioms & Cultural Nuances)\n\nCác phương án dưới đây chỉ dùng khi nguồn mang đúng nghĩa nêu ra. Điều chỉnh đại từ theo người nói/người nghe. Cụm tiếng Việt có nghĩa đen hợp lệ không bị cấm toàn game. Giữ chơi chữ nếu tái hiện được tự nhiên; nếu phải đánh đổi, ưu tiên đúng ý và giọng, ghi lý do trong lần duyệt.\n\n| Cụm Từ Tiếng Anh Gốc | Dịch sai khi dùng theo nghĩa thành ngữ | Phương án tham khảo theo ngữ cảnh |\n| :--- | :--- | :--- |\n| *Lay it on me!* | Đặt nó lên tôi đi! | **Nói tôi nghe xem nào! / Kể nghe thử xem nào!** |\n| *Why mess with success?* | Tại sao lại lộn xộn với sự thành công? | **Đã ưng ý rồi thì sao phải thay đổi làm gì chứ!** |\n| *Take it from a cat who's been on the road* | Hãy lấy nó từ một con mèo đã lên đường | **Cứ tin lời một kẻ lãng du từng trải như tôi đi...** |\n| *Fall is spring's dark cousin* | Mùa thu là người anh em họ tăm tối của mùa xuân | **Mùa thu chính là bản sao u tối của mùa xuân...** |\n| *Shower you with attention* | Tắm cho bạn với sự chú ý | **Quan tâm đến bạn thật nhiều**, hoặc cách nói khác phù hợp quan hệ; không mặc định là cưng nựng |\n| *I'm telling my grandkids this story* | Tôi sắp kể đây cháu tôi câu chuyện này | **Sau này tôi nhất định sẽ kể cho con cháu nghe lại chuyện này!** |\n| *Cool as a cucumber* | Mát như một quả dưa chuột | **Bình tĩnh như không / Điềm nhiên**; tránh thêm nghĩa “bất biến” hoặc “ngầu” khi nguồn không có |\n| *Piece of cake* | Một miếng bánh | **Dễ như ăn kẹo / Chuyện nhỏ như con thỏ!** |\n| *Ring a bell* (idiom) | Rung một cái chuông | **Nghe quen quen / Nhớ mang máng** |\n| *Ring a bell* (nghĩa đen) | Áp câu về trí nhớ vào thao tác với chuông | **Rung chuông / Bấm chuông**, tùy vật thể và cả câu nguồn; không tự viết thêm câu đố |\n| *Take it off your hands* | Lấy nó ra khỏi tay bạn | **Thu nhận lại món này giúp bạn / Mua lại giúp bạn** |\n| *Slip into* (bath / clothes) | Trượt vào bồn tắm / giày | **Ngâm mình thư giãn trong bồn / Xỏ chân vào đôi giày** |\n| *Have a great time* | Đang có một thời gian tuyệt vời | **Tận hưởng những giây phút thật vui vẻ / Chơi vui hết nấc** |\n| *Caught my eye* | Đập vào mắt tôi | **Làm tôi chú ý / Lọt vào mắt tôi**; chỉ dùng “hút hồn” khi sắc thái đủ mạnh |\n\n---\n\n## 5. Đọc ngữ cảnh và lưu bằng chứng từng nhãn\n\n1. Đọc câu nguồn, câu trước và sau; mở rộng tới đủ mạch hỏi–đáp, lựa chọn và kết quả. Nhãn kề nhau trong JSON có thể thuộc nhánh khác: ghi rõ phần nào chỉ là lân cận lưu trữ, phần nào đã chứng minh liên kết hội thoại.\n2. Xác định người nói, người nghe, đối tượng được nhắc, tình huống và cách xưng hô. Xử lý câu trích dẫn, phủ định, điều kiện, số ít/số nhiều và biến tên động. Nếu thiếu bằng chứng quan trọng, để trạng thái cần xác minh; không đánh dấu đã duyệt.\n3. Viết lại toàn câu tự nhiên, giữ ý và nhịp nguồn. Đọc câu mới cùng câu trước/sau để kiểm tra nối ý, câu đùa và sự nhất quán tính cách. Không tự thêm tiếng lóng đang thịnh hành, lối nói vùng miền hoặc kính ngữ vào mọi câu.\n4. Lưu `file`, `label`, nguồn, bản dịch trước/sau, người nói/nghe, tình huống, bằng chứng ngữ cảnh, người duyệt và hash hợp đồng. Chỉ số nhãn sửa khác số nhãn đã đọc duyệt: câu không cần sửa vẫn phải có bằng chứng duyệt khi tính độ bao phủ.\n5. Dùng [translation_review.py](../../tools/translation_review.py) và [quy trình thao tác](../operations/TRANSLATION_WORKFLOW.md). Đổi nguồn, bản dịch hoặc hợp đồng làm bằng chứng cũ cần được đối chiếu lại. Scanner chỉ tạo ứng viên, không tự chứng nhận lỗi hoặc chất lượng.\n\n## 6. Kiểm tra và nghiệm thu trước phát hành\n\n```mermaid\nflowchart TD\n    A[Đọc nguồn và ngữ cảnh] --> B[Hiệu đính và duyệt từng nhãn]\n    B --> C[Kiểm tag và QA hai vòng cùng snapshot]\n    C --> D[Build 11 archive Zstd và đọc ngược đối chiếu]\n    D --> E[Vá RSTC và kiểm staging cùng bản build]\n    E --> F[Nạp iPhone và kiểm tình huống thực tế]\n    F --> G[Lưu bằng chứng, trạng thái, commit và push]\n```\n\n- **Hai vòng n+1 và n+2:** dùng cùng dữ liệu và phiên bản checker; lưu hash đầu vào và báo cáo. Mọi tiêu chí bắt buộc phải đạt và Delta = 0. Kết quả ổn định không chứng minh không còn lỗi ngữ nghĩa. Không bỏ qua cảnh báo/lỗi ngoài bảng tổng kết.\n- **Tag và build:** lỗi phải trả mã thoát khác 0; không dùng `assert` làm chốt duy nhất. Đối chiếu tag với nguồn vanilla đích, kiểm JSON/nhãn, đọc ngược MSBT/SARC/Zstd trước khi công bố output. `.sarc.zs` trong quy trình này dùng **Zstd**, không phải Yaz0. Giữ dữ liệu nguồn bất biến.\n- **Phát hành:** build đủ 11 archive, vá RSTC, kiểm dung lượng và manifest/hash của staging. Không dùng archive cũ còn sót sau lần build lỗi. Nạp thành công chỉ chứng minh đã truyền file.\n- **Thiết bị:** kiểm các tình huống đã sửa và nhánh liên quan trên iPhone: tên động, màu, ngắt nhịp, xuống dòng, lựa chọn, nối ý và giọng nhân vật. Lưu phạm vi đã kiểm và chưa kiểm; không suy game khởi chạy được là toàn bộ thoại đúng.\n- **Milestone:** cập nhật [trạng thái](../engineering/IMPLEMENTATION_STATUS.md) và [work item](../work-items/active/translation-quality-audit-2026-10-25.md), commit và push đúng phạm vi. Thay đổi chỉ tài liệu/tool kiểm tra theo phạm vi đó, không cần deploy dữ liệu game chưa đổi.\n- **Điều kiện đóng audit toàn game:** mọi nhãn trong inventory hiện tại có lần duyệt còn hiệu lực; mọi ứng viên/nghi vấn đã có kết luận kèm lý do; không còn lỗi bắt buộc; kiểm kỹ thuật đạt và có bằng chứng nghiệm thu thiết bị theo phạm vi đã công bố. Không tuyên bố “100% dịch đúng” chỉ từ số bản dịch khác nguồn, scanner hết kết quả, điểm QA hoặc hai vòng chạy giống nhau. Nếu còn nhánh chưa xác minh, audit vẫn đang thực hiện.\n\n## 7. Nhật ký thay đổi\n\n**1.1 — 2026-10-26:** giữ lựa chọn xưng hô đã chốt; làm rõ phạm vi người nghe và mã Wilbur `doc` có bằng chứng trong nguồn cục bộ; bỏ suy luận mọi TalkObj/TalkFtr là độc thoại; chuyển ví dụ thành ngữ thành hướng dẫn theo ngữ cảnh; sửa ví dụ làm tăng nghĩa; sửa Yaz0 thành Zstd; bổ sung ngữ cảnh, nguồn/vùng, giới hạn scanner, sổ duyệt và bằng chứng nghiệm thu. Các mapping NPC còn mơ hồ chưa được xác nhận đầy đủ trong lần audit tài liệu này.\n",
+  "instructions": "Translate by meaning and persona. Preserve exact ordered tags. Neighbors are storage adjacency, NOT proven dialogue flow. Identify speaker/listener and cite context evidence before approval. Idiom examples are not fixed replacements. Source metadata may differ from target region: verify against target binary before release.",
+  "entries": [
+    {
+      "label": "201",
+      "src": "{TAG:0e0028002900040000cd0000}I was worried when I heard you were\nall moving to a deserted island, but{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}this is much nicer than I imagined!{TAG:0e0028000200040000cd0000}",
+      "before": "{TAG:0e0028002900040000cd0000}Anh đã rất lo lắng khi nghe tin em\ntất cả đều di chuyển đến đảo hoang, nhưng {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}nó đẹp hơn em tưởng tượng rất nhiều! {TAG:0e0028000200040000cd0000}",
+      "proposal": "{TAG:0e0028002900040000cd0000}Chị từng lo lắng khi nghe tin các em\nđều chuyển tới đảo hoang sinh sống, nhưng{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}nơi này đẹp hơn chị tưởng tượng nhiều đấy!{TAG:0e0028000200040000cd0000}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Mabel (Thợ may Nhím)",
+      "listener": "Timmy & Tommy (và người chơi)",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "202",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Even though we haven't{TAG:0e0028002500080004cd04004e003200}\nbeen here all that long.",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Dù chúng em chưa có {TAG:0e0028002500080004cd04004e003200}đã ở đây bấy lâu nay."
+        },
+        {
+          "label": "202_01",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a little while,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}and it's really starting to come along.\n{TAG:0e0028000d00040002cd0000}It seems we make new discoveries{TAG:0e0028002500080004cd04004e003200}\nalmost every day.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}We moved here because of our jobs,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nbut we're having a lot of fun too!",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi,\n {TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và nó thực sự đang bắt đầu xuất hiện.\n {TAG:0e0028000d00040002cd0000}Có vẻ như chúng em đã có những khám phá mới {TAG:0e0028002500080004cd04004e003200}hầu như mỗi ngày. {TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển đến đây vì công việc, {TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}nhưng tụi em cũng đang có rất nhiều niềm vui!"
+        },
+        {
+          "label": "202_02",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "202",
+      "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Even though we haven't{TAG:0e0028002500080004cd04004e003200}\nbeen here all that long.",
+      "before": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Dù chúng em chưa có {TAG:0e0028002500080004cd04004e003200}đã ở đây bấy lâu nay.",
+      "proposal": "{TAG:0e0028000700040002cd0000}Nơi này TUYỆT LẮM ạ!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...tuyệt lắm ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Dù tụi em cũng chưa{TAG:0e0028002500080004cd04004e003200}\nở đây được bao lâu.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "201",
+          "src": "{TAG:0e0028002900040000cd0000}I was worried when I heard you were\nall moving to a deserted island, but{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}this is much nicer than I imagined!{TAG:0e0028000200040000cd0000}",
+          "dst": "{TAG:0e0028002900040000cd0000}Anh đã rất lo lắng khi nghe tin em\ntất cả đều di chuyển đến đảo hoang, nhưng {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}nó đẹp hơn em tưởng tượng rất nhiều! {TAG:0e0028000200040000cd0000}"
+        },
+        {
+          "label": "202_01",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a little while,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}and it's really starting to come along.\n{TAG:0e0028000d00040002cd0000}It seems we make new discoveries{TAG:0e0028002500080004cd04004e003200}\nalmost every day.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}We moved here because of our jobs,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nbut we're having a lot of fun too!",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi,\n {TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và nó thực sự đang bắt đầu xuất hiện.\n {TAG:0e0028000d00040002cd0000}Có vẻ như chúng em đã có những khám phá mới {TAG:0e0028002500080004cd04004e003200}hầu như mỗi ngày. {TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển đến đây vì công việc, {TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}nhưng tụi em cũng đang có rất nhiều niềm vui!"
+        },
+        {
+          "label": "202_02",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "203",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "202_01",
+      "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a little while,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}and it's really starting to come along.\n{TAG:0e0028000d00040002cd0000}It seems we make new discoveries{TAG:0e0028002500080004cd04004e003200}\nalmost every day.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}We moved here because of our jobs,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nbut we're having a lot of fun too!",
+      "before": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi,\n {TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và nó thực sự đang bắt đầu xuất hiện.\n {TAG:0e0028000d00040002cd0000}Có vẻ như chúng em đã có những khám phá mới {TAG:0e0028002500080004cd04004e003200}hầu như mỗi ngày. {TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển đến đây vì công việc, {TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}nhưng tụi em cũng đang có rất nhiều niềm vui!",
+      "proposal": "{TAG:0e0028000700040002cd0000}Nơi này TUYỆT LẮM ạ!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...tuyệt lắm ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Tụi em đã ở đây được một thời gian rồi,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và mọi thứ đang dần đi vào nề nếp ạ.\n{TAG:0e0028000d00040002cd0000}Dường như tụi em có thêm khám phá mới{TAG:0e0028002500080004cd04004e003200}\ngần như mỗi ngày luôn.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển tới đây vì công việc,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nnhưng cũng đang thấy rất vui ạ!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "201",
+          "src": "{TAG:0e0028002900040000cd0000}I was worried when I heard you were\nall moving to a deserted island, but{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}this is much nicer than I imagined!{TAG:0e0028000200040000cd0000}",
+          "dst": "{TAG:0e0028002900040000cd0000}Anh đã rất lo lắng khi nghe tin em\ntất cả đều di chuyển đến đảo hoang, nhưng {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}nó đẹp hơn em tưởng tượng rất nhiều! {TAG:0e0028000200040000cd0000}"
+        },
+        {
+          "label": "202",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Even though we haven't{TAG:0e0028002500080004cd04004e003200}\nbeen here all that long.",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Dù chúng em chưa có {TAG:0e0028002500080004cd04004e003200}đã ở đây bấy lâu nay."
+        },
+        {
+          "label": "202_02",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "203",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "203_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "202_02",
+      "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "before": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "proposal": "{TAG:0e0028000700040002cd0000}Nơi này TUYỆT LẮM ạ!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...tuyệt lắm ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Tụi em đã ở đây được một dạo,{TAG:0e0028002500040003cd0000}\nvà có rất nhiều chuyện đã diễn ra.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em rất thích ngắm nhìn hòn đảo đổi thay\ntừng ngày một.{TAG:0e0028000700040002cd0000} Mỗi ngày ở đây đều là\nmột chuyến phiêu lưu!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...chuyến phiêu lưu ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "201",
+          "src": "{TAG:0e0028002900040000cd0000}I was worried when I heard you were\nall moving to a deserted island, but{TAG:0e000a0002000000}\n{TAG:0e0028000000040000cd0000}this is much nicer than I imagined!{TAG:0e0028000200040000cd0000}",
+          "dst": "{TAG:0e0028002900040000cd0000}Anh đã rất lo lắng khi nghe tin em\ntất cả đều di chuyển đến đảo hoang, nhưng {TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}nó đẹp hơn em tưởng tượng rất nhiều! {TAG:0e0028000200040000cd0000}"
+        },
+        {
+          "label": "202",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Even though we haven't{TAG:0e0028002500080004cd04004e003200}\nbeen here all that long.",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Dù chúng em chưa có {TAG:0e0028002500080004cd04004e003200}đã ở đây bấy lâu nay."
+        },
+        {
+          "label": "202_01",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a little while,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}and it's really starting to come along.\n{TAG:0e0028000d00040002cd0000}It seems we make new discoveries{TAG:0e0028002500080004cd04004e003200}\nalmost every day.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}We moved here because of our jobs,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nbut we're having a lot of fun too!",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi,\n {TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và nó thực sự đang bắt đầu xuất hiện.\n {TAG:0e0028000d00040002cd0000}Có vẻ như chúng em đã có những khám phá mới {TAG:0e0028002500080004cd04004e003200}hầu như mỗi ngày. {TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển đến đây vì công việc, {TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}nhưng tụi em cũng đang có rất nhiều niềm vui!"
+        },
+        {
+          "label": "203",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "203_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "204",
+          "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+          "dst": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "203",
+      "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "before": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "proposal": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong một thời gian ngắn, bác {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển tới, và tụi em cũng đã mở\nđược cửa hàng này.\n{TAG:0e0028000700040002cd0000}Được trải nghiệm những điều mới mỗi ngày\nthật sự rất vui ạ!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...rất vui ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "202",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}Even though we haven't{TAG:0e0028002500080004cd04004e003200}\nbeen here all that long.",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Dù chúng em chưa có {TAG:0e0028002500080004cd04004e003200}đã ở đây bấy lâu nay."
+        },
+        {
+          "label": "202_01",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a little while,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}and it's really starting to come along.\n{TAG:0e0028000d00040002cd0000}It seems we make new discoveries{TAG:0e0028002500080004cd04004e003200}\nalmost every day.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}We moved here because of our jobs,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nbut we're having a lot of fun too!",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi,\n {TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và nó thực sự đang bắt đầu xuất hiện.\n {TAG:0e0028000d00040002cd0000}Có vẻ như chúng em đã có những khám phá mới {TAG:0e0028002500080004cd04004e003200}hầu như mỗi ngày. {TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển đến đây vì công việc, {TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}nhưng tụi em cũng đang có rất nhiều niềm vui!"
+        },
+        {
+          "label": "202_02",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "203_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "204",
+          "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+          "dst": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?"
+        },
+        {
+          "label": "205",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "203_01",
+      "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "before": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "proposal": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Khi tụi em mới tới đây, mọi người chỉ có một\nbuổi lửa trại ấm cúng, vậy mà giờ\ntụi em đã có cửa hàng của riêng mình rồi.\n{TAG:0e0028000700040000cd0000}Được trải nghiệm những điều mới mỗi ngày\nthật sự rất vui ạ!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...rất vui ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "202_01",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a little while,\n{TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}and it's really starting to come along.\n{TAG:0e0028000d00040002cd0000}It seems we make new discoveries{TAG:0e0028002500080004cd04004e003200}\nalmost every day.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}We moved here because of our jobs,{TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}\nbut we're having a lot of fun too!",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi,\n {TAG:0e0028002500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}và nó thực sự đang bắt đầu xuất hiện.\n {TAG:0e0028000d00040002cd0000}Có vẻ như chúng em đã có những khám phá mới {TAG:0e0028002500080004cd04004e003200}hầu như mỗi ngày. {TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}Tụi em chuyển đến đây vì công việc, {TAG:0e000a0001000000}{TAG:0e0028000700040002cd0000}nhưng tụi em cũng đang có rất nhiều niềm vui!"
+        },
+        {
+          "label": "202_02",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "203",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "204",
+          "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+          "dst": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?"
+        },
+        {
+          "label": "205",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "206",
+          "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+          "dst": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "204",
+      "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+      "before": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?",
+      "proposal": "{TAG:0e0028000700040000cd0000}Nghe các em nói vậy chị mừng lắm!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thực ra{TAG:0e006e0000000000}{TAG:0e000a0002000000}hôm nay chị ghé qua đây để thăm\nchừng các em {TAG:0e0028000200040000cd0000}xem các em có cần chị giúp đỡ\nviệc gì không đấy.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Coi như đây là cách chị em chị chúc mừng\ncửa hàng mới của các em.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} Các em biết đấy, mấy chị em nhà chị\nluôn sẵn lòng giúp đỡ hết sức mình mà{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Các em có ý tưởng gì cho hòn đảo không?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Mabel (Thợ may Nhím)",
+      "listener": "Timmy & Tommy (và người chơi)",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "202_02",
+          "src": "{TAG:0e0028000700040002cd0000}It's SO nice!{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...SO nice!{TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}\n{TAG:0e0028000000040002cd0000}We've been here for a while,{TAG:0e0028002500040003cd0000}\nand a lot has happened.\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}I love seeing how the island changes\nday by day.{TAG:0e0028000700040002cd0000} Every day here is an\nadventure!{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...an adventure!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Thật tuyệt vời! {TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... Thật tuyệt vời ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}{TAG:0e0028000000040002cd0000}Chúng em đã ở đây được một thời gian rồi, {TAG:0e0028002500040003cd0000}và rất nhiều điều đã xảy ra.\n {TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Em thích nhìn hòn đảo thay đổi như thế nào\nngày qua ngày. {TAG:0e0028000700040002cd0000}Mỗi ngày ở đây là một\ncuộc phiêu lưu! {TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... một cuộc phiêu lưu ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "203",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "203_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "205",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "206",
+          "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+          "dst": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?"
+        },
+        {
+          "label": "207",
+          "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+          "dst": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "205",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+      "before": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}",
+      "proposal": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Chị {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff} tốt bụng quá ạ!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} Tụi em thực sự\nxúc động vô cùng khi chị{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} lặn lội\nghé thăm tụi em thế này!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...ghé thăm tụi em ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}A! Khoan đã!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} Em nghĩ là{TAG:0e006e0000000000}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "203",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}In just a short time, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} has\nmoved in, and we were able to open\nup this shop.\n{TAG:0e0028000700040002cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Chỉ trong thời gian ngắn, {TAG:0e000000030002000300}Blathers{TAG:0e00000003000200ffff} đã\nchuyển đến và tụi em có thể mở\nlên cửa hàng này.\n {TAG:0e0028000700040002cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "203_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "204",
+          "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+          "dst": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?"
+        },
+        {
+          "label": "206",
+          "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+          "dst": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?"
+        },
+        {
+          "label": "207",
+          "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+          "dst": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
+        },
+        {
+          "label": "208",
+          "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+          "dst": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "206",
+      "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+      "before": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?",
+      "proposal": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Em vừa nghĩ ra chuyện gì à?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Mabel (Thợ may Nhím)",
+      "listener": "Timmy & Tommy (và người chơi)",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "203_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}When we first got here, we had a\nnice campfire for everyone, and now\nwe have our very own shop.\n{TAG:0e0028000700040000cd0000}Experiencing new things every day\nhas been a lot of fun!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000} ...lot of fun!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200} Khi lần đầu đến đây, tụi em đã có một\nlửa trại vui vẻ cho mọi người, và bây giờ\ntụi em có cửa hàng riêng của tụi em\n {TAG:0e0028000700040000cd0000}Mỗi ngày trải nghiệm những điều mới mẻ\nđã có rất nhiều niềm vui! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000700080004cd04004e003200}{TAG:0e00640004000000}... vui quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "204",
+          "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+          "dst": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?"
+        },
+        {
+          "label": "205",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "207",
+          "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+          "dst": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
+        },
+        {
+          "label": "208",
+          "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+          "dst": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?"
+        },
+        {
+          "label": "209",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "207",
+      "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+      "before": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}.",
+      "proposal": "{TAG:0e0028000d00040002cd0000}Dạ, tụi em vẫn còn một số thách thức vận chuyển\ncần khắc phục ạ. {TAG:0e0028000b00080004cd04004e003200}Tụi em phải phụ thuộc\nvào đặt hàng qua thư cho{TAG:0e0028000c00040002cd0000} rất nhiều mặt hàng.\nCó được cửa hàng này{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} sẽ giúp tụi em\ndễ nhập các đồ nội thất làm sẵn\nvà những thứ tương tự hơn, nhưng mà{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần một nhà cung cấp {TAG:0e000000030002000100}quần áo{TAG:0e00000003000200ffff} ạ.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "204",
+          "src": "{TAG:0e0028000700040000cd0000}I'm so pleased to hear that!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Actually{TAG:0e006e0000000000}{TAG:0e000a0002000000}I came here today to check\nin on you all {TAG:0e0028000200040000cd0000}and see if you need any\nassistance with anything.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}It's our way of celebrating your new\nshop.{TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000} You know, we sisters like to\nhelp wherever we can{TAG:0e006e0000000000}\n{TAG:0e0028002600040000cd0000}Any island ideas come to mind?",
+          "dst": "{TAG:0e0028000700040000cd0000}Em rất vui khi nghe điều đó! {TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028001a00040000cd0000}{TAG:0e000a0001000000}Thật ra {TAG:0e006e0000000000}{TAG:0e000a0002000000}Hôm nay em đến đây để kiểm tra\nvào gặp các mình {TAG:0e0028000200040000cd0000}và xem các mình có cần gì không\nhỗ trợ với bất cứ điều gì. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Đó là cách tụi em chúc mừng cậu mới\ncửa hàng. {TAG:0e000a0002000000}{TAG:0e0028000d00040000cd0000}Chị biết đấy, chị em tụi em thích\ngiúp đỡ bất cứ nơi nào tụi em có thể {TAG:0e006e0000000000}{TAG:0e0028002600040000cd0000}Mình có ý tưởng gì về hòn đảo không?"
+        },
+        {
+          "label": "205",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "206",
+          "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+          "dst": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?"
+        },
+        {
+          "label": "208",
+          "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+          "dst": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?"
+        },
+        {
+          "label": "209",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "210",
+          "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "208",
+      "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+      "before": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?",
+      "proposal": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Linh cảm mách bảo chị hôm nay\nđúng là ngày may mắn của các em rồi đấy!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra việc đi tới hòn đảo này cũng không hề\nkhó khăn như chị từng nghĩ chút nào.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Hay là thỉnh thoảng chị lại ghé qua đây\n{TAG:0e0028000200040000cd0000}để bày bán một số mặt hàng của nhà chị\ncho những cư dân tuyệt vời trên đảo nhé?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Mabel (Thợ may Nhím)",
+      "listener": "Timmy & Tommy (và người chơi)",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "205",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}You're too kind, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200} We're just\noverwhelmed that you{TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200} even thought\nto come visit us!{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...visit us!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e0028001a00040002cd0000}Oh! Hey!{TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200} I think{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e0028001a00080004cd04004e003200}Mình thật tốt bụng, {TAG:0e000000030002000300}Mabel{TAG:0e00000003000200ffff}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}{TAG:0e0028000000080004cd04004e003200}Chúng em chỉ là\nchoáng ngợp đến mức em {TAG:0e000a0001000000}{TAG:0e0028002500080004cd04004e003200}còn nghĩ\nđến thăm tụi em! {TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... hãy ghé thăm tụi em nhé ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e0028001a00040002cd0000}Ôi! Chào! {TAG:0e000a0002000000}{TAG:0e0028000000080004cd04004e003200}Em nghĩ {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "206",
+          "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+          "dst": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?"
+        },
+        {
+          "label": "207",
+          "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+          "dst": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
+        },
+        {
+          "label": "209",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "210",
+          "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "211",
+          "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+          "dst": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "209",
+      "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "before": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "proposal": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, tuyệt quá! Chị nói thật đấy ạ?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Các cư dân chắc chắn sẽ mừng rỡ lắm đây!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...mừng rỡ lắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "206",
+          "src": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Something come to mind?",
+          "dst": "{TAG:0e0028002600040000cd0000}{TAG:0e000a0001000000}Mình chợt nghĩ đến điều gì?"
+        },
+        {
+          "label": "207",
+          "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+          "dst": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
+        },
+        {
+          "label": "208",
+          "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+          "dst": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?"
+        },
+        {
+          "label": "210",
+          "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "211",
+          "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+          "dst": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!"
+        },
+        {
+          "label": "212",
+          "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "210",
+      "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+      "before": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}",
+      "proposal": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, đồ ngốc này!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chị có thể bán\nhàng hóa ở đây thì đôi bên cùng có lợi mà.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Chị nghĩ chuyện đó đã xong xuôi rồi, giờ chị phải\nvề nhà để bàn bạc chi tiết thêm với chị gái chị đã{TAG:0e006e0000000000}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Mabel (Thợ may Nhím)",
+      "listener": "Timmy & Tommy (và người chơi)",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "207",
+          "src": "{TAG:0e0028000d00040002cd0000}Well, we still have some logistical\nchallenges to overcome. {TAG:0e0028000b00080004cd04004e003200}We depend\non mail orders for{TAG:0e0028000c00040002cd0000} a lot of our goods.\nHaving this shop{TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200} should make it a bit\neasier for us to obtain ready-made\nfurniture and stuff like that, but{TAG:0e006e0000000000}\n{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}We still need a {TAG:0e000000030002000100}clothing{TAG:0e00000003000200ffff} supplier.",
+          "dst": "{TAG:0e0028000d00040002cd0000}Chà, chúng em vẫn còn chút việc hậu cần\nnhững thách thức phải vượt qua. {TAG:0e0028000b00080004cd04004e003200}Chúng em phụ thuộc\nvề các đơn đặt hàng qua thư cho {TAG:0e0028000c00040002cd0000}rất nhiều hàng hóa của tụi em.\nCó quán này {TAG:0e0028000000040002cd0000}{TAG:0e0028000000080004cd04004e003200}chắc cũng đỡ hơn một chút\ndễ dàng hơn cho tụi em để có được làm sẵn\nnội thất và những thứ tương tự, nhưng {TAG:0e006e0000000000}{TAG:0e0028000b00040002cd0000}{TAG:0e0028000b00080004cd04004e003200}Tụi em vẫn cần nhà cung cấp quần áo {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}."
+        },
+        {
+          "label": "208",
+          "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+          "dst": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?"
+        },
+        {
+          "label": "209",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "211",
+          "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+          "dst": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!"
+        },
+        {
+          "label": "212",
+          "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "212_01",
+          "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "211",
+      "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+      "before": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!",
+      "proposal": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Dạ vâng, phiền chị quá ạ.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...quá ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}Tụi em rất mong sớm được gặp lại chị ở đây!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy",
+      "listener": "Mabel",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "208",
+          "src": "{TAG:0e0028001e00040000cd0000}Aha!{TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000} Something tells me that today\nis your lucky day!{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}As it turns out, it's really not that\ndifficult for us to get to this island.{TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}How about if I stop by every so often\n{TAG:0e0028000200040000cd0000}to sell some of our wares to your\nwonderful island dwellers?",
+          "dst": "{TAG:0e0028001e00040000cd0000}Aha! {TAG:0e000a0004000000}{TAG:0e0028000200040000cd0000}Hôm nay có điều gì đó mách bảo em rằng\nlà ngày may mắn của mình! {TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Hóa ra thực ra không phải vậy\nkhó khăn cho tụi em để có được hòn đảo này. {TAG:0e00000004000000}{TAG:0e0028002200040000cd0000}Thỉnh thoảng em ghé qua nhé\n {TAG:0e0028000200040000cd0000}để bán một số sản phẩm của tụi em cho mình\ncư dân đảo tuyệt vời?"
+        },
+        {
+          "label": "209",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "210",
+          "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "212",
+          "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "212_01",
+          "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "213",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "212",
+      "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "before": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "proposal": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, bạn {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Xin lỗi vì đã để bạn phải đợi lâu!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...đợi lâu ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "209",
+          "src": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Oh, wow! Do you really mean that?!{TAG:0e000a00000002002800}\n{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Our residents will be so overjoyed!\n{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}...so overjoyed!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028001a00040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001a00080004cd04004e003200}Ôi, chao ôi! Mình có thực sự có ý đó không?! {TAG:0e000a00000002002800}{TAG:0e0028000300040002cd0000}{TAG:0e0028001500080004cd04004e003200}Cư dân của chúng em sẽ vui mừng khôn xiết!\n {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... vui mừng quá ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "210",
+          "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "211",
+          "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+          "dst": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!"
+        },
+        {
+          "label": "212_01",
+          "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "213",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "212_01",
+      "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "before": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "proposal": "{TAG:0e0028000700040002cd0000}Ôi, bạn {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nXin lỗi vì đã để bạn phải đợi lâu!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Xin mời\nbạn cứ tự nhiên dạo quanh xem đồ nhé.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...xem đồ ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "210",
+          "src": "{TAG:0e0028000700040000cd0000}Of course, silly!{TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} If we can sell our\ngoods here, it's a win-win situation\nfor everyone.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}I suppose with that settled, I should\nhead home and work out the details\nwith my sister{TAG:0e006e0000000000}",
+          "dst": "{TAG:0e0028000700040000cd0000}Tất nhiên rồi, ngốc ạ! {TAG:0e000a00000002002800}{TAG:0e0028000000040000cd0000}{TAG:0e0028000200040000cd0000} Nếu chúng em có thể bán được\nhàng hóa ở đây, đôi bên cùng có lợi\ncho tất cả mọi người. {TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Em cho rằng sau khi giải quyết xong chuyện đó, em nên\nvề nhà và tìm hiểu chi tiết\nvới chị em {TAG:0e006e0000000000}"
+        },
+        {
+          "label": "211",
+          "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+          "dst": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!"
+        },
+        {
+          "label": "212",
+          "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_02",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày."
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "213",
+      "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "before": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "proposal": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của bạn, tụi em đã mở được\ncửa hàng mới tuyệt vời này rồi đó ạ.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...cửa hàng mới ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "211",
+          "src": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Yes, please do that.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...do that!{TAG:0e000000020002006400}{TAG:0f0064000400}\n{TAG:0e000a00000002002800}We can't wait to see you here again!",
+          "dst": "{TAG:0e0028001500040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028001500080004cd04004e003200}Vâng, xin hãy làm điều đó. {TAG:0e000a0002000000}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... làm đi ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}{TAG:0e000a00000002002800}Tụi em rất mong được gặp lại cậu ở đây!"
+        },
+        {
+          "label": "212",
+          "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "212_01",
+          "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "213_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_02",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày."
+        },
+        {
+          "label": "214",
+          "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "213_01",
+      "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "before": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "proposal": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nmở được một cửa hàng mới tuyệt vời.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...cửa hàng mới ạ!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "212",
+          "src": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Oh, {TAG:0e006e0001000000}!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040002cd0000}Sorry to keep you waiting!{TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...waiting!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000700040002cd0000}{TAG:0e000a0001000000}{TAG:0e0028000200080004cd04004e003200}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Xin lỗi đã để mình phải đợi! {TAG:0e000a0002000000}{TAG:0e0028002500080004cd04004e003200}{TAG:0e00640004000000}{TAG:0e000000020002004b00}... đợi đã ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "212_01",
+          "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "213",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_02",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày."
+        },
+        {
+          "label": "214",
+          "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "214_01",
+          "src": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}As you can see, {TAG:0e000a0001000000}we're offering\nready-made furniture and items that\ncan't be made as DIY projects.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Also, {TAG:0e000a0002000000}in the {TAG:0e000000030002000100}back cabinet{TAG:0e00000003000200ffff}, with the\ntools and other miscellaneous goods,\nwe have {TAG:0e000000030002000100}wallpaper{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}flooring{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như mình thấy, {TAG:0e000a0001000000}tụi em đang cung cấp\nđồ nội thất và các mặt hàng làm sẵn\nkhông thể được thực hiện như các dự án DIY. {TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}trong tủ sau {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, với\ndụng cụ và hàng hóa linh tinh khác,\ntụi em có {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn{TAG:0e00000003000200ffff}!"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "213_02",
+      "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+      "before": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày.",
+      "proposal": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở cửa hàng để cung cấp thêm\ncho các thành viên gói nghỉ dưỡng những vật dụng\ncần thiết hơn cho sinh hoạt thường ngày ạ.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "212_01",
+          "src": "{TAG:0e0028000700040002cd0000}Oh, {TAG:0e006e0001000000}!{TAG:0e000a0002000000}\nSorry to keep you waiting!{TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000} Please,\nhave a look around.{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000} ...look around!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028000700040002cd0000}Ôi, {TAG:0e006e0001000000}! {TAG:0e000a0002000000}Xin lỗi đã để mình phải chờ đợi! {TAG:0e000a00000002002800}{TAG:0e0028000200040002cd0000}Làm ơn,\nhãy nhìn xung quanh. {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028000200080004cd04004e003200}{TAG:0e00640004000000}... nhìn xung quanh ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "213",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "214",
+          "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "214_01",
+          "src": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}As you can see, {TAG:0e000a0001000000}we're offering\nready-made furniture and items that\ncan't be made as DIY projects.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Also, {TAG:0e000a0002000000}in the {TAG:0e000000030002000100}back cabinet{TAG:0e00000003000200ffff}, with the\ntools and other miscellaneous goods,\nwe have {TAG:0e000000030002000100}wallpaper{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}flooring{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như mình thấy, {TAG:0e000a0001000000}tụi em đang cung cấp\nđồ nội thất và các mặt hàng làm sẵn\nkhông thể được thực hiện như các dự án DIY. {TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}trong tủ sau {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, với\ndụng cụ và hàng hóa linh tinh khác,\ntụi em có {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "215",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "214",
+      "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+      "before": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!",
+      "proposal": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh{TAG:0e0028002500080004cd04004e003200}\nmột cửa hàng mà bác {TAG:0e000000030002000300}Tom Nook\n{TAG:0e00000003000200ffff}kính mến từng điều hành.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Chào mừng bạn đến với {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "213",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to your help, we've opened\nthis amazing new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của các mình, tụi em đã mở được\ncửa hàng mới tuyệt vời này. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_02",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày."
+        },
+        {
+          "label": "214_01",
+          "src": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}As you can see, {TAG:0e000a0001000000}we're offering\nready-made furniture and items that\ncan't be made as DIY projects.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Also, {TAG:0e000a0002000000}in the {TAG:0e000000030002000100}back cabinet{TAG:0e00000003000200ffff}, with the\ntools and other miscellaneous goods,\nwe have {TAG:0e000000030002000100}wallpaper{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}flooring{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như mình thấy, {TAG:0e000a0001000000}tụi em đang cung cấp\nđồ nội thất và các mặt hàng làm sẵn\nkhông thể được thực hiện như các dự án DIY. {TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}trong tủ sau {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, với\ndụng cụ và hàng hóa linh tinh khác,\ntụi em có {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "215",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "215_01",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "214_01",
+      "src": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}As you can see, {TAG:0e000a0001000000}we're offering\nready-made furniture and items that\ncan't be made as DIY projects.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Also, {TAG:0e000a0002000000}in the {TAG:0e000000030002000100}back cabinet{TAG:0e00000003000200ffff}, with the\ntools and other miscellaneous goods,\nwe have {TAG:0e000000030002000100}wallpaper{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}flooring{TAG:0e00000003000200ffff}!",
+      "before": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như mình thấy, {TAG:0e000a0001000000}tụi em đang cung cấp\nđồ nội thất và các mặt hàng làm sẵn\nkhông thể được thực hiện như các dự án DIY. {TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}trong tủ sau {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, với\ndụng cụ và hàng hóa linh tinh khác,\ntụi em có {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn{TAG:0e00000003000200ffff}!",
+      "proposal": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như bạn thấy đó, {TAG:0e000a0001000000}tụi em đang bày bán\nđồ nội thất và các mặt hàng có sẵn mà\nkhông thể tự chế tạo qua dự án Tự Làm được.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}ở {TAG:0e000000030002000100}tủ kính phía sau{TAG:0e00000003000200ffff}, cùng với\ndụng cụ và những món đồ tạp hóa khác,\ntụi em còn có cả {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn nhà{TAG:0e00000003000200ffff} nữa đấy!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "213_01",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Thanks to everyone's help, we've\nopened a great new shop.{TAG:0e000a0002000000}{TAG:0e00640004000000} {TAG:0e000000020002004b00}...new shop!{TAG:0e000000020002006400}{TAG:0f0064000400}",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Nhờ sự giúp đỡ của mọi người, tụi em đã\nđã mở một cửa hàng mới tuyệt vời. {TAG:0e000a0002000000}​​{TAG:0e00640004000000}{TAG:0e000000020002004b00}... cửa hàng mới ạ! {TAG:0e000000020002006400}{TAG:0f0064000400}"
+        },
+        {
+          "label": "213_02",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày."
+        },
+        {
+          "label": "214",
+          "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "215",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        },
+        {
+          "label": "215_01",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "215",
+      "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "before": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "proposal": "{TAG:0e0028002200040002cd0000}Tụi em rất hy vọng sẽ đáp ứng trọn vẹn mọi nhu cầu\nmua sắm của bạn!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "213_02",
+          "src": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}We've opened a shop to provide\ngetaway-package participants with\nmore things needed for daily life.",
+          "dst": "{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Tụi em đã mở một cửa hàng để cung cấp\nngười tham gia gói nghỉ ngơi với\nnhiều thứ cần thiết hơn cho cuộc sống hàng ngày."
+        },
+        {
+          "label": "214",
+          "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "214_01",
+          "src": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}As you can see, {TAG:0e000a0001000000}we're offering\nready-made furniture and items that\ncan't be made as DIY projects.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Also, {TAG:0e000a0002000000}in the {TAG:0e000000030002000100}back cabinet{TAG:0e00000003000200ffff}, with the\ntools and other miscellaneous goods,\nwe have {TAG:0e000000030002000100}wallpaper{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}flooring{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như mình thấy, {TAG:0e000a0001000000}tụi em đang cung cấp\nđồ nội thất và các mặt hàng làm sẵn\nkhông thể được thực hiện như các dự án DIY. {TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}trong tủ sau {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, với\ndụng cụ và hàng hóa linh tinh khác,\ntụi em có {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "215_01",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    },
+    {
+      "label": "215_01",
+      "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "before": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "proposal": "{TAG:0e0028002200040002cd0000}Tụi em rất hy vọng sẽ đáp ứng trọn vẹn mọi nhu cầu\nmua sắm của bạn!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Timmy & Tommy (Nook's Cranny)",
+      "listener": "Người chơi",
+      "situation": "Mabel ghé thăm chúc mừng khai trương Nook's Cranny và thỏa thuận cung cấp quần áo; Timmy & Tommy giới thiệu cửa hàng cho người chơi.",
+      "context_evidence": "Xác minh ngữ cảnh cutscene khai trương Nook's Cranny giữa Mabel và hai anh em Timmy/Tommy. Tag nhị phân và đối thoại vọng khớp 100%.",
+      "notes": "Persona Mabel xưng chị gọi em, Timmy/Tommy xưng em gọi chị Mabel, Tommy echo đệm đuôi ...ạ!",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "214",
+          "src": "{TAG:0e0028000200040002cd0000}Our shop is named in honor of a{TAG:0e0028002500080004cd04004e003200}\nshop our beloved {TAG:0e000000030002000300}President Nook\n{TAG:0e00000003000200ffff}used to run.{TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200}Welcome to {TAG:0e000000030002000100}Nook's Cranny{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028000200040002cd0000}Cửa hàng của tụi em được đặt tên để vinh danh một {TAG:0e0028002500080004cd04004e003200}mua sắm cho Tom Nook {TAG:0e000000030002000300}yêu quý của chúng em\n{TAG:0e00000003000200ffff} đã từng chạy. {TAG:0e00000004000000}{TAG:0e0028000700040002cd0000}{TAG:0e0028000700080004cd04004e003200} Chào mừng đến với {TAG:0e000000030002000100}Tiệm Nook's Cranny{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "214_01",
+          "src": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}As you can see, {TAG:0e000a0001000000}we're offering\nready-made furniture and items that\ncan't be made as DIY projects.{TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Also, {TAG:0e000a0002000000}in the {TAG:0e000000030002000100}back cabinet{TAG:0e00000003000200ffff}, with the\ntools and other miscellaneous goods,\nwe have {TAG:0e000000030002000100}wallpaper{TAG:0e00000003000200ffff} and {TAG:0e000000030002000100}flooring{TAG:0e00000003000200ffff}!",
+          "dst": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002500080004cd04004e003200}Như mình thấy, {TAG:0e000a0001000000}tụi em đang cung cấp\nđồ nội thất và các mặt hàng làm sẵn\nkhông thể được thực hiện như các dự án DIY. {TAG:0e00000004000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200080004cd04004e003200}Ngoài ra, {TAG:0e000a0002000000}trong tủ sau {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}, với\ndụng cụ và hàng hóa linh tinh khác,\ntụi em có {TAG:0e000000030002000100}giấy dán tường{TAG:0e00000003000200ffff} và {TAG:0e000000030002000100}sàn{TAG:0e00000003000200ffff}!"
+        },
+        {
+          "label": "215",
+          "src": "{TAG:0e0028002200040002cd0000}We hope to fulfill all your shopping\nneeds!{TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000} ...shopping needs!{TAG:0f0064000400}{TAG:0e000000020002006400}",
+          "dst": "{TAG:0e0028002200040002cd0000}Tụi em hy vọng sẽ đáp ứng mọi nhu cầu mua sắm của mình\nnhu cầu! {TAG:0e000000020002004b00}{TAG:0e000a0002000000}{TAG:0e0028002200080004cd04004e003200}{TAG:0e00640004000000}... nhu cầu mua sắm ạ!{TAG:0f0064000400}{TAG:0e000000020002006400}"
+        }
+      ],
+      "verdict": "approved"
+    }
+  ],
+  "batch": {
+    "id": "b000010",
+    "worker": 4,
+    "reasons": {
+      "201": [],
+      "202": [],
+      "202_01": [],
+      "202_02": [],
+      "203": [],
+      "203_01": [],
+      "204": [],
+      "205": [],
+      "206": [],
+      "207": [],
+      "208": [],
+      "209": [],
+      "210": [],
+      "211": [],
+      "212": [],
+      "212_01": [],
+      "213": [],
+      "213_01": [],
+      "213_02": [],
+      "214": [],
+      "214_01": [],
+      "215": [],
+      "215_01": []
+    }
+  },
+  "context_files": {
+    "TalkSNpc_USen/rcm/SP_rcm_20_Market.msbt.json": "8b2267fd54fe0cae3bb531b0dd7600e6bffc303f32e498bc82aa881d029073e2"
+  },
+  "linked_context": []
+}
