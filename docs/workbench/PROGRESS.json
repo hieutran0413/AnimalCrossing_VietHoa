@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T08:59:00+07:00",
+  "last_updated": "2026-11-02T09:03:00+07:00",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 7774,
-    "unreviewed_strings": 112724
+    "reviewed_strings": 7937,
+    "unreviewed_strings": 112561
   },
-  "current_stage": "TalkSNpc_USen owl (Blathers) 100% COMPLETED (19/19 files, 952 reviewed, 1 empty pending). Next: ows (Celeste).",
+  "current_stage": "TalkSNpc_USen ows (Celeste) 100% COMPLETED (6/6 files, 163 reviewed, 4 empty pending). Next: Able Sisters (hgc, hgh, hgs).",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -113,6 +113,26 @@
     {
       "file": "TalkSNpc_USen/owl/SP_owl_Amiibo.msbt.json",
       "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
+      "label": "202_01",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
+      "label": "202_02",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
+      "label": "301_01",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
+      "label": "302_01",
       "reason": "Empty source string in vanilla MSBT"
     }
   ],
