@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T09:07:00+07:00",
+  "last_updated": "2026-11-02T09:08:00+07:00",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 8502,
-    "unreviewed_strings": 111996
+    "reviewed_strings": 8714,
+    "unreviewed_strings": 111784
   },
-  "current_stage": "TalkSNpc_USen hgh (Mabel) 100% COMPLETED (10/10 files, 325 reviewed, 1 empty pending). Next: hgs (Sable).",
+  "current_stage": "TalkSNpc_USen hgs (Sable) 100% COMPLETED (6/6 files, 212 reviewed, 1 empty pending). 100% Able Sisters completed! Next: dpt (Wilbur/Orville Airport).",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -157,6 +157,11 @@
     },
     {
       "file": "TalkSNpc_USen/hgh/SP_hgh_Amiibo.msbt.json",
+      "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/hgs/SP_hgs_Amiibo.msbt.json",
       "label": "301",
       "reason": "Empty source string in vanilla MSBT"
     }
