@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T09:05:00+07:00",
+  "last_updated": "2026-11-02T09:07:00+07:00",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 8177,
-    "unreviewed_strings": 112321
+    "reviewed_strings": 8502,
+    "unreviewed_strings": 111996
   },
-  "current_stage": "TalkSNpc_USen hgc (Label) 100% COMPLETED (7/7 files, 240 reviewed, 4 empty pending). Next: hgh (Mabel).",
+  "current_stage": "TalkSNpc_USen hgh (Mabel) 100% COMPLETED (10/10 files, 325 reviewed, 1 empty pending). Next: hgs (Sable).",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -153,6 +153,11 @@
     {
       "file": "TalkSNpc_USen/hgc/SP_hgc_HotelGuest.msbt.json",
       "label": "302_01",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/hgh/SP_hgh_Amiibo.msbt.json",
+      "label": "301",
       "reason": "Empty source string in vanilla MSBT"
     }
   ],
