@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T12:06:56.888709",
+  "last_updated": "2026-11-02T12:09:57.981983",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 24798,
-    "unreviewed_strings": 95700
+    "reviewed_strings": 25894,
+    "unreviewed_strings": 94604
   },
-  "current_stage": "Dialog_USen (100% COMPLETE - 5 files, 1064 strings reviewed & applied!)",
+  "current_stage": "TalkFtr_USen (100% DONE - 301 strings) & TalkObj_USen (100% DONE - 795 strings)!",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -218,6 +218,21 @@
     {
       "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
       "label": "261",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkObj_USen/OBJ_MessageCardRack.msbt.json",
+      "label": "100",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkObj_USen/OBJ_MessageCardRack.msbt.json",
+      "label": "100_a",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkObj_USen/OBJ_MessageCardRack.msbt.json",
+      "label": "100_b",
       "reason": "Empty source string in vanilla MSBT"
     }
   ],
