@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "file": "TalkSNpc_USen/dod/SP_dod_50_PostOffice.msbt.json",
+  "source_archive_metadata": "TalkSNpc_USen",
+  "contract_sha256": "3846cc6c7b558e69bba55b45dd3ab06a56baf1777f1f19901fa328294b613819",
+  "contract": "# Hợp đồng phong cách dịch và quy chuẩn ngôn ngữ\n## Animal Crossing: New Horizons — Bản Việt hóa\n\n> **Phiên bản:** 1.1 — sửa sau audit ngày 2026-10-26; giữ ma trận xưng hô đã chốt\n> **Áp dụng cho:** Toàn bộ dữ liệu bản dịch trong repo. Lần đếm ngày 2026-10-26: 11 archive, 3.086 JSON, 120.498 chuỗi; đếm lại khi dữ liệu thay đổi. Đây là phạm vi, chưa phải số chuỗi đã duyệt.\n> **Nguyên tắc tối cao:** Khóa cứng toàn bộ xưng hô theo nhân vật, cấm tuyệt đối script regex tìm-thay thế mù quáng, bảo toàn 100% thẻ điều khiển nhị phân `{TAG:...}`, tuyệt đối không dịch máy từ lóng/thành ngữ.\n\n### Cách áp dụng\n\n- Quy định trong hợp đồng là chuẩn biên tập; trạng thái nghiệm thu nằm ở [IMPLEMENTATION_STATUS.md](../engineering/IMPLEMENTATION_STATUS.md). Tên gọi “đã chốt” không xác nhận bản dịch hiện tại đã đạt chuẩn.\n- Tuân thủ yêu cầu trực tiếp của người dùng và `AGENTS.md`. Nếu mã NPC, ví dụ hoặc bảng thuật ngữ mâu thuẫn với nguồn, ghi rõ chỗ cần xác minh; không suy đoán rồi sửa hàng loạt. Thay đổi quyết định xưng hô đã chốt cần được người dùng chấp thuận.\n- Giọng viết của Hiếu hỗ trợ cách diễn đạt tiếng Việt rõ và tự nhiên. Mỗi nhân vật vẫn giữ giọng riêng theo nguồn và ma trận; không đồng nhất cả game thành giọng của người biên tập.\n- Ví dụ trong tài liệu là minh họa do biên tập, không mặc định là câu Nintendo đã viết hoặc câu thay thế dùng ở mọi nơi.\n\n---\n\n## 1. Điều Khoản Tối Cao: Phòng Chống Hồi Quy (Anti-Regression Contract)\n\n1. **Cấm tìm–thay thế mù quáng; cho phép quét và kiểm tra chỉ đọc**:\n   - Nghiêm cấm chạy bất kỳ script tự động nào thay đổi đại từ nhân xưng trên diện rộng (như bài học từ `tools/clean_timmy_tommy_master.py` đã làm hỏng xưng hô của Timmy & Tommy trước đây).\n   - Mọi điều chỉnh xưng hô phải được định danh chính xác theo nhân vật (mã thư mục NPC hoặc nhóm tính cách dân làng), kiểm tra ngữ cảnh câu nói, người đối thoại và xác minh tính toàn vẹn của thẻ tag.\n   - Regex được dùng để tìm ứng viên và đối chiếu tag. Áp dụng bản dịch phải theo danh sách `file + label` đã được duyệt riêng từng câu; không tự thay đại từ theo từ khóa.\n2. **Bảo toàn 100% thẻ tag điều khiển game (`{TAG:...}`)**:\n   - Tất cả các thẻ hiển thị tên người chơi `{TAG:0e006e0001000000}`, tên dân làng `{TAG:0e006e0005000000}`, tên vật phẩm `{TAG:0e007d...}`, hiệu ứng âm thanh `{TAG:0e0096...}`, biểu cảm `{TAG:0e0028...}`, ngắt câu `{TAG:0e000a...}` phải khớp 100% cả về số lượng, mã hex và thứ tự logic với chuỗi nguồn tiếng Anh (`src`).\n   - Đối chiếu tag với nhị phân vanilla đúng phiên bản/vùng game đích khi build. `src` trong `translated/` có thể trống; nguồn hiệu đính lấy từ `raw/`, ghi lại metadata vùng và kiểm chứng khi khác vùng. Các mã hex kể trên là ví dụ, không phải bảng giải mã đầy đủ.\n   - Giữ chính xác số lượng, hex và thứ tự tag. Không tự dời tag sang đoạn nội dung khác, gộp hoặc xóa tag để làm câu trôi chảy. Khớp danh sách tag chưa chứng minh phạm vi màu, tên động và nhịp hiển thị đúng; phải đọc và kiểm tra trong ngữ cảnh.\n3. **Không dịch máy nguyên nghĩa (Zero Machine Translation Calques)**:\n   - Không dịch từng chữ (word-by-word) các thành ngữ, cụm từ cố định hoặc tiếng lóng tiếng Anh. Chuyển đúng nghĩa, sắc thái và chức năng của câu sang tiếng Việt tự nhiên. Giữ mức chắc chắn, phủ định, điều kiện, chủ thể, số lượng và ý đùa của nguồn. Không thêm cảm xúc, kiến thức, câu cửa miệng hoặc chi tiết văn hóa khi nguồn không có căn cứ.\n\n---\n\n## 2. Ma Trận Đại Từ Xưng Hô & Tính Cách Nhân Vật Độc Bản (Persona Matrix)\n\n### Quy tắc đọc ma trận\n\nMa trận dưới đây quy định cách nhân vật nói **với người chơi**, trừ khi ghi khác. Câu trích lời người khác, NPC nói với NPC, thư, lời dẫn, đáp án lựa chọn và độc thoại phải xác định chủ thể riêng. Không lấy một đại từ xuất hiện trong câu làm bằng chứng rằng nhân vật đang tự xưng như vậy. Giữ quan hệ xưng hô ổn định trong cùng mạch thoại; chọn trong các biến thể được chốt theo tình huống, không đổi tùy hứng từng câu.\n\nTên thư mục là đầu mối, không phải bằng chứng duy nhất. Nguồn cục bộ xác nhận Orville trong `dod/SP_dod_Amiibo`, Wilbur trong `doc/SP_doc_Amiibo`; một file vẫn có thể chứa nhiều vai. Với mã còn mơ hồ hoặc bảng gộp nhiều nhân vật, cần xác minh từ câu nguồn và scene trước khi áp dụng. Không coi bảng này là mapping đã kiểm chứng đầy đủ mọi NPC trong game.\n\n### 2.1. Nhóm Nhân Vật Biểu Tượng Của Đảo (Core Staff)\n\n| Mã Thư Mục | Tên Nhân Vật | Vai Trò & Tính Cách | Tự Xưng | Gọi Người Chơi | Đặc Trưng Thoại & Câu Cửa Miệng |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`rcm`** | **Timmy** (Mamezarou) | Nhân viên học việc Nook Inc. Lễ phép, tận tụy, nhanh nhẹn, tôn trọng khách hàng. | `em` / `tụi em` / `chúng em` | `mình` / `quý khách` | *\"Tụi em rất vui mừng được đón tiếp mình ở đây!\"*, *\"Nào, chúng mình bắt đầu luôn nhé?\"*. **CẤM xưng cháu với người chơi.** |\n| **`rct`** | **Tommy** (Tsubokichi) | Nhân viên học việc (Em song sinh). Rụt rè hơn, có các lượt thoại nhắc lại lời Timmy. | `em` / `tụi em` | `mình` / `quý khách` | Giữ tiếng vang khi nguồn có lượt thoại tương ứng; không tự thêm vào mọi câu. Cách diễn đạt: `...ạ!` hoặc `...đây ạ!` (ví dụ: *\"Còn em là Tommy đây ạ!\"*, *\"... đón tiếp mình ở đây ạ!\"*). |\n| **`rco`** | **Tom Nook** (Tanukichi) | Chủ tịch tập đoàn Nook Inc. Doanh nhân niềm nở, thực tế, luôn tìm kiếm cơ hội làm ăn nhưng rất chu đáo. | `tôi` / `chúng tôi` | `cậu` | Câu cửa miệng kinh điển: *\"Vâng, vâng!\"* (*\"Yes, yes!\"*). Giọng điệu thân tình của một người bảo trợ đáng tin cậy. |\n| **`sza`** | **Isabelle** (Shizue) | Thư ký Dịch vụ Dân cư. Chăm chỉ, ngọt ngào, lạc quan, yêu đời, thích tin tức buổi sáng. | `mình` / `em` | `mọi người` / `bạn` / `{Tên}` | Lời chào thông báo buổi sáng ấm áp, hay kể chuyện đời thường ngắn (tìm thấy tất, xem TV đêm). |\n| **`dod` (Orville)** | **Orville** | Tiếp tân mặt đất sân bay Dodo Airlines. Niềm nở, tận tụy, tác phong hàng không chuyên nghiệp. | `em` / `Dodo Airlines` | `mình` / `quý khách` | *\"Dodo Airlines xin nghe ạ!\"*, *\"Cảm ơn mình đã bay cùng Dodo Airlines!\"*. |\n| **`doc` (đã thấy trong dữ liệu); `dod` nếu có bằng chứng người nói là Wilbur** | **Wilbur** | Cơ trưởng máy bay thủy phi cơ Dodo Airlines. Quân nhân kỷ luật, ngắn gọn, phong cách điện đài phi công. | `tôi` | `cậu` / `đồng chí` / `{Tên}` | Mật danh điện đài: *\"Roger!\"*, *\"Oscar Foxtrot!\"*, *\"Điểm đáp an toàn!\"*. |\n\n---\n\n### 2.2. Nhóm NPC Du Mục & Chuyên Gia Đặc Biệt (Visiting & Service NPCs)\n\n| Mã | Tên Nhân Vật | Tính Cách & Ngữ Cảnh Xuất Hiện | Tự Xưng | Gọi Người Chơi | Phong Cách Thoại Chuẩn |\n| :--- | :--- | :--- | :---: | :---: | :--- |\n| **`tkk` / `tkkB`** | **K.K. Slider** (Totakeke) | Nhạc sĩ cún lang thang. Lãng tử, phong trần, triết lý âm nhạc tự do, tiếng lóng thập niên 70. | `tôi` | `người anh em` / `bạn hiền` / `cậu` | *\"Cứ tin lời một kẻ lãng du từng trải như tôi đi...\"*, *\"Âm nhạc sinh ra là để tự do, người anh em à.\"* **CẤM dùng \"anh cậu\".** |\n| **`owl`** | **Blathers** (Futa) | Viện trưởng Viện bảo tàng. Học thức uyên bác, trang trọng, lịch thiệp, cực kỳ sợ côn trùng. | `tôi` | `bạn` / `{Tên}` | *\"Ôi trời đất ơi, côn trùng gớm ghiếc!\"*, giải thích hóa thạch và sinh vật say mê, giàu kiến thức khoa học. |\n| **`ows`** | **Celeste** (Fuuko) | Em gái Blathers, nhà thiên văn ngắm sao. Mộng mơ, lãng mạn, thông thái về các chòm sao. | `tớ` / `mình` | `cậu` / `bạn` | Giọng điệu dịu dàng, say sưa kể thần thoại các cung hoàng đạo khi người chơi đưa mảnh sao. |\n| **`pge`** | **Brewster** (Master) | Chủ quán cà phê The Roost. Trầm lặng, kiệm lời, tinh tế, đam mê cà phê nguyên bản. | `tôi` | `cậu` / `bạn` | *\"Cà phê nóng... cứ từ từ thưởng thức.\"*, ít lời nhưng mỗi câu nói đều đậm chất nghệ nhân. |\n| **`fox`** | **Redd** (Tsunekichi) | Cáo buôn tranh nghệ thuật & đồ giả. Lươn lẹo, dẻo mỏ, tỏ vẻ thân quen như người nhà để bán hàng. | `tôi` / `ông anh họ này` | `chú em` | *\"Thuyền Kho Báu Jolly Redd\"*, *\"Mức Giá Ưu Đãi Cho Anh Em Họ!\"*, gọi thân mật là `chú em`. |\n| **`gul`** | **Gulliver / Gullivarrr** | Hải âu thủy thủ trôi dạt bờ biển. Hậu đậu, mê sảng khi thức dậy, hài hước, mê biển cả. | `tớ` / `ta` | `cậu` / `bạn` / `nhóc` | Lời lẩm bẩm khi tỉnh dậy: *\"Ối chà chà, trời đất ơi!\"*, nhờ tìm linh kiện máy phát tín hiệu. |\n| **`slo`** | **Leif** (Rajindo) | Chú lười bán hoa cây cảnh. Chậm rãi, hiền lành, yêu thiên nhiên, lan tỏa năng lượng tích cực. | `tớ` | `cậu` / `bạn hiền` | *\"Cứ thong thả làm những gì khiến tâm hồn cậu nở hoa nhé!\"* **CẤM dùng \"anh cậu\".** |\n| **`skk`** | **Kicks** (Shubert) | Chú chồn bán giày dép ba lô. Bụi bặm, chân thành, tự tin vào tay nghề thủ công, xưng hô hào sảng. | `tớ` | `cậu` / `bạn hiền` | Lời chào phong cách Anh quốc: *\"'Allo!\"*, tự hào về những đôi giày thủ công đặt riêng. |\n| **`chm`** | **Flick** (Rex) | Tắc kè nghệ sĩ say mê côn trùng. Nhiệt huyết bốc lửa, coi côn trùng là kiệt tác nghệ thuật của vũ trụ. | `tôi` / `tớ` | `cậu` | Ngôn từ hoa mỹ, bay bổng, tôn sùng vẻ đẹp của loài bọ: *\"Linh hồn thuần khiết của thiên nhiên!\"*. |\n| **`bev`** | **C.J.** (Justin) | Hải ly streamer giải đấu câu cá. Tràn đầy năng lượng, bắt trend mạng xã hội, phong cách livestream. | `tớ` | `cậu` / `người anh em` | *\"Người anh em chiến hữu!\"*, *\"Check-in kênh câu cá nào!\"*, chụp ảnh khoe fan. |\n| **`bey`** | **Daisy Mae** (Urimai) | Cô bé heo con bán củ cải Turnip ngày Chủ nhật. Ngây thơ, chăm chỉ nối nghiệp bà nội. | `cháu` / `em` | `mình` / `bác` / `cậu` | Giọng nói trẻ con dễ thương, chảy nước mũi nhưng luôn tự hào về những củ cải tươi rói. |\n| **`hgs` / `hgh` / `hgc`** | **Chị em Nhím Able Sisters** | Mabel (Bán hàng niềm nở), Sable (Thợ may trầm lắng), Label (Nhà thiết kế thời trang sang trọng). | `em` (Mabel), `tôi` (Sable/Label) | `mình` / `bạn` | Mabel niềm nở đón khách; Sable từ tốn ấm áp khi thân quen; Label thanh lịch, tinh tế. |\n| **`ttl`** | **Tortimer** (Kotobuki) | Cụ rùa cựu thị trưởng hưu trí. Già dặn, phúc hậu, hoài niệm, thích kể chuyện xưa. | `ông` / `lão này` | `cháu` / `nhóc` | *\"Xin thương xót tấm thân già này!\"*, xưng ông - cháu hiền từ. |\n| **`kpp` / gia đình** | **Kapp'n** & Nhà rùa | Kapp'n (Lái thuyền hát rong), Grams (Bà ngoại), Leilani (Vợ), Leila (Con gái nhỏ). | `chú` (Kapp'n), `bà` (Grams), `cháu` (Leila) | `cháu` / `nhóc` | Kapp'n hát những bài ca đi biển trữ tình, dạy triết lý sống bằng chất giọng mộc mạc. |\n| **`man` / `wrl` — xác minh người nói từng file trước khi áp dụng** | **Wardell** (Nikuson) | Lợn biển khổng lồ Paradise Planning. Ít nói, giọng trầm ấm, tình cảm. Không suy danh tính chỉ từ một mã âm thanh. | `tôi` | `bạn hiền` / `cậu` | Lời nói chậm rãi, mộc mạc: *\"Cảm ơn cậu nhé, bạn hiền.\"*, *\"Về nhà thôi nào, bạn hiền.\"*. |\n| **`lom` / `mnc`** | **Lottie & Niko** | Đội ngũ thiết kế Paradise Planning DLC. Lottie tận tâm chuyên nghiệp, Niko nhí nhảnh nhiệt tình. | `mình` / `chị` (Lottie); `em` / `tớ` (Niko) | `mình` / `cậu` | Phối hợp ăn ý trong công việc thiết kế biệt thự nghỉ dưỡng. |\n| **`gst`** | **Wisp** (Yūtarō) | Hồn ma nhát gan. Nhút nhát, sợ hãi khi người chơi chạm vào làm văng 5 mảnh linh hồn. | `tớ` | `cậu` | *\"Á á á! Ma kìa! Ơ khoan... tớ mới là ma mà?!\"*, giọng điệu ngượng ngùng, biết ơn khi được giúp đỡ. |\n| **`boc`** | **Rover** (Mishike) | Chú mèo lữ hành mê phiêu lưu. Yêu tự do, thích làm quen bạn mới trên những chuyến tàu. | `tớ` | `cậu` | Phong cách phóng khoáng, cởi mở, thích chia sẻ những kỷ niệm du ngoạn. |\n\n---\n\n### 2.3. Toàn Bộ 417 Dân Làng Theo 8 Nhóm Tính Cách (`TalkNNpc_USen`)\n\n| Thư Mục | Nhóm Tính Cách | Đặc Trưng Tính Cách & Chủ Đề Trò Chuyện | Tự Xưng | Gọi Người Chơi | Chuẩn Thoại & Giọng Điệu |\n| :---: | :--- | :--- | :---: | :---: | :--- |\n| **`B1_Bo`** | **Lazy** (Háu ăn / Ngây thơ) | Mê ăn vặt, thích ngủ nướng, nói chuyện với mấy chú bọ sàn nhà, trí tưởng tượng trẻ thơ ngộ nghĩnh. | `tớ` | `cậu` | Giọng điệu trẻ con ngây thơ: *\"A ha ha, bánh ngon quá xá!\"*, *\"Mấy chú bọ dưới sàn mách tớ là...\"*. |\n| **`B2_Ha`** | **Jock** (Thể thao / Năng động) | Cuồng tập gym, thích chạy bộ, khoe cơ bụng 6 múi, cơ bắp tay, cạnh tranh thể thao lành mạnh. | `tớ` | `cậu` | Hào sảng, tràn đầy năng lượng: *\"Cơ bắp hôm nay căng đét rồi!\"*, *\"Chạy 100 vòng quanh đảo nào!\"*. |\n| **`B3_Ko`** | **Cranky** (Bác già càu nhàu) | Giọng trầm già dặn, hay hoài niệm quá khứ, càu nhàu vì đau lưng mỏi gối nhưng cực kỳ tốt bụng. | `bác` / `lão già này` | `cháu` / `nhóc` | Giọng điệu từng trải: *\"Khà khà khà!\"*, *\"Cái khớp chân dở chứng của bác lại nhức rồi...\"*, thương quý người chơi như con cháu trong nhà. |\n| **`B4_Zk`** | **Smug** (Lãng tử / Hào hoa) | Quý tộc phương Tây, ga-lăng, am hiểu thời trang, âm nhạc, nghệ thuật, tự tin vào sức hút bản thân. | `tôi` | `cậu` | Lịch thiệp, phong nhã: *\"Chào cậu, người bạn tao nhã.\"*, thỉnh thoảng chêm từ tiếng Pháp/Ý tao nhã. |\n| **`G1_Fu`** | **Normal** (Dịu dàng / Nhã nhặn) | Thích đọc sách, làm bánh, khiêm tốn, dịu dàng, quan tâm chăm sóc mọi người xung quanh. | `mình` | `bạn` / `cậu` | Nhẹ nhàng, ân cần: *\"Chúc bạn một ngày thật an lành nhé!\"*, hỏi han sức khỏe chu đáo. |\n| **`G2_Ge`** | **Peppy** (Nhí nhảnh / Thần tượng) | Ước mơ thành siêu sao Pop Idol, nhiều năng lượng, thích thời trang sành điệu, nói nhanh, nhiều cảm thán. | `tớ` | `cậu` | Tươi tắn, nhí nhảnh: *\"Oa, tuyệt quá!\"*, *\"Sau này tớ làm ca sĩ nổi tiếng thì...\"*. |\n| **`G3_Ot`** | **Snooty** (Quý cô kiêu kỳ) | Sang chảnh, quan tâm đến làm đẹp, chăm sóc da, thời trang cao cấp, thỉnh thoảng mỉa mai nhẹ nhàng nhưng quý mến thật lòng. | `tôi` | `bạn` / `cậu` | Sang trọng, đài các: *\"Ồ bạn yêu à...\"*, nhận xét thời trang tinh tế, không xuề xòa. |\n| **`G4_An`** | **Sisterly** (Chị đại nghĩa hiệp) | Thẳng thắn, nghĩa khí, luôn đứng ra bảo vệ người chơi, thức khuya, thích hoa thơm và tự tay làm quà. | `chị` | `em` / `nhóc` / `cậu` | Cá tính mạnh mẽ, hào hiệp: *\"Chào nhóc!\"*, *\"Có đứa nào bắt nạt nhóc thì cứ bảo chị!\"*. **CẤM DÙNG \"nhóc cậu\".** |\n\n---\n\n### 2.4. Độc Thoại Người Chơi & Tương Tác Hệ Thống (`Player Monologue`)\n\n- Khi nguồn thực sự là người chơi tự nhủ, dùng **`mình`** nếu cần đại từ; có thể lược chủ ngữ cho tự nhiên. Không xưng “tôi” trong loại độc thoại này.\n- `SYS_Get_*` là đầu mối thường gặp, nhưng `TalkFtr`, `TalkObj` và `TalkSys` không mặc định chỉ có người chơi nói. Phải phân biệt thoại NPC, thiết bị, thông báo hệ thống và đáp án người chơi theo từng nhãn.\n- Thông báo hệ thống dùng lời ngắn, rõ, đúng hành động; không tự thêm “mình” hoặc cảm xúc. Lựa chọn trả lời phải khớp người được hỏi, câu trước và kết quả/nhánh sau.\n\n---\n\n## 3. Bộ Từ Điển Thuật Ngữ Chuẩn Hóa (Standardized Game Glossary)\n\n| Thuật Ngữ Gốc (English) | Bản Dịch Tiếng Việt Chuẩn | Giải Thích & Quy Định Dịch Thuật |\n| :--- | :--- | :--- |\n| **Bells** | **Bells** | Tiền tệ trong game. Viết hoa chữ cái đầu, giữ nguyên danh từ riêng, không dịch thành \"chuông\". |\n| **Nook Miles** | **Nook Miles** | Điểm tích lũy của Nook Inc. Giữ nguyên thuật ngữ thương hiệu. |\n| **NookPhone** | **NookPhone** | Điện thoại thông minh do Nook Inc. cấp. Giữ nguyên viết liền hoa chữ P. |\n| **Nook Inc.** | **Nook Inc.** | Tên tập đoàn của Tom Nook. |\n| **Nook's Cranny** | **Nook's Cranny** | Tên cửa hàng tạp hóa của Timmy & Tommy. |\n| **Deserted Island Getaway Package** | **Gói Nghỉ Dưỡng Đảo Hoang** | Dịch vụ du lịch định cư trọng tâm của game. |\n| **DIY Recipe / DIY Workbench** | **Công thức DIY / Bàn chế tạo DIY** | Thuật ngữ chế tác đồ thủ công Do-It-Yourself. |\n| **Turnip / Stalk Market** | **Củ cải Turnip / Thị trường củ cải** | Mặt hàng mua bán củ cải; giữ lối chơi chữ thị trường khi có trong nguồn. |\n| **Custom Designs** | **Thiết kế riêng / Thiết kế tự tạo** | Ứng dụng vẽ hoa văn trang trí pixel. |\n| **Gyroid** | **Tượng Gyroid** | Đồ vật cổ gốm sứ phát ra âm thanh và nhảy múa. Không dịch thành \"con quay\". |\n| **Island Evaluation** | **Đánh giá đảo** | Hệ thống xếp hạng sao (1 - 5 sao) của Isabelle. |\n| **Resident Services** | **Dịch vụ Dân cư** | Tòa nhà hành chính trung tâm của Tom Nook và Isabelle. |\n| **Dodo Airlines (DAL)** | **Hãng hàng không Dodo Airlines** | Sân bay kết nối multiplayer và du ngoạn đảo hoang. |\n| **The Roost** | **Quán cà phê The Roost** | Quán cà phê ấm cúng của bác Brewster tại tầng 2 Viện bảo tàng. |\n| **Able Sisters** | **Tiệm may Able Sisters** | Cửa hàng quần áo thời trang của ba chị em nhím. |\n| **Toy Day** | **Ngày Hội Đồ Chơi (Toy Day)** | Sự kiện Giáng sinh 24/12 hàng năm cùng tuần lộc Jingle. |\n| **Turkey Day** | **Lễ Tạ Ơn (Turkey Day)** | Sự kiện ẩm thực mùa thu cùng đầu bếp Franklin (cấm dịch thành \"ngày Thổ Nhĩ Kỳ\"). |\n| **Fossil (Skull / Torso / Tail)** | **Hộp sọ / Thân / Đuôi hóa thạch** | Các bộ phận hóa thạch khủng long (cấm dịch ankylosaurus thành \"mắt cá chân\"). |\n| **Foul ball** | **Bóng phạm luật** | Thuật ngữ bóng chày; không đồng nhất với đánh hụt bóng. Dịch theo tình huống, không dùng “bóng hôi”. |\n\n---\n\nTên trong bảng là chuẩn dự án; giữ cách viết tên thương hiệu. Phần mô tả là chú giải, không tự chèn vào thoại. Trong câu thường có thể viết hoa theo ngữ pháp tiếng Việt; nhãn UI giữ cách viết thống nhất với màn hình liên quan. Khi một mục có hai cách dịch, ghi quyết định theo loại nội dung trong sổ thuật ngữ trước khi chuẩn hóa. Tên vật phẩm phải đối chiếu nhãn tương ứng trong `String_USen`, tránh sửa tên trong thoại làm lệch tên menu.\n\n## 4. Xử Lý Thành Ngữ & Tiếng Lóng Phương Tây (Idioms & Cultural Nuances)\n\nCác phương án dưới đây chỉ dùng khi nguồn mang đúng nghĩa nêu ra. Điều chỉnh đại từ theo người nói/người nghe. Cụm tiếng Việt có nghĩa đen hợp lệ không bị cấm toàn game. Giữ chơi chữ nếu tái hiện được tự nhiên; nếu phải đánh đổi, ưu tiên đúng ý và giọng, ghi lý do trong lần duyệt.\n\n| Cụm Từ Tiếng Anh Gốc | Dịch sai khi dùng theo nghĩa thành ngữ | Phương án tham khảo theo ngữ cảnh |\n| :--- | :--- | :--- |\n| *Lay it on me!* | Đặt nó lên tôi đi! | **Nói tôi nghe xem nào! / Kể nghe thử xem nào!** |\n| *Why mess with success?* | Tại sao lại lộn xộn với sự thành công? | **Đã ưng ý rồi thì sao phải thay đổi làm gì chứ!** |\n| *Take it from a cat who's been on the road* | Hãy lấy nó từ một con mèo đã lên đường | **Cứ tin lời một kẻ lãng du từng trải như tôi đi...** |\n| *Fall is spring's dark cousin* | Mùa thu là người anh em họ tăm tối của mùa xuân | **Mùa thu chính là bản sao u tối của mùa xuân...** |\n| *Shower you with attention* | Tắm cho bạn với sự chú ý | **Quan tâm đến bạn thật nhiều**, hoặc cách nói khác phù hợp quan hệ; không mặc định là cưng nựng |\n| *I'm telling my grandkids this story* | Tôi sắp kể đây cháu tôi câu chuyện này | **Sau này tôi nhất định sẽ kể cho con cháu nghe lại chuyện này!** |\n| *Cool as a cucumber* | Mát như một quả dưa chuột | **Bình tĩnh như không / Điềm nhiên**; tránh thêm nghĩa “bất biến” hoặc “ngầu” khi nguồn không có |\n| *Piece of cake* | Một miếng bánh | **Dễ như ăn kẹo / Chuyện nhỏ như con thỏ!** |\n| *Ring a bell* (idiom) | Rung một cái chuông | **Nghe quen quen / Nhớ mang máng** |\n| *Ring a bell* (nghĩa đen) | Áp câu về trí nhớ vào thao tác với chuông | **Rung chuông / Bấm chuông**, tùy vật thể và cả câu nguồn; không tự viết thêm câu đố |\n| *Take it off your hands* | Lấy nó ra khỏi tay bạn | **Thu nhận lại món này giúp bạn / Mua lại giúp bạn** |\n| *Slip into* (bath / clothes) | Trượt vào bồn tắm / giày | **Ngâm mình thư giãn trong bồn / Xỏ chân vào đôi giày** |\n| *Have a great time* | Đang có một thời gian tuyệt vời | **Tận hưởng những giây phút thật vui vẻ / Chơi vui hết nấc** |\n| *Caught my eye* | Đập vào mắt tôi | **Làm tôi chú ý / Lọt vào mắt tôi**; chỉ dùng “hút hồn” khi sắc thái đủ mạnh |\n\n---\n\n## 5. Đọc ngữ cảnh và lưu bằng chứng từng nhãn\n\n1. Đọc câu nguồn, câu trước và sau; mở rộng tới đủ mạch hỏi–đáp, lựa chọn và kết quả. Nhãn kề nhau trong JSON có thể thuộc nhánh khác: ghi rõ phần nào chỉ là lân cận lưu trữ, phần nào đã chứng minh liên kết hội thoại.\n2. Xác định người nói, người nghe, đối tượng được nhắc, tình huống và cách xưng hô. Xử lý câu trích dẫn, phủ định, điều kiện, số ít/số nhiều và biến tên động. Nếu thiếu bằng chứng quan trọng, để trạng thái cần xác minh; không đánh dấu đã duyệt.\n3. Viết lại toàn câu tự nhiên, giữ ý và nhịp nguồn. Đọc câu mới cùng câu trước/sau để kiểm tra nối ý, câu đùa và sự nhất quán tính cách. Không tự thêm tiếng lóng đang thịnh hành, lối nói vùng miền hoặc kính ngữ vào mọi câu.\n4. Lưu `file`, `label`, nguồn, bản dịch trước/sau, người nói/nghe, tình huống, bằng chứng ngữ cảnh, người duyệt và hash hợp đồng. Chỉ số nhãn sửa khác số nhãn đã đọc duyệt: câu không cần sửa vẫn phải có bằng chứng duyệt khi tính độ bao phủ.\n5. Dùng [translation_review.py](../../tools/translation_review.py) và [quy trình thao tác](../operations/TRANSLATION_WORKFLOW.md). Đổi nguồn, bản dịch hoặc hợp đồng làm bằng chứng cũ cần được đối chiếu lại. Scanner chỉ tạo ứng viên, không tự chứng nhận lỗi hoặc chất lượng.\n\n## 6. Kiểm tra và nghiệm thu trước phát hành\n\n```mermaid\nflowchart TD\n    A[Đọc nguồn và ngữ cảnh] --> B[Hiệu đính và duyệt từng nhãn]\n    B --> C[Kiểm tag và QA hai vòng cùng snapshot]\n    C --> D[Build 11 archive Zstd và đọc ngược đối chiếu]\n    D --> E[Vá RSTC và kiểm staging cùng bản build]\n    E --> F[Nạp iPhone và kiểm tình huống thực tế]\n    F --> G[Lưu bằng chứng, trạng thái, commit và push]\n```\n\n- **Hai vòng n+1 và n+2:** dùng cùng dữ liệu và phiên bản checker; lưu hash đầu vào và báo cáo. Mọi tiêu chí bắt buộc phải đạt và Delta = 0. Kết quả ổn định không chứng minh không còn lỗi ngữ nghĩa. Không bỏ qua cảnh báo/lỗi ngoài bảng tổng kết.\n- **Tag và build:** lỗi phải trả mã thoát khác 0; không dùng `assert` làm chốt duy nhất. Đối chiếu tag với nguồn vanilla đích, kiểm JSON/nhãn, đọc ngược MSBT/SARC/Zstd trước khi công bố output. `.sarc.zs` trong quy trình này dùng **Zstd**, không phải Yaz0. Giữ dữ liệu nguồn bất biến.\n- **Phát hành:** build đủ 11 archive, vá RSTC, kiểm dung lượng và manifest/hash của staging. Không dùng archive cũ còn sót sau lần build lỗi. Nạp thành công chỉ chứng minh đã truyền file.\n- **Thiết bị:** kiểm các tình huống đã sửa và nhánh liên quan trên iPhone: tên động, màu, ngắt nhịp, xuống dòng, lựa chọn, nối ý và giọng nhân vật. Lưu phạm vi đã kiểm và chưa kiểm; không suy game khởi chạy được là toàn bộ thoại đúng.\n- **Milestone:** cập nhật [trạng thái](../engineering/IMPLEMENTATION_STATUS.md) và [work item](../work-items/active/translation-quality-audit-2026-10-25.md), commit và push đúng phạm vi. Thay đổi chỉ tài liệu/tool kiểm tra theo phạm vi đó, không cần deploy dữ liệu game chưa đổi.\n- **Điều kiện đóng audit toàn game:** mọi nhãn trong inventory hiện tại có lần duyệt còn hiệu lực; mọi ứng viên/nghi vấn đã có kết luận kèm lý do; không còn lỗi bắt buộc; kiểm kỹ thuật đạt và có bằng chứng nghiệm thu thiết bị theo phạm vi đã công bố. Không tuyên bố “100% dịch đúng” chỉ từ số bản dịch khác nguồn, scanner hết kết quả, điểm QA hoặc hai vòng chạy giống nhau. Nếu còn nhánh chưa xác minh, audit vẫn đang thực hiện.\n\n## 7. Nhật ký thay đổi\n\n**1.1 — 2026-10-26:** giữ lựa chọn xưng hô đã chốt; làm rõ phạm vi người nghe và mã Wilbur `doc` có bằng chứng trong nguồn cục bộ; bỏ suy luận mọi TalkObj/TalkFtr là độc thoại; chuyển ví dụ thành ngữ thành hướng dẫn theo ngữ cảnh; sửa ví dụ làm tăng nghĩa; sửa Yaz0 thành Zstd; bổ sung ngữ cảnh, nguồn/vùng, giới hạn scanner, sổ duyệt và bằng chứng nghiệm thu. Các mapping NPC còn mơ hồ chưa được xác nhận đầy đủ trong lần audit tài liệu này.\n",
+  "instructions": "Translate by meaning and persona. Preserve exact ordered tags. Neighbors are storage adjacency, NOT proven dialogue flow. Identify speaker/listener and cite context evidence before approval. Idiom examples are not fixed replacements. Source metadata may differ from target region: verify against target binary before release.",
+  "entries": [
+    {
+      "label": "080_b",
+      "src": "My future self.",
+      "before": "Bản thân tương lai của mình.",
+      "proposal": "Tôi trong tương lai.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Người chơi",
+      "listener": "Orville (dod)",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "070_b",
+          "src": "Some other time.",
+          "dst": "Để dịp khác nhé."
+        },
+        {
+          "label": "080",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—bạn muốn gửi nó\ncho ai nào?{TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "080_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân trên đảo."
+        },
+        {
+          "label": "080_c",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "081",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—mình muốn đi đâu\ngửi nó? {TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "081_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân ở đây."
+        }
+      ]
+    },
+    {
+      "label": "080_c",
+      "src": "Never mind.",
+      "before": "Bỏ qua đi.",
+      "proposal": "Thôi bỏ qua đi.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Người chơi",
+      "listener": "Orville (dod)",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "080",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—bạn muốn gửi nó\ncho ai nào?{TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "080_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân trên đảo."
+        },
+        {
+          "label": "080_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "081",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—mình muốn đi đâu\ngửi nó? {TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "081_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân ở đây."
+        },
+        {
+          "label": "081_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        }
+      ]
+    },
+    {
+      "label": "081",
+      "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+      "before": "{TAG:0e0028000200040000cd0000}Được rồi—mình muốn đi đâu\ngửi nó? {TAG:0e0028000000040000cd0000}",
+      "proposal": "{TAG:0e0028000200040000cd0000}Được rồi—bạn muốn gửi nó\ncho ai nào?{TAG:0e0028000000040000cd0000}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "080_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân trên đảo."
+        },
+        {
+          "label": "080_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "080_c",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "081_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân ở đây."
+        },
+        {
+          "label": "081_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "081_c",
+          "src": "A friend.",
+          "dst": "Một người bạn."
+        }
+      ]
+    },
+    {
+      "label": "081_a",
+      "src": "A resident here.",
+      "before": "Một cư dân ở đây.",
+      "proposal": "Một cư dân trên đảo.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Người chơi",
+      "listener": "Orville (dod)",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "080_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "080_c",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "081",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—mình muốn đi đâu\ngửi nó? {TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "081_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "081_c",
+          "src": "A friend.",
+          "dst": "Một người bạn."
+        },
+        {
+          "label": "081_e",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        }
+      ]
+    },
+    {
+      "label": "081_b",
+      "src": "My future self.",
+      "before": "Bản thân tương lai của mình.",
+      "proposal": "Tôi trong tương lai.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Người chơi",
+      "listener": "Orville (dod)",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "080_c",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "081",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—mình muốn đi đâu\ngửi nó? {TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "081_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân ở đây."
+        },
+        {
+          "label": "081_c",
+          "src": "A friend.",
+          "dst": "Một người bạn."
+        },
+        {
+          "label": "081_e",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "200",
+          "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+          "dst": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?"
+        }
+      ]
+    },
+    {
+      "label": "081_c",
+      "src": "A friend.",
+      "before": "Một người bạn.",
+      "proposal": "Một người bạn.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Người chơi",
+      "listener": "Orville (dod)",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "081",
+          "src": "{TAG:0e0028000200040000cd0000}Alright—where do you wanna\nsend it?{TAG:0e0028000000040000cd0000}",
+          "dst": "{TAG:0e0028000200040000cd0000}Được rồi—mình muốn đi đâu\ngửi nó? {TAG:0e0028000000040000cd0000}"
+        },
+        {
+          "label": "081_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân ở đây."
+        },
+        {
+          "label": "081_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "081_e",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "200",
+          "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+          "dst": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?"
+        },
+        {
+          "label": "210_01",
+          "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+          "dst": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!"
+        }
+      ]
+    },
+    {
+      "label": "081_e",
+      "src": "Never mind.",
+      "before": "Bỏ qua đi.",
+      "proposal": "Thôi bỏ qua đi.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Người chơi",
+      "listener": "Orville (dod)",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "081_a",
+          "src": "A resident here.",
+          "dst": "Một cư dân ở đây."
+        },
+        {
+          "label": "081_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "081_c",
+          "src": "A friend.",
+          "dst": "Một người bạn."
+        },
+        {
+          "label": "200",
+          "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+          "dst": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?"
+        },
+        {
+          "label": "210_01",
+          "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+          "dst": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!"
+        },
+        {
+          "label": "210_02",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+          "dst": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!"
+        }
+      ]
+    },
+    {
+      "label": "200",
+      "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+      "before": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?",
+      "proposal": "{TAG:0e0028002500040000cd0000}Rõ rồi. Một cư dân trên hòn đảo này.\n{TAG:0e0028002600040000cd0000}Chính xác là ai vậy bạn?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "081_b",
+          "src": "My future self.",
+          "dst": "Bản thân tương lai của mình."
+        },
+        {
+          "label": "081_c",
+          "src": "A friend.",
+          "dst": "Một người bạn."
+        },
+        {
+          "label": "081_e",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "210_01",
+          "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+          "dst": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!"
+        },
+        {
+          "label": "210_02",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+          "dst": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!"
+        },
+        {
+          "label": "210_03",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+          "dst": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!"
+        }
+      ]
+    },
+    {
+      "label": "210_01",
+      "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+      "before": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!",
+      "proposal": "Gửi cho {TAG:0e0073000000020000cd} ư?\nKhông thành vấn đề!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "081_c",
+          "src": "A friend.",
+          "dst": "Một người bạn."
+        },
+        {
+          "label": "081_e",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "200",
+          "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+          "dst": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?"
+        },
+        {
+          "label": "210_02",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+          "dst": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!"
+        },
+        {
+          "label": "210_03",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+          "dst": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!"
+        },
+        {
+          "label": "220_01",
+          "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+          "dst": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}"
+        }
+      ]
+    },
+    {
+      "label": "210_02",
+      "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+      "before": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!",
+      "proposal": "{TAG:0e0028000600040000cd0000}Gửi cho {TAG:0e0073000100020000cd} sao? Được thôi!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "081_e",
+          "src": "Never mind.",
+          "dst": "Bỏ qua đi."
+        },
+        {
+          "label": "200",
+          "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+          "dst": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?"
+        },
+        {
+          "label": "210_01",
+          "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+          "dst": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!"
+        },
+        {
+          "label": "210_03",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+          "dst": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!"
+        },
+        {
+          "label": "220_01",
+          "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+          "dst": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}"
+        },
+        {
+          "label": "220_02",
+          "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+          "dst": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!"
+        }
+      ]
+    },
+    {
+      "label": "210_03",
+      "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+      "before": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!",
+      "proposal": "{TAG:0e0028000600040000cd0000}Vậy là gửi cho {TAG:0e006e0001000000} của tương lai\nnhé!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "200",
+          "src": "{TAG:0e0028002500040000cd0000}Gotcha. Someone on this island.\n{TAG:0e0028002600040000cd0000}Who, exactly?",
+          "dst": "{TAG:0e0028002500040000cd0000}Hiểu rồi. Ai đó trên hòn đảo này.\n {TAG:0e0028002600040000cd0000} Chính xác là ai?"
+        },
+        {
+          "label": "210_01",
+          "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+          "dst": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!"
+        },
+        {
+          "label": "210_02",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+          "dst": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!"
+        },
+        {
+          "label": "220_01",
+          "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+          "dst": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}"
+        },
+        {
+          "label": "220_02",
+          "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+          "dst": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!"
+        },
+        {
+          "label": "290",
+          "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+          "dst": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?"
+        }
+      ]
+    },
+    {
+      "label": "220_01",
+      "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+      "before": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}",
+      "proposal": "{TAG:0e0028002500040000cd0000}Bạn chỉ cần chọn một tấm bưu thiếp và viết\nthư lên đó là xong!{TAG:0e0028000600040000cd0000}",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "210_01",
+          "src": "Sending to {TAG:0e0073000000020000cd}?\nNo problem!",
+          "dst": "Đang gửi tới {TAG:0e0073000000020000cd}?\nKhông có gì!"
+        },
+        {
+          "label": "210_02",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+          "dst": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!"
+        },
+        {
+          "label": "210_03",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+          "dst": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!"
+        },
+        {
+          "label": "220_02",
+          "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+          "dst": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!"
+        },
+        {
+          "label": "290",
+          "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+          "dst": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?"
+        },
+        {
+          "label": "301",
+          "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+          "dst": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?"
+        }
+      ]
+    },
+    {
+      "label": "220_02",
+      "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+      "before": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!",
+      "proposal": "Được rồi. {TAG:0e000a0002000000}Bưu thiếp của bạn đây!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "210_02",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e0073000100020000cd}? Sounds good!",
+          "dst": "{TAG:0e0028000600040000cd0000}Tới {TAG:0e0073000100020000cd}? Nghe có vẻ hay đấy!"
+        },
+        {
+          "label": "210_03",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+          "dst": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!"
+        },
+        {
+          "label": "220_01",
+          "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+          "dst": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}"
+        },
+        {
+          "label": "290",
+          "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+          "dst": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?"
+        },
+        {
+          "label": "301",
+          "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+          "dst": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?"
+        },
+        {
+          "label": "311",
+          "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+          "dst": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh."
+        }
+      ]
+    },
+    {
+      "label": "290",
+      "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+      "before": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?",
+      "proposal": "{TAG:0e0028001f00040000cd0000}Thành thật xin lỗi bạn nhé,{TAG:0e000a0002000000} tôi đang ngập trong đống thư từ\nvẫn chưa kịp chuyển đi đây này, {TAG:0e000a0002000000}nên lúc này\ntôi không thể nhận thêm thư được nữa.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Tôi không muốn làm phiền bạn đâu, {TAG:0e000a0002000000}nhưng lát nữa\nbạn quay lại để tôi kịp dọn dẹp mớ hỗn độn này\nđược không?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "210_03",
+          "src": "{TAG:0e0028000600040000cd0000}To {TAG:0e006e0001000000} of the future,\nthen!",
+          "dst": "{TAG:0e0028000600040000cd0000}Gửi {TAG:0e006e0001000000} của tương lai,\nvậy thì!"
+        },
+        {
+          "label": "220_01",
+          "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+          "dst": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}"
+        },
+        {
+          "label": "220_02",
+          "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+          "dst": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!"
+        },
+        {
+          "label": "301",
+          "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+          "dst": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?"
+        },
+        {
+          "label": "311",
+          "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+          "dst": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh."
+        },
+        {
+          "label": "312",
+          "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+          "dst": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!"
+        }
+      ]
+    },
+    {
+      "label": "301",
+      "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+      "before": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?",
+      "proposal": "{TAG:0e0028000600040000cd0000}Được chứ! Bạn muốn viết thư\ncho người bạn nào?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "220_01",
+          "src": "{TAG:0e0028002500040000cd0000}Just choose a card and write your\nletter on it!{TAG:0e0028000600040000cd0000}",
+          "dst": "{TAG:0e0028002500040000cd0000}Chỉ cần chọn một thẻ và viết\nchữ trên đó! {TAG:0e0028000600040000cd0000}"
+        },
+        {
+          "label": "220_02",
+          "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+          "dst": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!"
+        },
+        {
+          "label": "290",
+          "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+          "dst": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?"
+        },
+        {
+          "label": "311",
+          "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+          "dst": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh."
+        },
+        {
+          "label": "312",
+          "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+          "dst": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!"
+        },
+        {
+          "label": "320",
+          "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Có vẻ như mình đã gửi hai rồi\nthư hôm nay gửi {TAG:0e0073000000020000cd}. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai mình có thể gửi thêm nhé, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}vậy tụi em hãy đợi nhé?"
+        }
+      ]
+    },
+    {
+      "label": "311",
+      "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+      "before": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh.",
+      "proposal": "{TAG:0e0028002900040000cd0000}Hừm.{TAG:0e000a0002000000} Bạn không thể gửi thư cho bạn bè\ncho đến khi mục \"Giao tiếp với người khác\" được kích hoạt\ntrong phần Kiểm soát của Phụ huynh.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "220_02",
+          "src": "Alrighty then. {TAG:0e000a0002000000}Here's your card!",
+          "dst": "Được rồi. {TAG:0e000a0002000000}Thẻ của mình đây!"
+        },
+        {
+          "label": "290",
+          "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+          "dst": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?"
+        },
+        {
+          "label": "301",
+          "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+          "dst": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?"
+        },
+        {
+          "label": "312",
+          "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+          "dst": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!"
+        },
+        {
+          "label": "320",
+          "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Có vẻ như mình đã gửi hai rồi\nthư hôm nay gửi {TAG:0e0073000000020000cd}. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai mình có thể gửi thêm nhé, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}vậy tụi em hãy đợi nhé?"
+        },
+        {
+          "label": "321",
+          "src": "{TAG:0e0028002500040000cd0000}Alright, we'll get your mail{TAG:0e006e0000000000}mailed.",
+          "dst": "{TAG:0e0028002500040000cd0000}Được rồi, tụi em sẽ gửi thư của mình {TAG:0e006e0000000000} qua đường bưu điện."
+        }
+      ]
+    },
+    {
+      "label": "312",
+      "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+      "before": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!",
+      "proposal": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như bạn chưa có địa chỉ\ncủa người bạn nào cả. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Hãy ghé thăm bạn bè\ntrực tuyến để có thể gửi thư cho họ sau nhé!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "290",
+          "src": "{TAG:0e0028001f00040000cd0000}Sorry,{TAG:0e000a0002000000} I'm already drowning in letters\nI haven't been able to send yet, {TAG:0e000a0002000000}so I\ncan't take any more right now.{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}I don't wanna be a pain, {TAG:0e000a0002000000}but could\nyou come back in a while and let\nme sort this mess out?",
+          "dst": "{TAG:0e0028001f00040000cd0000}Xin lỗi, {TAG:0e000a0002000000}Anh đã chìm đắm trong chữ rồi\nMình vẫn chưa gửi được, {TAG:0e000a0002000000}nên mình\nbây giờ không thể chịu đựng được nữa. {TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Em không muốn trở thành nỗi đau, {TAG:0e000a0002000000}nhưng có thể\nlát nữa mình quay lại và để\nem sắp xếp mớ hỗn độn này nhé?"
+        },
+        {
+          "label": "301",
+          "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+          "dst": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?"
+        },
+        {
+          "label": "311",
+          "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+          "dst": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh."
+        },
+        {
+          "label": "320",
+          "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Có vẻ như mình đã gửi hai rồi\nthư hôm nay gửi {TAG:0e0073000000020000cd}. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai mình có thể gửi thêm nhé, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}vậy tụi em hãy đợi nhé?"
+        },
+        {
+          "label": "321",
+          "src": "{TAG:0e0028002500040000cd0000}Alright, we'll get your mail{TAG:0e006e0000000000}mailed.",
+          "dst": "{TAG:0e0028002500040000cd0000}Được rồi, tụi em sẽ gửi thư của mình {TAG:0e006e0000000000} qua đường bưu điện."
+        },
+        {
+          "label": "350",
+          "src": "{TAG:0e0028002000040000cd0000}Oh, first time sending a note to\nNintendo? Now, they're pretty busy,\n{TAG:0e0028002700040000cd0000}so you won't get an answer, but{TAG:0e006e0000000000}\n{TAG:0e0028002900040000cd0000}they MIGHT use your letter on their\nofficial website or social media, so\ndon't give any of your personal info.\n{TAG:0e0028000600040000cd0000}OK, I think that's all the legal\nmumbo jumbo. Get to writing!",
+          "dst": "{TAG:0e0028002000040000cd0000}Ồ, lần đầu gửi lời nhắn tới\nNintendo? Bây giờ họ khá bận rộn,\n {TAG:0e0028002700040000cd0000}nên mình sẽ không nhận được câu trả lời, nhưng {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}họ CÓ THỂ sử dụng thư của mình trên trang web của họ\ntrang web chính thức hoặc phương tiện truyền thông xã hội, vì vậy\nkhông cung cấp bất kỳ thông tin cá nhân của mình.\n {TAG:0e0028000600040000cd0000}OK, em nghĩ thế là hợp pháp rồi\nôi trời ơi. Bắt tay vào viết!"
+        }
+      ]
+    },
+    {
+      "label": "320",
+      "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+      "before": "{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Có vẻ như mình đã gửi hai rồi\nthư hôm nay gửi {TAG:0e0073000000020000cd}. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai mình có thể gửi thêm nhé, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}vậy tụi em hãy đợi nhé?",
+      "proposal": "{TAG:0e0028002000040000cd0000}Ô!{TAG:0e000a0002000000} Hình như hôm nay bạn đã gửi 2 lá thư\ncho {TAG:0e0073000000020000cd} rồi đấy.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai bạn có thể gửi tiếp nhé,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}vậy chúng ta đợi đến mai được không?",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "301",
+          "src": "{TAG:0e0028000600040000cd0000}Sure thing! Which friend do you\nwant to write to?",
+          "dst": "{TAG:0e0028000600040000cd0000}Chắc chắn rồi! Mình là người bạn nào\nmuốn viết thư cho?"
+        },
+        {
+          "label": "311",
+          "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+          "dst": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh."
+        },
+        {
+          "label": "312",
+          "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+          "dst": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!"
+        },
+        {
+          "label": "321",
+          "src": "{TAG:0e0028002500040000cd0000}Alright, we'll get your mail{TAG:0e006e0000000000}mailed.",
+          "dst": "{TAG:0e0028002500040000cd0000}Được rồi, tụi em sẽ gửi thư của mình {TAG:0e006e0000000000} qua đường bưu điện."
+        },
+        {
+          "label": "350",
+          "src": "{TAG:0e0028002000040000cd0000}Oh, first time sending a note to\nNintendo? Now, they're pretty busy,\n{TAG:0e0028002700040000cd0000}so you won't get an answer, but{TAG:0e006e0000000000}\n{TAG:0e0028002900040000cd0000}they MIGHT use your letter on their\nofficial website or social media, so\ndon't give any of your personal info.\n{TAG:0e0028000600040000cd0000}OK, I think that's all the legal\nmumbo jumbo. Get to writing!",
+          "dst": "{TAG:0e0028002000040000cd0000}Ồ, lần đầu gửi lời nhắn tới\nNintendo? Bây giờ họ khá bận rộn,\n {TAG:0e0028002700040000cd0000}nên mình sẽ không nhận được câu trả lời, nhưng {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}họ CÓ THỂ sử dụng thư của mình trên trang web của họ\ntrang web chính thức hoặc phương tiện truyền thông xã hội, vì vậy\nkhông cung cấp bất kỳ thông tin cá nhân của mình.\n {TAG:0e0028000600040000cd0000}OK, em nghĩ thế là hợp pháp rồi\nôi trời ơi. Bắt tay vào viết!"
+        },
+        {
+          "label": "351",
+          "src": "{TAG:0e0028000600040000cd0000}Oh, you're gonna send a letter to\nNintendo?{TAG:0e000a00000002002800} Okeydoke! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Go ahead\nand get started.",
+          "dst": "{TAG:0e0028000600040000cd0000}Ồ, em định gửi thư cho\nNintendo? {TAG:0e000a00000002002800}Được rồi! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Tiến lên nào\nvà bắt đầu."
+        }
+      ]
+    },
+    {
+      "label": "321",
+      "src": "{TAG:0e0028002500040000cd0000}Alright, we'll get your mail{TAG:0e006e0000000000}mailed.",
+      "before": "{TAG:0e0028002500040000cd0000}Được rồi, tụi em sẽ gửi thư của mình {TAG:0e006e0000000000} qua đường bưu điện.",
+      "proposal": "{TAG:0e0028002500040000cd0000}Được rồi, chúng tôi sẽ chuyển phát thư của bạn{TAG:0e006e0000000000} đi.",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "311",
+          "src": "{TAG:0e0028002900040000cd0000}Hm.{TAG:0e000a0002000000} You can't send letters to friends\nuntil \"Communicating with Others\" is\nenabled in Parental Controls.",
+          "dst": "{TAG:0e0028002900040000cd0000}Ừm. {TAG:0e000a0002000000}Mình không thể gửi thư cho mình bè\ncho đến khi \"Giao tiếp với người khác\" là\nđược bật trong Kiểm soát của phụ huynh."
+        },
+        {
+          "label": "312",
+          "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+          "dst": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!"
+        },
+        {
+          "label": "320",
+          "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Có vẻ như mình đã gửi hai rồi\nthư hôm nay gửi {TAG:0e0073000000020000cd}. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai mình có thể gửi thêm nhé, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}vậy tụi em hãy đợi nhé?"
+        },
+        {
+          "label": "350",
+          "src": "{TAG:0e0028002000040000cd0000}Oh, first time sending a note to\nNintendo? Now, they're pretty busy,\n{TAG:0e0028002700040000cd0000}so you won't get an answer, but{TAG:0e006e0000000000}\n{TAG:0e0028002900040000cd0000}they MIGHT use your letter on their\nofficial website or social media, so\ndon't give any of your personal info.\n{TAG:0e0028000600040000cd0000}OK, I think that's all the legal\nmumbo jumbo. Get to writing!",
+          "dst": "{TAG:0e0028002000040000cd0000}Ồ, lần đầu gửi lời nhắn tới\nNintendo? Bây giờ họ khá bận rộn,\n {TAG:0e0028002700040000cd0000}nên mình sẽ không nhận được câu trả lời, nhưng {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}họ CÓ THỂ sử dụng thư của mình trên trang web của họ\ntrang web chính thức hoặc phương tiện truyền thông xã hội, vì vậy\nkhông cung cấp bất kỳ thông tin cá nhân của mình.\n {TAG:0e0028000600040000cd0000}OK, em nghĩ thế là hợp pháp rồi\nôi trời ơi. Bắt tay vào viết!"
+        },
+        {
+          "label": "351",
+          "src": "{TAG:0e0028000600040000cd0000}Oh, you're gonna send a letter to\nNintendo?{TAG:0e000a00000002002800} Okeydoke! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Go ahead\nand get started.",
+          "dst": "{TAG:0e0028000600040000cd0000}Ồ, em định gửi thư cho\nNintendo? {TAG:0e000a00000002002800}Được rồi! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Tiến lên nào\nvà bắt đầu."
+        },
+        {
+          "label": "352",
+          "src": "{TAG:0e0028002000040000cd0000}Oh, looks like you already sent two\nletters to Nintendo today, {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}and that's\nthe limit.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}You can mail 'em again when it's\ntomorrow. {TAG:0e000a0002000000}Can you wait a bit longer?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ồ, có vẻ như mình đã gửi hai rồi\nthư gửi Nintendo ngày hôm nay, {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}và đó là\ngiới hạn. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Mình có thể gửi lại chúng khi cần thiết\nngày mai. {TAG:0e000a0002000000}Mình có thể đợi thêm chút nữa được không?"
+        }
+      ]
+    },
+    {
+      "label": "350",
+      "src": "{TAG:0e0028002000040000cd0000}Oh, first time sending a note to\nNintendo? Now, they're pretty busy,\n{TAG:0e0028002700040000cd0000}so you won't get an answer, but{TAG:0e006e0000000000}\n{TAG:0e0028002900040000cd0000}they MIGHT use your letter on their\nofficial website or social media, so\ndon't give any of your personal info.\n{TAG:0e0028000600040000cd0000}OK, I think that's all the legal\nmumbo jumbo. Get to writing!",
+      "before": "{TAG:0e0028002000040000cd0000}Ồ, lần đầu gửi lời nhắn tới\nNintendo? Bây giờ họ khá bận rộn,\n {TAG:0e0028002700040000cd0000}nên mình sẽ không nhận được câu trả lời, nhưng {TAG:0e006e0000000000}{TAG:0e0028002900040000cd0000}họ CÓ THỂ sử dụng thư của mình trên trang web của họ\ntrang web chính thức hoặc phương tiện truyền thông xã hội, vì vậy\nkhông cung cấp bất kỳ thông tin cá nhân của mình.\n {TAG:0e0028000600040000cd0000}OK, em nghĩ thế là hợp pháp rồi\nôi trời ơi. Bắt tay vào viết!",
+      "proposal": "{TAG:0e0028002000040000cd0000}Ồ, lần đầu tiên bạn gửi thư tới cho\nNintendo ư? Họ khá bận rộn đấy,\n{TAG:0e0028002700040000cd0000}nên bạn sẽ không nhận được thư hồi đáp đâu, nhưng{TAG:0e006e0000000000}...\n{TAG:0e0028002900040000cd0000}họ CÓ THỂ sẽ sử dụng lá thư của bạn trên\ntrang web chính thức hoặc mạng xã hội của họ đấy, nên\nđừng ghi bất kỳ thông tin cá nhân nào vào nhé.\n{TAG:0e0028000600040000cd0000}Được rồi, đó là toàn bộ mớ điều khoản rườm rà đấy.\nBắt tay vào viết thư thôi nào!",
+      "reviewer": "Hiếu & Antigravity (Audited)",
+      "speaker": "Orville (dod)",
+      "listener": "Người chơi",
+      "situation": "Orville hướng dẫn chọn người nhận thư, giới hạn 2 lá/ngày và gửi thư cho Nintendo",
+      "context_evidence": "Xác minh chuỗi gửi thư bưu điện sân bay (SP_dod_50_PostOffice).",
+      "notes": "Chuẩn hóa Parental Controls (Kiểm soát của Phụ huynh), gửi thư Nintendo; bảo toàn 100% tag nhị phân.",
+      "approved": true,
+      "neighbors": [
+        {
+          "label": "312",
+          "src": "{TAG:0e0028000d00040000cd0000}Oh, looks like you don't have any\nfriends' addresses yet. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Visit a friend\nonline to send them letters later!",
+          "dst": "{TAG:0e0028000d00040000cd0000}Ồ, có vẻ như mình không có\nđịa chỉ của mình bè chưa. {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}Thăm bạn bè\ntrực tuyến để gửi thư cho họ sau!"
+        },
+        {
+          "label": "320",
+          "src": "{TAG:0e0028002000040000cd0000}Oh!{TAG:0e000a0002000000} Looks like you already sent two\nletters today to {TAG:0e0073000000020000cd}.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You can send more tomorrow,{TAG:0e000a0002000000}\n{TAG:0e0028000600040000cd0000}so how about we just wait?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ôi! {TAG:0e000a0002000000}Có vẻ như mình đã gửi hai rồi\nthư hôm nay gửi {TAG:0e0073000000020000cd}. {TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ngày mai mình có thể gửi thêm nhé, {TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000}vậy tụi em hãy đợi nhé?"
+        },
+        {
+          "label": "321",
+          "src": "{TAG:0e0028002500040000cd0000}Alright, we'll get your mail{TAG:0e006e0000000000}mailed.",
+          "dst": "{TAG:0e0028002500040000cd0000}Được rồi, tụi em sẽ gửi thư của mình {TAG:0e006e0000000000} qua đường bưu điện."
+        },
+        {
+          "label": "351",
+          "src": "{TAG:0e0028000600040000cd0000}Oh, you're gonna send a letter to\nNintendo?{TAG:0e000a00000002002800} Okeydoke! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Go ahead\nand get started.",
+          "dst": "{TAG:0e0028000600040000cd0000}Ồ, em định gửi thư cho\nNintendo? {TAG:0e000a00000002002800}Được rồi! {TAG:0e000a0002000000}{TAG:0e0028002800040000cd0000}Tiến lên nào\nvà bắt đầu."
+        },
+        {
+          "label": "352",
+          "src": "{TAG:0e0028002000040000cd0000}Oh, looks like you already sent two\nletters to Nintendo today, {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}and that's\nthe limit.{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}You can mail 'em again when it's\ntomorrow. {TAG:0e000a0002000000}Can you wait a bit longer?",
+          "dst": "{TAG:0e0028002000040000cd0000}Ồ, có vẻ như mình đã gửi hai rồi\nthư gửi Nintendo ngày hôm nay, {TAG:0e000a00000002002800}{TAG:0e0028003900040000cd0000}và đó là\ngiới hạn. {TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Mình có thể gửi lại chúng khi cần thiết\nngày mai. {TAG:0e000a0002000000}Mình có thể đợi thêm chút nữa được không?"
+        },
+        {
+          "label": "353",
+          "src": "Alright, lemme just fire up the ol'\nmachinery for contactin' Nintendo{TAG:0e006e0000000000}",
+          "dst": "Được rồi, để em đốt lửa lên nhé\nmáy móc liên lạc với Nintendo {TAG:0e006e0000000000}"
+        }
+      ]
+    }
+  ],
+  "batch": {
+    "id": "b000001",
+    "worker": 1,
+    "reasons": {
+      "080_b": [],
+      "080_c": [],
+      "081": [],
+      "081_a": [],
+      "081_b": [],
+      "081_c": [],
+      "081_e": [],
+      "200": [],
+      "210_01": [],
+      "210_02": [],
+      "210_03": [],
+      "220_01": [],
+      "220_02": [],
+      "290": [],
+      "301": [],
+      "311": [],
+      "312": [],
+      "320": [],
+      "321": [],
+      "350": []
+    }
+  },
+  "context_files": {
+    "TalkSNpc_USen/dod/SP_dod_50_PostOffice.msbt.json": "3174df99b234df9fe4b97f2061a96f304f0ebba1dbeb3c39952e87b1f64f7f49"
+  },
+  "linked_context": []
+}

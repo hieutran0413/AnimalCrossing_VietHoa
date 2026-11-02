@@ -1,16 +1,16 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T09:14:00+07:00",
+  "last_updated": "2026-11-02T09:35:00+07:00",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
     "empty_strings": 871,
     "non_empty_strings": 119627,
-    "reviewed_strings": 8714,
-    "unreviewed_strings": 111784
+    "reviewed_strings": 9201,
+    "unreviewed_strings": 111297
   },
-  "current_stage": "TalkSNpc_USen dod (Dodo Airlines Airport: Orville & Wilbur) - Reviewed and applied 86 labels (batches b01-b05). In progress.",
+  "current_stage": "TalkSNpc_USen/dod/ (Dodo Airlines: Orville & Wilbur) - 100% COMPLETE across all 11 files (614 reviewed labels, 11 empty vanilla pending records recorded).",
   "active_pending": [
     {
       "file": "String_USen/Sp/STR_Favorite.msbt.json",
@@ -163,6 +163,61 @@
     {
       "file": "TalkSNpc_USen/hgs/SP_hgs_Amiibo.msbt.json",
       "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_99_Select.msbt.json",
+      "label": "103_a",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_99_Select.msbt.json",
+      "label": "103_c",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_Amiibo.msbt.json",
+      "label": "301",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_50_PostOffice.msbt.json",
+      "label": "400",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_50_PostOffice.msbt.json",
+      "label": "621_d",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
+      "label": "037_02",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
+      "label": "037_03",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
+      "label": "091",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
+      "label": "221",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
+      "label": "221_01",
+      "reason": "Empty source string in vanilla MSBT"
+    },
+    {
+      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
+      "label": "261",
       "reason": "Empty source string in vanilla MSBT"
     }
   ],
