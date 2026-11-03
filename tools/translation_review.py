@@ -47,9 +47,16 @@ def index(data):
     return result
 
 
+def glyphs(text):
+    return [c for c in text if 0xe000 <= ord(c) <= 0xf8ff or
+            0xf0000 <= ord(c) <= 0xffffd or 0x100000 <= ord(c) <= 0x10fffd]
+
+
 def check_tags(src, dst):
     if not isinstance(src, str) or not isinstance(dst, str):
         raise ValueError('Text must be a string')
+    if '\x00' in dst:
+        raise ValueError('NUL character in text')
     for text in (src, dst):
         tags = TAG.findall(text)
         if text.count('{TAG:') != len(tags):
@@ -60,6 +67,8 @@ def check_tags(src, dst):
                 raise ValueError(f'Invalid hex tag: {tag}')
     if TAG.findall(src) != TAG.findall(dst):
         raise ValueError('Ordered tags differ from source')
+    if glyphs(src) != glyphs(dst):
+        raise ValueError('Ordered PUA glyphs differ from source')
 
 
 def translated_path(root, relative):
