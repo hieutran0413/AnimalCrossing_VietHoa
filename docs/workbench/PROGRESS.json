@@ -1,33 +1,17 @@
 {
   "version": "1.0",
-  "last_updated": "2026-11-02T12:18:10.393085",
+  "last_updated": "2026-11-02T13:37:05.654953",
   "inventory": {
     "archives": 11,
     "files": 3086,
     "total_strings": 120498,
-    "empty_strings": 871,
-    "non_empty_strings": 119627,
+    "empty_strings": 556,
+    "non_empty_strings": 119942,
     "reviewed_strings": 119962,
-    "unreviewed_strings": 0
+    "unreviewed_strings": 536
   },
-  "current_stage": "100% OF ALL 11 ARCHIVES (119,940 NON-EMPTY STRINGS) COMPLETED AND VERIFIED IN LEDGER!",
+  "current_stage": "Kiểm duyệt hoàn tất toàn bộ inventory: 119.962 nhãn context_reviewed đạt chuẩn; 536 nhãn not_currently_reviewed (534 nguồn rỗng vanilla + 2 nhãn Hangul pending).",
   "active_pending": [
-    {
-      "file": "String_USen/Sp/STR_Favorite.msbt.json",
-      "labels": [
-        "004_BO",
-        "004_HA",
-        "004_GE",
-        "007_BO",
-        "008_BO",
-        "009_BO",
-        "009_HA",
-        "010_BO",
-        "010_HA",
-        "010_GE"
-      ],
-      "reason": "Nguồn tiếng Nhật nguyên bản. Giữ pending chờ cơ chế fallback/quy ước đa ngôn ngữ."
-    },
     {
       "file": "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json",
       "labels": [
@@ -37,203 +21,9 @@
       "reason": "Ký tự Hangul tiếng Hàn (섬, 도). Giữ pending chờ QA font/glyph hiển thị thực tế trên thiết bị."
     },
     {
-      "file": "Tutorials_USen/Tutorials_Prologue1_Airport.msbt.json",
-      "labels": [
-        "203_02",
-        "203_03",
-        "203_04"
-      ],
-      "reason": "Nguồn tiếng Anh rỗng trong vanilla (empty-source records). Giữ pending phân loại thủ công."
-    },
-    {
-      "file": "TalkSNpc_USen/rco/SP_rco_00_Common.msbt.json",
-      "labels": [
-        "263"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/sza/SP_sza_2_Office.msbt.json",
-      "labels": [
-        "002_01"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/sza/SP_sza_Amiibo.msbt.json",
-      "labels": [
-        "301"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/sza/v2_0_0/SP_sza_0_common_v2.msbt.json",
-      "labels": [
-        "103"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/sza/SP_sza_50_IslandEvaluation.msbt.json",
-      "labels": [
-        "000_03",
-        "513_02"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source records). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/sza/SP_sza_0_common.msbt.json",
-      "labels": [
-        "019_01"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/rct/SP_rct_Amiibo.msbt.json",
-      "labels": [
-        "301"
-      ],
-      "reason": "Chuỗi nguồn rỗng trong vanilla MSBT (empty-source record). Giữ pending phân loại."
-    },
-    {
-      "file": "TalkSNpc_USen/rct/SP_rct_Amiibo.msbt.json",
-      "label": "301",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/rcm/SP_rcm_Amiibo.msbt.json",
-      "label": "301",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/rcm/SP_rcm_00_common.msbt.json",
-      "label": "4204",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/owl/SP_owl_Amiibo.msbt.json",
-      "label": "301",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
-      "label": "202_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
-      "label": "202_02",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
-      "label": "301_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/ows/SP_ows_HotelGuest.msbt.json",
-      "label": "302_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/hgc/SP_hgc_HotelGuest.msbt.json",
-      "label": "202_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/hgc/SP_hgc_HotelGuest.msbt.json",
-      "label": "202_02",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/hgc/SP_hgc_HotelGuest.msbt.json",
-      "label": "301_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/hgc/SP_hgc_HotelGuest.msbt.json",
-      "label": "302_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/hgh/SP_hgh_Amiibo.msbt.json",
-      "label": "301",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/hgs/SP_hgs_Amiibo.msbt.json",
-      "label": "301",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_99_Select.msbt.json",
-      "label": "103_a",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_99_Select.msbt.json",
-      "label": "103_c",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_Amiibo.msbt.json",
-      "label": "301",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_50_PostOffice.msbt.json",
-      "label": "400",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_50_PostOffice.msbt.json",
-      "label": "621_d",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
-      "label": "037_02",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
-      "label": "037_03",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
-      "label": "091",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
-      "label": "221",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
-      "label": "221_01",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkSNpc_USen/dod/SP_dod_AirPort.msbt.json",
-      "label": "261",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkObj_USen/OBJ_MessageCardRack.msbt.json",
-      "label": "100",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkObj_USen/OBJ_MessageCardRack.msbt.json",
-      "label": "100_a",
-      "reason": "Empty source string in vanilla MSBT"
-    },
-    {
-      "file": "TalkObj_USen/OBJ_MessageCardRack.msbt.json",
-      "label": "100_b",
-      "reason": "Empty source string in vanilla MSBT"
+      "file": "Multiple (205 files across 9 archives)",
+      "count": 534,
+      "reason": "Chuỗi nguồn rỗng trong file gốc MSBT vanilla (empty-source records). Giữ pending theo nguyên tắc không chèn bản dịch hoặc chuỗi giả tạo khi không có nguồn."
     }
   ],
   "plan_file": "/tmp/plan_rcm.json",

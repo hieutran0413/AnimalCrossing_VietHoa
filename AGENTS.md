@@ -23,7 +23,7 @@
      - `B4_Zk` (Smug - Quý tộc, phong lưu): `tôi – cậu`.
      - `G1_Fu` (Normal - Dịu dàng, nhã nhặn): `mình – bạn / cậu`.
      - `G2_Ge` (Peppy - Nhí nhảnh, ước mơ làm Pop Idol): `tớ – cậu`.
-     - `G3_Ot` (Snooty - Quý cô kiêu kỳ, sang trọng): `tôi – bạn / cậu`.
+     - `G3_Ot` (Snooty - Quý cô kiêu kỳ, sang trọng): `tôi – bạn / cậu` mặc định. Dùng `chị – cưng` khi lời thoại với người chơi có sắc thái thân mật hoặc trêu nhẹ theo mục Snooty trong hợp đồng phong cách.
      - `G4_An` (Sisterly - Chị đại cá tính, nghĩa hiệp): `chị – em / nhóc / cậu`. CẤM dùng cụm từ quái dị `nhóc cậu`.
 
 3. **BẢO TOÀN THẺ ĐIỀU KHIỂN GAME 100% (BINARY TAG INTEGRITY)**:

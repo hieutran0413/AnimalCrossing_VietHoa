@@ -1,7 +1,7 @@
 # Hợp đồng phong cách dịch và quy chuẩn ngôn ngữ
 ## Animal Crossing: New Horizons — Bản Việt hóa
 
-> **Phiên bản:** 1.1 — sửa sau audit ngày 2026-10-26; giữ ma trận xưng hô đã chốt
+> **Phiên bản:** 1.5 — 2026-11-03, chuẩn hóa cách chọn giọng và độ thân mật theo cảnh
 > **Áp dụng cho:** Toàn bộ dữ liệu bản dịch trong repo. Lần đếm ngày 2026-10-26: 11 archive, 3.086 JSON, 120.498 chuỗi; đếm lại khi dữ liệu thay đổi. Đây là phạm vi, chưa phải số chuỗi đã duyệt.
 > **Nguyên tắc tối cao:** Khóa cứng toàn bộ xưng hô theo nhân vật, cấm tuyệt đối script regex tìm-thay thế mù quáng, bảo toàn 100% thẻ điều khiển nhị phân `{TAG:...}`, tuyệt đối không dịch máy từ lóng/thành ngữ.
 
@@ -36,6 +36,29 @@
 Ma trận dưới đây quy định cách nhân vật nói **với người chơi**, trừ khi ghi khác. Câu trích lời người khác, NPC nói với NPC, thư, lời dẫn, đáp án lựa chọn và độc thoại phải xác định chủ thể riêng. Không lấy một đại từ xuất hiện trong câu làm bằng chứng rằng nhân vật đang tự xưng như vậy. Giữ quan hệ xưng hô ổn định trong cùng mạch thoại; chọn trong các biến thể được chốt theo tình huống, không đổi tùy hứng từng câu.
 
 Tên thư mục là đầu mối, không phải bằng chứng duy nhất. Nguồn cục bộ xác nhận Orville trong `dod/SP_dod_Amiibo`, Wilbur trong `doc/SP_doc_Amiibo`; một file vẫn có thể chứa nhiều vai. Với mã còn mơ hồ hoặc bảng gộp nhiều nhân vật, cần xác minh từ câu nguồn và scene trước khi áp dụng. Không coi bảng này là mapping đã kiểm chứng đầy đủ mọi NPC trong game.
+
+### Chọn giọng và độ thân mật theo cảnh
+
+1. **Xác định vai và mục đích.** Ai đang nói, nói với ai, đang chào, hướng dẫn, nhờ vả, trêu hay từ chối? Phân biệt lời người chơi, lựa chọn menu, thông báo, lời trích và lời NPC. Khi thiếu ngữ cảnh, dùng biến thể trung tính đã chốt, lược đại từ nếu rõ ý hoặc ghi cần xác minh nếu việc đoán vai có thể đổi nghĩa.
+2. **Chọn quan hệ dựa trên lời thoại.** Gặp lần đầu hoặc làm thủ tục thì dùng cách gọi lịch sự phù hợp vai. Trò chuyện thường ngày dùng cặp mặc định của nhân vật. Chỉ tăng độ thân mật khi nguồn hoặc diễn biến cảnh cho thấy hai bên đã quen, đang đùa hoặc đang tâm sự. Một lời khen, biệt danh do người chơi đặt hay tên thư mục riêng lẻ chưa xác lập quan hệ.
+3. **Giữ một cách xưng hô trong cùng mạch.** Đổi cặp khi có căn cứ như đổi người nghe, chuyển sang phát thanh hoặc chuyển từ lời riêng sang thông báo. Với lời đáp của người chơi, đọc lại câu hỏi và các lựa chọn cạnh nhau để giữ đúng mức lịch sự, thái độ và kết quả của từng lựa chọn.
+4. **Viết thành lời nói tự nhiên.** Ưu tiên động từ cụ thể, nhịp câu dễ đọc và đại từ vừa đủ. Giữ câu đùa, sự ngập ngừng, mức chắc chắn và cảm xúc theo nguồn. Dùng cách nói tiếng Việt tương đương nếu chơi chữ không chuyển được, rồi ghi lại phần đánh đổi khi duyệt. Tránh thêm tiếng lóng, biệt danh, tiếng đệm hoặc kính ngữ chỉ để tô đậm tính cách.
+
+### Phân biệt giọng dễ lẫn
+
+| Nhóm | Dấu hiệu thể hiện trong câu |
+| --- | --- |
+| Lazy / Jock | Lazy nói thong thả, liên tưởng ngây ngô khi nguồn có ý đó. Jock nhanh và hào hứng, có thể dùng hình ảnh tập luyện khi câu gốc gợi ra. Cả hai xưng tớ–cậu nhưng nhịp khác nhau. |
+| Cranky / Sisterly | Cranky càu nhàu vừa phải, có nét từng trải và sự quan tâm kín đáo. Sisterly thẳng, ấm và sẵn lòng giúp. Giữ cách gọi cháu/nhóc/em theo vai và mức độ thân trong cảnh. |
+| Smug / Snooty | Smug duyên dáng và có thể tự trào hoặc khoe khéo. Snooty nhận xét có gu, sắc sảo vừa mức nguồn. Áp dụng biến thể chị–cưng theo điều kiện riêng bên dưới. |
+| Normal / Peppy | Normal nhẹ và chân thành, câu hỏi han vừa phải. Peppy nhanh, vui và giàu cảm thán khi nguồn có năng lượng tương ứng. |
+| Tom Nook / Timmy / Tommy | Tom Nook thân thiện, mạch lạc khi giao việc hoặc giải thích điều kiện. Timmy lễ phép, nói rõ từng bước. Tommy giữ phần nói vọng đúng chỗ và đúng ý của lượt trước. |
+| Isabelle / Orville / Wilbur | Isabelle phát thanh cho cả đảo với giọng ấm. Orville phục vụ hành khách bằng lời hướng dẫn rõ ràng. Wilbur giữ nhịp điện đài ngắn và chính xác, nhất là chỉ dẫn thao tác. |
+| Blathers / Celeste / Brewster | Blathers giải thích cặn kẽ và chỉ hoảng hốt ở cảnh phù hợp. Celeste hào hứng khi kể về sao trời. Brewster tiết chế chữ và giữ khoảng ngập ngừng có chủ đích. |
+| Redd / K.K. / Wardell | Redd ngọt lời khi chào hàng, giữ đúng điều kiện mua bán. K.K. thư thả, gần gũi theo chất nhạc sĩ. Wardell nói ít và ấm, tránh lặp lời gọi thân mật ở mỗi câu. |
+| Lottie / Niko / Able Sisters | Lottie rõ việc và động viên trong vai quản lý. Niko thân thiện, hoạt bát trong lời hướng dẫn. Mabel niềm nở với khách, Sable từ tốn và ấm dần khi cảnh cho thấy đã quen, Label lịch thiệp và tinh tế. |
+
+Với NPC chưa có hồ sơ, xác định vai từ nguồn và cảnh rồi chọn cách nói trung tính phù hợp. Ghi lại biến thể cần xác minh khi nhân vật xuất hiện lặp lại. Các mô tả trên hỗ trợ biên tập theo cảnh, tránh suy ra lời thoại, quan hệ hoặc câu cửa miệng chỉ từ tính cách.
 
 ### 2.1. Nhóm Nhân Vật Biểu Tượng Của Đảo (Core Staff)
 
@@ -85,8 +108,15 @@ Tên thư mục là đầu mối, không phải bằng chứng duy nhất. Ngu�
 | **`B4_Zk`** | **Smug** (Lãng tử / Hào hoa) | Quý tộc phương Tây, ga-lăng, am hiểu thời trang, âm nhạc, nghệ thuật, tự tin vào sức hút bản thân. | `tôi` | `cậu` | Lịch thiệp, phong nhã: *"Chào cậu, người bạn tao nhã."*, thỉnh thoảng chêm từ tiếng Pháp/Ý tao nhã. |
 | **`G1_Fu`** | **Normal** (Dịu dàng / Nhã nhặn) | Thích đọc sách, làm bánh, khiêm tốn, dịu dàng, quan tâm chăm sóc mọi người xung quanh. | `mình` | `bạn` / `cậu` | Nhẹ nhàng, ân cần: *"Chúc bạn một ngày thật an lành nhé!"*, hỏi han sức khỏe chu đáo. |
 | **`G2_Ge`** | **Peppy** (Nhí nhảnh / Thần tượng) | Ước mơ thành siêu sao Pop Idol, nhiều năng lượng, thích thời trang sành điệu, nói nhanh, nhiều cảm thán. | `tớ` | `cậu` | Tươi tắn, nhí nhảnh: *"Oa, tuyệt quá!"*, *"Sau này tớ làm ca sĩ nổi tiếng thì..."*. |
-| **`G3_Ot`** | **Snooty** (Quý cô kiêu kỳ) | Sang chảnh, quan tâm đến làm đẹp, chăm sóc da, thời trang cao cấp, thỉnh thoảng mỉa mai nhẹ nhàng nhưng quý mến thật lòng. | `tôi` | `bạn` / `cậu` | Sang trọng, đài các: *"Ồ bạn yêu à..."*, nhận xét thời trang tinh tế, không xuề xòa. |
+| **`G3_Ot`** | **Snooty** (Quý cô kiêu kỳ) | Sành điệu, có gu, tự tin khi nhận xét và đôi lúc trêu nhẹ. | `tôi` mặc định, `chị` khi dùng biến thể | `bạn` / `cậu` mặc định, `cưng` khi dùng biến thể | Giọng trau chuốt, khen chê có duyên. Xem quy tắc Snooty bên dưới. |
 | **`G4_An`** | **Sisterly** (Chị đại nghĩa hiệp) | Thẳng thắn, nghĩa khí, luôn đứng ra bảo vệ người chơi, thức khuya, thích hoa thơm và tự tay làm quà. | `chị` | `em` / `nhóc` / `cậu` | Cá tính mạnh mẽ, hào hiệp: *"Chào nhóc!"*, *"Có đứa nào bắt nạt nhóc thì cứ bảo chị!"*. **CẤM DÙNG "nhóc cậu".** |
+
+#### Snooty (`G3_Ot`)
+
+- Dùng **`tôi – bạn/cậu`** cho lời chào, hỏi han, trao đổi thông thường và khi chưa rõ quan hệ. Giữ nét kiêu kỳ qua cách nhận xét, nhịp câu và lựa chọn từ ngữ.
+- Dùng **`chị – cưng`** khi Snooty nói trực tiếp với người chơi và câu nguồn hoặc cảnh đã xác lập giọng thân mật, điệu đà hay trêu nhẹ. Một lời gọi âu yếm có thể là căn cứ nếu hợp sắc thái cảnh. Chủ đề thời trang hoặc mã thư mục riêng lẻ chưa đủ để chọn biến thể.
+- Khi chọn biến thể, giữ vai xưng hô nhất quán trong cùng mạch thoại. Lược đại từ khi tiếng Việt đã rõ ý. Giữ nguyên độ thân mật, lịch sự hoặc châm biếm của nguồn, tránh tự thêm sắc thái tán tỉnh hay coi thường. Các lựa chọn của người chơi và lời trích cần xác định người nói riêng.
+- Ví dụ minh họa. *“Darling, that color suits you.”* → “Màu đó hợp với cưng lắm.” *“Did you sleep well?”* → “Bạn ngủ ngon chứ?” Chọn theo cảnh, tránh thay hàng loạt theo từ khóa.
 
 ---
 
@@ -94,7 +124,7 @@ Tên thư mục là đầu mối, không phải bằng chứng duy nhất. Ngu�
 
 - Khi nguồn thực sự là người chơi tự nhủ, dùng **`mình`** nếu cần đại từ; có thể lược chủ ngữ cho tự nhiên. Không xưng “tôi” trong loại độc thoại này.
 - `SYS_Get_*` là đầu mối thường gặp, nhưng `TalkFtr`, `TalkObj` và `TalkSys` không mặc định chỉ có người chơi nói. Phải phân biệt thoại NPC, thiết bị, thông báo hệ thống và đáp án người chơi theo từng nhãn.
-- Thông báo hệ thống dùng lời ngắn, rõ, đúng hành động; không tự thêm “mình” hoặc cảm xúc. Lựa chọn trả lời phải khớp người được hỏi, câu trước và kết quả/nhánh sau.
+- Thông báo hệ thống dùng lời ngắn, rõ, đúng hành động. Ưu tiên lược đại từ khi câu vẫn rõ, dùng “bạn” khi cần gọi trực tiếp người chơi. Cách gọi “cậu” dành cho lời thoại có nhân vật và quan hệ phù hợp. Ví dụ thông báo giới hạn nhập liệu viết “Chỉ có thể nhập tối đa 5 chữ số.” Lựa chọn trả lời phải khớp người được hỏi, câu trước và kết quả/nhánh sau.
 
 ---
 
@@ -103,7 +133,7 @@ Tên thư mục là đầu mối, không phải bằng chứng duy nhất. Ngu�
 | Thuật Ngữ Gốc (English) | Bản Dịch Tiếng Việt Chuẩn | Giải Thích & Quy Định Dịch Thuật |
 | :--- | :--- | :--- |
 | **Bells** | **Bells** | Tiền tệ trong game. Viết hoa chữ cái đầu, giữ nguyên danh từ riêng, không dịch thành "chuông". |
-| **Nook Miles** | **Nook Miles** | Điểm tích lũy của Nook Inc. Giữ nguyên thuật ngữ thương hiệu. |
+| **Nook Miles / Nook Miles+** | **Nook Miles / Nook Miles+** | Điểm tích lũy của Nook Inc. Giữ nguyên thuật ngữ thương hiệu. |
 | **NookPhone** | **NookPhone** | Điện thoại thông minh do Nook Inc. cấp. Giữ nguyên viết liền hoa chữ P. |
 | **Nook Inc.** | **Nook Inc.** | Tên tập đoàn của Tom Nook. |
 | **Nook's Cranny** | **Nook's Cranny** | Tên cửa hàng tạp hóa của Timmy & Tommy. |
@@ -157,6 +187,11 @@ Các phương án dưới đây chỉ dùng khi nguồn mang đúng nghĩa nêu 
 4. Lưu `file`, `label`, nguồn, bản dịch trước/sau, người nói/nghe, tình huống, bằng chứng ngữ cảnh, người duyệt và hash hợp đồng. Chỉ số nhãn sửa khác số nhãn đã đọc duyệt: câu không cần sửa vẫn phải có bằng chứng duyệt khi tính độ bao phủ.
 5. Dùng [translation_review.py](../../tools/translation_review.py) và [quy trình thao tác](../operations/TRANSLATION_WORKFLOW.md). Đổi nguồn, bản dịch hoặc hợp đồng làm bằng chứng cũ cần được đối chiếu lại. Scanner chỉ tạo ứng viên, không tự chứng nhận lỗi hoặc chất lượng.
 
+- Trước khi duyệt, đọc bản Việt liền mạch rồi so lại với nguồn. Kiểm tra ý và sắc thái, vai và độ thân mật, giọng nhân vật, thuật ngữ, lựa chọn và vị trí tag/glyph. Đọc chung câu hỏi với lựa chọn hoặc lượt đáp khi đã xác định được quan hệ giữa chúng.
+- Proposal từ Gemini Gateway được lưu ở trạng thái nháp. Chỉ ghi duyệt ngữ nghĩa sau khi người duyệt đọc đủ câu và ngữ cảnh, xử lý điểm mơ hồ hoặc đánh dấu pending. Kết quả kiểm tag, glyph và khớp dòng là bằng chứng kỹ thuật.
+
+- Lượt dịch mới qua Gateway lấy nghĩa từ câu nguồn và ngữ cảnh nguồn. Bản dịch hiện tại được giữ trong CSV để đối chiếu khi duyệt. Phân vai theo nội dung từng câu, kể cả khi cùng một file chứa lời NPC và thông báo hệ thống. Với thao tác như nhập số, lưu game hoặc dùng chuột, ưu tiên câu trực tiếp như “Chỉ có thể nhập tối đa 5 chữ số” hoặc “Nhấn nút để tiếp tục”. Chỉ dùng “bạn” nếu cần nêu người thực hiện.
+
 ## 6. Kiểm tra và nghiệm thu trước phát hành
 
 ```mermaid
@@ -177,5 +212,13 @@ flowchart TD
 - **Điều kiện đóng audit toàn game:** mọi nhãn trong inventory hiện tại có lần duyệt còn hiệu lực; mọi ứng viên/nghi vấn đã có kết luận kèm lý do; không còn lỗi bắt buộc; kiểm kỹ thuật đạt và có bằng chứng nghiệm thu thiết bị theo phạm vi đã công bố. Không tuyên bố “100% dịch đúng” chỉ từ số bản dịch khác nguồn, scanner hết kết quả, điểm QA hoặc hai vòng chạy giống nhau. Nếu còn nhánh chưa xác minh, audit vẫn đang thực hiện.
 
 ## 7. Nhật ký thay đổi
+
+**1.5 — 2026-11-03** bổ sung quy tắc dịch mới từ nguồn qua Gateway và ví dụ cách gọi trong thông báo hệ thống.
+
+**1.4 — 2026-11-03:** làm rõ cách xưng hô trung tính trong thông báo hệ thống.
+
+**1.3 — 2026-11-03:** bổ sung cách chọn giọng theo vai, cảnh và độ thân mật, phân biệt các persona dễ lẫn, chốt Nook Miles+ và tiêu chí duyệt nháp từ Gateway.
+
+**1.2 — 2026-11-03:** chốt điều kiện dùng biến thể `chị – cưng` cho Snooty, kèm ví dụ và quy tắc nhất quán trong mạch thoại.
 
 **1.1 — 2026-10-26:** giữ lựa chọn xưng hô đã chốt; làm rõ phạm vi người nghe và mã Wilbur `doc` có bằng chứng trong nguồn cục bộ; bỏ suy luận mọi TalkObj/TalkFtr là độc thoại; chuyển ví dụ thành ngữ thành hướng dẫn theo ngữ cảnh; sửa ví dụ làm tăng nghĩa; sửa Yaz0 thành Zstd; bổ sung ngữ cảnh, nguồn/vùng, giới hạn scanner, sổ duyệt và bằng chứng nghiệm thu. Các mapping NPC còn mơ hồ chưa được xác nhận đầy đủ trong lần audit tài liệu này.

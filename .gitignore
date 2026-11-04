@@ -1,3 +1,19 @@
 __pycache__/
 *.pyc
-/workbench/local_translation/
+.DS_Store
+*.lock
+
+# Build & packaging artifacts
+dist/
+
+# Workbenches & temporary review slices
+/workbench/
+/docs/workbench/csv-review/
+/docs/workbench/csv-editorial-v2/
+/docs/workbench/ko-quest-merge-2026-11-02/
+/docs/workbench/editorial-goal/
+/docs/workbench/editorial-airport-2026-11-03/
+/docs/workbench/*.csv
+/docs/workbench/STYLE_CONTRACT.md
+/docs/workbench/review-audit-report-2026-11-02.md
+
