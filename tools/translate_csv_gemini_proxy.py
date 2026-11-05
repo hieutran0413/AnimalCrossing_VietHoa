@@ -26,6 +26,8 @@ from translation_review import CONTRACT, ROOT, write as write_json
 
 CHECKPOINT_VERSION = 3
 DRAFT_MARKER = "Gateway v3: chờ kiểm duyệt ngữ nghĩa."
+EDITORIAL_MARKER = "Gateway v3 editorial: "
+MAX_BATCH_SPLITS = 2
 
 DEFAULT_PROXY_BASE = "https://gemini-proxy-two-zeta.vercel.app"
 DEFAULT_MODELS_POOL = [
@@ -47,6 +49,17 @@ HỢP ĐỒNG PHONG CÁCH:
 """ + (ROOT / CONTRACT).read_text(encoding="utf-8")
 
 TAG_PATTERN = re.compile(r'\{TAG:[0-9a-fA-F]+\}')
+CRANKY_STYLE_ERROR = re.compile(r'\b(?:tớ|cậu)\b|(?:^|\s)ạ(?=$|[.!?,…])', re.IGNORECASE)
+PERSONA_HINTS = {
+    "TalkNNpc_USen/B1_Bo/": "Lazy. Người nói xưng tớ, gọi người chơi là cậu. Giọng thân mật, không dùng ạ.",
+    "TalkNNpc_USen/B2_Ha/": "Jock. Người nói xưng tớ, gọi người chơi là cậu. Giọng thể thao, năng động.",
+    "TalkNNpc_USen/B3_Ko/": "Cranky. Người nói xưng bác hoặc lão già này, gọi người chơi là cháu hoặc nhóc. Không dùng tớ, cậu hay ạ.",
+    "TalkNNpc_USen/B4_Zk/": "Smug. Người nói xưng tôi, gọi người chơi là cậu.",
+    "TalkNNpc_USen/G1_Fu/": "Normal. Người nói xưng mình, gọi người chơi là bạn hoặc cậu.",
+    "TalkNNpc_USen/G2_Ge/": "Peppy. Người nói xưng tớ, gọi người chơi là cậu.",
+    "TalkNNpc_USen/G3_Ot/": "Snooty. Người nói xưng tôi, gọi người chơi là bạn hoặc cậu.",
+    "TalkNNpc_USen/G4_An/": "Sisterly. Người nói xưng chị, gọi người chơi là em, nhóc hoặc cậu.",
+}
 
 def extract_glyphs(text):
     return [c for c in text if 0xe000 <= ord(c) <= 0xf8ff or
@@ -68,7 +81,39 @@ def check_proposal_integrity(source, proposal):
         return False, "Ký tự nút bấm (glyph PUA) không khớp với nguồn"
     return True, "OK"
 
+
+def persona_hint(file_path):
+    for prefix, hint in PERSONA_HINTS.items():
+        if file_path.startswith(prefix):
+            return hint
+    return ""
+
+
+def check_proposal_style(file_path, proposal):
+    """Reject only unambiguous persona violations before checkpointing a draft."""
+    if file_path.startswith("TalkNNpc_USen/B3_Ko/"):
+        visible_text = TAG_PATTERN.sub("", proposal)
+        if CRANKY_STYLE_ERROR.search(visible_text):
+            return False, "Giọng Cranky phải dùng bác–cháu, không dùng tớ, cậu hoặc ạ"
+    return True, "OK"
+
+
+def check_proposal(row, proposal):
+    valid, reason = check_proposal_integrity(row["source"], proposal)
+    if not valid:
+        return valid, reason
+    return check_proposal_style(row.get("file", ""), proposal)
+
+
 class GatewayAuthenticationError(RuntimeError):
+    pass
+
+
+class GatewayResponseError(ValueError):
+    pass
+
+
+class InvalidBatchResponse(GatewayResponseError):
     pass
 
 
@@ -155,6 +200,9 @@ def translate_batch(rows, endpoint, api_key, proxy_password=None):
             "file": r.get("file", ""),
             "src": r.get("source", "")
         }
+        voice = persona_hint(item["file"])
+        if voice:
+            item["voice"] = voice
         # Thêm ngữ cảnh câu liền kề sạch sẽ (chứa câu thoại liền trước/liền sau của scene)
         ctx = compact_context(r.get("neighbors", ""))
         if ctx:
@@ -168,6 +216,9 @@ def translate_batch(rows, endpoint, api_key, proxy_password=None):
         "- Xác định vai từ nội dung và ngữ cảnh. Hậu tố nhãn và tên file chỉ là gợi ý.\n"
         "- Với thông báo hoặc hướng dẫn hệ thống, lược đại từ nếu rõ ý. Nếu cần gọi người chơi, dùng bạn, tránh cậu.\n"
         "- Giữ nguyên tag và glyph. Dùng xưng hô theo quan hệ trong cảnh, giữ nhất quán trong cùng mạch thoại.\n"
+        "- Sao chép đủ từng tag và glyph theo thứ tự nguồn, kể cả các thẻ lặp.\n"
+        "- Tag có thể là tên động. Hãy giữ tag trong một cụm tiếng Việt hoàn chỉnh. Ví dụ, your {TAG:...} cần có nghĩa như {TAG:...} của cậu, không được để lại của cậu trống nghĩa.\n"
+        "- Nếu có trường voice, xem đó là ràng buộc xưng hô bắt buộc cho câu đó.\n"
         f"{json.dumps(batch_input, ensure_ascii=False, separators=(',', ':'))}\n\n"
         "CHỈ trả về duy nhất một JSON Array: [{\"id\": 0, \"proposal\": \"...\"}, {\"id\": 1, \"proposal\": \"...\"}], "
         "giữ nguyên đúng 'id' tương ứng của từng câu, tuyệt đối không sinh thêm các trường khác."
@@ -192,56 +243,115 @@ def translate_batch(rows, endpoint, api_key, proxy_password=None):
         }
     }
 
-    resp = call_gemini_proxy(endpoint, api_key, payload, proxy_password)
-    
     try:
-        candidate_text = resp["candidates"][0]["content"]["parts"][0]["text"]
-        clean_json = candidate_text.strip()
-        if clean_json.startswith("```"):
-            clean_json = clean_json.split("\n", 1)[1]
-        if clean_json.endswith("```"):
-            clean_json = clean_json.rsplit("\n", 1)[0]
-        results = json.loads(clean_json)
-        return results
-    except Exception as e:
-        print(f"[Lỗi] Không parse được kết quả từ Gemini: {type(e).__name__}", file=sys.stderr)
-        raise
+        resp = call_gemini_proxy(endpoint, api_key, payload, proxy_password)
+    except json.JSONDecodeError as error:
+        raise GatewayResponseError(f"Gateway trả JSON lỗi tại dòng {error.lineno}, cột {error.colno}") from None
+
+    try:
+        candidate = resp["candidates"][0]
+        if candidate.get("finishReason") == "MAX_TOKENS":
+            raise InvalidBatchResponse("Gemini chạm giới hạn token (MAX_TOKENS)")
+        parts = candidate["content"]["parts"]
+        clean_json = "".join(
+            part["text"] for part in parts
+            if isinstance(part, dict) and not part.get("thought") and isinstance(part.get("text"), str)
+        ).strip()
+    except (AttributeError, KeyError, IndexError, TypeError):
+        raise GatewayResponseError("Phản hồi Gemini thiếu nội dung dịch") from None
+
+    if not clean_json:
+        raise GatewayResponseError("Phản hồi Gemini thiếu nội dung dịch")
+    if clean_json.startswith("```"):
+        clean_json = clean_json.partition("\n")[2]
+    if clean_json.endswith("```"):
+        clean_json = clean_json.rsplit("\n", 1)[0]
+    try:
+        return json.loads(clean_json)
+    except json.JSONDecodeError as error:
+        raise InvalidBatchResponse(
+            f"Gemini trả JSON lỗi tại dòng {error.lineno}, cột {error.colno}"
+        ) from None
 
 def map_batch_results(results, size):
     if not isinstance(results, list) or len(results) != size:
-        raise ValueError("Phản hồi Gemini thiếu hoặc thừa dòng")
+        raise InvalidBatchResponse("Phản hồi Gemini thiếu hoặc thừa dòng")
     by_id = {}
     for item in results:
         if not isinstance(item, dict):
-            raise ValueError("Dòng phản hồi Gemini phải là object")
+            raise InvalidBatchResponse("Dòng phản hồi Gemini phải là object")
         row_id = item.get("id")
         if type(row_id) is not int or not 0 <= row_id < size or row_id in by_id:
-            raise ValueError("ID Gemini thiếu, trùng hoặc không hợp lệ")
+            raise InvalidBatchResponse("ID Gemini thiếu, trùng hoặc không hợp lệ")
         if not isinstance(item.get("proposal"), str):
-            raise ValueError("Proposal Gemini phải là chuỗi")
+            raise InvalidBatchResponse("Proposal Gemini phải là chuỗi")
         by_id[row_id] = item["proposal"]
     return [by_id[row_id] for row_id in range(size)]
 
 
 def process_batch_task(batch_info, base_endpoint, models_pool, api_key, proxy_password, delay):
     batch_num, chunk = batch_info
-    chunk_rows = [item[1] for item in chunk]
-    try:
-        for model_offset in range(len(models_pool)):
-            model = models_pool[(batch_num - 1 + model_offset) % len(models_pool)]
-            endpoint = f"{base_endpoint}/models/{model}:generateContent"
-            try:
-                results = translate_batch(chunk_rows, endpoint, api_key, proxy_password)
-                return batch_num, chunk, map_batch_results(results, len(chunk)), model
-            except GatewayAuthenticationError:
+
+    def request(rows, model):
+        endpoint = f"{base_endpoint}/models/{model}:generateContent"
+        try:
+            results = translate_batch(rows, endpoint, api_key, proxy_password)
+            return map_batch_results(results, len(rows))
+        except (ValueError, OSError) as error:
+            if isinstance(error, urllib.error.HTTPError):
+                detail = f"HTTP {error.code}"
+            elif isinstance(error, GatewayResponseError):
+                detail = str(error)
+            else:
+                detail = type(error).__name__
+            print(f"[Cảnh báo] Batch {batch_num} ({len(rows)} dòng), {model}: {detail}",
+                  file=sys.stderr, flush=True)
+            if isinstance(error, InvalidBatchResponse):
                 raise
-            except (ValueError, KeyError, IndexError, TypeError, OSError) as error:
-                detail = f"HTTP {error.code}" if isinstance(error, urllib.error.HTTPError) else type(error).__name__
-                print(f"[Cảnh báo] Batch {batch_num}, {model}: {detail}", file=sys.stderr)
-        return batch_num, chunk, None, None
-    finally:
-        if delay:
-            time.sleep(delay)
+            return None
+        finally:
+            if delay:
+                time.sleep(delay)
+
+    def recover(rows, splits_left, first_model):
+        for offset in range(len(models_pool)):
+            model_index = (first_model + offset) % len(models_pool)
+            model = models_pool[model_index]
+            try:
+                proposals = request(rows, model)
+            except InvalidBatchResponse:
+                if splits_left and len(rows) > 1:
+                    middle = len(rows) // 2
+                    print(f"[Chia batch] {batch_num}: {len(rows)} → {middle} + {len(rows) - middle}",
+                          file=sys.stderr, flush=True)
+                    return (recover(rows[:middle], splits_left - 1, model_index)
+                            + recover(rows[middle:], splits_left - 1, model_index))
+                continue
+            if proposals is None:
+                continue
+
+            results = [(proposal, model) for proposal in proposals]
+            invalid = [
+                index for index, (row, proposal) in enumerate(zip(rows, proposals))
+                if not check_proposal(row, proposal)[0]
+            ]
+            if invalid:
+                retry_model = models_pool[(model_index + 1) % len(models_pool)]
+                print(f"[Thử lại] Batch {batch_num}: {len(invalid)} dòng chưa đạt · {retry_model}",
+                      file=sys.stderr, flush=True)
+                try:
+                    retries = request([rows[index] for index in invalid], retry_model)
+                except InvalidBatchResponse:
+                    retries = None
+                if retries is not None:
+                    for index, proposal in zip(invalid, retries):
+                        if check_proposal(rows[index], proposal)[0]:
+                            results[index] = (proposal, retry_model)
+            return results
+        return [(None, None)] * len(rows)
+
+    rows = [row for _, row in chunk]
+    return batch_num, chunk, recover(rows, MAX_BATCH_SPLITS, batch_num - 1)
 
 
 def write_checkpoint(path, rows):
@@ -310,7 +420,14 @@ def process_locked_csv(source, output, base_endpoint, models_pool, api_key,
         if not row["source"].strip():
             row.update(status="pending", proposal="", notes="Nguồn rỗng.")
             continue
-        completed = output.exists() and row["status"] == "draft" and row["notes"] == DRAFT_MARKER
+        completed = (
+            output.exists()
+            and row["status"] == "draft"
+            and (
+                row["notes"] == DRAFT_MARKER
+                or row["notes"].startswith(EDITORIAL_MARKER)
+            )
+        )
         if completed and check_proposal_integrity(row["source"], row["proposal"])[0]:
             continue
         row.update(proposal="", status="draft", reviewer="", speaker="", listener="",
@@ -337,15 +454,14 @@ def process_locked_csv(source, output, base_endpoint, models_pool, api_key,
             done, futures = concurrent.futures.wait(
                 futures, return_when=concurrent.futures.FIRST_COMPLETED)
             for future in done:
-                number, chunk, proposals, model = future.result()
-                for position, (_, row) in enumerate(chunk):
+                number, chunk, results = future.result()
+                for (_, row), (proposal, model) in zip(chunk, results):
                     key = f'{row["file"]}:{row["label"]}'
-                    if proposals is None:
+                    if proposal is None:
                         row.update(status="pending", proposal="", notes="Phản hồi batch không hợp lệ.")
                         print(f"[Pending] {key} · {row['notes']}", file=sys.stderr, flush=True)
                         continue
-                    proposal = proposals[position]
-                    valid, reason = check_proposal_integrity(row["source"], proposal)
+                    valid, reason = check_proposal(row, proposal)
                     row.update(proposal=proposal, status="draft" if valid else "pending",
                                reviewer="", speaker="", listener="", situation="",
                                context_evidence="", notes=DRAFT_MARKER if valid else reason)
@@ -379,7 +495,7 @@ def main():
     parser.add_argument("--password", default=os.environ.get("PROXY_PASSWORD", ""), help="Proxy Password nếu gateway có thiết lập mật khẩu")
     parser.add_argument("--batch-size", type=int, default=30, help="Số dòng mỗi lượt gọi API (Mặc định tối ưu: 30)")
     parser.add_argument("--workers", type=int, default=1, help="Số luồng song song (Mặc định an toàn: 1)")
-    parser.add_argument("--delay", type=float, default=2.5, help="Thời gian nghỉ giữa các mẻ (giây, mặc định: 2.5)")
+    parser.add_argument("--delay", type=float, default=2.5, help="Thời gian nghỉ sau mỗi lượt gọi trên một worker (giây, mặc định: 2.5)")
 
     args = parser.parse_args()
 
