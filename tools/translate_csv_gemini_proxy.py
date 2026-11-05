@@ -65,6 +65,12 @@ def extract_glyphs(text):
     return [c for c in text if 0xe000 <= ord(c) <= 0xf8ff or
             0xf0000 <= ord(c) <= 0xffffd or 0x100000 <= ord(c) <= 0x10fffd]
 
+
+def display_text(text):
+    """Render a compact terminal preview without concealing dynamic text slots."""
+    return " ".join(TAG_PATTERN.sub("⟦TAG⟧", text).split())
+
+
 def check_proposal_integrity(source, proposal):
     """Kiểm tra tag và glyphs để đảm bảo không bị lỗi khi merge vào game."""
     if not isinstance(proposal, str) or not proposal.strip():
@@ -466,8 +472,8 @@ def process_locked_csv(source, output, base_endpoint, models_pool, api_key,
                                reviewer="", speaker="", listener="", situation="",
                                context_evidence="", notes=DRAFT_MARKER if valid else reason)
                     if valid:
-                        source_text = " ".join(TAG_PATTERN.sub("", row["source"]).split())
-                        translated_text = " ".join(TAG_PATTERN.sub("", proposal).split())
+                        source_text = display_text(row["source"])
+                        translated_text = display_text(proposal)
                         print(f"[Nháp {number}/{total_batches}] {key} · {model}\n"
                               f"  {source_text}\n  → {translated_text}", flush=True)
                     else:

@@ -24,6 +24,12 @@ def answer(*parts, finish_reason="STOP"):
 
 
 class GatewayRecoveryTests(unittest.TestCase):
+    def test_terminal_preview_retains_dynamic_tag_markers(self):
+        self.assertEqual(
+            gateway.display_text("Look at {TAG:0e007d000500020000cd}."),
+            "Look at ⟦TAG⟧."
+        )
+
     def test_split_truncated_and_malformed_output_with_stable_row_mapping(self):
         chunk = [(i, {"label": str(i), "source": f"Source {i}"}) for i in range(35)]
         sizes = []
