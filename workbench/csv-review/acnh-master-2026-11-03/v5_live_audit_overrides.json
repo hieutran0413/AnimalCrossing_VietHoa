@@ -65199,22 +65199,22 @@
     "file": "TalkFtr_USen/FTR_ATM.msbt.json",
     "label": "002",
     "source": "{TAG:0e000000030002000000}Notice from the Bank of Nook{TAG:0e00000003000200ffff}\nThis ABD can only process deposits\nand withdrawals.",
-    "new_proposal": "{TAG:0e000000030002000000}Thông báo từ Ngân hàng Nook{TAG:0e00000003000200ffff} / Cây ATM này chỉ hỗ trợ gửi / và rút tiền.",
-    "reason": "Chuẩn hóa ký tự tiếng Việt và dấu câu UI."
+    "new_proposal": "{TAG:0e000000030002000000}Thông báo từ Ngân hàng Nook{TAG:0e00000003000200ffff}\nCây ATM này chỉ hỗ trợ gửi\nvà rút tiền.",
+    "reason": "Sửa xuống dòng và diễn đạt UI tự nhiên."
   },
   "TalkFtr_USen/FTR_Audio.msbt.json:002": {
     "file": "TalkFtr_USen/FTR_Audio.msbt.json",
     "label": "002",
     "source": "It's currently playing\n{TAG:0e007d00000002000000}.",
-    "new_proposal": "{TAG:0e000000030002000000}Thông báo từ Ngân hàng Nook{TAG:0e00000003000200ffff} / Cây ATM này chỉ hỗ trợ gửi / và rút tiền.",
-    "reason": "Chuẩn hóa ký tự tiếng Việt và dấu câu UI."
+    "new_proposal": "Hiện đang phát\n{TAG:0e007d00000002000000}.",
+    "reason": "Khôi phục đúng nhãn âm thanh, tránh ghép lệch dòng."
   },
   "TalkFtr_USen/FTR_BambooGrass.msbt.json:002": {
     "file": "TalkFtr_USen/FTR_BambooGrass.msbt.json",
     "label": "002",
     "source": "It's a yellow piece of tanzaku that\nreads...\"I wish for everlasting\nhappiness and harmony!\"",
-    "new_proposal": "{TAG:0e000000030002000000}Thông báo từ Ngân hàng Nook{TAG:0e00000003000200ffff} / Cây ATM này chỉ hỗ trợ gửi / và rút tiền.",
-    "reason": "Chuẩn hóa ký tự tiếng Việt và dấu câu UI."
+    "new_proposal": "Đó là một dải tanzaku màu vàng\ntrên đó ghi...\"Tôi ước gì hạnh phúc và hòa hợp\nmãi mãi!\"",
+    "reason": "Khôi phục đúng câu chúc của tanzaku."
   },
   "TalkFtr_USen/FTR_BambooGrass.msbt.json:013": {
     "file": "TalkFtr_USen/FTR_BambooGrass.msbt.json",
@@ -65227,7 +65227,973 @@
     "file": "TalkFtr_USen/FTR_Chest.msbt.json",
     "label": "009_c",
     "source": "Don't change.",
-    "new_proposal": "Chỉnh sửa trang phục gậy phép.",
-    "reason": "Dùng thuật ngữ gậy phép thống nhất cho wand."
+    "new_proposal": "Không thay.",
+    "reason": "Khôi phục nhãn lựa chọn, không phải chỉnh trang phục."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:012": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "012",
+    "source": "I can't edit outfits while wearing a\nwand outfit.",
+    "new_proposal": "Không thể chỉnh sửa trang phục khi đang mặc bộ đồ biến đổi bằng đũa phép.",
+    "reason": "Làm rõ bộ đồ biến đổi bằng đũa phép."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:013": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "013",
+    "source": "I can't get changed while wearing a\nwand outfit.",
+    "new_proposal": "Không thể thay đồ khi đang mặc bộ đồ biến đổi bằng đũa phép.",
+    "reason": "Làm rõ bộ đồ biến đổi bằng đũa phép."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:017": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "017",
+    "source": "I can't edit outfits while using the\nIsland Designer app.",
+    "new_proposal": "Không thể chỉnh sửa trang phục khi đang dùng ứng dụng Thiết kế đảo.",
+    "reason": "Dùng thuật ngữ giao diện đã chốt."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:018": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "018",
+    "source": "I can't get changed while using the\nIsland Designer app.",
+    "new_proposal": "Không thể thay đồ khi đang dùng ứng dụng Thiết kế đảo.",
+    "reason": "Dùng thuật ngữ giao diện đã chốt."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:022_c": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "022_c",
+    "source": "Edit wand outfits.",
+    "new_proposal": "Chỉnh trang phục bằng đũa phép.",
+    "reason": "Loại bỏ cách ghép danh từ máy móc."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:100": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "100",
+    "source": "I can't get changed while wearing\na borrowed hotel outfit.",
+    "new_proposal": "Không thể thay đồ khi đang mặc bộ đồ mượn từ khách sạn.",
+    "reason": "Làm rõ quan hệ mượn đồ trong thông báo."
+  },
+  "TalkFtr_USen/FTR_Chest.msbt.json:101": {
+    "file": "TalkFtr_USen/FTR_Chest.msbt.json",
+    "label": "101",
+    "source": "I can't edit outfits while wearing\na borrowed hotel outfit.",
+    "new_proposal": "Không thể chỉnh sửa trang phục khi đang mặc bộ đồ mượn từ khách sạn.",
+    "reason": "Làm rõ quan hệ mượn đồ trong thông báo."
+  },
+  "TalkFtr_USen/FTR_CrsSocksWall.msbt.json:001_2": {
+    "file": "TalkFtr_USen/FTR_CrsSocksWall.msbt.json",
+    "label": "001_2",
+    "source": "{TAG:0e000000030002000100}{TAG:0e00320000000400000000cd}Jingle's photo{TAG:0e00000003000200ffff} was inside!{TAG:0e000a00000002002800}\nHow sneaky of Santa{TAG:0e006e0000000000}",
+    "new_proposal": "{TAG:0e000000030002000100}{TAG:0e00320000000400000000cd}Ảnh của Jingle{TAG:0e00000003000200ffff} ở bên trong!{TAG:0e000a00000002002800}\nÔng già Noel thật ranh ma{TAG:0e006e0000000000}",
+    "reason": "Chuyển thành ngữ sneaky sang lời Việt tự nhiên."
+  },
+  "TalkFtr_USen/FTR_DressingTable.msbt.json:001": {
+    "file": "TalkFtr_USen/FTR_DressingTable.msbt.json",
+    "label": "001",
+    "source": "Should I change up my look with\nthis {TAG:0e007d00000002000000}?",
+    "new_proposal": "Mình có nên đổi diện mạo bằng\n{TAG:0e007d00000002000000} này không?",
+    "reason": "Sửa cấu trúc câu hỏi UI cho tự nhiên."
+  },
+  "TalkFtr_USen/FTR_DressingTable.msbt.json:002": {
+    "file": "TalkFtr_USen/FTR_DressingTable.msbt.json",
+    "label": "002",
+    "source": "Should I change up my look with\nthis {TAG:0e007d00000002000000}?\n{TAG:0e000000030002000000}(You'll change back when you wake.){TAG:0e00000003000200ffff}",
+    "new_proposal": "Mình có nên đổi diện mạo bằng\n{TAG:0e007d00000002000000} này không?\n{TAG:0e000000030002000000}(Mình sẽ đổi lại khi thức dậy.){TAG:0e00000003000200ffff}",
+    "reason": "Sửa cấu trúc câu hỏi và chú thích UI."
+  },
+  "TalkFtr_USen/FTR_Kitchen.msbt.json:001": {
+    "file": "TalkFtr_USen/FTR_Kitchen.msbt.json",
+    "label": "001",
+    "source": "Should I make something with {TAG:0e00320001000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff} here?",
+    "new_proposal": "Mình có nên nấu món gì đó với\n{TAG:0e00320001000000}\n{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff} ở đây không?",
+    "reason": "Sửa ngắt dòng và cấu trúc câu hỏi UI."
+  },
+  "TalkFtr_USen/FTR_Kitchen.msbt.json:002": {
+    "file": "TalkFtr_USen/FTR_Kitchen.msbt.json",
+    "label": "002",
+    "source": "This would be a good place to\nprep something...",
+    "new_proposal": "Chỗ này thích hợp để\nchuẩn bị món gì đó...",
+    "reason": "Loại bỏ calque trong mô tả khu bếp."
+  },
+  "TalkFtr_USen/FTR_Kitchen.msbt.json:021": {
+    "file": "TalkFtr_USen/FTR_Kitchen.msbt.json",
+    "label": "021",
+    "source": "Should I borrow this kitchen area to\nprepare something?",
+    "new_proposal": "Mình có nên mượn khu bếp này để\nchuẩn bị món gì không?",
+    "reason": "Diễn đạt prepare something tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_Kitchen.msbt.json:031": {
+    "file": "TalkFtr_USen/FTR_Kitchen.msbt.json",
+    "label": "031",
+    "source": "Look what I made...\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!",
+    "new_proposal": "Xem mình làm được gì này...\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}!",
+    "reason": "Đổi lời dẫn sang khẩu ngữ tự nhiên."
+  },
+  "TalkFtr_USen/FTR_MailBox.msbt.json:001": {
+    "file": "TalkFtr_USen/FTR_MailBox.msbt.json",
+    "label": "001",
+    "source": "I should get my new home set\nup first...",
+    "new_proposal": "Trước hết, mình nên sắp xếp\nngôi nhà mới...",
+    "reason": "Khôi phục nghĩa set up, tránh dịch thành mua đồ."
+  },
+  "TalkFtr_USen/FTR_MailBox.msbt.json:002": {
+    "file": "TalkFtr_USen/FTR_MailBox.msbt.json",
+    "label": "002",
+    "source": "I should probably take a rest in\nmy tent before doing that...",
+    "new_proposal": "Có lẽ trước khi làm việc đó, mình nên nghỉ ngơi trong lều...",
+    "reason": "Loại bỏ lặp đại từ và làm rõ trình tự."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:001_a": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "001_a",
+    "source": "Deposit {TAG:0e005a00160002000100}.",
+    "new_proposal": "Gửi {TAG:0e005a00160002000100}.",
+    "reason": "Dùng động từ gửi cho thao tác nạp tiền."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:001_b": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "001_b",
+    "source": "Withdraw Bells.",
+    "new_proposal": "Rút Bells.",
+    "reason": "Giữ nguyên thuật ngữ tiền tệ đã chốt."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:001_c": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "001_c",
+    "source": "All done!",
+    "new_proposal": "Xong!",
+    "reason": "Rút gọn lựa chọn UI tự nhiên."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:002_a": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "002_a",
+    "source": "Deposit {TAG:0e005a00160002000100}.",
+    "new_proposal": "Gửi {TAG:0e005a00160002000100}.",
+    "reason": "Dùng động từ gửi cho thao tác nạp tiền."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:002_b": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "002_b",
+    "source": "All done!",
+    "new_proposal": "Xong!",
+    "reason": "Rút gọn lựa chọn UI tự nhiên."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:011": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "011",
+    "source": "I don't have enough Bells{TAG:0e006e0000000000}",
+    "new_proposal": "Tôi không có đủ Bells{TAG:0e006e0000000000}",
+    "reason": "Giữ nguyên thuật ngữ tiền tệ đã chốt."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:012": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "012",
+    "source": "I can't withdraw Bells when my\nwallet is this full{TAG:0e006e0000000000}",
+    "new_proposal": "Không thể rút Bells khi ví đã đầy thế này{TAG:0e006e0000000000}",
+    "reason": "Sửa vốn hóa và diễn đạt điều kiện tự nhiên."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:013": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "013",
+    "source": "I'll just be disappointed when I wake\nup if I deposit Bells during a dream{TAG:0e006e0000000000}",
+    "new_proposal": "Nếu gửi Bells trong giấc mơ, lúc tỉnh dậy mình sẽ thất vọng mất{TAG:0e006e0000000000}",
+    "reason": "Khôi phục quan hệ điều kiện và kết quả."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:014": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "014",
+    "source": "Whoa. Sure are a lot of Bells\nin there{TAG:0e006e0000000000}",
+    "new_proposal": "Ồ, trong đó có nhiều Bells thật đấy{TAG:0e006e0000000000}",
+    "reason": "Giữ thuật ngữ và bỏ calque khẳng định."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:015": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "015",
+    "source": "Whoa. Sure are a lot of Bells\nin there{TAG:0e006e0000000000}",
+    "new_proposal": "Ồ, trong đó có nhiều Bells thật đấy{TAG:0e006e0000000000}",
+    "reason": "Giữ thuật ngữ và bỏ calque khẳng định."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:015_a": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "015_a",
+    "source": "Withdraw Bells.",
+    "new_proposal": "Rút Bells.",
+    "reason": "Giữ nguyên thuật ngữ tiền tệ đã chốt."
+  },
+  "TalkFtr_USen/FTR_MoneyBox.msbt.json:015_b": {
+    "file": "TalkFtr_USen/FTR_MoneyBox.msbt.json",
+    "label": "015_b",
+    "source": "All done!",
+    "new_proposal": "Xong!",
+    "reason": "Rút gọn lựa chọn UI tự nhiên."
+  },
+  "TalkFtr_USen/FTR_Radio.msbt.json:001": {
+    "file": "TalkFtr_USen/FTR_Radio.msbt.json",
+    "label": "001",
+    "source": "\"{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\"\nis currently playing.",
+    "new_proposal": "\"{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\"\nđang phát.",
+    "reason": "Dùng động từ phát đúng ngữ cảnh radio."
+  },
+  "TalkFtr_USen/FTR_Radio.msbt.json:002": {
+    "file": "TalkFtr_USen/FTR_Radio.msbt.json",
+    "label": "002",
+    "source": "\"{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\"\nis currently playing.",
+    "new_proposal": "\"{TAG:0e000000030002000100}{TAG:0e007d00000002000000}{TAG:0e00000003000200ffff}\"\nđang phát.",
+    "reason": "Dùng động từ phát đúng ngữ cảnh radio."
+  },
+  "TalkFtr_USen/FTR_Radio.msbt.json:002_b": {
+    "file": "TalkFtr_USen/FTR_Radio.msbt.json",
+    "label": "002_b",
+    "source": "Leave on.",
+    "new_proposal": "Để nguyên.",
+    "reason": "Dịch leave on theo thao tác thiết bị."
+  },
+  "TalkFtr_USen/FTR_Radio.msbt.json:004_b": {
+    "file": "TalkFtr_USen/FTR_Radio.msbt.json",
+    "label": "004_b",
+    "source": "Leave on.",
+    "new_proposal": "Để nguyên.",
+    "reason": "Dịch leave on theo thao tác thiết bị."
+  },
+  "TalkFtr_USen/FTR_Radio.msbt.json:005": {
+    "file": "TalkFtr_USen/FTR_Radio.msbt.json",
+    "label": "005",
+    "source": "Nothing is playing.",
+    "new_proposal": "Không có gì đang phát.",
+    "reason": "Dùng phát đúng ngữ cảnh radio."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:001": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "001",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Giant Tree{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Cây khổng lồ{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa tên nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:002_01": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "002_01",
+    "source": "Is there going to be a big bug battle\nover the tree sap?!",
+    "new_proposal": "Sắp có một trận đại chiến côn trùng vì nhựa cây à?!",
+    "reason": "Diễn đạt cuộc tranh giành nhựa cây tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:003": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "003",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Shady Path{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Con đường râm mát{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa tên nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:004": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "004",
+    "source": "It seems like the temperate-climate\nbugs are relaxing here.",
+    "new_proposal": "Có vẻ bọ ở vùng khí hậu ôn đới đang nghỉ ngơi ở đây.",
+    "reason": "Đưa cụm khí hậu về đúng vai trò bổ nghĩa."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:005": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "005",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Quiet Bench{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Băng ghế yên tĩnh{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa tên nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:006": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "006",
+    "source": "Sometimes it's nice to take a short\nbreather and relax on the bench.",
+    "new_proposal": "Đôi khi nghỉ chân một lát trên ghế cũng thật thư thái.",
+    "reason": "Dịch breather theo nghĩa nghỉ chân tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:007": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "007",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Singing Forest{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Rừng ca hát{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:008": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "008",
+    "source": "If you listen closely, you can hear a\nfaint hum{TAG:0e006e0000000000}",
+    "new_proposal": "Nếu lắng nghe kỹ, bạn sẽ nghe thấy tiếng vo ve khe khẽ{TAG:0e006e0000000000}",
+    "reason": "Diễn đạt faint hum mềm mại hơn."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:009": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "009",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Dragonfly Bridge{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Cầu chuồn chuồn{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa tên địa điểm và ngắt dòng."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:011": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "011",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Coconut Corner{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Góc dừa{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:012": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "012",
+    "source": "I bet tropical bugs get to go surfing\nand lay out on the beach all the time.",
+    "new_proposal": "Chắc bọ vùng nhiệt đới được tha hồ lướt sóng rồi nằm phơi nắng trên bãi biển.",
+    "reason": "Chuyển lối nói đùa sang tiếng Việt tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:013": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "013",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Sun-Peek Path{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Con đường đón nắng{TAG:0e00000003000200ffff}",
+    "reason": "Sửa sun-peek thành hình ảnh đón nắng."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:014": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "014",
+    "source": "There's something very relaxing\nabout this space.",
+    "new_proposal": "Không gian này có gì đó thật thư thái.",
+    "reason": "Loại bỏ calque trong câu nhận xét không gian."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:015": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "015",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Butterfly Garden{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Vườn bướm{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng và viết tên địa điểm tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:016": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "016",
+    "source": "Sitting on a bench at this fountain{TAG:0e006e0000000000}\nis about as classy as it gets.",
+    "new_proposal": "Ngồi trên ghế bên đài phun nước này{TAG:0e006e0000000000} đúng là sang hết mức.",
+    "reason": "Chuyển as classy as it gets sang khẩu ngữ tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:018": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "018",
+    "source": "It's like I'm part of a bug community.\nHi, bugs!",
+    "new_proposal": "Cứ như mình là thành viên cộng đồng côn trùng vậy.\nChào các bạn bọ!",
+    "reason": "Làm rõ quan hệ thành viên, giữ lời chào vui."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:020": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "020",
+    "source": "I bet some groundbreaking research\ngoes on here.",
+    "new_proposal": "Chắc hẳn nơi đây đang diễn ra những nghiên cứu đột phá.",
+    "reason": "Sửa calque groundbreaking research."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:021": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "021",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Hiding Bugs{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Nơi ẩn náu của bọ{TAG:0e00000003000200ffff}",
+    "reason": "Làm rõ hiding bugs theo nghĩa địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:022": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "022",
+    "source": "Bugs: Masters of disguise!",
+    "new_proposal": "Bọ: Bậc thầy ngụy trang!",
+    "reason": "Dịch masters of disguise theo nghĩa tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:102": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "102",
+    "source": "Different fish live in different parts of\nthe same river. Wow!",
+    "new_proposal": "Các loài cá khác nhau sống ở những đoạn khác nhau của cùng một con sông. Oa!",
+    "reason": "Sửa nhịp câu và thay calque same river."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:104": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "104",
+    "source": "I feel like these guys are little aquatic\nathletes. Go, team!",
+    "new_proposal": "Mình thấy chúng như những vận động viên dưới nước tí hon. Cố lên, cả đội!",
+    "reason": "Diễn đạt little aquatic athletes tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:105": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "105",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Big River{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Sông lớn{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa cách viết tên địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:106": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "106",
+    "source": "Some rivers are deep, and wide, and\nlooooooooooooooooooooooooong{TAG:0e006e0000000000}",
+    "new_proposal": "Có những con sông vừa sâu vừa rộng, lại còn dàiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii{TAG:0e006e0000000000}",
+    "reason": "Giữ độ kéo dài hài hước của câu gốc."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:107": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "107",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Serenity Tank{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Bể thanh bình{TAG:0e00000003000200ffff}",
+    "reason": "Sửa nhầm tank thành xe tăng trong tên địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:108": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "108",
+    "source": "Little guys, just chillin' in a little tank.\nMust be nice.",
+    "new_proposal": "Mấy bạn nhỏ đang thư giãn trong chiếc bể nhỏ. Thật thích biết bao.",
+    "reason": "Loại bỏ calque trong lời bình về bể cá."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:110": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "110",
+    "source": "Must{TAG:0e006e0000000000}not{TAG:0e006e0000000000}let{TAG:0e006e0000000000}fish{TAG:0e006e0000000000}know{TAG:0e006e0000000000}I'm{TAG:0e006e0000000000}\ncraving{TAG:0e006e0000000000}sushi{TAG:0e006e0000000000}",
+    "new_proposal": "Đừng{TAG:0e006e0000000000}để{TAG:0e006e0000000000}cá{TAG:0e006e0000000000}biết{TAG:0e006e0000000000}mình{TAG:0e006e0000000000}đang{TAG:0e006e0000000000}thèm{TAG:0e006e0000000000}sushi{TAG:0e006e0000000000}",
+    "reason": "Bảo toàn nhịp tag và chuyển câu đùa tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:113": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "113",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Icy Sea{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Biển băng giá{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:114": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "114",
+    "source": "That's as chilly as it gets!",
+    "new_proposal": "Lạnh buốt đúng nghĩa luôn!",
+    "reason": "Chuyển sắc thái as chilly as it gets tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:115": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "115",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Jellyfish Floor{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Tầng sứa{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:116": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "116",
+    "source": "Float, float,{TAG:0e000a0001000000} wave, wave,{TAG:0e000a0001000000} bloop, bloop.",
+    "new_proposal": "Bồng bềnh, {TAG:0e000a0001000000}sóng sánh, {TAG:0e000a0001000000}bụp bụp.",
+    "reason": "Giữ nhịp tượng thanh tự nhiên và đúng tag."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:117": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "117",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}The Deep{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Vùng sâu{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:118": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "118",
+    "source": "That is one big ocean!",
+    "new_proposal": "Đại dương này rộng mênh mông!",
+    "reason": "Tăng sắc thái cảm thán của big ocean."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:119": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "119",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Abyss{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Vực thẳm{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:120": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "120",
+    "source": "How far down are we?",
+    "new_proposal": "Mình đang ở sâu đến mức nào vậy?",
+    "reason": "Sửa sai chủ thể và cấu trúc câu máy dịch."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:201": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "201",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Vertebrates{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Động vật có xương sống{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:202": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "202",
+    "source": "Now THESE guys have some\nbackbone{TAG:0e006e0000000000}",
+    "new_proposal": "Mấy bạn này đúng là có xương sống thật đấy{TAG:0e006e0000000000}",
+    "reason": "Giữ cách chơi chữ backbone tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:203": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "203",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Mollusks/Arthropods{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Động vật thân mềm/Chân khớp{TAG:0e00000003000200ffff}",
+    "reason": "Rút gọn tên phân loại, giữ nghĩa khoa học."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:204": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "204",
+    "source": "No backbone. But still tough, I bet.",
+    "new_proposal": "Không có xương sống, nhưng chắc vẫn cứng cáp lắm.",
+    "reason": "Chuyển sắc thái tough theo ngữ cảnh tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:205": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "205",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Aquatic Reptiles{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Bò sát dưới nước{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:206": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "206",
+    "source": "They should call this display\n\"NOT Dinosaurs, Chapter One.\"",
+    "new_proposal": "Nên đặt tên khu trưng bày này là\n\"Không phải khủng long, Chương Một.\"",
+    "reason": "Diễn đạt lời đề xuất đặt tên tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:207": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "207",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Pterosaurs{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Thằn lằn bay{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:208": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "208",
+    "source": "They should call this display\n\"NOT Dinosaurs, Chapter Two.\"",
+    "new_proposal": "Nên đặt tên khu trưng bày này là\n\"Không phải khủng long, Chương Hai.\"",
+    "reason": "Diễn đạt lời đề xuất đặt tên tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:209": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "209",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Extinction Spot{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Điểm tuyệt chủng{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:210": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "210",
+    "source": "What's that big orb near the ceiling?\nI'm sure it's fine{TAG:0e006e0000000000}",
+    "new_proposal": "Quả cầu lớn gần trần nhà kia là gì nhỉ?\nChắc không sao đâu{TAG:0e006e0000000000}",
+    "reason": "Tách câu hỏi và lời trấn an tự nhiên."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:211": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "211",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Synapsids{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Synapsids{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:212": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "212",
+    "source": "\"Distant relatives of mammals.\" Huh.",
+    "new_proposal": "\"Họ hàng xa của động vật có vú.\" Ồ.",
+    "reason": "Giữ sắc thái ngạc nhiên ở cuối câu."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:213": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "213",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Cenozoic{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Kainozoi{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:214": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "214",
+    "source": "What are those silhouettes above\nand behind them?",
+    "new_proposal": "Những bóng hình phía trên và phía sau chúng là gì vậy?",
+    "reason": "Sửa trật tự và đại từ của câu hỏi."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:250": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "250",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Sculpture Exhibit{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Triển lãm điêu khắc{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa kiểu viết tên khu trưng bày."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:251": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "251",
+    "source": "They look so real! Like they could\ncome to life and start moving at\nany moment!",
+    "new_proposal": "Trông thật quá! Cứ như chúng có thể sống dậy và bắt đầu chuyển động bất cứ lúc nào!",
+    "reason": "Loại bỏ sắc thái ước ao sai nghĩa."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:252": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "252",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Baroque Gallery{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Phòng trưng bày Baroque{TAG:0e00000003000200ffff}",
+    "reason": "Rút gọn tên địa điểm, giữ phong cách nghệ thuật."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:253": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "253",
+    "source": "Art in the 17th century sure was\nfascinating! There was always so\nmuch to say about every piece.",
+    "new_proposal": "Nghệ thuật thế kỷ 17 quả thật hấp dẫn! Mỗi tác phẩm lúc nào cũng có bao điều để nói.",
+    "reason": "Sửa câu ghép máy dịch và giữ ý nhận xét."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:254": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "254",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot\n{TAG:0e000000020002006400}{TAG:0e000000030002000100}Art from the West{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Nghệ thuật phương Tây{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:255": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "255",
+    "source": "The 18th and 19th centuries brought\nus rococo and romanticism. I could\nstare at those styles all day!",
+    "new_proposal": "Thế kỷ 18 và 19 mang đến rococo và chủ nghĩa lãng mạn. Mình có thể ngắm những phong cách ấy cả ngày!",
+    "reason": "Sửa trật tự câu và chủ thể hội thoại."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:256": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "256",
+    "source": "{TAG:0e000000020002004b00}Stamp Spot{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Art from the East{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000020002004b00}Điểm đóng dấu{TAG:0e000000020002006400}\n{TAG:0e000000030002000100}Nghệ thuật phương Đông{TAG:0e00000003000200ffff}",
+    "reason": "Khôi phục ngắt dòng giữa nhãn và địa điểm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:257": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "257",
+    "source": "Art from Asia always has such a\nunique and compelling beauty.",
+    "new_proposal": "Nghệ thuật châu Á luôn có vẻ đẹp độc đáo và cuốn hút đến vậy.",
+    "reason": "Sửa calque unique and compelling beauty."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:258": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "258",
+    "source": "Looks like they're still planning\nthe exhibit that will go here.",
+    "new_proposal": "Có vẻ họ vẫn đang lên kế hoạch cho khu trưng bày sẽ đặt ở đây.",
+    "reason": "Sửa thiếu giới từ và làm rõ địa điểm triển lãm."
+  },
+  "TalkFtr_USen/FTR_StampRally.msbt.json:304": {
+    "file": "TalkFtr_USen/FTR_StampRally.msbt.json",
+    "label": "304",
+    "source": "This is a stamp station.{TAG:0e000a0004000000} I should talk\nto {TAG:0e000000030002000300}Blathers{TAG:0e000a0001000000}{TAG:0e00000003000200ffff} if I want to participate in\nthe Stamp Rally{TAG:0e006e0000000000}",
+    "new_proposal": "Đây là một trạm tem. {TAG:0e000a0004000000} Mình nên nói chuyện\nvới {TAG:0e000000030002000300}Blathers{TAG:0e000a0001000000}{TAG:0e00000003000200ffff} nếu muốn tham gia\nCuộc đua tem{TAG:0e006e0000000000}",
+    "reason": "Đổi Stamp Rally sang tên sự kiện tự nhiên."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:001_02": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "001_02",
+    "source": "That's some...{TAG:0e000a0002000000}interesting storage.",
+    "new_proposal": "Đó là một...{TAG:0e000a0002000000}kho chứa thú vị.",
+    "reason": "Sửa storage thành kho chứa, tránh dịch thành bộ nhớ."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:001_03": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "001_03",
+    "source": "Maybe it's about time I reorganized\nmy own storage...",
+    "new_proposal": "Có lẽ đã đến lúc sắp xếp lại\nkho của mình...",
+    "reason": "Loại bỏ lặp sở hữu và calque tổ chức."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:001_04": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "001_04",
+    "source": "Cool storage idea...",
+    "new_proposal": "Ý tưởng sắp xếp kho hay đấy...",
+    "reason": "Dịch storage idea tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:001_05": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "001_05",
+    "source": "I guess everyone's gotta\norganize somehow...",
+    "new_proposal": "Ai cũng phải tự tìm cách sắp xếp thôi...",
+    "reason": "Diễn đạt organize somehow tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:002": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "002",
+    "source": "Once I own a house, I bet I'll be able\nto store things in this...",
+    "new_proposal": "Khi có nhà riêng, chắc mình sẽ cất đồ vào đây được...",
+    "reason": "Sửa cấu trúc can store things và bỏ calque."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:003": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "003",
+    "source": "It looks like I can store things\nin this {TAG:0e000000030002000100}cabinet{TAG:0e00000003000200ffff}.",
+    "new_proposal": "Có vẻ mình có thể cất đồ trong chiếc {TAG:0e000000030002000100}tủ{TAG:0e00000003000200ffff} này.",
+    "reason": "Đặt thuật ngữ cabinet vào đúng phạm vi tag."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:011": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "011",
+    "source": "Alright, {TAG:0e000a0002000000}what should I do?",
+    "new_proposal": "Được rồi, {TAG:0e000a0002000000}mình nên làm gì nhỉ?",
+    "reason": "Giữ đại từ tự nhiên trong câu hỏi UI."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:011_a": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "011_a",
+    "source": "Put something away.",
+    "new_proposal": "Cất đồ.",
+    "reason": "Dùng động từ UI ngắn và rõ."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:011_b": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "011_b",
+    "source": "Get something out.",
+    "new_proposal": "Lấy đồ ra.",
+    "reason": "Dùng động từ UI ngắn và rõ."
+  },
+  "TalkFtr_USen/FTR_Storeroom.msbt.json:011_c": {
+    "file": "TalkFtr_USen/FTR_Storeroom.msbt.json",
+    "label": "011_c",
+    "source": "Never mind.",
+    "new_proposal": "Thôi, bỏ qua.",
+    "reason": "Giữ sắc thái bỏ qua lựa chọn UI."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:001_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "001_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:002_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "002_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:003_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "003_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:004_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "004_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:005_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "005_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:006_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "006_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:007": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "007",
+    "source": "Maybe I'll play {TAG:0e000000030002000100}Dr. Mario{TAG:0e00000003000200ffff}.",
+    "new_proposal": "Có lẽ mình sẽ chơi {TAG:0e000000030002000100}Dr. Mario{TAG:0e00000003000200ffff}.",
+    "reason": "Giữ tên trò chơi như tên riêng."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:007_b": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "007_b",
+    "source": "Actually, I won't.",
+    "new_proposal": "Thôi, không chơi.",
+    "reason": "Dịch câu từ chối ngắn gọn, tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:010": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "010",
+    "source": "I have company over right now, so I'll\nplay games later{TAG:0e006e0000000000}",
+    "new_proposal": "Hiện có khách ở nhà, mình sẽ chơi sau{TAG:0e006e0000000000}",
+    "reason": "Loại bỏ calque have company over."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:011": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "011",
+    "source": "A visitor might arrive at the airport\nsoon, so I'll play games later{TAG:0e006e0000000000}",
+    "new_proposal": "Sắp có khách đến sân bay, mình sẽ chơi sau{TAG:0e006e0000000000}",
+    "reason": "Diễn đạt visitor might arrive tự nhiên hơn."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:012": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "012",
+    "source": "I'm hanging out with someone now,\nso I'll play games later{TAG:0e006e0000000000}",
+    "new_proposal": "Mình đang đi cùng người khác, để lát chơi sau{TAG:0e006e0000000000}",
+    "reason": "Sửa nhịp câu và bỏ lặp đại từ."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:013": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "013",
+    "source": "I'm hanging out with someone now,\nso I'll play games later{TAG:0e006e0000000000}",
+    "new_proposal": "Mình đang đi cùng người khác, để lát chơi sau{TAG:0e006e0000000000}",
+    "reason": "Sửa nhịp câu và bỏ lặp đại từ."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:014": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "014",
+    "source": "I have company over right now, so I'll\nplay games later{TAG:0e006e0000000000}",
+    "new_proposal": "Hiện có khách ở nhà, mình sẽ chơi sau{TAG:0e006e0000000000}",
+    "reason": "Loại bỏ calque have company over."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:015": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "015",
+    "source": "I probably shouldn't play someone\nelse's games without asking{TAG:0e006e0000000000}",
+    "new_proposal": "Có lẽ mình không nên tự tiện chơi trò chơi của người khác khi chưa xin phép{TAG:0e006e0000000000}",
+    "reason": "Sửa sai đối tượng và diễn đạt tự nhiên."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:102": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "102",
+    "source": "There's an {TAG:0e000000030002000100}Ice Hockey {TAG:0e00000003000200ffff}game in the\n{TAG:0e007d00000002000000}.",
+    "new_proposal": "Có một trò chơi {TAG:0e000000030002000100}Ice Hockey{TAG:0e00000003000200ffff} trong\n{TAG:0e007d00000002000000}.",
+    "reason": "Giữ tên trò chơi như tên riêng."
+  },
+  "TalkFtr_USen/FTR_VideoGame.msbt.json:106": {
+    "file": "TalkFtr_USen/FTR_VideoGame.msbt.json",
+    "label": "106",
+    "source": "There's a {TAG:0e000000030002000100}Dr. Mario {TAG:0e00000003000200ffff}game in the\n{TAG:0e007d00000002000000}.",
+    "new_proposal": "Có một trò chơi {TAG:0e000000030002000100}Dr. Mario{TAG:0e00000003000200ffff} trong\n{TAG:0e007d00000002000000}.",
+    "reason": "Giữ tên trò chơi như tên riêng."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:001_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "001_b",
+    "source": "Customize something.",
+    "new_proposal": "Tùy chỉnh gì đó.",
+    "reason": "Không tự thêm đối tượng chưa có trong nguồn."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:001_01_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "001_01_b",
+    "source": "Not right now.",
+    "new_proposal": "Lúc khác nhé.",
+    "reason": "Dùng câu từ chối thống nhất trong UI."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:002": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "002",
+    "source": "This workbench is for DIY projects.",
+    "new_proposal": "Bàn chế tạo này dùng để làm các món đồ DIY.",
+    "reason": "Làm rõ projects là các món đồ cần chế tạo."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011",
+    "source": "Should I craft something using\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}'s workbench?",
+    "new_proposal": "Mình có nên chế tạo gì đó bằng bàn chế tạo của {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} không nhỉ?",
+    "reason": "Loại bỏ chi tiết mượn bàn không có trong nguồn."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011_b",
+    "source": "{TAG:0e0028000000040001cd0000}Maybe later.",
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Để sau vậy.",
+    "reason": "Bỏ khoảng trắng thừa sau tag."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011_01": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011_01",
+    "source": "Should I craft something using\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}'s workbench?",
+    "new_proposal": "Mình có nên chế tạo gì đó bằng bàn chế tạo của {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} không nhỉ?",
+    "reason": "Loại bỏ chi tiết mượn bàn không có trong nguồn."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011_01_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011_01_b",
+    "source": "Customize something.",
+    "new_proposal": "Tùy chỉnh gì đó.",
+    "reason": "Không tự thêm món đồ chưa có trong nguồn."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011_01_c": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011_01_c",
+    "source": "{TAG:0e0028000000040001cd0000}Maybe later.",
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Để sau vậy.",
+    "reason": "Bỏ khoảng trắng thừa sau tag."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011_02": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011_02",
+    "source": "Should I craft something using\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}'s workbench?",
+    "new_proposal": "Mình có nên chế tạo gì đó bằng bàn chế tạo của {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} không nhỉ?",
+    "reason": "Loại bỏ chi tiết mượn bàn không có trong nguồn."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:011_02_c": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "011_02_c",
+    "source": "{TAG:0e0028000000040001cd0000}Maybe later.",
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Để sau vậy.",
+    "reason": "Bỏ khoảng trắng thừa sau tag."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:021": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "021",
+    "source": "Should I craft something using\nthis workbench?",
+    "new_proposal": "Mình có nên chế tạo gì đó bằng bàn chế tạo này không nhỉ?",
+    "reason": "Sửa cấu trúc câu hỏi UI cho tự nhiên."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:021_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "021_b",
+    "source": "Customize something.",
+    "new_proposal": "Tùy chỉnh gì đó.",
+    "reason": "Không tự thêm món đồ chưa có trong nguồn."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:021_01": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "021_01",
+    "source": "Should I craft something using\nthis workbench?",
+    "new_proposal": "Mình có nên chế tạo gì đó bằng bàn chế tạo này không nhỉ?",
+    "reason": "Sửa cấu trúc câu hỏi UI cho tự nhiên."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:021_01_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "021_01_b",
+    "source": "Not right now.",
+    "new_proposal": "Lúc khác nhé.",
+    "reason": "Dùng câu từ chối thống nhất trong UI."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:022": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "022",
+    "source": "{TAG:0e000000030002000000}You cannot customize with custom\ndesigns while on someone else's\nisland.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Bạn không thể tùy chỉnh bằng thiết kế tùy chỉnh\nkhi đang ở trên đảo của người khác.{TAG:0e00000003000200ffff}",
+    "reason": "Dùng thuật ngữ Custom Designs nhất quán."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:023": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "023",
+    "source": "Should I customize my NookPhone\nwith a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Pocket Camp phone case{TAG:0e00000003000200ffff}?\n{TAG:0e000000030002000000}This will consume the item.{TAG:0e00000003000200ffff}",
+    "new_proposal": "Mình có nên tùy chỉnh NookPhone bằng {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}ốp điện thoại Pocket Camp{TAG:0e00000003000200ffff} không nhỉ?\n{TAG:0e000000030002000000}Vật phẩm này sẽ tiêu hao khi sử dụng.{TAG:0e00000003000200ffff}",
+    "reason": "Giữ rõ loại vật phẩm phone case và bảo toàn tag."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:023_a": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "023_a",
+    "source": "Customize it!",
+    "new_proposal": "Tùy chỉnh thôi!",
+    "reason": "Bỏ đại từ máy móc trong lựa chọn UI."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:023_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "023_b",
+    "source": "Not right now.",
+    "new_proposal": "Lúc khác nhé.",
+    "reason": "Dùng câu từ chối thống nhất trong UI."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:024": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "024",
+    "source": "Should I customize my NookPhone\nwith a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Paradise Planning case{TAG:0e00000003000200ffff}?\n{TAG:0e000000030002000000}This will consume the item.{TAG:0e00000003000200ffff}",
+    "new_proposal": "Mình có nên tùy chỉnh NookPhone bằng {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}ốp Paradise Planning{TAG:0e00000003000200ffff} không nhỉ?\n{TAG:0e000000030002000000}Vật phẩm này sẽ tiêu hao khi sử dụng.{TAG:0e00000003000200ffff}",
+    "reason": "Giữ rõ loại vật phẩm case và bảo toàn tag."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:024_a": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "024_a",
+    "source": "Customize it!",
+    "new_proposal": "Tùy chỉnh thôi!",
+    "reason": "Bỏ đại từ máy móc trong lựa chọn UI."
+  },
+  "TalkFtr_USen/FTR_WorkingTable.msbt.json:024_b": {
+    "file": "TalkFtr_USen/FTR_WorkingTable.msbt.json",
+    "label": "024_b",
+    "source": "Not right now.",
+    "new_proposal": "Lúc khác nhé.",
+    "reason": "Dùng câu từ chối thống nhất trong UI."
   }
 }
