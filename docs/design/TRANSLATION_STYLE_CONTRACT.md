@@ -5,6 +5,38 @@
 > **Áp dụng cho:** Toàn bộ dữ liệu bản dịch trong repo. Lần đếm ngày 2026-10-26: 11 archive, 3.086 JSON, 120.498 chuỗi; đếm lại khi dữ liệu thay đổi. Đây là phạm vi, chưa phải số chuỗi đã duyệt.
 > **Nguyên tắc tối cao:** Khóa cứng toàn bộ xưng hô theo nhân vật, cấm tuyệt đối script regex tìm-thay thế mù quáng, bảo toàn 100% thẻ điều khiển nhị phân `{TAG:...}`, tuyệt đối không dịch máy từ lóng/thành ngữ.
 
+### Hướng dẫn cho bản nháp qua Gateway
+
+- Với mọi persona, xác định vai người nói và người nghe từ câu nguồn, ngữ cảnh; tên thư mục là gợi ý. Dùng đại từ đúng ma trận khi cần, không bắt buộc thêm đại từ vào câu vốn không cần.
+- Giữ nghĩa, nhịp và sắc thái hội thoại; diễn đạt thành ngữ bằng tiếng Việt tự nhiên, tránh dịch từng chữ, lặp ý hoặc tự thêm thông tin. Câu trích dẫn và tên gọi quan hệ như “cậu bé” phải được hiểu theo ngữ cảnh.
+- Giữ nguyên các tag và glyph theo thứ tự; biến tên động phải nằm trong cụm câu có nghĩa. Khi được báo lỗi ở lượt thử lại, sửa lỗi đó và đối chiếu toàn câu với nguồn.
+- Bộ lọc tự động chỉ phát hiện nghi vấn; bản nháp vượt bộ lọc vẫn cần duyệt ngữ nghĩa và ngữ cảnh.
+
+### Phân loại nội dung khi dịch
+
+- **Persona và quan hệ:** căn cứ câu nguồn và bằng chứng cảnh để phân biệt người nói, người nghe, người thứ ba và lời trích dẫn. Áp dụng ma trận cho đúng người; nếu câu không cần đại từ thì không tự thêm. Tên file và nhãn kề chỉ là gợi ý, không chứng minh các câu cùng nhánh.
+- **Hội thoại và tình huống:** giữ mục đích, thái độ, câu đùa, điều kiện và phủ định; đọc câu hỏi cùng lựa chọn hoặc đáp án khi có bằng chứng liên kết. Khi thiếu ngữ cảnh, tránh khẳng định thêm giới tính, quan hệ hay sự kiện.
+- **Vật phẩm và thuật ngữ:** phân biệt loại, chất liệu, màu, số lượng và biến thể theo nguồn; đối chiếu tên vật phẩm đã chốt trong `String_USen` khi có bằng chứng. Giữ tên riêng và thương hiệu theo bảng thuật ngữ; không bịa tên hoặc biến thể.
+- **UI và hệ thống:** phân biệt nút, lựa chọn, chỉ dẫn và thông báo kết quả. Viết ngắn, rõ thao tác; giữ số, đơn vị, giới hạn, điều kiện và ý nghĩa chấp nhận hoặc hủy. Không gán giọng NPC cho thông báo hệ thống chỉ vì nằm cạnh lời thoại.
+- **Thư và văn bản khác:** giữ giọng người gửi, người nhận và mục đích; tên, chữ ký và chỗ trống động phải nối đúng nghĩa. Không suy diễn nội dung chưa có trong nguồn.
+- **Biến động và tag:** bảo toàn chính xác thứ tự tag/glyph; đọc câu với giá trị thay thế giả định để kiểm tra ngữ pháp. Không chuyển, xóa hay nhân đôi tag để làm câu thuận tai.
+- **Mức tin cậy:** gợi ý phân loại, các trường bối cảnh và câu lân cận có thể sai hoặc thuộc nhánh khác. Kết quả vẫn là nháp, cần đối chiếu nguồn và bối cảnh trước khi duyệt.
+
+### Trạng thái kỹ thuật của lượt dịch qua API
+
+- Dòng chờ xử lý hoặc thử lại giữ trạng thái pending cho đến khi nhận được bản dịch đạt kiểm tra. API dừng giữa chừng phải lưu checkpoint; không tính dòng chưa xử lý là nháp hoàn tất.
+- HTTP 429 là tín hiệu chờ quota hoặc key khả dụng. Tôn trọng Retry-After; khi thời gian chờ dài, giữ tiến trình và tự chờ đến hết thời hạn, lưu checkpoint định kỳ rồi gọi lại. HTTP 429 không tiêu hao lượt thử lỗi mạng; chỉ dừng khi người dùng ngắt hoặc gặp lỗi khác cần xử lý. Không dùng việc đổi model liên tục để bỏ qua thời gian chờ của Gateway.
+- Phân biệt xác thực Proxy với API key bị Google từ chối. Key Google không hợp lệ cần được bỏ qua và ghi số thứ tự key trong log; giữ nguyên thông tin xác thực Proxy đang hoạt động.
+- JSON theo schema chỉ bảo đảm cấu trúc phản hồi. Vẫn kiểm tra ID, số dòng, tag/glyph và duyệt nghĩa; không lấy việc API trả thành công làm bằng chứng bản dịch đã đạt.
+
+### Hiệu năng và bảo toàn tiến độ của tool
+
+- Gửi quy tắc dịch, persona và thuật ngữ cho model; phần thao tác duyệt, build và phát hành được thực hiện bởi công cụ/người duyệt, không cần lặp trong từng request dịch.
+- Lưu kết quả đã đạt độc lập với các câu còn sửa trong cùng batch. Một câu khó không được giữ toàn bộ kết quả của batch trong bộ nhớ đến cuối.
+- Hai lượt sửa chia nhóm tối đa 10 câu; giới hạn này áp dụng cho sửa tag/giọng. Batch JSON bị hỏng hoặc bị cắt vẫn có thể cần chia nhỏ để khôi phục.
+- Khi quota liên tục bị giới hạn, dùng thời gian chờ chung không ngắn hơn Retry-After và tăng dần khi 429 lặp lại. Giữ khả năng tự tiếp tục và dừng bằng Ctrl+C.
+- Chỉ ghi checkpoint định kỳ khi có dữ liệu thay đổi; lúc dừng phải gom các kết quả đã đạt rồi lưu. Báo tốc độ theo số dòng vượt kiểm tra kỹ thuật, không gọi đó là số dòng đã duyệt ngữ nghĩa.
+
 ### Cách áp dụng
 
 - Quy định trong hợp đồng là chuẩn biên tập; trạng thái nghiệm thu nằm ở [IMPLEMENTATION_STATUS.md](../engineering/IMPLEMENTATION_STATUS.md). Tên gọi “đã chốt” không xác nhận bản dịch hiện tại đã đạt chuẩn.

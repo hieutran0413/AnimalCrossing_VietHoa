@@ -44,6 +44,6 @@ Build đủ 11 archive theo AGENTS.md, dừng khi bất kỳ archive nào lỗi.
 
 ## 5. Nạp và nghiệm thu trên thiết bị
 
-Dùng `deploy_to_iphone.py` sau khi staging đầy đủ. Lưu thiết bị, phiên bản game, manifest và kết quả copy. Copy thành công chỉ xác nhận truyền file. Mở các tình huống đã sửa để kiểm tra tên động, màu, ngắt nhịp, xuống dòng, nhánh lựa chọn và giọng nhân vật. Ghi trường hợp chưa xem được là chưa xác minh. Chỉ ghi nghiệm thu khi có bằng chứng trên thiết bị; cập nhật IMPLEMENTATION_STATUS.md, commit và push đúng phạm vi milestone.
+Theo [pipeline Việt hóa, build và iPhone](ACNH_V5_BUILD_IPHONE.md) để tạo staging, sao lưu, chép và đọc ngược file. `deploy_to_iphone.py` hiện dùng `/tmp/staging_romfs_mod` và `Documents/mods` cố định, không đối chiếu hash với bản build; không dùng nó cho pipeline v5 cho đến khi khắc phục. Copy thành công chỉ xác nhận truyền file. Mở các tình huống đã sửa để kiểm tra tên động, màu, ngắt nhịp, xuống dòng, nhánh lựa chọn và giọng nhân vật. Ghi trường hợp chưa xem được là chưa xác minh.
 
 Thay đổi chỉ ở tool/tài liệu dùng fixture và kiểm tra tool; không cần rebuild/deploy dữ liệu game chưa thay đổi. Các script hiệu đính cũ phải được đọc trước khi chạy; không dùng script thay đại từ hàng loạt.

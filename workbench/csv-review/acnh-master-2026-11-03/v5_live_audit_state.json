@@ -1,0 +1,51 @@
+{
+  "last_audited_gateway_drafts": 63760,
+  "last_audited_at": "2026-11-07T08:44:47+07:00",
+  "audit_interval_drafts": 1000,
+  "note": "Sampled 12 diverse files, reviewed source/proposal/context, added 2 exact-label fixes to live ledger, applied editorial and live ledgers; whole CSV tag/glyph validation completed.",
+  "interval": 1000,
+  "sequential_review": {
+    "reviewed_row_indices_inclusive": [
+      0,
+      37477
+    ],
+    "reviewed_translated_rows": "Cursor traversed through row 37477; pending rows are interspersed, so this is not a validated translated-row count.",
+    "last_reviewed_at": "2026-11-07T09:11:53+07:00",
+    "fixes_added_this_pass": 12,
+    "scope": "Rows 37378-37477: player favorite roles/hobbies, flower and shrub names, and kitchen island counters; corrected 12 context/terminology issues.",
+    "next_row_index": 37478,
+    "last_batch_row_indices_inclusive": [
+      37378,
+      37477
+    ],
+    "last_batch_csv_snapshot_stable": true,
+    "live_ledger_entries": 7924
+  },
+  "live_ledger_entries": 7924,
+  "tag_glyph_check_for_ledger": "No tags or special glyphs in these repeated color palettes.",
+  "ledger_tag_glyph_mismatches": 0,
+  "out_of_sequence_audit_note": "Source scan of all.csv: 14 whatevs occurrences (one Deirdre catchphrase der04 plus 13 dialogue entries); all 14 have context-specific proposals in live ledger. CSV application must wait until translator process exits.",
+  "unresolved_context_items": [
+    "STR_Common Japanese suffix fragments require source call-site before translation.",
+    "STR_Common fragments a/ad/e/ed, island suffixes and possessive fragments require full string composition context before translation.",
+    "STR_Common possessive fragments such as 's photo/'s poster: target word order depends on how the UI concatenates dynamic names; no override until full call-site is verified."
+  ],
+  "ledger_blank_targets_repaired": 383,
+  "ledger_blank_target_repair_method": "Copied exact proposal from all.edited.v5.csv after matching file/label/source and confirming tag sequence; CSV itself unchanged.",
+  "ledger_tag_repair_count": 61,
+  "ledger_tag_repair_method": "Restored the exact single leading type tag from source on 61 music-title ledger targets; target title text otherwise unchanged.",
+  "post_apply_validation": {
+    "source_rows": 120498,
+    "source_key_mismatches": 0,
+    "duplicate_keys": 0,
+    "tag_mismatches_before": 13942,
+    "tag_mismatches_after": 13942,
+    "new_tag_mismatches": 0,
+    "glyph_mismatches_before": 278,
+    "glyph_mismatches_after": 278,
+    "new_glyph_mismatches": 0,
+    "ledger_replacement_glyph_mismatches": 0,
+    "backup": "all.edited.v5.pre-overrides-20261107.csv",
+    "note": "Full compare confirms override application added no tag/glyph mismatches. Existing whole-CSV mismatches remain and are included in sequential audit scope."
+  }
+}

@@ -24,6 +24,71 @@ def answer(*parts, finish_reason="STOP"):
 
 
 class GatewayRecoveryTests(unittest.TestCase):
+    def setUp(self):
+        gateway._stop_workers.clear()
+        gateway._quota_resume_at = 0
+
+    def test_repeated_long_quota_waits_then_resumes_without_retry_limit(self):
+        clock = [1000.0]
+        response = unittest.mock.MagicMock()
+        response.__enter__.return_value.read.return_value = b'{"ok":true}'
+        failures = [HTTPError("https://example.test", 429, "quota", {"Retry-After": str(seconds)}, io.BytesIO(b"{}"))
+                    for seconds in (3600, 40, 3)]
+        def advance(seconds):
+            clock[0] += seconds
+        with patch.object(gateway.urllib.request, "build_opener") as opener, \
+                patch.object(gateway.time, "time", side_effect=lambda: clock[0]), \
+                patch.object(gateway.time, "sleep", side_effect=advance), redirect_stderr(io.StringIO()):
+            opener.return_value.open.side_effect = failures + [response]
+            self.assertEqual(gateway.call_gemini_proxy("https://example.test", "", {}, "password"), {"ok": True})
+            self.assertEqual(opener.return_value.open.call_count, 4)
+            self.assertEqual(clock[0], 4652.0)
+
+    def test_quota_wait_can_be_cancelled(self):
+        gateway._stop_workers.set()
+        with self.assertRaises(gateway.concurrent.futures.CancelledError):
+            gateway.quota_wait()
+
+    def test_thirty_rejected_rows_use_seven_requests_max_for_repairs(self):
+        sizes = []
+        def proxy(_endpoint, _key, payload, _password):
+            rows = requested_rows(payload)
+            sizes.append(len(rows))
+            return answer({"text": json.dumps([{"id": row["id"], "proposal": ""} for row in rows])})
+        chunk = [(i, {"file": "Example.msbt.json", "label": str(i), "source": "Hello"}) for i in range(30)]
+        with patch.object(gateway, "call_gemini_proxy", side_effect=proxy), redirect_stderr(io.StringIO()):
+            gateway.process_batch_task((1, chunk), "https://example.test", ["m1", "m2"], "", None, 0)
+        self.assertEqual(sizes, [30, 10, 10, 10, 10, 10, 10])
+
+    def test_valid_rows_are_checkpointed_before_repair_auth_failure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source, output = Path(tmp) / "source.csv", Path(tmp) / "out.csv"
+            gateway.write_checkpoint(source, [
+                {"file": "Example.msbt.json", "label": "1", "source": "Hello", "speaker": "NPC"},
+                {"file": "Example.msbt.json", "label": "2", "source": "{TAG:00}Hi"}])
+            replies = [answer({"text": '[{"id":0,"proposal":"Xin chào"},{"id":1,"proposal":"Chào"}]'}),
+                       gateway.GatewayAuthenticationError("auth")]
+            with patch.object(gateway, "call_gemini_proxy", side_effect=replies), \
+                    redirect_stderr(io.StringIO()), redirect_stdout(io.StringIO()):
+                with self.assertRaises(gateway.GatewayAuthenticationError):
+                    gateway.process_csv(source, output, "https://example.test", ["m1"], "", delay_between_batches=0)
+            rows = list(gateway.csv_rows(output))
+            self.assertEqual(rows[0]["proposal"], "Xin chào")
+            self.assertEqual(rows[0]["status"], "draft")
+            self.assertEqual(rows[0]["speaker"], "NPC")
+            self.assertEqual(rows[1]["status"], "pending")
+
+    def test_connection_reset_retries_before_succeeding(self):
+        response = unittest.mock.MagicMock()
+        response.__enter__.return_value.read.return_value = b'{"ok":true}'
+        with patch.object(gateway.urllib.request, "build_opener") as opener, patch.object(gateway.time, "sleep"):
+            opener.return_value.open.side_effect = [ConnectionResetError(), response]
+            self.assertEqual(gateway.call_gemini_proxy("https://example.test", "", {}), {"ok": True})
+            self.assertEqual(opener.return_value.open.call_count, 2)
+
+    def test_odd_hex_tag_cannot_pass_integrity(self):
+        self.assertFalse(gateway.check_proposal_integrity("{TAG:0}Hi", "{TAG:0}Chào")[0])
+
     def test_terminal_preview_retains_dynamic_tag_markers(self):
         self.assertEqual(
             gateway.display_text("Look at {TAG:0e007d000500020000cd}."),
@@ -61,7 +126,7 @@ class GatewayRecoveryTests(unittest.TestCase):
         tagged = "{TAG:00}{TAG:00}Xin chào"
         glyph = "\ue000Xin chào"
         responses = [["Xin chào", "{TAG:00}Xin chào", "Xin chào"],
-                     [tagged, "Vẫn thiếu glyph"], [glyph]]
+                     [tagged, "Vẫn thiếu glyph"], ["Xin chào"], [glyph]]
 
         def proxy(endpoint, _key, payload, _password):
             rows = requested_rows(payload)
@@ -93,6 +158,7 @@ class GatewayRecoveryTests(unittest.TestCase):
             ("https://example.test/models/m1:generateContent", ["0", "1", "2"]),
             ("https://example.test/models/m2:generateContent", ["1", "2"]),
             ("https://example.test/models/m1:generateContent", ["2"]),
+            ("https://example.test/models/m1:generateContent", ["2"]),
         ])
 
     def test_rate_limit_does_not_trigger_batch_splitting(self):
@@ -103,7 +169,7 @@ class GatewayRecoveryTests(unittest.TestCase):
             _, _, results = gateway.process_batch_task(
                 (1, chunk), "https://example.test", ["m1", "m2"], "", None, 0)
         self.assertEqual(proxy.call_count, 2)
-        self.assertEqual(results, [(None, None)] * 3)
+        self.assertEqual(results, [(None, "HTTP 429")] * 3)
 
     def test_cranky_voice_is_prompted_and_retried_before_checkpointing(self):
         chunk = [(0, {
