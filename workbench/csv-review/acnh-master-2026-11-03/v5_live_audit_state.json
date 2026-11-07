@@ -1,25 +1,25 @@
 {
-  "last_audited_gateway_drafts": 113650,
-  "last_audited_at": "2026-11-07T17:15:52.856721+07:00",
+  "last_audited_gateway_drafts": 114007,
+  "last_audited_at": "2026-11-07T18:00:00+07:00",
   "audit_interval_drafts": 1000,
-  "note": "Reviewed rows 41518-41557: 40 drafts; updated 10 proposals for style, corrected smoking food mistranslation.",
+  "note": "Reviewed rows 41678-41717: 40 drafts; added 2 proposals; CSV shifted during read.",
   "interval": 1000,
   "sequential_review": {
     "reviewed_row_indices_inclusive": [
       0,
       41557
     ],
-    "reviewed_translated_rows": "500 draft rows across last ten batches directly compared with source; 0 empty-source/control rows in latest batch.",
-    "last_reviewed_at": "2026-11-07T17:15:52.856721+07:00",
-    "fixes_added_this_pass": 10,
-    "scope": "Rows 41518-41557: OneRoom theme tweets; corrected food smoking, bird persona, and natural phrasing.",
-    "next_row_index": 41558,
+    "reviewed_translated_rows": "540 draft rows across latest sequential batches directly compared with source; 0 empty-source/control rows in latest batch.",
+    "last_reviewed_at": "2026-11-07T18:00:00+07:00",
+    "fixes_added_this_pass": 2,
+    "scope": "Rows 41678-41717: furniture flavor text and UI; corrected sea-legs idiom and wand terminology.",
+    "next_row_index": 41718,
     "last_batch_row_indices_inclusive": [
-      41518,
-      41557
+      41678,
+      41717
     ],
-    "last_batch_csv_snapshot_stable": true,
-    "live_ledger_entries": 8918,
+    "last_batch_csv_snapshot_stable": false,
+    "live_ledger_entries": 8939,
     "last_batch_csv_size": 176470026,
     "last_batch_csv_mtime_ns": 1794039458201697679
   },
