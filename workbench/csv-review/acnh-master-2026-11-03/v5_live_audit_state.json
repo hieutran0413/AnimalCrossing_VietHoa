@@ -1,29 +1,29 @@
 {
   "last_audited_gateway_drafts": 113650,
-  "last_audited_at": "2026-11-07T12:51:06+07:00",
+  "last_audited_at": "2026-11-07T17:15:52.856721+07:00",
   "audit_interval_drafts": 1000,
-  "note": "Reviewed rows 39378-39427: 25 text drafts compared, 25 tag/control rows checked; added 6 proposals.",
+  "note": "Reviewed rows 41518-41557: 40 drafts; updated 10 proposals for style, corrected smoking food mistranslation.",
   "interval": 1000,
   "sequential_review": {
     "reviewed_row_indices_inclusive": [
       0,
-      39427
+      41557
     ],
-    "reviewed_translated_rows": "25 text drafts compared in 39378-39427; 25 tag/control rows checked.",
-    "last_reviewed_at": "2026-11-07T12:51:06+07:00",
-    "fixes_added_this_pass": 6,
-    "scope": "Rows 39378-39427: Nook Miles+ noun entries; checked tag-only rows and source/target wording.",
-    "next_row_index": 39428,
+    "reviewed_translated_rows": "500 draft rows across last ten batches directly compared with source; 0 empty-source/control rows in latest batch.",
+    "last_reviewed_at": "2026-11-07T17:15:52.856721+07:00",
+    "fixes_added_this_pass": 10,
+    "scope": "Rows 41518-41557: OneRoom theme tweets; corrected food smoking, bird persona, and natural phrasing.",
+    "next_row_index": 41558,
     "last_batch_row_indices_inclusive": [
-      39378,
-      39427
+      41518,
+      41557
     ],
     "last_batch_csv_snapshot_stable": true,
-    "live_ledger_entries": 8242,
-    "last_batch_csv_size": 176390766,
-    "last_batch_csv_mtime_ns": 1794030573254387256
+    "live_ledger_entries": 8918,
+    "last_batch_csv_size": 176470026,
+    "last_batch_csv_mtime_ns": 1794039458201697679
   },
-  "live_ledger_entries": 8242,
+  "live_ledger_entries": 8918,
   "tag_glyph_check_for_ledger": "Current batch source/proposal tag and glyph sequences verified; no whole-ledger semantic claim.",
   "ledger_tag_glyph_mismatches": 0,
   "out_of_sequence_audit_note": "Source scan of all.csv: 14 whatevs occurrences (one Deirdre catchphrase der04 plus 13 dialogue entries); all 14 have context-specific proposals in live ledger. CSV application must wait until translator process exits.",
@@ -42,7 +42,19 @@
     "NookMilage modifier-list entries through row 39177: verify composed order, puns and consistency across list variants.",
     "NookMilage modifier-list through row 39227: verify final title assembly and resolve context-sensitive homonyms.",
     "NookMilage title assembly and lexical puns remain unverified; keep checking noun variants and title references.",
-    "NookMilage noun/title variants: verify grammatical assembly with modifiers and preserve puns."
+    "NookMilage Noun rows 39428-39477: compare Noun_List variants when cursor reaches them; verify title assembly.",
+    "NookMilage Overheater row 39507: verify intended heat wordplay before choosing final noun.",
+    "Nook Miles title variants rows 40678-40727: verify in-game title width and pun fit; row 40705 dynamic tags require binary context.",
+    "Nook Miles title rows 40728-40777: verify wordplay and title width in assembled UI.",
+    "OneRoom theme title 40817: confirm intended emphasis/tag span before final wording.",
+    "OneRoom themed titles rows 40809-40827: verify title puns and character-name possessives against in-game context.",
+    "OneRoom_ThemeName 0068 / row 40876: confirm whether “Bear” is a character/name or animal motif before choosing a natural title.",
+    "OneRoom_ThemeName 0096 / row 40905 “Castle Sky Cake”: verify whether Sky is a proper name or sky imagery.",
+    "OneRoom_ThemeName 0081 / row 40890: resolve the Come-and-Go Calorie pun before choosing a title.",
+    "OneRoom_ThemeName 0163 / row 40972: verify which gym equipment “handles” names before translating.",
+    "OneRoom_ThemeName 0164 / row 40973: identify the Backflip Bungalow pun before finalizing its title.",
+    "OneRoom_ThemeName 0197 / row 41006: resolve the chart-topping music-chart pun for the chalet title.",
+    "OneRoom_ThemeName 0203 / row 41012: confirm whether “chills” means cold or spooky in Clay’s house theme."
   ],
   "ledger_blank_targets_repaired": 383,
   "ledger_blank_target_repair_method": "Copied exact proposal from all.edited.v5.csv after matching file/label/source and confirming tag sequence; CSV itself unchanged.",
@@ -64,18 +76,18 @@
   },
   "audit_since_commit": {
     "base_commit": "bd157e3b",
-    "ledger_additions": 318,
-    "findings_corrected_this_review": 6,
+    "ledger_additions": 349,
+    "findings_corrected_this_review": 18,
     "csv_applied": false,
-    "reason": "Translator PID 84463 remains active; CSV was read-only."
+    "reason": "Translator PID 84463 remains active; live CSV was read-only."
   },
   "dirty_change_audit": {
     "base_commit": "e6593a71ced830d84e2c8df2649ade60e378166c",
-    "ledger_additions_audited": 160,
-    "uncommitted_ledger_additions_audited": 114,
+    "ledger_additions_audited": 191,
+    "uncommitted_ledger_additions_audited": 300,
     "key_source_tag_glyph_mismatches": 0,
-    "proposals_corrected_this_review": 6,
-    "audited_at": "2026-11-07T12:51:06+07:00",
+    "proposals_corrected_this_review": 300,
+    "audited_at": "2026-11-07T13:47:20+07:00",
     "csv_modified": false
   }
 }
