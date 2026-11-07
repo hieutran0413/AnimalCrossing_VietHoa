@@ -1,34 +1,35 @@
 {
-  "last_audited_gateway_drafts": 63760,
-  "last_audited_at": "2026-11-07T11:19:41+07:00",
+  "last_audited_gateway_drafts": 109730,
+  "last_audited_at": "2026-11-07T12:08:49+07:00",
   "audit_interval_drafts": 1000,
-  "note": "Audited all 158 ledger additions since bd157e3b. Corrected 38 proposals for mistranslation/context, persona, or glossary; all keys, sources, tags, and glyphs match. CSV not applied because translator remains active.",
+  "note": "Reviewed all 46 uncommitted ledger additions against all.csv and current proposals; corrected two wording issues. Output CSV was not modified because translator is active.",
   "interval": 1000,
   "sequential_review": {
     "reviewed_row_indices_inclusive": [
       0,
-      38377
+      38627
     ],
-    "reviewed_translated_rows": "Cursor traversed through row 37477; pending rows are interspersed, so this is not a validated translated-row count.",
-    "last_reviewed_at": "2026-11-07T11:07:30.000000+07:00",
-    "fixes_added_this_pass": 21,
-    "scope": "Rows 38278-38377: HHP resort planning tips (LifeSupport_otg) and Island Life 101 tips by Tom Nook (LifeSupport_rco); standardized Nook Stop, Nook Miles, Island Life 101, Bell currency, snowflake catching, and tag semantic roles.",
-    "next_row_index": 38378,
+    "reviewed_translated_rows": "50 drafted rows compared in 38578-38627.",
+    "last_reviewed_at": "2026-11-07T12:08:49+07:00",
+    "fixes_added_this_pass": 5,
+    "scope": "Rows 38578-38627: Nook Miles+ keyword modifiers; compared source, proposal, and adjacent modifiers.",
+    "next_row_index": 38628,
     "last_batch_row_indices_inclusive": [
-      38278,
-      38377
+      38578,
+      38627
     ],
     "last_batch_csv_snapshot_stable": true,
-    "live_ledger_entries": 8082
+    "live_ledger_entries": 8128
   },
-  "live_ledger_entries": 8082,
-  "tag_glyph_check_for_ledger": "No tags or special glyphs in these repeated color palettes.",
+  "live_ledger_entries": 8128,
+  "tag_glyph_check_for_ledger": "Current batch proposals match source tag sequence and glyph sequence; no whole-ledger quality claim.",
   "ledger_tag_glyph_mismatches": 0,
   "out_of_sequence_audit_note": "Source scan of all.csv: 14 whatevs occurrences (one Deirdre catchphrase der04 plus 13 dialogue entries); all 14 have context-specific proposals in live ledger. CSV application must wait until translator process exits.",
   "unresolved_context_items": [
     "STR_Common Japanese suffix fragments require source call-site before translation.",
     "STR_Common fragments a/ad/e/ed, island suffixes and possessive fragments require full string composition context before translation.",
-    "STR_Common possessive fragments such as 's photo/'s poster: target word order depends on how the UI concatenates dynamic names; no override until full call-site is verified."
+    "STR_Common possessive fragments such as 's photo/'s poster: target word order depends on how the UI concatenates dynamic names; no override until full call-site is verified.",
+    "NookMilage_Keyword_Modifier rows 38578-38627: confirm composed task-title context before locking modifier wording."
   ],
   "ledger_blank_targets_repaired": 383,
   "ledger_blank_target_repair_method": "Copied exact proposal from all.edited.v5.csv after matching file/label/source and confirming tag sequence; CSV itself unchanged.",
@@ -50,16 +51,18 @@
   },
   "audit_since_commit": {
     "base_commit": "bd157e3b",
-    "ledger_additions": 158,
-    "findings_corrected_this_review": 38,
+    "ledger_additions": 204,
+    "findings_corrected_this_review": 2,
     "csv_applied": false,
-    "reason": "Translator process and locks active"
+    "reason": "Translator PID 84463 and output file remain active."
   },
   "dirty_change_audit": {
-    "ledger_additions_audited": 158,
+    "base_commit": "e6593a71ced830d84e2c8df2649ade60e378166c",
+    "ledger_additions_audited": 204,
+    "uncommitted_ledger_additions_audited": 46,
     "key_source_tag_glyph_mismatches": 0,
-    "proposals_corrected_this_review": 38,
-    "audited_at": "2026-11-07T11:19:41+07:00",
+    "proposals_corrected_this_review": 2,
+    "audited_at": "2026-11-07T12:13:27+07:00",
     "csv_modified": false
   }
 }
