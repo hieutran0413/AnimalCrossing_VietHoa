@@ -3388,15 +3388,15 @@
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_OverFlow.msbt.json",
     "label": "002",
     "source": "You're the best, {TAG:0e006e0003000000}!",
-    "new_proposal": "You're the best, {TAG:0e006e0003000000}!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cháu đúng là số một, {TAG:0e006e0003000000}!",
+    "reason": "Dịch tiêu đề thư Cranky còn sót tiếng Anh"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_OverFlow.msbt.json:003": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_OverFlow.msbt.json",
     "label": "003",
     "source": "You're swell, {TAG:0e006e0003000000}!",
-    "new_proposal": "You're swell, {TAG:0e006e0003000000}!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cháu thật tuyệt vời, {TAG:0e006e0003000000}!",
+    "reason": "Dịch tiêu đề thư Cranky còn sót tiếng Anh"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_Game.msbt.json:103": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_Game.msbt.json",
@@ -3430,8 +3430,8 @@
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json",
     "label": "102",
     "source": "You sure know how to welcome a\nnew fella, kiddo. Sendin' me a gift\nwas downright neighborly! I'm glad\nas ever that I moved here, and\nthat's all thanks to you. Here...\nThought I'd return the favor. Enjoy!",
-    "new_proposal": "You sure know how to welcome a\nnew fella, kiddo. Sendin' me a gift\nwas downright neighborly! I'm glad\nas ever that I moved here, and\nthat's all thanks to you. Here...\nThought I'd return the favor. Enjoy!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cháu biết cách chào đón người mới lắm, nhóc.\nGửi quà thế này đúng chuẩn hàng xóm tốt bụng!\nBác thấy vui hơn bao giờ hết vì đã dọn tới đây,\ntất cả là nhờ cháu đấy. Này... Bác gửi đáp lễ chút.\nCứ tự nhiên nhé!",
+    "reason": "Dịch thư Cranky cảm ơn quà dọn nhà"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json:103": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json",
@@ -31329,8 +31329,8 @@
     "file": "String_USen/Item/STR_ItemName_81_Event.msbt.json",
     "label": "SequenceOnly_12212",
     "source": "デモ用たぬきマイルカード",
-    "new_proposal": "thẻ dặm Nook bản dùng thử",
-    "reason": "Audit tuần tự v5: dịch các chuỗi UI tiếng Nhật, giữ tên"
+    "new_proposal": "thẻ Nook Miles bản dùng thử",
+    "reason": "Giữ nguyên thuật ngữ thương hiệu Nook Miles"
   },
   "String_USen/Item/STR_ItemName_81_Event.msbt.json:SequenceOnly_14774": {
     "file": "String_USen/Item/STR_ItemName_81_Event.msbt.json",
@@ -52623,8 +52623,8 @@
     "file": "String_USen/STR_Common.msbt.json",
     "label": "980_03",
     "source": "{TAG:0e000000030002000700}♣club{TAG:0e00000003000200ffff}",
-    "new_proposal": "{TAG:0e000000030002000700}♣Chuồn{TAG:0e00000003000200ffff}",
-    "reason": "Audit tuần tự toàn bộ dữ liệu v5, dòng 32494: Trong bộ"
+    "new_proposal": "{TAG:0e000000030002000700}♣Tép{TAG:0e00000003000200ffff}",
+    "reason": "Thống nhất chất bài ♣Tép theo bảng thuật ngữ"
   },
   "String_USen/STR_Common.msbt.json:1003_01": {
     "file": "String_USen/STR_Common.msbt.json",
@@ -59399,8 +59399,8 @@
     "file": "System_USen/LifeSupport/LifeSupport_sza.msbt.json",
     "label": "054",
     "source": "I've heard that if you want lilies-of-the-valley to bloom on\nyour island, it has to be in tip-top shape. They only appear\non islands with the {TAG:0e000000030002000100}highest image rating{TAG:0e00000003000200ffff}!",
-    "new_proposal": "Mình nghe nói đảo phải được chăm chút thật tốt thì hoa huệ thung lũng mới nở. Loài hoa này chỉ xuất hiện trên những đảo có {TAG:0e000000030002000100}xếp hạng cao nhất{TAG:0e00000003000200ffff} thôi!",
-    "reason": "Dùng tên hoa theo bảng tra cứu."
+    "new_proposal": "Mình nghe nói đảo phải được chăm chút thật tốt thì hoa huệ thung lũng mới nở. Loài hoa này chỉ xuất hiện trên những đảo có {TAG:0e000000030002000100}xếp hạng đảo cao nhất{TAG:0e00000003000200ffff} thôi!",
+    "reason": "Làm rõ cụm xếp hạng đảo cao nhất"
   },
   "System_USen/LifeSupport/LifeSupport_sza.msbt.json:059": {
     "file": "System_USen/LifeSupport/LifeSupport_sza.msbt.json",
@@ -67473,155 +67473,155 @@
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_Quest_VisitP.msbt.json",
     "label": "101",
     "source": "Visitin' your place was the bee's\nknees, kiddo. Reckon I learned\na bit about you, but I left even\nmore curious than when I arrived!\nLet's do it again sometime, OK?\nFor now, here's a thank-you gift.",
-    "new_proposal": "Visitin' your place was the bee's\nknees, kiddo. Reckon I learned\na bit about you, but I left even\nmore curious than when I arrived!\nLet's do it again sometime, OK?\nFor now, here's a thank-you gift.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Ghé thăm nhà cháu thích thật đấy, nhóc.\nBác cũng hiểu thêm chút ít về cháu rồi,\nnhưng lúc về lại càng tò mò hơn nữa!\nHôm nào làm lại một buổi nhé, được chứ?\nCòn giờ thì nhận món quà cảm ơn này nha.",
+    "reason": "Dịch thư Cranky cảm ơn sau khi thăm nhà"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_Quest_VisitP.msbt.json:106": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_Quest_VisitP.msbt.json",
     "label": "106",
     "source": "You've got a real comfortable\nplace there, kiddo. It's so comfy,\nI think I might just come and visit\na LOT more often. Just kiddin'!\nI'm actually just gonna give you\nthis gift, and steal your style.",
-    "new_proposal": "You've got a real comfortable\nplace there, kiddo. It's so comfy,\nI think I might just come and visit\na LOT more often. Just kiddin'!\nI'm actually just gonna give you\nthis gift, and steal your style.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Nhà cháu ở đây ấm cúng ra phết, nhóc à.\nThoải mái đến mức bác nghĩ chắc bác phải\nsang chơi THƯỜNG XUYÊN hơn mới được. Đùa thôi!\nThực ra bác chỉ gửi cháu món quà này rồi\nhọc lỏm chút phong cách của cháu thôi.",
+    "reason": "Dịch thư Cranky khen nhà và tặng quà"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json:101": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json",
     "label": "101",
     "source": "Thanks for sendin' that nice card\nand birthday present. You really\nwent above and beyond, kiddo!\nI didn't think they taught manners\nanymore. Anyway, I got you a little\nsomethin' too. Hope you like it.",
-    "new_proposal": "Thanks for sendin' that nice card\nand birthday present. You really\nwent above and beyond, kiddo!\nI didn't think they taught manners\nanymore. Anyway, I got you a little\nsomethin' too. Hope you like it.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cảm ơn cháu vì tấm thiệp xinh cùng món quà\nsinh nhật nhé. Cháu chu đáo quá đấy, nhóc!\nBác cứ tưởng thời nay người ta quên lễ phép rồi.\nNhân tiện, bác cũng có chút quà nhỏ cho cháu đây.\nMong là cháu sẽ thích nó.",
+    "reason": "Dịch thư Cranky cảm ơn quà sinh nhật"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json:102": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json",
     "label": "102",
     "source": "I just wanted to write to say thanks\nfor the birthday present. Don't tell\nanyone, but you warmed my heart.\nGotta keep up my grouchy image!\nAnyway, I got you a little somethin'\nin return. You're the best, kiddo!",
-    "new_proposal": "I just wanted to write to say thanks\nfor the birthday present. Don't tell\nanyone, but you warmed my heart.\nGotta keep up my grouchy image!\nAnyway, I got you a little somethin'\nin return. You're the best, kiddo!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Bác chỉ muốn viết thư cảm ơn món quà\nsinh nhật của cháu thôi. Đừng kể ai nghe nhé,\nnhưng cháu làm bác ấm lòng lắm đấy.\nVẫn phải giữ hình tượng ông chú khó tính mà!\nThế nên bác gửi lại chút quà nhỏ. Cháu là nhất, nhóc!",
+    "reason": "Dịch thư Cranky cảm ơn quà sinh nhật"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json:103": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json",
     "label": "103",
     "source": "I was so surprised to get your\nnote and gift that I fell right outta\nmy chair! Well, after dustin' myself\noff, I went out and got this by way\nof thanks. You really know how to\nwarm an old crank's heart, kiddo.",
-    "new_proposal": "I was so surprised to get your\nnote and gift that I fell right outta\nmy chair! Well, after dustin' myself\noff, I went out and got this by way\nof thanks. You really know how to\nwarm an old crank's heart, kiddo.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Nhận được thư với quà của cháu mà bác\ngiật mình ngã ngửa khỏi ghế luôn! Chà, phủi bụi\nxong xuôi là bác đi kiếm ngay món này đáp lễ.\nCháu đúng là biết cách làm ông già này vui lòng.",
+    "reason": "Dịch thư Cranky cảm ơn quà sinh nhật"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json:104": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json",
     "label": "104",
     "source": "Thanks a bunch for sendin' that\ncard for my birthday. You'd think\nI'd be tired of celebratin' 'em, but\na day that's all about yours truly\nnever gets old! I appreciate your\ngesture, kiddo. You're a good egg!",
-    "new_proposal": "Thanks a bunch for sendin' that\ncard for my birthday. You'd think\nI'd be tired of celebratin' 'em, but\na day that's all about yours truly\nnever gets old! I appreciate your\ngesture, kiddo. You're a good egg!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cảm ơn cháu nhiều vì đã gửi thiệp mừng\nsinh nhật cho bác nhé. Tưởng bác chán tiệc tùng\nrồi chứ, nhưng một ngày dành riêng cho bác đây\nthì chẳng bao giờ lỗi thời đâu! Cảm kích tấm lòng\ncủa cháu lắm, nhóc à. Cháu ngoan lắm!",
+    "reason": "Dịch thư Cranky cảm ơn thiệp sinh nhật"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json:105": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBirthDay.msbt.json",
     "label": "105",
     "source": "I really appreciate the card you\nsent me for my birthday. You really\nknocked me for a loop with that!\nI might not be one for surprises,\nbut you sure did make my day.\nThanks a whole heap, kiddo!",
-    "new_proposal": "I really appreciate the card you\nsent me for my birthday. You really\nknocked me for a loop with that!\nI might not be one for surprises,\nbut you sure did make my day.\nThanks a whole heap, kiddo!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Bác rất trân trọng tấm thiệp sinh nhật cháu gửi.\nCháu làm bác bất ngờ ra phết đấy!\nCó thể bác không phải tuýp người thích bất ngờ,\nnhưng cháu thực sự đã làm ngày hôm nay của bác\ntuyệt vời hơn. Cảm ơn cháu nhiều lắm, nhóc!",
+    "reason": "Dịch thư Cranky cảm ơn thiệp sinh nhật"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBlank.msbt.json:101": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBlank.msbt.json",
     "label": "101",
     "source": "Maybe this is just me bein' old,\nbut did you mean to send me that\nblank note on purpose, or is there\na message that went over my head?\nGimme a clue, kiddo, because I'm\nhonestly left in the dark here...",
-    "new_proposal": "Maybe this is just me bein' old,\nbut did you mean to send me that\nblank note on purpose, or is there\na message that went over my head?\nGimme a clue, kiddo, because I'm\nhonestly left in the dark here...",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Chắc tại bác có tuổi rồi, nhưng có phải cháu\ncố tình gửi tờ giấy trắng này không, hay có thông điệp\nnào bác nghĩ chưa ra nhỉ? Gợi ý cho bác với, nhóc ơi,\nchứ thật lòng là bác mù tịt rồi đấy...",
+    "reason": "Dịch thư Cranky phản hồi thư trắng"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBlank.msbt.json:102": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBlank.msbt.json",
     "label": "102",
     "source": "Thanks for sendin' me a card, even\nthough it seems like you forgot to\nwrite a note. If you need any ideas,\nyou could tell me how much you\nvalue my wisdom and look up to me\nas a hero. You're welcome, kiddo!",
-    "new_proposal": "Thanks for sendin' me a card, even\nthough it seems like you forgot to\nwrite a note. If you need any ideas,\nyou could tell me how much you\nvalue my wisdom and look up to me\nas a hero. You're welcome, kiddo!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cảm ơn cháu đã gửi thiệp, dù hình như cháu\nquên viết chữ rồi thì phải. Nếu cần gợi ý nhé,\ncháu có thể kể xem cháu trân trọng sự từng trải\ncủa bác và ngưỡng mộ bác ra sao. Khỏi cảm ơn, nhóc!",
+    "reason": "Dịch thư Cranky phản hồi thư trắng"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBlank.msbt.json:103": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReBlank.msbt.json",
     "label": "103",
     "source": "That card you sent me recently\nwas blank! You tryin' to gaslight\nme here? Or does it mean anythin'\nthat there ain't a message? Bah!\nYou're makin' my head spin, kiddo.\nLet's try to stick to reality, OK?",
-    "new_proposal": "That card you sent me recently\nwas blank! You tryin' to gaslight\nme here? Or does it mean anythin'\nthat there ain't a message? Bah!\nYou're makin' my head spin, kiddo.\nLet's try to stick to reality, OK?",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Tấm thiệp cháu mới gửi bác trống trơn kìa!\nCháu định trêu bác hay sao đây? Hay không viết gì\ncũng mang ẩn ý nào chăng? Hừ! Cháu làm đầu óc\nbác quay cuồng rồi đấy, nhóc. Nói thẳng cho dễ hiểu nhé?",
+    "reason": "Dịch thư Cranky phản hồi thư trắng"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReLong.msbt.json:103": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReLong.msbt.json",
     "label": "103",
     "source": "Thanks for the note, kiddo. Well,\nit was more like a novella, if we're\nbein' real. I could feel the emotion\nfrom each page, and the gift was a\nnice bonus. I figure you deserve a\nresponse in kind, so here you go.",
-    "new_proposal": "Thanks for the note, kiddo. Well,\nit was more like a novella, if we're\nbein' real. I could feel the emotion\nfrom each page, and the gift was a\nnice bonus. I figure you deserve a\nresponse in kind, so here you go.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cảm ơn lá thư của cháu nhé, nhóc. Mà nói thật,\nnó dài như cả một cuốn tiểu thuyết ấy chứ.\nBác cảm nhận được tâm huyết qua từng trang viết,\nvà món quà cũng rất tuyệt nữa. Bác thấy cháu xứng đáng\nnhận hồi âm tương xứng, nên gửi cháu món này đây.",
+    "reason": "Dịch thư Cranky hồi âm thư dài"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReLong.msbt.json:104": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReLong.msbt.json",
     "label": "104",
     "source": "I read every single word in your\nlong letter, and appreciated all of\nit, even the spaces! Writin' letters\nis a bit of a lost art these days,\nso I really hope you stick with it!\nIt sure meant a lot to me, kiddo.",
-    "new_proposal": "I read every single word in your\nlong letter, and appreciated all of\nit, even the spaces! Writin' letters\nis a bit of a lost art these days,\nso I really hope you stick with it!\nIt sure meant a lot to me, kiddo.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Bác đã đọc từng chữ một trong lá thư dài của cháu,\nvà trân trọng từng chút một, kể cả mấy khoảng trống!\nViết thư tay thời nay sắp thất truyền rồi, nên bác\nmong cháu cứ giữ thói quen này nhé! Nó ý nghĩa lắm, nhóc.",
+    "reason": "Dịch thư Cranky khen thư viết tay dài"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReLong.msbt.json:106": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReLong.msbt.json",
     "label": "106",
     "source": "Oh. My. {TAG:0e00320004000000}{TAG:0e0087000300020000cd}! (Is\nthat what you kids are sayin'\nthese days?) That note you sent\nme really rocked my noggin. I'll\nread as many as you want to send,\nkiddo, so keep 'em comin'!",
-    "new_proposal": "Oh. My. {TAG:0e00320004000000}{TAG:0e0087000300020000cd}! (Is\nthat what you kids are sayin'\nthese days?) That note you sent\nme really rocked my noggin. I'll\nread as many as you want to send,\nkiddo, so keep 'em comin'!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Ôi. Trời. {TAG:0e00320004000000}{TAG:0e0087000300020000cd}! (Bọn trẻ\ncháu dạo này hay nói kiểu thế phải không?) Lá thư\ncháu gửi khiến bác rung động cả tâm can đấy.\nCháu gửi bao nhiêu bác cũng đọc hết, nhóc cứ gửi tiếp nhé!",
+    "reason": "Dịch thư Cranky bảo toàn tag cảm xúc"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMax.msbt.json:101": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMax.msbt.json",
     "label": "101",
     "source": "Wow. I'm overwhelmed, kiddo.\nI got every single one of your\nmessages—and the gifts too.\nI'm touched you'd take the time\nto reach out to a geezer like me.\nHope you like what I sent you.",
-    "new_proposal": "Wow. I'm overwhelmed, kiddo.\nI got every single one of your\nmessages—and the gifts too.\nI'm touched you'd take the time\nto reach out to a geezer like me.\nHope you like what I sent you.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Chà. Bác choáng ngợp quá rồi, nhóc à.\nBác đã nhận đủ từng lá thư và cả quà của cháu nữa.\nCảm động thật sự khi cháu chịu bỏ thời gian\nhỏi thăm một ông già lụ khụ như bác.\nMong cháu thích món quà bác gửi lại nhé.",
+    "reason": "Dịch thư Cranky nhận nhiều thư quà"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json:104": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json",
     "label": "104",
     "source": "What a surprise to get a note like\nyours so soon after movin' here!\nYou sure know how to make an\nold grump like me feel welcome!\nIf everyone else is as nice as you,\nI think I'll do just fine livin' here.",
-    "new_proposal": "What a surprise to get a note like\nyours so soon after movin' here!\nYou sure know how to make an\nold grump like me feel welcome!\nIf everyone else is as nice as you,\nI think I'll do just fine livin' here.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Bất ngờ ghê khi mới chuyển tới đã nhận được\nlá thư như thế từ cháu! Cháu đúng là biết cách\nlàm ông già càu nhàu này thấy được chào đón!\nNếu ai ở đây cũng tử tế như cháu, chắc bác sống tốt lắm.",
+    "reason": "Dịch thư Cranky mới chuyển đến đảo"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json:105": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json",
     "label": "105",
     "source": "Classy move, kiddo, sendin' me a\nnote like that right when I got here.\nThis ain't my first rodeo, but movin'\nalways takes a toll and you've\nhelped settle my jangly nerves.\nI'm feelin' glad I moved here now.",
-    "new_proposal": "Classy move, kiddo, sendin' me a\nnote like that right when I got here.\nThis ain't my first rodeo, but movin'\nalways takes a toll and you've\nhelped settle my jangly nerves.\nI'm feelin' glad I moved here now.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cư xử tinh tế lắm, nhóc, vừa tới nơi đã nhận được\nthư cháu gửi. Chuyện này không lạ gì với bác nữa,\nnhưng chuyển nhà lúc nào cũng mệt rã rời và cháu\nđã giúp bác bớt căng thẳng hẳn. Bác thấy vui rồi đây.",
+    "reason": "Dịch thư Cranky mới chuyển đến đảo"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json:106": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReMoveIn.msbt.json",
     "label": "106",
     "source": "You really caught me off guard with\nthat note you sent, kiddo. I mean,\nhere I am, new to the island, and\nyou're already welcomin' me with\nopen arms. I'm glad I came here,\nand I hope we can get to be pals.",
-    "new_proposal": "You really caught me off guard with\nthat note you sent, kiddo. I mean,\nhere I am, new to the island, and\nyou're already welcomin' me with\nopen arms. I'm glad I came here,\nand I hope we can get to be pals.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cháu làm bác bất ngờ thật sự với lá thư đó đấy,\nnhóc à. Ý bác là, bác mới chân ướt chân ráo ra đảo\nmà cháu đã dang tay chào đón nhiệt tình rồi.\nBác mừng vì đã đến đây, mong hai bác cháu thân thiết nhé.",
+    "reason": "Dịch thư Cranky chào hỏi sau dọn nhà"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReShort.msbt.json:102": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReShort.msbt.json",
     "label": "102",
     "source": "Was your note meant to be some\nkinda riddle or joke that went way\nover my noggin? Is the gift a clue?\nJust tell me what I'm supposed to\ndo next, kiddo! Here, I'll even send\nYOU a gift. Now tell me what gives!",
-    "new_proposal": "Was your note meant to be some\nkinda riddle or joke that went way\nover my noggin? Is the gift a clue?\nJust tell me what I'm supposed to\ndo next, kiddo! Here, I'll even send\nYOU a gift. Now tell me what gives!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Lá thư của cháu là câu đố hay trò đùa gì mà\nbác nghĩ mãi chẳng thông thế? Món quà là gợi ý à?\nNói thẳng cho bác biết tiếp theo phải làm gì đi, nhóc!\nĐây, bác gửi QUÀ lại cho cháu luôn. Giờ thì khai mau!",
+    "reason": "Dịch thư Cranky phản hồi thư quá ngắn"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReShort.msbt.json:104": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReShort.msbt.json",
     "label": "104",
     "source": "Your message tickled me, kiddo.\nI mean, was it meant to be funny?\nOr was there somethin' I missed?\nHeh. Always leave 'em wantin'\nmore—guess you learned that one\nearly on. Well done!",
-    "new_proposal": "Your message tickled me, kiddo.\nI mean, was it meant to be funny?\nOr was there somethin' I missed?\nHeh. Always leave 'em wantin'\nmore—guess you learned that one\nearly on. Well done!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Tin nhắn của cháu làm bác buồn cười phết, nhóc.\nCháu định pha trò à? Hay bác bỏ lỡ mất ý gì rồi?\nHừm. Luôn để người đọc thòm thèm — chắc cháu\nhọc chiêu đó từ sớm hả. Giỏi lắm!",
+    "reason": "Dịch thư Cranky trêu thư viết ngắn"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReShort.msbt.json:106": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReShort.msbt.json",
     "label": "106",
     "source": "I gotta know. Did you accidentally\nsend me a grocery list? Or a haiku\nin progress? Or some other kinda\nnonsense? Because I gotta be\nhonest—I don't really know what\nto do with it, kiddo. Help me out!",
-    "new_proposal": "I gotta know. Did you accidentally\nsend me a grocery list? Or a haiku\nin progress? Or some other kinda\nnonsense? Because I gotta be\nhonest—I don't really know what\nto do with it, kiddo. Help me out!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Bác phải hỏi cho rõ. Cháu gửi nhầm danh sách\nđi chợ cho bác đấy à? Hay bài thơ haiku viết dở?\nHoặc thứ gì tương tự? Nói thật là bác chẳng biết\nxử lý sao với nó luôn đấy, nhóc. Giải thích giúp bác đi!",
+    "reason": "Dịch thư Cranky thắc mắc thư quá ngắn"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReSpecial.msbt.json:101": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReSpecial.msbt.json",
     "label": "101",
     "source": "Pretty bold to send a piece of\nclothin' along as a gift, kiddo!\nConfidence and style go together,\nso I guess you know what you're\ndoin'. I tried pickin' somethin' out\nfor you too, and hope you like it!",
-    "new_proposal": "Pretty bold to send a piece of\nclothin' along as a gift, kiddo!\nConfidence and style go together,\nso I guess you know what you're\ndoin'. I tried pickin' somethin' out\nfor you too, and hope you like it!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Tặng cả quần áo làm quà đúng là táo bạo đấy,\nnhóc! Tự tin với gu ăn mặc luôn đi đôi với nhau,\nnên chắc cháu rành lắm. Bác cũng thử chọn cho cháu\nmột món đây, mong là cháu sẽ thích!",
+    "reason": "Dịch thư Cranky cảm ơn quà trang phục"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReSpecial.msbt.json:106": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReSpecial.msbt.json",
     "label": "106",
     "source": "I gotta say thanks for the furniture\nyou sent me, kiddo. I'm gonna take\nreal good care of it too. Most of\nthe other decor in my place is just\nstuff I found dumped along the\nhighway, so yours is extra special.",
-    "new_proposal": "I gotta say thanks for the furniture\nyou sent me, kiddo. I'm gonna take\nreal good care of it too. Most of\nthe other decor in my place is just\nstuff I found dumped along the\nhighway, so yours is extra special.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Phải cảm ơn cháu về món đồ nội thất cháu gửi.\nBác sẽ giữ gìn nó thật cẩn thận. Đa số đồ đạc\ntrong nhà bác toàn là đồ nhặt bên đường thôi,\nnên món của cháu đặc biệt hơn hẳn đấy.",
+    "reason": "Dịch thư Cranky cảm ơn quà nội thất"
   },
   "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReSpecial.msbt.json:109": {
     "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ReSpecial.msbt.json",
@@ -73192,8 +73192,8 @@
     "file": "TalkNNpc_USen/B2_Ha/Free/HA_FreeB_Weather.msbt.json",
     "label": "019",
     "source": "{TAG:0e0028000800040000cd0000}Look! {TAG:0e000a0002000000}Pro athletes train even\non days with huge snowfall like\nthis. Right, {TAG:0e006e0005000000}?!\n{TAG:0e0028003900040000cd0000}Now, I'm not quite a PRO athlete,{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}but I'm going to train anyway!",
-    "new_proposal": "{TAG:0e0028000800040000cd0000}Look! {TAG:0e000a0002000000}Pro athletes train even\non days with huge snowfall like\nthis. Right, {TAG:0e006e0005000000}?!\n{TAG:0e0028003900040000cd0000}Now, I'm not quite a PRO athlete,{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}but I'm going to train anyway!",
-    "reason": "Sua lai ban dich tieng Viet chua dung."
+    "new_proposal": "{TAG:0e0028000800040000cd0000}Nhìn kìa! {TAG:0e000a0002000000}Vận động viên chuyên nghiệp\ntập luyện ngay cả những ngày tuyết rơi dày\nnhư thế này. Đúng không, {TAG:0e006e0005000000}?!\n{TAG:0e0028003900040000cd0000}Hiện tại tớ chưa hẳn là vận động viên CHUYÊN NGHIỆP,{TAG:0e000a00000002002800}\n{TAG:0e0028001400040000cd0000}nhưng kiểu gì tớ cũng sẽ tập luyện!",
+    "reason": "Dịch thoại Jock trời tuyết còn sót tiếng Anh"
   },
   "TalkNNpc_USen/B2_Ha/Free/HA_FreeB_Weather.msbt.json:022": {
     "file": "TalkNNpc_USen/B2_Ha/Free/HA_FreeB_Weather.msbt.json",
@@ -74501,8 +74501,8 @@
     "file": "TalkNNpc_USen/B2_Ha/GreetV/HA_GreetV_Snow2.msbt.json",
     "label": "004",
     "source": "{TAG:0e0028002400040000cd0000}How do you like {TAG:0e006e0008000000}\non a snowy day, {TAG:0e006e0005000000}?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Pretty awesome, yeah?{TAG:0e000a000f0002000001}",
-    "new_proposal": "{TAG:0e0028002400040000cd0000}How do you like {TAG:0e006e0008000000}\non a snowy day, {TAG:0e006e0005000000}?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Pretty awesome, yeah?{TAG:0e000a000f0002000001}",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028002400040000cd0000}Cậu thấy {TAG:0e006e0008000000}\nvào ngày tuyết rơi thế nào, {TAG:0e006e0005000000}?{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Tuyệt vời ông mặt trời đúng không?{TAG:0e000a000f0002000001}",
+    "reason": "Dịch thoại chào ngày tuyết của Jock"
   },
   "TalkNNpc_USen/B2_Ha/HotelGuest/HA_HotelGuest.msbt.json:002_01": {
     "file": "TalkNNpc_USen/B2_Ha/HotelGuest/HA_HotelGuest.msbt.json",
@@ -76910,29 +76910,29 @@
     "file": "TalkNNpc_USen/B3_Ko/Force/KO_Force_Flea.msbt.json",
     "label": "003",
     "source": "{TAG:0e0028000400040000cd0000}Ahhhh{TAG:0e000a0001000000}{TAG:0e006e0000000000}that's so much better.{TAG:0e000a0003000000}\n{TAG:0e0028003700040000cd0000}Scratch my back,{TAG:0e000a0002000000} and I'll scratch\nyours, {TAG:0e006e0005000000}.",
-    "new_proposal": "{TAG:0e0028000400040000cd0000}Ahhhh{TAG:0e000a0001000000}{TAG:0e006e0000000000}that's so much better.{TAG:0e000a0003000000}\n{TAG:0e0028003700040000cd0000}Scratch my back,{TAG:0e000a0002000000} and I'll scratch\nyours, {TAG:0e006e0005000000}.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000400040000cd0000}Àààà{TAG:0e000a0001000000}{TAG:0e006e0000000000}dễ chịu hơn hẳn rồi đấy.{TAG:0e000a0003000000}\n{TAG:0e0028003700040000cd0000}Có qua có lại,{TAG:0e000a0002000000} hôm nào bác sẽ giúp lại\ncháu nhé, {TAG:0e006e0005000000}.",
+    "reason": "Dịch thoại Cranky bắt bọ chét còn sót"
   },
   "TalkNNpc_USen/B3_Ko/Force/KO_Force_Flea.msbt.json:006": {
     "file": "TalkNNpc_USen/B3_Ko/Force/KO_Force_Flea.msbt.json",
     "label": "006",
     "source": "{TAG:0e0028000500040000cd0000}I've been called \"flea-bitten\" before,{TAG:0e000a0002000000}\nbut this time I was, {TAG:0e006e0005000000}.{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}Gahaha!",
-    "new_proposal": "{TAG:0e0028000500040000cd0000}I've been called \"flea-bitten\" before,{TAG:0e000a0002000000}\nbut this time I was, {TAG:0e006e0005000000}.{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}Gahaha!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000500040000cd0000}Trước đây bác từng bị trêu là \"đồ bọ chét\" rồi,{TAG:0e000a0002000000}\nnhưng lần này là bị bọ cắn thật luôn, {TAG:0e006e0005000000}.{TAG:0e000a0002000000}\n{TAG:0e0028001400040000cd0000}Khà khà!",
+    "reason": "Dịch thoại Cranky bắt bọ chét còn sót"
   },
   "TalkNNpc_USen/B3_Ko/Force/KO_Force_Megaphone.msbt.json:001": {
     "file": "TalkNNpc_USen/B3_Ko/Force/KO_Force_Megaphone.msbt.json",
     "label": "001",
     "source": "{TAG:0e0028000f00040000cd0000}What in {TAG:0e006e0006000000} is all that\nruckus?{TAG:0e000a0003000000} You OK, {TAG:0e006e0001000000}?{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000} YOU'RE the ruckus?!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You got a set o' pipes on ya, kid.\nI thought somethin' major was goin'\ndown.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Glad we're{TAG:0e006e0000000000}mostly OK.",
-    "new_proposal": "{TAG:0e0028000f00040000cd0000}What in {TAG:0e006e0006000000} is all that\nruckus?{TAG:0e000a0003000000} You OK, {TAG:0e006e0001000000}?{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}Hold on{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000} YOU'RE the ruckus?!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}You got a set o' pipes on ya, kid.\nI thought somethin' major was goin'\ndown.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Glad we're{TAG:0e006e0000000000}mostly OK.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000f00040000cd0000}Cái {TAG:0e006e0006000000} gì mà ồn ào\nthế kia?{TAG:0e000a0003000000} Cháu ổn chứ, {TAG:0e006e0001000000}?{TAG:0e000a0004000000}\n{TAG:0e0028000000040000cd0000}Khoan đã{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028003900040000cd0000} CHÍNH CHÁU là đứa gây ồn à?!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Giọng cháu khỏe ra phết đấy, nhóc.\nBác cứ tưởng có chuyện gì to tát lắm chứ.{TAG:0e000a0002000000}{TAG:0e0028000600040000cd0000} Mừng là bác cháu mình{TAG:0e006e0000000000}vẫn ổn cả.",
+    "reason": "Dịch thoại Cranky phản ứng loa cầm tay"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_Always.msbt.json:005": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_Always.msbt.json",
     "label": "005",
     "source": "{TAG:0e0028003100040000cd0000}Anyway, the other day I spilled some\ncinnamon and sugar on my regular\ndry toast.{TAG:0e000a0002000000} {TAG:0e0028000900040000cd0000}I was so mad!\n{TAG:0e0028002500040000cd0000}But then I gave it a try, and wouldn't\nyou know?{TAG:0e000a0002000000} It tasted better than\nusual. {TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0005000000}!\n{TAG:0e0028003900040000cd0000}I guess that's my way of sayin'{TAG:0e006e0000000000}try\nnew things, kiddo.{TAG:0e000a0002000000} It helps keep you\nyoung.\n{TAG:0e0028000500040000cd0000}See how well it's workin' on me?{TAG:0e000a0002000000}\nGahaha!",
-    "new_proposal": "{TAG:0e0028003100040000cd0000}Anyway, the other day I spilled some\ncinnamon and sugar on my regular\ndry toast.{TAG:0e000a0002000000} {TAG:0e0028000900040000cd0000}I was so mad!\n{TAG:0e0028002500040000cd0000}But then I gave it a try, and wouldn't\nyou know?{TAG:0e000a0002000000} It tasted better than\nusual. {TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0005000000}!\n{TAG:0e0028003900040000cd0000}I guess that's my way of sayin'{TAG:0e006e0000000000}try\nnew things, kiddo.{TAG:0e000a0002000000} It helps keep you\nyoung.\n{TAG:0e0028000500040000cd0000}See how well it's workin' on me?{TAG:0e000a0002000000}\nGahaha!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028003100040000cd0000}Mà này, hôm nọ bác lỡ tay làm đổ quế\nvới đường lên lát bánh mì nướng ăn sáng.\n{TAG:0e000a0002000000}{TAG:0e0028000900040000cd0000}Lúc đó tức điên lên được!\n{TAG:0e0028002500040000cd0000}Nhưng rồi bác ăn thử xem sao, ai ngờ đâu?{TAG:0e000a0002000000}\nNó lại ngon hơn hẳn mọi khi. {TAG:0e000a0001000000}{TAG:0e00320003000000}{TAG:0e006e0005000000}!\n{TAG:0e0028003900040000cd0000}Nói chung bác chỉ muốn bảo{TAG:0e006e0000000000}hãy thử\nnhững điều mới mẻ đi, nhóc.{TAG:0e000a0002000000} Làm vậy giúp\ncháu trẻ lâu đấy.\n{TAG:0e0028000500040000cd0000}Thấy bác áp dụng hiệu quả ghê chưa?{TAG:0e000a0002000000}\nKhà khà!",
+    "reason": "Dịch thoại Cranky về bánh mì quế đường"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_Always.msbt.json:027": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_Always.msbt.json",
@@ -76952,15 +76952,15 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_AlwaysA.msbt.json",
     "label": "003",
     "source": "{TAG:0e0028003b00040000cd0000}Is that right?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Well, good for\nyou, kiddo.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}There's so much to do when you're\nyoung and wild.{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Climbin' trees,\nclimbin' rocks, climbin' mountains{TAG:0e006e0000000000}\n{TAG:0e0028001200040000cd0000}Alright, it's mostly just climbin'.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}\nGahaha!",
-    "new_proposal": "{TAG:0e0028003b00040000cd0000}Is that right?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Well, good for\nyou, kiddo.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}There's so much to do when you're\nyoung and wild.{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Climbin' trees,\nclimbin' rocks, climbin' mountains{TAG:0e006e0000000000}\n{TAG:0e0028001200040000cd0000}Alright, it's mostly just climbin'.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}\nGahaha!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028003b00040000cd0000}Thật vậy sao?{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Tốt cho\ncháu đấy, nhóc à.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Tuổi trẻ sung sức thì có biết\nbao nhiêu trò để làm.{TAG:0e000a0002000000} {TAG:0e0028003100040000cd0000}Leo cây,\ntrèo đá, leo núi{TAG:0e006e0000000000}\n{TAG:0e0028001200040000cd0000}Thôi được rồi, chủ yếu toàn là trèo leo.{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000}\nKhà khà!",
+    "reason": "Dịch thoại Cranky về hoạt động tuổi trẻ"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_AlwaysA.msbt.json:004": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_AlwaysA.msbt.json",
     "label": "004",
     "source": "{TAG:0e0028000700040000cd0000}Ha! {TAG:0e000a0001000000}Bonus points for honesty,\nkiddo. {TAG:0e000a0002000000}Guess you're a true-blue\nchild of the cable generation, huh?\n{TAG:0e0028000d00040000cd0000}Just one thing—where do you find\nthe time for fishin' or bug catchin'\nif you're always on the tube?\n{TAG:0e0028003500040000cd0000}Lemme let you in on a little secret{TAG:0e006e0000000000}\nEverything in moderation!{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Gahaha!",
-    "new_proposal": "{TAG:0e0028000700040000cd0000}Ha! {TAG:0e000a0001000000}Bonus points for honesty,\nkiddo. {TAG:0e000a0002000000}Guess you're a true-blue\nchild of the cable generation, huh?\n{TAG:0e0028000d00040000cd0000}Just one thing—where do you find\nthe time for fishin' or bug catchin'\nif you're always on the tube?\n{TAG:0e0028003500040000cd0000}Lemme let you in on a little secret{TAG:0e006e0000000000}\nEverything in moderation!{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Gahaha!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000700040000cd0000}Hà! {TAG:0e000a0001000000}Cộng điểm cho sự thành thật,\nnhóc à. {TAG:0e000a0002000000}Chắc cháu đúng chuẩn thế hệ\nghiền truyền hình cáp rồi hả?\n{TAG:0e0028000d00040000cd0000}Chỉ thắc mắc một điều — suốt ngày dán mắt\nvào tivi thì cháu lấy đâu ra thời gian câu cá\nhay bắt bọ thế?\n{TAG:0e0028003500040000cd0000}Để bác bật mí bí quyết nhé{TAG:0e006e0000000000}\nCái gì cũng vừa phải thôi!{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Khà khà!",
+    "reason": "Dịch thoại Cranky về việc xem TV"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_ClothesN.msbt.json:101_01": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeA_ClothesN.msbt.json",
@@ -78023,22 +78023,22 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Furniture_Theme.msbt.json",
     "label": "029",
     "source": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028000500040000cd0000}Y'know,{TAG:0e000a0001000000} there's just something about\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028003200040000cd0000}{TAG:0e0028003200040000cd0000}Every time I go by, I feel like I oughta\nshake my rump.{TAG:0e000a0002000000} So if you happen to\nspot me groovin'{TAG:0e006e0000000000}{TAG:0e000a0001000000}that's why.",
-    "new_proposal": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028000500040000cd0000}Y'know,{TAG:0e000a0001000000} there's just something about\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028003200040000cd0000}{TAG:0e0028003200040000cd0000}Every time I go by, I feel like I oughta\nshake my rump.{TAG:0e000a0002000000} So if you happen to\nspot me groovin'{TAG:0e006e0000000000}{TAG:0e000a0001000000}that's why.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028000500040000cd0000}Cháu biết không,{TAG:0e000a0001000000} bác cứ thấy có gì đó cuốn hút ở\n{TAG:0e00320002000000}{TAG:0e007d00000002000000}{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028003200040000cd0000}{TAG:0e0028003200040000cd0000}Cứ đi ngang qua là bác chỉ muốn nhún nhảy\ntheo nhịp. {TAG:0e000a0002000000}Nên nếu có thấy bác đang\nlắc lư{TAG:0e006e0000000000}{TAG:0e000a0001000000}thì là tại món đó đấy.",
+    "reason": "Dịch thoại Cranky về đồ nội thất"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Furniture_Theme.msbt.json:030": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Furniture_Theme.msbt.json",
     "label": "030",
     "source": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028002500040000cd0000}Y'know, sometimes I just like to take\na moment or two to appreciate {TAG:0e00320001000000}\n{TAG:0e007d00000002000000}.{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028001200040000cd0000}I can't rightly say I'm appreciatin'\nfully,{TAG:0e000a0002000000} but I feel like I get the gist all\nthe same, {TAG:0e006e0006000000}.{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Gahaha!",
-    "new_proposal": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028002500040000cd0000}Y'know, sometimes I just like to take\na moment or two to appreciate {TAG:0e00320001000000}\n{TAG:0e007d00000002000000}.{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028001200040000cd0000}I can't rightly say I'm appreciatin'\nfully,{TAG:0e000a0002000000} but I feel like I get the gist all\nthe same, {TAG:0e006e0006000000}.{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Gahaha!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}{TAG:0e0028002500040000cd0000}Cháu biết đấy, thỉnh thoảng bác thích dành\nmột hai phút ngắm nghía {TAG:0e00320001000000}\n{TAG:0e007d00000002000000}.{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028001200040000cd0000}Chẳng dám nhận mình am hiểu tường tận đâu,{TAG:0e000a0002000000}\nnhưng bác cũng cảm nhận được cái hay của nó,\n{TAG:0e006e0006000000}.{TAG:0e000a0002000000} {TAG:0e0028001400040000cd0000}Khà khà!",
+    "reason": "Dịch thoại Cranky thưởng thức đồ nội thất"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_ItemP.msbt.json:005": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_ItemP.msbt.json",
     "label": "005",
     "source": "{TAG:0e0028002200040000cd0000}Nice umbrella you got there, kiddo.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Didja know some folks call 'em\n\"bumbershoots\"?\n{TAG:0e0028002700040000cd0000}Not me,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.{TAG:0e000a0002000000} I just call 'em\numbrellas{TAG:0e000a0002000000} because I like to keep it\nsimple.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}But I'm a big fan either way.\n{TAG:0e0028001e00040000cd0000}Fans{TAG:0e000a0001000000}{TAG:0e006e0000000000} Reckon I just had a million-Bell idea!{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Picture this:{TAG:0e000a0002000000} {TAG:0e0028003b00040000cd0000}an umbrella,{TAG:0e000a0002000000}\nwith a fan whirrin' away under it!\n{TAG:0e0028002900040000cd0000}It could dry you off{TAG:0e000a0001000000} if you got wet\nopenin' your umbrella.{TAG:0e000a0002000000} Or cool you\noff,{TAG:0e000a0001000000} if you just opened it for shade!\nReckon {TAG:0e0028003500040000cd0000}I'm gonna pitch this one to\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} himself!",
-    "new_proposal": "{TAG:0e0028002200040000cd0000}Nice umbrella you got there, kiddo.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Didja know some folks call 'em\n\"bumbershoots\"?\n{TAG:0e0028002700040000cd0000}Not me,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.{TAG:0e000a0002000000} I just call 'em\numbrellas{TAG:0e000a0002000000} because I like to keep it\nsimple.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}But I'm a big fan either way.\n{TAG:0e0028001e00040000cd0000}Fans{TAG:0e000a0001000000}{TAG:0e006e0000000000} Reckon I just had a million-Bell idea!{TAG:0e000a0002000000} {TAG:0e0028000000040000cd0000}Picture this:{TAG:0e000a0002000000} {TAG:0e0028003b00040000cd0000}an umbrella,{TAG:0e000a0002000000}\nwith a fan whirrin' away under it!\n{TAG:0e0028002900040000cd0000}It could dry you off{TAG:0e000a0001000000} if you got wet\nopenin' your umbrella.{TAG:0e000a0002000000} Or cool you\noff,{TAG:0e000a0001000000} if you just opened it for shade!\nReckon {TAG:0e0028003500040000cd0000}I'm gonna pitch this one to\n{TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} himself!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028002200040000cd0000}Cây dù cháu đang cầm đẹp đấy, nhóc.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Cháu có biết nhiều nơi người ta còn gọi nó\nlà \"tán che mưa\" không?\n{TAG:0e0028002700040000cd0000}Bác thì không,{TAG:0e000a0002000000} {TAG:0e006e0005000000}.{TAG:0e000a0002000000} Bác cứ gọi là cái dù\n{TAG:0e000a0002000000}cho đơn giản gọn nhẹ.{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Nhưng kiểu gì bác cũng mê.\n{TAG:0e0028001e00040000cd0000}Mê tít ấy{TAG:0e000a0001000000}{TAG:0e006e0000000000} Bác vừa nảy ra ý tưởng đáng giá triệu Bells đây!\n{TAG:0e000a0002000000}{TAG:0e0028000000040000cd0000}Thử tưởng tượng xem:{TAG:0e000a0002000000} {TAG:0e0028003b00040000cd0000}một cây dù,{TAG:0e000a0002000000}\ncó gắn quạt chạy vù vù ở bên dưới!\n{TAG:0e0028002900040000cd0000}Nó sẽ thổi khô{TAG:0e000a0001000000} nếu cháu bị ướt lúc bung dù.\n{TAG:0e000a0002000000}Hoặc làm mát người,{TAG:0e000a0001000000} nếu cháu bung dù để che nắng!\nChắc {TAG:0e0028003500040000cd0000}bác phải mang ý tưởng này đi trình bày với\nchính {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} mới được!",
+    "reason": "Dịch thoại Cranky về cây dù gắn quạt"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_ItemP.msbt.json:022": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_ItemP.msbt.json",
@@ -78051,8 +78051,8 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_ItemP.msbt.json",
     "label": "107",
     "source": "{TAG:0e0028000200040000cd0000}Looks like you've turned into a real\nfine angler,{TAG:0e000a0002000000} kiddo!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}But,{TAG:0e000a0002000000} as a wise man once said,{TAG:0e000a0002000000}\ndon't count your fish before they're\nspawned.{TAG:0e000a0004000000} {TAG:0e0028000700040000cd0000}That wise man was me!\n{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e000a0001000000}{TAG:0e006e0000000000}come to think of it,{TAG:0e000a0001000000} I don't\nrecollect why I said that.{TAG:0e000a0002000000} {TAG:0e0028003700040000cd0000}I'm sure\nI had a real good reason,{TAG:0e000a0001000000} though.",
-    "new_proposal": "{TAG:0e0028000200040000cd0000}Looks like you've turned into a real\nfine angler,{TAG:0e000a0002000000} kiddo!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}But,{TAG:0e000a0002000000} as a wise man once said,{TAG:0e000a0002000000}\ndon't count your fish before they're\nspawned.{TAG:0e000a0004000000} {TAG:0e0028000700040000cd0000}That wise man was me!\n{TAG:0e0028000d00040000cd0000}Hmm{TAG:0e000a0001000000}{TAG:0e006e0000000000}come to think of it,{TAG:0e000a0001000000} I don't\nrecollect why I said that.{TAG:0e000a0002000000} {TAG:0e0028003700040000cd0000}I'm sure\nI had a real good reason,{TAG:0e000a0001000000} though.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000200040000cd0000}Xem ra cháu đã trở thành một cần thủ\ncừ khôi rồi đấy,{TAG:0e000a0002000000} nhóc à!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Nhưng mà,{TAG:0e000a0002000000} cổ nhân từng dạy,{TAG:0e000a0002000000}\nđừng đếm cá trước khi nó cắn câu.{TAG:0e000a0004000000} {TAG:0e0028000700040000cd0000}Cổ nhân đó là bác đấy!\n{TAG:0e0028000d00040000cd0000}Hừm{TAG:0e000a0001000000}{TAG:0e006e0000000000} nghĩ kỹ lại thì,{TAG:0e000a0001000000} bác chẳng nhớ nổi\nsao mình lại nói câu đó nữa.{TAG:0e000a0002000000} {TAG:0e0028003700040000cd0000}Chắc chắn\nlà có lý do chính đáng lắm đấy,{TAG:0e000a0001000000} nhỉ.",
+    "reason": "Dịch thoại Cranky về tài câu cá"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json:001": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json",
@@ -78065,15 +78065,15 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json",
     "label": "007_a",
     "source": "Sure I do.",
-    "new_proposal": "Sure I do.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cháu cũng có chứ.",
+    "reason": "Dịch lựa chọn người chơi trả lời Cranky"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json:007_b": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json",
     "label": "007_b",
     "source": "Not really, no.",
-    "new_proposal": "Not really, no.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "Cũng không hẳn ạ.",
+    "reason": "Dịch lựa chọn người chơi trả lời Cranky"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json:107": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Seasons.msbt.json",
@@ -78107,8 +78107,8 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Weather.msbt.json",
     "label": "019",
     "source": "{TAG:0e0028001200040000cd0000}Doesn't matter to me if it's rainin'\ncats, dogs, or frogs{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}I'm gonna do what I wanna do!",
-    "new_proposal": "{TAG:0e0028001200040000cd0000}Doesn't matter to me if it's rainin'\ncats, dogs, or frogs{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}I'm gonna do what I wanna do!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028001200040000cd0000}Trời có mưa to gió lớn cỡ nào bác cũng\nchẳng bận tâm đâu{TAG:0e006e0000000000}{TAG:0e000a0003000000} {TAG:0e0028000200040000cd0000}Bác thích làm gì thì cứ làm thôi!",
+    "reason": "Dịch thoại Cranky về trời mưa"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Weather.msbt.json:029": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Weather.msbt.json",
@@ -78121,8 +78121,8 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Weather.msbt.json",
     "label": "105",
     "source": "{TAG:0e0028001a00040000cd0000}Whoa, would you look at that?{TAG:0e000a00000002002800}\n{TAG:0e0028000400040000cd0000}It's a double rainbow!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Never thought I'd see one with\nmy own two eyes.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Wait{TAG:0e006e0000000000}there are two rainbows, right?{TAG:0e000a0002000000}\n{TAG:0e0028001300040000cd0000}It's not just that I'm seein' one with\neach eye?",
-    "new_proposal": "{TAG:0e0028001a00040000cd0000}Whoa, would you look at that?{TAG:0e000a00000002002800}\n{TAG:0e0028000400040000cd0000}It's a double rainbow!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Never thought I'd see one with\nmy own two eyes.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Wait{TAG:0e006e0000000000}there are two rainbows, right?{TAG:0e000a0002000000}\n{TAG:0e0028001300040000cd0000}It's not just that I'm seein' one with\neach eye?",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028001a00040000cd0000}Chà, nhìn thử xem kìa!{TAG:0e000a00000002002800}\n{TAG:0e0028000400040000cd0000}Cầu vồng đôi đấy!{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Chẳng ngờ có ngày bác được\ntận mắt chứng kiến cảnh này.\n{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Khoan{TAG:0e006e0000000000}đúng là có hai cái cầu vồng thật phải không?{TAG:0e000a0002000000}\n{TAG:0e0028001300040000cd0000}Không phải mắt bác hoa nên nhìn một hóa hai đấy chứ?",
+    "reason": "Dịch thoại Cranky ngắm cầu vồng đôi"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Weather.msbt.json:107": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeB_Weather.msbt.json",
@@ -78240,8 +78240,8 @@
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeC_FurnitureP_Theme.msbt.json",
     "label": "030",
     "source": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}Well, I'll be{TAG:0e006e0000000000}{TAG:0e000a0002000000} Say,{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}who made your\n{TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028000000040000cd0000}Whoever it was sure knew what they\nwere doin'.{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}That there's some mighty\nfine craftsmanship, {TAG:0e006e0006000000}!",
-    "new_proposal": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}Well, I'll be{TAG:0e006e0000000000}{TAG:0e000a0002000000} Say,{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}who made your\n{TAG:0e007d00000002000000}?{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028000000040000cd0000}Whoever it was sure knew what they\nwere doin'.{TAG:0e000a0002000000} {TAG:0e0028000700040000cd0000}That there's some mighty\nfine craftsmanship, {TAG:0e006e0006000000}!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e001400020002000acd}{TAG:0e0014000200020009cd}Chà, bác nể đấy{TAG:0e006e0000000000}{TAG:0e000a0002000000} Này,{TAG:0e000a0001000000} {TAG:0e0028002600040000cd0000}ai làm món\n{TAG:0e007d00000002000000} này của cháu thế?{TAG:0e00000004000000}{TAG:0e0014000300020006cd}{TAG:0e0014000300020003cd}{TAG:0e0028000000040000cd0000}Dù là ai làm thì tay nghề cũng cao tay ra phết.\n{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Đúng là đồ chế tác cực kỳ tinh xảo,\n{TAG:0e006e0006000000}!",
+    "reason": "Dịch thoại Cranky khen đồ nội thất đẹp"
   },
   "TalkNNpc_USen/B3_Ko/Free/KO_FreeC_RoomG.msbt.json:008": {
     "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeC_RoomG.msbt.json",
@@ -78849,8 +78849,8 @@
     "file": "TalkNNpc_USen/B3_Ko/GEvent/KO_GEvent_Fireworks.msbt.json",
     "label": "002",
     "source": "{TAG:0e0028003900040000cd0000}What a ruckus! {TAG:0e000a0001000000}I can't even hear\nmyself think over this noise.{TAG:0e000a0002000000} {TAG:0e0028003200040000cd0000}Unless\nI'm thinkin' of fireworks, that is.",
-    "new_proposal": "{TAG:0e0028003900040000cd0000}What a ruckus! {TAG:0e000a0001000000}I can't even hear\nmyself think over this noise.{TAG:0e000a0002000000} {TAG:0e0028003200040000cd0000}Unless\nI'm thinkin' of fireworks, that is.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028003900040000cd0000}Ồn ào quá thể! {TAG:0e000a0001000000}Tiếng nổ làm bác chẳng\nsuy nghĩ nổi điều gì luôn ấy.{TAG:0e000a0002000000} {TAG:0e0028003200040000cd0000}Trừ phi\nbác đang nghĩ về pháo hoa thì được.",
+    "reason": "Dịch thoại Cranky dịp lễ hội pháo hoa"
   },
   "TalkNNpc_USen/B3_Ko/GEvent/KO_GEvent_Halloween.msbt.json:004_01": {
     "file": "TalkNNpc_USen/B3_Ko/GEvent/KO_GEvent_Halloween.msbt.json",
@@ -83126,8 +83126,8 @@
     "file": "TalkNNpc_USen/B4_Zk/HotelGuest/ZK_HotelGuest.msbt.json",
     "label": "2001_01",
     "source": "Someday I'll walk into a shop and\n{TAG:0e0028002400040000cd0000}see a bunch of merch with my face\non it.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}That's the dream, anyway.{TAG:0e000a0002000000} It's my\ndestiny, {TAG:0e006e0006000000}.",
-    "new_proposal": "Someday I'll walk into a shop and\n{TAG:0e0028002400040000cd0000}see a bunch of merch with my face\non it.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}That's the dream, anyway.{TAG:0e000a0002000000} It's my\ndestiny, {TAG:0e006e0006000000}.",
-    "reason": "Khôi phục lại văn bản gốc tiếng Anh bị sót"
+    "new_proposal": "Một ngày nào đó tôi sẽ bước vào cửa hàng và\n{TAG:0e0028002400040000cd0000}thấy cả đống đồ lưu niệm in mặt mình\ntrên đó.{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Ít nhất ước mơ là thế đấy.{TAG:0e000a0002000000} Đó là định mệnh\ncủa tôi mà, {TAG:0e006e0006000000}.",
+    "reason": "Dịch thoại khách sạn của Smug"
   },
   "TalkNNpc_USen/B4_Zk/Free/ZK_FreeD_RumorOP_Favorite.msbt.json:022": {
     "file": "TalkNNpc_USen/B4_Zk/Free/ZK_FreeD_RumorOP_Favorite.msbt.json",
@@ -83371,8 +83371,8 @@
     "file": "TalkNNpc_USen/B4_Zk/Quest/ZK_Quest_LostProperty_End.msbt.json",
     "label": "045",
     "source": "{TAG:0e0028002000040000cd0000}Were you gonna show me\nsomething, or{TAG:0e006e0000000000}",
-    "new_proposal": "{TAG:0e0028002000040000cd0000}Were you gonna show me\nsomething, or{TAG:0e006e0000000000}",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028002000040000cd0000}Cậu định cho tôi xem\nthứ gì đó, hay là{TAG:0e006e0000000000}",
+    "reason": "Dịch thoại Smug trả đồ thất lạc còn sót"
   },
   "TalkNNpc_USen/B4_Zk/React/ZK_React_DIY.msbt.json:008_b": {
     "file": "TalkNNpc_USen/B4_Zk/React/ZK_React_DIY.msbt.json",
@@ -91897,8 +91897,8 @@
     "file": "TalkNNpc_USen/G3_Ot/Free/OT_FreeD_RumorP_Action.msbt.json",
     "label": "118",
     "source": "{TAG:0e0028000600040000cd0000}So, I hear you were QUITE the\nhomebody yesterday{TAG:0e006e0000000000}{TAG:0e000a0002000000}which,{TAG:0e000a00000002000d00} let me\ntell you,{TAG:0e000a00000002000d00}{TAG:0e0028002500040000cd0000} I completely understand.\n{TAG:0e0028002200040000cd0000}As much as I love being a social\nbutterfly, {TAG:0e006e0005000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000}I also love\nspending quality ME time at home.\n{TAG:0e0028003500040000cd0000}Not only am I exceptionally good\ncompany,{TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000} I've heard that staying\nin is the new going out.",
-    "new_proposal": "{TAG:0e0028000600040000cd0000}So, I hear you were QUITE the\nhomebody yesterday{TAG:0e006e0000000000}{TAG:0e000a0002000000}which,{TAG:0e000a00000002000d00} let me\ntell you,{TAG:0e000a00000002000d00}{TAG:0e0028002500040000cd0000} I completely understand.\n{TAG:0e0028002200040000cd0000}As much as I love being a social\nbutterfly, {TAG:0e006e0005000000} {TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000}I also love\nspending quality ME time at home.\n{TAG:0e0028003500040000cd0000}Not only am I exceptionally good\ncompany,{TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000} I've heard that staying\nin is the new going out.",
-    "reason": "Sửa lỗi khoảng trắng trước thẻ khẩu ngữ"
+    "new_proposal": "{TAG:0e0028000600040000cd0000}À, tôi nghe nói hôm qua bạn ĐÚNG CHUẨN\nmột người thích ở nhà đấy{TAG:0e006e0000000000}{TAG:0e000a0002000000}mà nói thật với bạn nhé,{TAG:0e000a00000002000d00}{TAG:0e000a00000002000d00}{TAG:0e0028002500040000cd0000}\nđiều đó tôi hoàn toàn hiểu luôn.\n{TAG:0e0028002200040000cd0000}Dù tôi rất thích giao lưu tụ tập đấy, {TAG:0e006e0005000000}{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000400040000cd0000}nhưng tôi cũng mê\ndành thời gian thư giãn CHO BẢN THÂN ở nhà lắm.\n{TAG:0e0028003500040000cd0000}Không chỉ vì tôi tự làm bạn với chính mình quá tuyệt,{TAG:0e000a00000002002800}{TAG:0e0028003600040000cd0000}\nmà nghe bảo dạo này ở nhà mới là mốt thời thượng đấy.",
+    "reason": "Dịch thoại Snooty bị sót tiếng Anh"
   },
   "TalkNNpc_USen/G3_Ot/Free/OT_FreeD_RumorP_Action.msbt.json:150": {
     "file": "TalkNNpc_USen/G3_Ot/Free/OT_FreeD_RumorP_Action.msbt.json",
@@ -92919,8 +92919,8 @@
     "file": "TalkNNpc_USen/G3_Ot/Greet/OT_Greet_Spot.msbt.json",
     "label": "002",
     "source": "{TAG:0e0028000600040000cd0000}Well, well, {TAG:0e000a0001000000}{TAG:0e006e0003000000}!{TAG:0e000a0001000000} It's so nice to run into you. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}You must\nbe here to see the bugs too.{TAG:0e000a000f0002000001}",
-    "new_proposal": "{TAG:0e0028000600040000cd0000}Well, well, {TAG:0e000a0001000000}{TAG:0e006e0003000000}!{TAG:0e000a0001000000} It's so nice to run into you. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}You must\nbe here to see the bugs too.{TAG:0e000a000f0002000001}",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000600040000cd0000}Chà, chà, {TAG:0e000a0001000000}{TAG:0e006e0003000000}!{TAG:0e000a0001000000} Thật vui khi tình cờ\ngặp bạn ở đây. {TAG:0e000a0002000000}{TAG:0e0028002200040000cd0000}Chắc bạn cũng đến để\nxem các loài bọ đúng không.{TAG:0e000a000f0002000001}",
+    "reason": "Dịch thoại chào ở bảo tàng của Snooty"
   },
   "TalkNNpc_USen/G3_Ot/GEvent/OT_GEvent_BirthdayP_H.msbt.json:010": {
     "file": "TalkNNpc_USen/G3_Ot/GEvent/OT_GEvent_BirthdayP_H.msbt.json",
@@ -95901,8 +95901,8 @@
     "file": "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json",
     "label": "105",
     "source": "{TAG:0e0028002900040000cd0000}They say that the scent of coffee\nalone can help wake you up.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}I'm not sure. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}It sounds like what one\nmight say when one is scheming to\nkeep all the coffee for oneself!",
-    "new_proposal": "{TAG:0e0028002900040000cd0000}Người ta nói rằng chỉ riêng hương thơm của cà phê\nđã có thể giúp bạn tỉnh ngủ rồi.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Tôi không chắc lắm. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Nghe giống như lời mà\naikẻ nào đó đang âm mưu giữ lại toàn bộ\ncà phê cho riêng mình vậy!",
-    "reason": "Dịch toàn bộ đoạn tiếng Anh sang tiếng Việt tự nhiên"
+    "new_proposal": "{TAG:0e0028002900040000cd0000}Người ta nói rằng chỉ riêng hương thơm của cà phê\nđã có thể giúp bạn tỉnh ngủ rồi.{TAG:0e00000004000000}{TAG:0e0028002700040000cd0000}Tôi không chắc lắm. {TAG:0e000a00000002002800}{TAG:0e0028001400040000cd0000}Nghe giống như lời của\nmột kẻ nào đó đang âm mưu giữ lại toàn bộ\ncà phê cho riêng mình vậy!",
+    "reason": "Sửa lỗi chính tả aikẻ ở quán cà phê"
   },
   "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json:106": {
     "file": "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json",
@@ -102950,15 +102950,15 @@
     "file": "TalkSNpc_USen/fox/SP_fox_01_PreVisit.msbt.json",
     "label": "101",
     "source": "{TAG:0e0028000000040000cd0000}Well, well! {TAG:0e000a0002000000}You from around here?{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Hi,{TAG:0e000a0001000000} the name's {TAG:0e000000030002000300}Redd{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}I work in sales.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}And you are{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}What a great name! {TAG:0e000a0002000000}Intelligent.\n{TAG:0e000a0002000000}Strong. {TAG:0e000a0002000000}I can already tell we're gonna\nbe pals.{TAG:0e000a00000002002800} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}No, not pals{TAG:0e006e0000000000}family!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}It's a pleasure\nto meet ya, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Hey, would you mind if I ran\nan idea by you?",
-    "new_proposal": "{TAG:0e0028000000040000cd0000}Well, well! {TAG:0e000a0002000000}You from around here?{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Hi,{TAG:0e000a0001000000} the name's {TAG:0e000000030002000300}Redd{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}I work in sales.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}And you are{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}What a great name! {TAG:0e000a0002000000}Intelligent.\n{TAG:0e000a0002000000}Strong. {TAG:0e000a0002000000}I can already tell we're gonna\nbe pals.{TAG:0e000a00000002002800} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}No, not pals{TAG:0e006e0000000000}family!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}It's a pleasure\nto meet ya, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Hey, would you mind if I ran\nan idea by you?",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000000040000cd0000}Chà chà! {TAG:0e000a0002000000}Chú em ở quanh đây à?{TAG:0e000a00000002002800}\n{TAG:0e0028002400040000cd0000}Chào nhé,{TAG:0e000a0001000000} ông anh tên là {TAG:0e000000030002000300}Redd{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Chuyên doanh nghề buôn bán.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Còn chú em tên là{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Cái tên hay phết đấy! {TAG:0e000a0002000000}Thông minh.\n{TAG:0e000a0002000000}Mạnh mẽ. {TAG:0e000a0002000000}Nhìn qua là ông anh biết tụi mình\nsẽ thân thiết ngay.{TAG:0e000a00000002002800} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Không, không phải bạn bè{TAG:0e006e0000000000}người một nhà!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}Rất hân hạnh\nđược gặp chú em, {TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Này, chú em cho ông anh bàn bạc\nmột chuyện chút được không?",
+    "reason": "Dịch thoại làm quen của Redd giữ đúng vai vế"
   },
   "TalkSNpc_USen/fox/SP_fox_02_Commune.msbt.json:002": {
     "file": "TalkSNpc_USen/fox/SP_fox_02_Commune.msbt.json",
     "label": "002",
     "source": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0002000000}Why, I don't believe you and\nI have had the pleasure.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}The name's {TAG:0e000000030002000300}Redd{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}I work in sales.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}And you are{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}What a great name! {TAG:0e000a0002000000}Intelligent.\n{TAG:0e000a0002000000}Strong. {TAG:0e000a0002000000}I can already tell we're gonna\nbe pals.{TAG:0e000a00000002002800} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}No, not pals{TAG:0e006e0000000000}family!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}It's a pleasure\nto meet ya, {TAG:0e006e0001000000}!",
-    "new_proposal": "{TAG:0e0028001a00040000cd0000}Oh! {TAG:0e000a0002000000}Why, I don't believe you and\nI have had the pleasure.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}The name's {TAG:0e000000030002000300}Redd{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}I work in sales.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}And you are{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}What a great name! {TAG:0e000a0002000000}Intelligent.\n{TAG:0e000a0002000000}Strong. {TAG:0e000a0002000000}I can already tell we're gonna\nbe pals.{TAG:0e000a00000002002800} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}No, not pals{TAG:0e006e0000000000}family!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}It's a pleasure\nto meet ya, {TAG:0e006e0001000000}!",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028001a00040000cd0000}Ồ! {TAG:0e000a0002000000}Chà, hình như ông anh với chú em\nchưa từng hân hạnh gặp nhau nhỉ.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ông anh tên là {TAG:0e000000030002000300}Redd{TAG:0e00000003000200ffff}. {TAG:0e000a0002000000}Chuyên nghề buôn bán.{TAG:0e000a00000002002800}\n{TAG:0e0028002600040000cd0000}Còn chú em tên là{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}!{TAG:0e00000004000000}{TAG:0e0028000600040000cd0000}Cái tên chất quá! {TAG:0e000a0002000000}Sáng dạ.\n{TAG:0e000a0002000000}Mạnh mẽ. {TAG:0e000a0002000000}Nhìn là ông anh biết ngay tụi mình\nsẽ thành chiến hữu.{TAG:0e000a00000002002800} {TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Không, không phải chiến hữu{TAG:0e006e0000000000}người nhà cả!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000}{TAG:0e006e0000000000} {TAG:0e0028000700040000cd0000}Rất hân hạnh\nđược gặp chú em, {TAG:0e006e0001000000}!",
+    "reason": "Dịch thoại làm quen của Redd trên đảo Harv"
   },
   "TalkSNpc_USen/fox/SP_fox_02_Commune.msbt.json:029": {
     "file": "TalkSNpc_USen/fox/SP_fox_02_Commune.msbt.json",
@@ -103076,8 +103076,8 @@
     "file": "TalkSNpc_USen/gul/SP_gul.msbt.json",
     "label": "002",
     "source": "{TAG:0e0028002e00040000cd0000}Blerrrgh{TAG:0e006e0000000000} {TAG:0e000a0002000000}D-do you have my\npickled-herring pizza?\n{TAG:0e000a0001000000}I already tipped online, so{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001c00040000cd0000}Wait—{TAG:0e000a0001000000}I don't see a pizza!{TAG:0e000a0002000000} {TAG:0e0028000f00040000cd0000}Where\nam I? Who are you? Who am I?!{TAG:0e000a00000002002800}\n{TAG:0e0028002000040000cd0000}{TAG:0e000000020002004b00}Oh, hang on. I know that one.{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}I'm none ulliver than {TAG:0e000000030002000300}Gulliver{TAG:0e00000003000200ffff},\na seafaring seagull of the\nseven{TAG:0e006e0000000000}{TAG:0e000a0001000000}seas.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Were you the one who kept nudging\nme just now?",
-    "new_proposal": "{TAG:0e0028002e00040000cd0000}Ọe{TAG:0e006e0000000000} {TAG:0e000a0002000000}C-cậu có pizza cá trích muối\ncủa tôi không?\n{TAG:0e000a0001000000}Tôi bo tiền online rồi nên—{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001c00040000cd0000}Khoan đã—{TAG:0e000a0001000000}Tôi không thấy pizza đâu cả!{TAG:0e000a0002000000} {TAG:0e0028000f00040000cd0000}Mình\nđang ở đâu thế này? Cậu là ai? Thế còn tôi là ai cơ chứ?! {TAG:0e000a00000002002800}\n{TAG:0e0028002000040000cd0000}{TAG:0e000000020002004b00}À, chờ chút. Tôi nhớ ra rồi.{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Ta không ai khác chính là {TAG:0e000000030002000300}Gulliver{TAG:0e00000003000200ffff},\nchú hải âu rày đây mai đó\ntrên bảy{TAG:0e006e0000000000}{TAG:0e000a0001000000} đại dương.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Có phải cậu là người cứ chọc vào người tôi nãy giờ không?",
-    "reason": "Xóa dấu ba chấm trùng lặp trước thẻ tag"
+    "new_proposal": "{TAG:0e0028002e00040000cd0000}Ọe{TAG:0e006e0000000000} {TAG:0e000a0002000000}C-cậu có pizza cá trích muối\ncủa tôi không?\n{TAG:0e000a0001000000}Tôi bo tiền online rồi nên—{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028001c00040000cd0000}Khoan đã—{TAG:0e000a0001000000}Tôi không thấy pizza đâu cả!{TAG:0e000a0002000000} {TAG:0e0028000f00040000cd0000}Mình\nđang ở đâu thế này? Cậu là ai? Thế còn tôi là ai cơ chứ?! {TAG:0e000a00000002002800}\n{TAG:0e0028002000040000cd0000}{TAG:0e000000020002004b00}À, chờ chút. Tôi nhớ ra rồi.{TAG:0e000000020002006400}{TAG:0e00000004000000}{TAG:0e0028003500040000cd0000}Ta không ai khác chính là {TAG:0e000000030002000300}Gulliver{TAG:0e00000003000200ffff},\nchú hải âu rày đây mai đó\ntrên bảy{TAG:0e006e0000000000}{TAG:0e000a0001000000} đại dương.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Có phải cậu là người cứ lay tôi dậy nãy giờ không?",
+    "reason": "Dịch tự nhiên câu cuối của Gulliver"
   },
   "TalkSNpc_USen/gul/SP_gul.msbt.json:006": {
     "file": "TalkSNpc_USen/gul/SP_gul.msbt.json",
@@ -104462,15 +104462,15 @@
     "file": "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json",
     "label": "017_a",
     "source": "{TAG:0e0028000000040001cd0000}May I take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos?",
-    "new_proposal": "{TAG:0e0028000000040001cd0000}May I take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos?",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Mình chụp {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}ảnh được không?",
+    "reason": "Dịch lựa chọn chụp ảnh ở nhà nghỉ dưỡng"
   },
   "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json:017_b": {
     "file": "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json",
     "label": "017_b",
     "source": "{TAG:0e0028000000040001cd0000}I'm leaving.",
-    "new_proposal": "{TAG:0e0028000000040001cd0000}I'm leaving.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Mình về đây.",
+    "reason": "Dịch lựa chọn rời nhà nghỉ dưỡng"
   },
   "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json:017_01": {
     "file": "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json",
@@ -104490,15 +104490,15 @@
     "file": "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json",
     "label": "017_04_a",
     "source": "{TAG:0e0028000000040001cd0000}Yes, I'll take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos.",
-    "new_proposal": "{TAG:0e0028000000040001cd0000}Yes, I'll take {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}photos.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Ừ, mình sẽ chụp {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}ảnh.",
+    "reason": "Dịch lựa chọn chụp ảnh ở nhà nghỉ dưỡng"
   },
   "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json:017_04_b": {
     "file": "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json",
     "label": "017_04_b",
     "source": "{TAG:0e0028000000040001cd0000}I need to head back.",
-    "new_proposal": "{TAG:0e0028000000040001cd0000}I need to head back.",
-    "reason": "Hiệu đính ngữ nghĩa, xưng hô và cấu trúc thẻ chuẩn v5."
+    "new_proposal": "{TAG:0e0028000000040001cd0000}Mình cần phải quay về rồi.",
+    "reason": "Dịch lựa chọn quay về nhà"
   },
   "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json:017_05": {
     "file": "TalkSNpc_USen/rcm/SP_rcm_Spot_WherearenGarden.msbt.json",
@@ -106547,5 +106547,502 @@
     "current": "{TAG:0e0028002000040000cd0000}Ồ, chào em!{TAG:0e000a0002000000} Chị nghe nói về em rồi đấy.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Em là người ngầu lắm phải không?{TAG:0e000a0002000000}\nChị là {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028002b00040000cd0000}Ồ, đừng đứng lại gần quá nhé.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Chị đang hơi ốm đấy.{TAG:0e000a0002000000}{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Trước đây chị từng sống ở đây, nhưng đã lâu lắm rồi.{TAG:0e000a0002000000} Chắc cơ thể chị không còn quen với mọi thứ ở đây nữa rồi.{TAG:0e006e0005000000}",
     "new_proposal": "{TAG:0e0028002000040000cd0000}Ồ, chào em!{TAG:0e000a0002000000} Chị nghe nói về em rồi đấy.{TAG:0e000a00000002002800}\n{TAG:0e0028000600040000cd0000}Em là người ngầu lắm phải không?{TAG:0e000a0002000000}\nChị là {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028002b00040000cd0000}Ồ, đừng đứng lại gần quá nhé.{TAG:0e000a0002000000}\nChị đang hơi ốm đấy.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Trước đây chị từng sống ở đây, nhưng đã lâu lắm rồi.{TAG:0e000a0002000000} Chắc cơ thể chị không còn quen với mọi thứ ở đây nữa rồi.{TAG:0e00000004000000}{TAG:0e0028000e00040000cd0000}Dù sao thì đầu chị đang đau như búa bổ.{TAG:0e000a0002000000}\nLúc nào chị khỏe hơn thì mình tâm sự tiếp nhé, được không em, {TAG:0e006e0005000000}?",
     "reason": "Khôi phục câu thoại bị thiếu và sửa vị trí thẻ"
+  },
+  "Mail_USen/NNpc/B3_Ko/MAIL_KO_ValentineDay.msbt.json:204": {
+    "file": "Mail_USen/NNpc/B3_Ko/MAIL_KO_ValentineDay.msbt.json",
+    "label": "204",
+    "source": "Gahaha! –{TAG:0e006e000a000000}",
+    "new_proposal": "Khà khà! –{TAG:0e006e000a000000}",
+    "reason": "Việt hóa tiếng cười ký tên của Cranky"
+  },
+  "TalkNNpc_USen/G3_Ot/React/OT_React_Napping.msbt.json:001_01": {
+    "file": "TalkNNpc_USen/G3_Ot/React/OT_React_Napping.msbt.json",
+    "label": "001_01",
+    "source": "Zzzz{TAG:0e006e0000000000}{TAG:0e000a0001000000}zzzz{TAG:0e006e0000000000}{TAG:0e000a0001000000}zzzz{TAG:0e006e0000000000} {TAG:0e0028001a00040000cd0000}Znrk!{TAG:0e000a00000002002800}\n{TAG:0e0028002e00040000cd0000}Mmmph,{TAG:0e000a0002000000} mrrrmph{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}{TAG:0e000a00070004003c000000}",
+    "new_proposal": "Khò{TAG:0e006e0000000000}{TAG:0e000a0001000000}khò{TAG:0e006e0000000000}{TAG:0e000a0001000000}khò{TAG:0e006e0000000000} {TAG:0e0028001a00040000cd0000}Khực!{TAG:0e000a00000002002800}\n{TAG:0e0028002e00040000cd0000}Ưm,{TAG:0e000a0002000000} hừmh{TAG:0e006e0000000000}{TAG:0e0028000100040000cd0000}{TAG:0e000a00070004003c000000}",
+    "reason": "Việt hóa tiếng ngáy mơ ngủ của Snooty"
+  },
+  "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json:107": {
+    "file": "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json",
+    "label": "107",
+    "source": "{TAG:0e0028003100040000cd0000}Ah, Saturday. {TAG:0e000a0002000000}I feel so light and free,\nalmost like I'm floating. {TAG:0e000a0004000000}{TAG:0e0028003b00040000cd0000}Have I had\ntoo much coffee?{TAG:0e000a0002000000} Why do you ask?",
+    "new_proposal": "{TAG:0e0028003100040000cd0000}À, thứ Bảy rồi. {TAG:0e000a0002000000}Tôi thấy người nhẹ bẫng\nvà tự do quá, cứ như sắp bay lên vậy. {TAG:0e000a0004000000}{TAG:0e0028003b00040000cd0000}Mình uống\nquá nhiều cà phê rồi sao?{TAG:0e000a0002000000} Sao bạn lại hỏi vậy?",
+    "reason": "Dịch thoại Snooty ngày thứ Bảy ở quán cà phê"
+  },
+  "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json:201": {
+    "file": "TalkNNpc_USen/G3_Ot/Spot/OT_Spot_Cafe_Normal.msbt.json",
+    "label": "201",
+    "source": "{TAG:0e0028002200040000cd0000}Ah, it's nice to see a fellow early\n{TAG:0e006e000f00020000cd}. {TAG:0e000a0004000000}{TAG:0e0028003200040000cd0000}Oh, that's right.{TAG:0e000a0001000000} You\naren't {TAG:0e00320002000000}{TAG:0e006e000f00020000cd}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Well, in any case, it's lovely to\nhave company this early in\nthe morning, {TAG:0e006e0006000000}.",
+    "new_proposal": "{TAG:0e0028002200040000cd0000}À, thật vui khi gặp một đồng đội {TAG:0e006e000f00020000cd}\ndậy sớm. {TAG:0e000a0004000000}{TAG:0e0028003200040000cd0000}Ồ, phải rồi.{TAG:0e000a0001000000} Bạn\nđâu phải {TAG:0e00320002000000}{TAG:0e006e000f00020000cd}.{TAG:0e00000004000000}{TAG:0e0028000200040000cd0000}Dù sao đi nữa, sáng sớm có bạn\ncùng trò chuyện thế này thật dễ chịu,\n{TAG:0e006e0006000000}.",
+    "reason": "Dịch thoại Snooty buổi sáng ở quán cà phê"
+  },
+  "TalkSNpc_USen/mnc/SP_mnc_03_WherearenOrder.msbt.json:010_02": {
+    "file": "TalkSNpc_USen/mnc/SP_mnc_03_WherearenOrder.msbt.json",
+    "label": "010_02",
+    "source": "{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Hi!{TAG:0e000a00000002002800} Hello?{TAG:0e000a0002000000} Hi!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}This is {TAG:0e000000030002000300}Niko{TAG:0e00000003000200ffff} from\n{TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff}!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}So,{TAG:0e000a0001000000} I wanted to run something by\nyou{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} See, I have a client here\nwho's looking for a roommate.\n{TAG:0e0028000200040000cd0000}And of COURSE your name came\nup, and I wanted to{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028001b00040000cd0000}Oh!{TAG:0e000a0001000000} Oh, really?{TAG:0e000a0001000000}\nI see{TAG:0e006e0000000000}\n{TAG:0e0028000000040000cd0000}I mean{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} Yeah, of course, right?\n{TAG:0e000a0004000000}{TAG:0e0028000b00040000cd0000}No, not at all! Sorry to bother you.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Yep.{TAG:0e000a0004000000} Uh-huh.{TAG:0e000a0004000000} Uh-huh.{TAG:0e000a0004000000} Uh, yep.{TAG:0e000a0004000000}\nUh-HUH!{TAG:0e000a0004000000} Of course{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028000600040000cd0000} Sure. {TAG:0e000a0004000000}You too.{TAG:0e000a0004000000}\nOK then.{TAG:0e000a0004000000} Take care.{TAG:0e000a0004000000} OK.{TAG:0e000a0004000000} Buh-bye.",
+    "new_proposal": "{TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}Chào!{TAG:0e000a00000002002800} Alo ạ?{TAG:0e000a0002000000} Chào!{TAG:0e000a0002000000} {TAG:0e0028002500040000cd0000}Tôi là {TAG:0e000000030002000300}Niko{TAG:0e00000003000200ffff} bên\n{TAG:0e000000030002000100}Paradise Planning{TAG:0e00000003000200ffff} đây!{TAG:0e000a00000002002800}{TAG:0e00000004000000}{TAG:0e0028000b00040000cd0000}Số là,{TAG:0e000a0001000000} tôi muốn bàn với bạn\nchuyện này{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002500040000cd0000} Chẳng là tôi có một khách hàng ở đây\nđang muốn tìm bạn cùng phòng.\n{TAG:0e0028000200040000cd0000}Và DĨ NHIÊN tên của bạn được nhắc tới\nngay, nên tôi muốn{TAG:0e006e0000000000}{TAG:0e000a0004000000} {TAG:0e0028001b00040000cd0000}Ồ!{TAG:0e000a0001000000} Ồ, thật sao?{TAG:0e000a0001000000}\nTôi hiểu rồi{TAG:0e006e0000000000}\n{TAG:0e0028000000040000cd0000}Ý tôi là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028000500040000cd0000} Vâng, tất nhiên rồi, đúng không?\n{TAG:0e000a0004000000}{TAG:0e0028000b00040000cd0000}Không sao đâu ạ! Xin lỗi đã làm phiền bạn.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Vâng.{TAG:0e000a0004000000} Ờ hử.{TAG:0e000a0004000000} Ờ hử.{TAG:0e000a0004000000} Ừ, vâng.{TAG:0e000a0004000000}\nỜ HỬ!{TAG:0e000a0004000000} Tất nhiên rồi{TAG:0e006e0000000000}{TAG:0e000a0004000000}{TAG:0e0028000600040000cd0000} Chắc chắn rồi. {TAG:0e000a0004000000}Bạn cũng vậy nhé.{TAG:0e000a0004000000}\nVậy nhé.{TAG:0e000a0004000000} Bảo trọng nhé.{TAG:0e000a0004000000} Vâng.{TAG:0e000a0004000000} Tạm biệt nhé.",
+    "reason": "Dịch thoại điện thoại từ chối ghép phòng của Niko"
+  },
+  "TalkSNpc_USen/seo/SP_seo_word.msbt.json:283": {
+    "file": "TalkSNpc_USen/seo/SP_seo_word.msbt.json",
+    "label": "283",
+    "source": "{TAG:0e000000030002000100}{TAG:0e000a000c000000}{TAG:0e00000002000200fa00}W{TAG:0e000a0001000000}H{TAG:0e000a0001000000}A{TAG:0e000a0001000000}A{TAG:0e000a0001000000}A{TAG:0e000a0001000000}A{TAG:0e000a0001000000}A{TAG:0e000a0001000000}L{TAG:0e000a0001000000}E{TAG:0e000a0001000000}S{TAG:0e000a0001000000}.{TAG:0e000000020002006400}{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000100}{TAG:0e000a000c000000}{TAG:0e00000002000200fa00}C{TAG:0e000a0001000000}Á{TAG:0e000a0001000000}Á{TAG:0e000a0001000000}Á{TAG:0e000a0001000000}Á{TAG:0e000a0001000000}Á{TAG:0e000a0001000000} {TAG:0e000a0001000000}V{TAG:0e000a0001000000}O{TAG:0e000a0001000000}I{TAG:0e000a0001000000}!{TAG:0e000000020002006400}{TAG:0e00000003000200ffff}",
+    "reason": "Việt hóa tiếng hô cá voi của Pascal theo nhịp tag"
+  },
+  "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Return1.msbt.json:001_05": {
+    "file": "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Return1.msbt.json",
+    "label": "001_05",
+    "source": "{TAG:0e000000020002004b00}{TAG:0e0064000c000000}Sun{TAG:0e0064000c000000}light {TAG:0e0064000c000000}and {TAG:0e0064000c000000}moon{TAG:0e0064000c000000}light {TAG:0e0064000c000000}can {TAG:0e0064000c000000}be {TAG:0e0064000c000000}rough {TAG:0e0064000c000000}on {TAG:0e0064000c000000}the\n{TAG:0e0064000c000000}eyes, {TAG:0e0064000c000000}but {TAG:0e0064000c000000}I'll {TAG:0e0064000c000000}still {TAG:0e0064000c000000}take {TAG:0e0064000c000000}'em {TAG:0e0064000c000000}o'er {TAG:0e0064000c000000}yer {TAG:0e0064000c000000}cloud{TAG:0e0064000c000000}y {TAG:0e0064000c000000}skies.{TAG:0e00000004000000}{TAG:0e0064000c000000}Cloud{TAG:0e0064000c000000}y {TAG:0e0064000c000000}skies {TAG:0e0064000c000000}mean {TAG:0e0064000c000000}storms, {TAG:0e0064000c000000}and {TAG:0e0064000c000000}storms {TAG:0e0064000c000000}can{TAG:0e0064000c000000}cel\n{TAG:0e0064000c000000}din{TAG:0e0064000c000000}ner. {TAG:0e0064000c000000}I {TAG:0e0064000c000000}guess {TAG:0e0064000c000000}ye {TAG:0e0064000c000000}could {TAG:0e0064000c000000}say {TAG:0e0064000c000000}that {TAG:0e0064000c000000}storms {TAG:0e0064000c000000}make\n{TAG:0e0064000c000000}ye {TAG:0e0064000c000000}thin{TAG:0e0064000c000000}ner!{TAG:0e000000020002006400}",
+    "new_proposal": "{TAG:0e000000020002004b00}{TAG:0e0064000c000000}Nắng {TAG:0e0064000c000000}vàng {TAG:0e0064000c000000}và {TAG:0e0064000c000000}ánh {TAG:0e0064000c000000}trăng {TAG:0e0064000c000000}đôi {TAG:0e0064000c000000}khi {TAG:0e0064000c000000}làm {TAG:0e0064000c000000}chói {TAG:0e0064000c000000}cả\n{TAG:0e0064000c000000}mắt, {TAG:0e0064000c000000}nhưng {TAG:0e0064000c000000}chú {TAG:0e0064000c000000}thích {TAG:0e0064000c000000}ngắm {TAG:0e0064000c000000}hơn {TAG:0e0064000c000000}trời {TAG:0e0064000c000000}mây {TAG:0e0064000c000000}mù {TAG:0e0064000c000000}mịt {TAG:0e0064000c000000}mù.{TAG:0e00000004000000}{TAG:0e0064000c000000}Mây {TAG:0e0064000c000000}mù {TAG:0e0064000c000000}báo {TAG:0e0064000c000000}bão, {TAG:0e0064000c000000}bão {TAG:0e0064000c000000}làm {TAG:0e0064000c000000}mất {TAG:0e0064000c000000}bữa {TAG:0e0064000c000000}cơm\n{TAG:0e0064000c000000}chiều {TAG:0e0064000c000000}nay. {TAG:0e0064000c000000}Nhóc {TAG:0e0064000c000000}thấy {TAG:0e0064000c000000}đấy, {TAG:0e0064000c000000}bão {TAG:0e0064000c000000}giông {TAG:0e0064000c000000}khiến {TAG:0e0064000c000000}người {TAG:0e0064000c000000}ta\n{TAG:0e0064000c000000}gầy {TAG:0e0064000c000000}tong {TAG:0e0064000c000000}teo!{TAG:0e000000020002006400}",
+    "reason": "Khôi phục lời hát tiếng Việt khớp nhịp Kapp'n"
+  },
+  "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Return3.msbt.json:001_04": {
+    "file": "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Return3.msbt.json",
+    "label": "001_04",
+    "source": "{TAG:0e0064000c000000}{TAG:0e000000020002004b00}When {TAG:0e0064000c000000}I'm {TAG:0e0064000c000000}a{TAG:0e0064000c000000}way {TAG:0e0064000c000000}from {TAG:0e0064000c000000}me {TAG:0e0064000c000000}sweet {TAG:0e0064000c000000}lit{TAG:0e0064000c000000}tle {TAG:0e0064000b000000}ba{TAG:0e0064000c000000}by {TAG:0e0064000c000000}girl,\n{TAG:0e0064000c000000}I {TAG:0e0064000c000000}see {TAG:0e0064000c000000}her {TAG:0e0064000c000000}sweet {TAG:0e0064000c000000}face. {TAG:0e0064000c000000}She's {TAG:0e0064000c000000}a {TAG:0e0064000c000000}real {TAG:0e0064000c000000}pearl. {TAG:0e0064000c000000}She's {TAG:0e0064000c000000}a\n{TAG:0e0064000c000000}real {TAG:0e0064000c000000}pearl.{TAG:0e000000020002006400}",
+    "new_proposal": "{TAG:0e0064000c000000}{TAG:0e000000020002004b00}Mỗi {TAG:0e0064000c000000}khi {TAG:0e0064000c000000}chú {TAG:0e0064000c000000}phải {TAG:0e0064000c000000}rời {TAG:0e0064000c000000}xa {TAG:0e0064000c000000}bé {TAG:0e0064000c000000}con {TAG:0e0064000c000000}gái {TAG:0e0064000b000000}nhỏ {TAG:0e0064000c000000}bỏng {TAG:0e0064000c000000}này,\n{TAG:0e0064000c000000}chú {TAG:0e0064000c000000}luôn {TAG:0e0064000c000000}nhớ {TAG:0e0064000c000000}gương {TAG:0e0064000c000000}mặt {TAG:0e0064000c000000}con. {TAG:0e0064000c000000}Viên {TAG:0e0064000c000000}ngọc {TAG:0e0064000c000000}quý!\n{TAG:0e0064000c000000}Một {TAG:0e0064000c000000}viên {TAG:0e0064000c000000}ngọc {TAG:0e0064000c000000}quý!{TAG:0e000000020002006400}",
+    "reason": "Khôi phục lời hát tiếng Việt khớp nhịp Kapp'n"
+  },
+  "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Return3.msbt.json:001_05": {
+    "file": "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Return3.msbt.json",
+    "label": "001_05",
+    "source": "{TAG:0e000000020002004b00}{TAG:0e0064000c000000}Catch {TAG:0e0064000c000000}the {TAG:0e0064000c000000}rest {TAG:0e0064000c000000}o' {TAG:0e0064000c000000}yer {TAG:0e0064000c000000}dream {TAG:0e0064000c000000}fal{TAG:0e0064000c000000}lin' {TAG:0e0064000c000000}back {TAG:0e0064000c000000}a{TAG:0e0064000c000000}sleep.\n{TAG:0e0064000c000000}I {TAG:0e0064000c000000}love {TAG:0e0064000c000000}when {TAG:0e0064000c000000}that {TAG:0e0064000c000000}hap{TAG:0e0064000c000000}pens. {TAG:0e0064000c000000}It {TAG:0e0064000c000000}be {TAG:0e0064000c000000}so {TAG:0e0064000c000000}deep! {TAG:0e0064000c000000}It {TAG:0e0064000c000000}be {TAG:0e0064000c000000}so\n{TAG:0e0064000c000000}deep!{TAG:0e000000020002006400}",
+    "new_proposal": "{TAG:0e000000020002004b00}{TAG:0e0064000c000000}Chợp {TAG:0e0064000c000000}mắt {TAG:0e0064000c000000}ngủ {TAG:0e0064000c000000}tiếp {TAG:0e0064000c000000}để {TAG:0e0064000c000000}mơ {TAG:0e0064000c000000}nốt {TAG:0e0064000c000000}giấc {TAG:0e0064000c000000}mộng {TAG:0e0064000c000000}đang {TAG:0e0064000c000000}dở.\n{TAG:0e0064000c000000}Chú {TAG:0e0064000c000000}thích {TAG:0e0064000c000000}nhất {TAG:0e0064000c000000}điều {TAG:0e0064000c000000}đó. {TAG:0e0064000c000000}Thật {TAG:0e0064000c000000}là {TAG:0e0064000c000000}sâu {TAG:0e0064000c000000}lắng {TAG:0e0064000c000000}thay!\n{TAG:0e0064000c000000}Thật {TAG:0e0064000c000000}là {TAG:0e0064000c000000}sâu {TAG:0e0064000c000000}lắng!{TAG:0e000000020002006400}",
+    "reason": "Khôi phục lời hát tiếng Việt khớp nhịp Kapp'n"
+  },
+  "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Way1.msbt.json:001_03": {
+    "file": "TalkSNpc_USen/kpp/Song/SP_kpp_Song_Way1.msbt.json",
+    "label": "001_03",
+    "source": "{TAG:0e0064000c000000}{TAG:0e000000020002004b00}I {TAG:0e0064000c000000}wants {TAG:0e0064000c000000}to {TAG:0e0064000c000000}sail {TAG:0e0064000c000000}'round {TAG:0e0064000c000000}the whole {TAG:0e0064000c000000}world {TAG:0e0064000c000000}with {TAG:0e0064000c000000}you,\n{TAG:0e0064000c000000}have {TAG:0e0064000c000000}some {TAG:0e0064000c000000}ad{TAG:0e0064000c000000}ven{TAG:0e0064000c000000}tures, {TAG:0e0064000c000000}too, {TAG:0e0064000c000000}but {TAG:0e0064000c000000}me {TAG:0e0064000c000000}life {TAG:0e0064000c000000}has\n{TAG:0e0064000c000000}other {TAG:0e0064000c000000}plans.{TAG:0e00000004000000}{TAG:0e0064000c000000}If {TAG:0e0064000c000000}I {TAG:0e0064000c000000}could {TAG:0e0064000c000000}shrink {TAG:0e0064000c000000}this {TAG:0e0064000c000000}ol' {TAG:0e0064000c000000}world, {TAG:0e0064000c000000}puts {TAG:0e0064000c000000}it {TAG:0e0064000c000000}in {TAG:0e0064000c000000}me\n{TAG:0e0064000c000000}wee {TAG:0e0064000c000000}back{TAG:0e0064000c000000}yard, {TAG:0e0064000c000000}we {TAG:0e0064000c000000}could {TAG:0e0064000c000000}sail {TAG:0e0064000c000000}se{TAG:0e0064000c000000}ven {TAG:0e0064000c000000}seas {TAG:0e0064000c000000}in {TAG:0e0064000c000000}10\n{TAG:0e0064000c000000}min{TAG:0e0064000c000000}utes! {TAG:0e0064000c000000}The {TAG:0e0064000c000000}world {TAG:0e0064000c000000}would {TAG:0e0064000c000000}be {TAG:0e0064000c000000}ours!{TAG:0e000000020002006400}",
+    "new_proposal": "{TAG:0e0064000c000000}{TAG:0e000000020002004b00}Chú {TAG:0e0064000c000000}muốn {TAG:0e0064000c000000}chu {TAG:0e0064000c000000}du {TAG:0e0064000c000000}khắp {TAG:0e0064000c000000}nơi {TAG:0e0064000c000000}cùng {TAG:0e0064000c000000}với {TAG:0e0064000c000000}nhóc,\n{TAG:0e0064000c000000}phiêu {TAG:0e0064000c000000}lưu {TAG:0e0064000c000000}muôn {TAG:0e0064000c000000}phương, {TAG:0e0064000c000000}nhưng {TAG:0e0064000c000000}dòng {TAG:0e0064000c000000}đời {TAG:0e0064000c000000}lại {TAG:0e0064000c000000}rẽ {TAG:0e0064000c000000}lối\n{TAG:0e0064000c000000}khác {TAG:0e0064000c000000}rồi.{TAG:0e00000004000000}{TAG:0e0064000c000000}Giá {TAG:0e0064000c000000}như {TAG:0e0064000c000000}chú {TAG:0e0064000c000000}thu {TAG:0e0064000c000000}nhỏ {TAG:0e0064000c000000}thế {TAG:0e0064000c000000}giới {TAG:0e0064000c000000}vào {TAG:0e0064000c000000}trong {TAG:0e0064000c000000}sân\n{TAG:0e0064000c000000}sau, {TAG:0e0064000c000000}chúng {TAG:0e0064000c000000}mình {TAG:0e0064000c000000}vượt {TAG:0e0064000c000000}bảy {TAG:0e0064000c000000}đại {TAG:0e0064000c000000}dương {TAG:0e0064000c000000}trong {TAG:0e0064000c000000}mười {TAG:0e0064000c000000}phút {TAG:0e0064000c000000}thôi {TAG:0e0064000c000000}nhé!\n{TAG:0e0064000c000000}Cả {TAG:0e0064000c000000}thế {TAG:0e0064000c000000}giới {TAG:0e0064000c000000}thuộc {TAG:0e0064000c000000}về {TAG:0e0064000c000000}chúng {TAG:0e0064000c000000}ta!{TAG:0e000000020002006400}",
+    "reason": "Khôi phục lời hát tiếng Việt khớp nhịp Kapp'n"
+  },
+  "TalkNNpc_USen/G4_An/React/AN_React_First_Stranger.msbt.json:102_03": {
+    "file": "TalkNNpc_USen/G4_An/React/AN_React_First_Stranger.msbt.json",
+    "label": "102_03",
+    "source": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Oh, hey! {TAG:0e000a0002000000}I haven't introduced myself\nyet.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}My name's {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Do you know {TAG:0e0073000000020000cd}?{TAG:0e000a0002000000}\nI ran into 'em on a day trip.{TAG:0e000a0002000000}\nThat's{TAG:0e006e0000000000}{TAG:0e000a0002000000}kinda why I'm here.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}I kept hearin' how much love there is\nfor this place.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}And now that I'm here,\nI totally see why!{TAG:0e000a0002000000} This place rocks!",
+    "new_proposal": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Ồ, chào em! {TAG:0e000a0002000000}Chị vẫn chưa tự giới thiệu nhỉ.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Chị tên là {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Em có biết {TAG:0e0073000000020000cd} không?{TAG:0e000a0002000000}\nChị tình cờ gặp cậu ấy trong một chuyến đi chơi trong ngày.{TAG:0e000a0002000000}\nĐó cũng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}lý do chị có mặt ở đây đấy.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Chị cứ nghe kể hoài về việc mọi người yêu mến nơi này nhiều đến nhường nào.{TAG:0e000a00000002002800} {TAG:0e0028000700040000cd0000}Và giờ khi đã ở đây rồi, chị hoàn toàn hiểu tại sao luôn!{TAG:0e000a0002000000} Nơi này tuyệt vời lắm!",
+    "reason": "Dịch câu tiếng Anh còn sót giữa thoại Sisterly"
+  },
+  "TalkNNpc_USen/G4_An/React/AN_React_First_Stranger.msbt.json:202_03": {
+    "file": "TalkNNpc_USen/G4_An/React/AN_React_First_Stranger.msbt.json",
+    "label": "202_03",
+    "source": "{TAG:0e0028001b00040000cd0000}Oh, hey! {TAG:0e000a0002000000}I haven't introduced myself\nyet.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}My name's {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Do you know {TAG:0e0073000000020000cd}?{TAG:0e000a0002000000}\nI ran into 'em at the {TAG:0e000000030002000100}campsite{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nThat's{TAG:0e006e0000000000}{TAG:0e000a0002000000}kinda why I'm here.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}This place got REALLY hyped up.{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}And now that I'm here, I totally see\nwhy!{TAG:0e000a0002000000} This place rocks!",
+    "new_proposal": "{TAG:0e0028001b00040000cd0000}Ồ, chào em! {TAG:0e000a0002000000}Chị chưa tự giới thiệu nhỉ.{TAG:0e000a00000002002800} {TAG:0e0028000600040000cd0000}Chị tên là {TAG:0e006e000a000000}.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Em có biết {TAG:0e0073000000020000cd} không?{TAG:0e000a0002000000}\nChị tình cờ gặp cậu ấy ở {TAG:0e000000030002000100}khu cắm trại{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}\nĐó cũng là{TAG:0e006e0000000000}{TAG:0e000a0002000000}lý do chị có mặt ở đây đấy.{TAG:0e00000004000000}{TAG:0e0028002500040000cd0000}Nơi này được ca tụng RẦM RỘ ghê luôn.{TAG:0e000a00000002002800}\n{TAG:0e0028000700040000cd0000}Và giờ khi đã ở đây rồi, chị hoàn toàn hiểu tại sao luôn!{TAG:0e000a0002000000} Nơi này tuyệt vời lắm!",
+    "reason": "Dịch câu tiếng Anh sót và sửa cụm ca tụng"
+  },
+  "TalkNNpc_USen/G4_An/GEvent/AN_GEvent_Harvest.msbt.json:005_01": {
+    "file": "TalkNNpc_USen/G4_An/GEvent/AN_GEvent_Harvest.msbt.json",
+    "label": "005_01",
+    "source": "{TAG:0e0028002500040000cd0000}You smell that? Unbelievable! {TAG:0e000a0003000000}{TAG:0e0028003900040000cd0000}This\nguy is cooking on a whole different\nlevel than what I'm used to.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}What's he got that I don't? Some\nkinda secret sauce, {TAG:0e006e0006000000}?",
+    "new_proposal": "{TAG:0e0028002500040000cd0000}Em ngửi thấy mùi đó không? Không thể tin nổi! {TAG:0e000a0003000000}{TAG:0e0028003900040000cd0000}Anh chàng này đang nấu ăn ở một đẳng cấp hoàn toàn khác so với những gì chị quen thuộc.{TAG:0e00000004000000}{TAG:0e0028000d00040000cd0000}Anh ta có thứ gì mà chị không có thế nhỉ? Một loại nước sốt bí truyền nào đó à, {TAG:0e006e0006000000}?",
+    "reason": "Thống nhất xưng hô chị-em của Sisterly"
+  },
+  "LayoutMsg_USen/CharaMake.msbt.json:0501": {
+    "file": "LayoutMsg_USen/CharaMake.msbt.json",
+    "label": "0501",
+    "source": "Does everything look OK?",
+    "new_proposal": "Diện mạo này ổn rồi chứ?",
+    "reason": "Dịch tự nhiên cho xác nhận diện mạo nhân vật"
+  },
+  "LayoutMsg_USen/CharaMake.msbt.json:1001": {
+    "file": "LayoutMsg_USen/CharaMake.msbt.json",
+    "label": "1001",
+    "source": "Face Paint",
+    "new_proposal": "Họa mặt",
+    "reason": "Thống nhất thuật ngữ Face Paint là Họa mặt"
+  },
+  "LayoutMsg_USen/CharaMakeMap.msbt.json:0401": {
+    "file": "LayoutMsg_USen/CharaMakeMap.msbt.json",
+    "label": "0401",
+    "source": "Reconsider.",
+    "new_proposal": "Chọn lại.",
+    "reason": "Sửa nút chọn lại bản đồ đảo"
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json:004_03": {
+    "file": "Tutorials_USen/Tutorials_Prologue4_Orientation2_Rco.msbt.json",
+    "label": "004_03",
+    "source": "On it!",
+    "new_proposal": "Tụi cháu đi ngay ạ!",
+    "reason": "Sửa thoại đáp của Timmy Tommy theo vai chú-cháu"
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json:061_02": {
+    "file": "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json",
+    "label": "061_02",
+    "source": "{TAG:0e0028000200040000cd0000}To use your new supplies or a piece\nof furniture, stand in front of it and\npress {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e0028000500040000cd0000}Simple, hm?",
+    "new_proposal": "{TAG:0e0028000200040000cd0000}Để sử dụng đồ dùng mới hoặc một món đồ nội thất, hãy đứng trước nó và nhấn nút {TAG:0e000000030002000100}{TAG:0e00000003000200ffff}. {TAG:0e0028000500040000cd0000}Đơn giản phải không?",
+    "reason": "Thống nhất cụm sử dụng đồ dùng trong hướng dẫn"
+  },
+  "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json:007": {
+    "file": "Tutorials_USen/Tutorials_Prologue4_Orientation3.msbt.json",
+    "label": "007",
+    "source": "{TAG:0e0028000000040000cd0000}Alright, everyone.{TAG:0e000a0002000000} Let's get to it!{TAG:0e00000004000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}, would you come\nsee me for a moment?",
+    "new_proposal": "{TAG:0e0028000000040000cd0000}Được rồi, mọi người.{TAG:0e000a0002000000} Bắt tay vào việc thôi!{TAG:0e00000004000000}{TAG:0e00320003000000}{TAG:0e006e0001000000}, cậu có thể lại đây gặp tôi một lát không?",
+    "reason": "Bổ sung đại từ cậu cho tự nhiên lời Tom Nook"
+  },
+  "Tutorials_USen/Tutorials_Prologue3_Orientation2_Rcm.msbt.json:101_01": {
+    "file": "Tutorials_USen/Tutorials_Prologue3_Orientation2_Rcm.msbt.json",
+    "label": "101_01",
+    "source": "{TAG:0e0028000200040000cd0000}Any {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}tree branches {TAG:0e00000003000200ffff}you find on the\nground or shake out of the trees\nwill work just fine for the campfire.",
+    "new_proposal": "{TAG:0e0028000200040000cd0000}Bất kỳ {TAG:0e000000030002000100}{TAG:0e00320000000400000403cd}cành cây{TAG:0e00000003000200ffff} nào mình nhặt được dưới đất hay lắc rụng từ cây xuống đều dùng được cho đống lửa trại hết đó.",
+    "reason": "Thống nhất cách gọi mình của Timmy Tommy"
+  },
+  "Tutorials_USen/Tutorials_Prologue3_Orientation2_Rcm.msbt.json:101_02": {
+    "file": "Tutorials_USen/Tutorials_Prologue3_Orientation2_Rcm.msbt.json",
+    "label": "101_02",
+    "source": "I'd appreciate it if you'd hold onto\nany weeds you pull up while you're\ngathering branches.\n{TAG:0e0028000200040000cd0000}In the near future, we'll want to buy\nthem from you.",
+    "new_proposal": "Nếu tiện thì lúc đi nhặt cành cây, mình giữ lại luôn mấy loại cỏ dại nhổ được nhé. {TAG:0e0028000200040000cd0000}Sắp tới tụi em sẽ thu mua lại chúng đấy.",
+    "reason": "Thống nhất cách xưng tụi em và gọi mình"
+  },
+  "LayoutMsg_USen/CustomHome.msbt.json:0103": {
+    "file": "LayoutMsg_USen/CustomHome.msbt.json",
+    "label": "0103",
+    "source": "Let me think.",
+    "new_proposal": "Để mình nghĩ đã.",
+    "reason": "Thống nhất ngôi tự xưng mình của người chơi"
+  },
+  "LayoutMsg_USen/CloudIslandCustomHome.msbt.json:0203": {
+    "file": "LayoutMsg_USen/CloudIslandCustomHome.msbt.json",
+    "label": "0203",
+    "source": "Let me think.",
+    "new_proposal": "Để mình nghĩ đã.",
+    "reason": "Thống nhất ngôi tự xưng mình của người chơi"
+  },
+  "LayoutMsg_USen/CustomNpcHome.msbt.json:0103": {
+    "file": "LayoutMsg_USen/CustomNpcHome.msbt.json",
+    "label": "0103",
+    "source": "Let me think.",
+    "new_proposal": "Để mình nghĩ đã.",
+    "reason": "Thống nhất ngôi tự xưng mình của người chơi"
+  },
+  "LayoutMsg_USen/WherearenInspect.msbt.json:0202": {
+    "file": "LayoutMsg_USen/WherearenInspect.msbt.json",
+    "label": "0202",
+    "source": "My Profile",
+    "new_proposal": "Hồ sơ của mình",
+    "reason": "Thống nhất ngôi tự xưng mình trên UI"
+  },
+  "LayoutMsg_USen/MsgBottle.msbt.json:0001": {
+    "file": "LayoutMsg_USen/MsgBottle.msbt.json",
+    "label": "0001",
+    "source": "I got a DIY recipe!",
+    "new_proposal": "Mình nhận được một công thức DIY mới!",
+    "reason": "Thống nhất câu nhận công thức DIY trong chai"
+  },
+  "TalkSNpc_USen/boc/SP_boc.msbt.json:010_a": {
+    "file": "TalkSNpc_USen/boc/SP_boc.msbt.json",
+    "label": "010_a",
+    "source": "{TAG:0e0028002500040000cd0000}I'll buy some.",
+    "new_proposal": "{TAG:0e0028002500040000cd0000}Mình sẽ mua một ít.",
+    "reason": "Thống nhất lựa chọn người chơi dùng mình"
+  },
+  "TalkSNpc_USen/boc/SP_boc.msbt.json:010_c": {
+    "file": "TalkSNpc_USen/boc/SP_boc.msbt.json",
+    "label": "010_c",
+    "source": "{TAG:0e0028002700040000cd0000}I don't need any.",
+    "new_proposal": "{TAG:0e0028002700040000cd0000}Mình không cần đâu.",
+    "reason": "Thống nhất lựa chọn người chơi dùng mình"
+  },
+  "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json:010_a": {
+    "file": "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json",
+    "label": "010_a",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json:011_b": {
+    "file": "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json",
+    "label": "011_b",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json:012_a": {
+    "file": "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json",
+    "label": "012_a",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json:013_b": {
+    "file": "TalkSNpc_USen/owl/SP_owl_00_Common.msbt.json",
+    "label": "013_b",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json:102_c": {
+    "file": "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json",
+    "label": "102_c",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json:103_b": {
+    "file": "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json",
+    "label": "103_b",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json:104_b": {
+    "file": "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json",
+    "label": "104_b",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json:105_d": {
+    "file": "TalkSNpc_USen/owl/SP_owl_22_Museum_RenualQuest.msbt.json",
+    "label": "105_d",
+    "source": "Assess fossils.",
+    "new_proposal": "Giám định hóa thạch.",
+    "reason": "Chuẩn hóa thuật ngữ Giám định hóa thạch"
+  },
+  "Dialog_USen/DIALOG_Msg.msbt.json:3029": {
+    "file": "Dialog_USen/DIALOG_Msg.msbt.json",
+    "label": "3029",
+    "source": "This will add {TAG:0e000000030002000100}food and drink recipes\n{TAG:0e00000003000200ffff}to the {TAG:0e000000030002000100}DIY Recipes{TAG:0e00000003000200ffff} app! Includes\nboth cooking and kitchen recipes.\n{TAG:0e000000030002000000}App will be updated immediately.{TAG:0e00000003000200ffff}",
+    "new_proposal": "Tính năng này sẽ bổ sung {TAG:0e000000030002000100}công thức món ăn và đồ uống\n{TAG:0e00000003000200ffff}vào ứng dụng {TAG:0e000000030002000100}Công thức DIY{TAG:0e00000003000200ffff}! Bao gồm\ncả công thức bếp núc lẫn pha chế.\n{TAG:0e000000030002000000}Ứng dụng sẽ được cập nhật ngay lập tức.{TAG:0e00000003000200ffff}",
+    "reason": "Tránh lặp cụm công thức nấu ăn và dịch mượt"
+  },
+  "TalkSNpc_USen/rcm/SP_rcm_00_common.msbt.json:4021": {
+    "file": "TalkSNpc_USen/rcm/SP_rcm_00_common.msbt.json",
+    "label": "4021",
+    "source": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002900040003cd0000}Sorry, but we can't sell you food\nor drink recipes until you have the\n{TAG:0e000000030002000100}DIY Recipes+{TAG:0e00000003000200ffff}{TAG:0e000a0002000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000} app upgrade.{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000040003cd0000}To get the app upgrade, you have to\nredeem Nook Miles {TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}at the Nook Stop\nover in Resident Services.{TAG:0e00000004000000}But once you have the upgrade,\n{TAG:0e0028002400040002cd0000}{TAG:0e0028002400040003cd0000}we'll be more than happy to sell\nyou any of our delicious recipes!",
+    "new_proposal": "{TAG:0e0028002900040002cd0000}{TAG:0e0028002900040003cd0000}Tụi em rất tiếc, nhưng tụi em không thể bán công thức\nmón ăn hay đồ uống cho đến khi mình có nâng cấp ứng dụng\n{TAG:0e000000030002000100}Công thức DIY+{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000}{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}\n{TAG:0e00000004000000}{TAG:0e0028000000040002cd0000}{TAG:0e0028000000040003cd0000}Để nâng cấp ứng dụng, mình cần dùng Nook Miles\n{TAG:0e0028000200040002cd0000}{TAG:0e0028000200040003cd0000}đổi tại Nook Stop\ntrong Trung tâm Dịch vụ Dân cư nhé.{TAG:0e00000004000000}Nhưng một khi đã nâng cấp xong,\n{TAG:0e0028002400040002cd0000}{TAG:0e0028002400040003cd0000}tụi em sẽ rất sẵn lòng bán mọi công thức món ngon\ntuyệt vời của tụi em cho mình!",
+    "reason": "Chuẩn hóa Công thức DIY+ và tránh lặp cụm"
+  },
+  "TalkSNpc_USen/rcm/SP_rcm_00_common.msbt.json:4022": {
+    "file": "TalkSNpc_USen/rcm/SP_rcm_00_common.msbt.json",
+    "label": "4022",
+    "source": "{TAG:0e0028002900040000cd0000}Sorry, but we can only sell food and\ndrink recipes to folks that have the\n{TAG:0e000000030002000100}DIY Recipes+{TAG:0e00000003000200ffff} app upgrade.{TAG:0e00000004000000}If you want the upgrade,{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}you'll need\nto visit the Nook Stop back on your\nhome island.",
+    "new_proposal": "{TAG:0e0028002900040000cd0000}Tụi em rất tiếc, nhưng tụi em chỉ có thể bán công thức món ăn\nvà đồ uống cho những ai đã nâng cấp\nứng dụng {TAG:0e000000030002000100}Công thức DIY+{TAG:0e00000003000200ffff} thôi.{TAG:0e00000004000000}Nếu muốn nâng cấp,{TAG:0e000a0002000000} {TAG:0e0028000200040000cd0000}mình cần\nghé qua Nook Stop ở đảo chính\nnhé.",
+    "reason": "Chuẩn hóa Công thức DIY+ và sửa diễn đạt"
+  },
+  "TalkSNpc_USen/mnc/SP_mnc_Spot_WherearenGarden.msbt.json:001": {
+    "file": "TalkSNpc_USen/mnc/SP_mnc_Spot_WherearenGarden.msbt.json",
+    "label": "001",
+    "source": "{TAG:0e0028001b00040000cd0000}So this one's gonna be mine? {TAG:0e000a00000002002800}{TAG:0e0028000300040000cd0000}I'm so\nexcited to watch you do your thing\nwhen it's for me!",
+    "new_proposal": "{TAG:0e0028001b00040000cd0000}Vậy căn này sẽ là của tôi sao? {TAG:0e000a00000002002800}{TAG:0e0028000300040000cd0000}Tôi vô cùng háo hức được xem bạn trổ tài khi thiết kế riêng cho tôi đấy!",
+    "reason": "Làm rõ nghĩa thiết kế nhà thay vì làm việc"
+  },
+  "TalkSNpc_USen/ForCafe/Amiibo/SP_CafeAmiibo_rco_2.msbt.json:101_02": {
+    "file": "TalkSNpc_USen/ForCafe/Amiibo/SP_CafeAmiibo_rco_2.msbt.json",
+    "label": "101_02",
+    "source": "{TAG:0e0028002900040000cd0000}{TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff} didn't work for me back in\nmy real-estate days,{TAG:0e000a0001000000} but she was a\nhuge help to us all the same.",
+    "new_proposal": "{TAG:0e0028002900040000cd0000}{TAG:0e000000030002000300}Isabelle{TAG:0e00000003000200ffff} chưa từng làm dưới quyền tôi vào những ngày tháng làm bất động sản,{TAG:0e000a0001000000} nhưng cô ấy vẫn giúp ích cho tụi tôi rất nhiều.",
+    "reason": "Diễn đạt tự nhiên nghĩa nhân viên dưới quyền"
+  },
+  "TalkSNpc_USen/otg/SP_otg_04_WherearenEvent.msbt.json:603": {
+    "file": "TalkSNpc_USen/otg/SP_otg_04_WherearenEvent.msbt.json",
+    "label": "603",
+    "source": "{TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000} is so helpful.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Oh, if only they could live here and\nwork for me full-time{TAG:0e006e0000000000}",
+    "new_proposal": "{TAG:0e0028002500040000cd0000}{TAG:0e00320003000000}{TAG:0e006e0001000000} giúp đỡ nhiều lắm luôn.{TAG:0e00000004000000}{TAG:0e0028003100040000cd0000}Ơ mà, giá như bạn ấy có thể sống ở đây\nvà làm cộng sự toàn thời gian với tôi thì tuyệt{TAG:0e006e0000000000}",
+    "reason": "Diễn đạt tự nhiên thay cụm dịch sát làm việc"
+  },
+  "TalkNNpc_USen/B4_Zk/Approach/ZK_ApproachB_NickName.msbt.json:005": {
+    "file": "TalkNNpc_USen/B4_Zk/Approach/ZK_ApproachB_NickName.msbt.json",
+    "label": "005",
+    "source": "{TAG:0e0028001b00040000cd0000}Oh, just who I wanted to see!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}I've been meditating for up to three\nminutes each morning, and all that\nwork just paid off.\n{TAG:0e0028000700040000cd0000}I thought of a new nickname for\nyou! {TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}Not that {TAG:0e006e0003000000} is\nbad, but this one is SWEET.",
+    "new_proposal": "{TAG:0e0028001b00040000cd0000}Ồ, đúng lúc tôi đang muốn gặp cậu đây!{TAG:0e00000004000000}{TAG:0e0028003600040000cd0000}Tôi đã tập thiền khoảng ba phút mỗi sáng, và công sức đó cuối cùng đã được đền đáp.\n{TAG:0e0028000700040000cd0000}Tôi vừa nghĩ ra một biệt danh mới cho cậu đấy! {TAG:0e000a0002000000}{TAG:0e0028003700040000cd0000}Không phải {TAG:0e006e0003000000} không hay, nhưng cái này mới thực sự NGỌT NGÀO.",
+    "reason": "Diễn đạt tự nhiên câu mở đầu của Smug"
+  },
+  "TalkNNpc_USen/B1_Bo/GEvent/BO_GEvent_Easter.msbt.json:102": {
+    "file": "TalkNNpc_USen/B1_Bo/GEvent/BO_GEvent_Easter.msbt.json",
+    "label": "102",
+    "source": "あのさ、{TAG:0e006e0003000000}\n{TAG:0e000000030002000100}いわのたまご{TAG:0e00000003000200ffff}ってのを　食べてみたけどよぉ{TAG:0e00000004000000}{TAG:0e00000000000a00040006006a307e304830}名前のせいか{TAG:0e006e0000000000}{TAG:0e00000000000800020004007b304b30}他のたまごより\nなんだか　{TAG:0e00000000000800020004004b305f30}硬かった{TAG:0e00000000000600020002004d30}気がするな{TAG:0e00000004000000}{TAG:0e000000030002000100}いわのたまご{TAG:0e00000003000200ffff}といやぁ、どうも{TAG:0e00000000000c0004000800553044304d309330}最近\nたぬきマイルで{TAG:0e00000000000600020002004430}行ける　{TAG:0e00000000000e0006000a0080305830933068304630}無人島だかに\nゴロゴロ　{TAG:0e000000000008000200040053308d30}転がってるって{TAG:0e00000000000a00020006006f306a305730}話だぜ、{TAG:0e006e0006000000}",
+    "new_proposal": "Biết sao không, {TAG:0e006e0003000000}\n{TAG:0e000000030002000100}trứng đá{TAG:0e00000003000200ffff} tớ thử ăn rồi đấy, nhưng mà{TAG:0e00000004000000}{TAG:0e00000000000a00040006006a307e304830}chắc tại cái tên{TAG:0e006e0000000000}{TAG:0e00000000000800020004007b304b30} nên thấy cứng hơn\nấy loại trứng khác{TAG:0e00000000000800020004004b305f30} thì phải{TAG:0e00000000000600020002004d30}.{TAG:0e00000004000000}{TAG:0e000000030002000100}Trứng đá{TAG:0e00000003000200ffff} ấy hả, nghe bảo{TAG:0e00000000000c0004000800553044304d309330} dạo này\nở hòn đảo hoang đi đến bằng Nook Miles{TAG:0e00000000000600020002004430} ấy,{TAG:0e00000000000e0006000a0080305830933068304630} thấy lăn lóc\nđầy ra đấy, {TAG:0e000000000008000200040053308d30}nhỉ.{TAG:0e00000000000a00020006006f306a305730}{TAG:0e006e0006000000}",
+    "reason": "Chuẩn hóa Dặm Nook thành Nook Miles"
+  },
+  "TalkNNpc_USen/B2_Ha/Approach/HA_ApproachE_MainSeq.msbt.json:054": {
+    "file": "TalkNNpc_USen/B2_Ha/Approach/HA_ApproachE_MainSeq.msbt.json",
+    "label": "054",
+    "source": "{TAG:0e0028001e00040000cd0000}Oh yeah!{TAG:0e000a00000002002800} I messed up and got an\nextra {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} You should\ntake it, {TAG:0e006e0005000000}.",
+    "new_proposal": "{TAG:0e0028001e00040000cd0000}Ơ hay!{TAG:0e000a00000002002800} Tớ lỡ tay đổi thừa một\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff}.{TAG:0e000a0002000000} Cậu cầm lấy\nnó đi, {TAG:0e006e0005000000}.",
+    "reason": "Chuẩn hóa tên vật phẩm Vé Nook Miles"
+  },
+  "TalkNNpc_USen/B2_Ha/Approach/HA_ApproachE_MainSeq.msbt.json:056": {
+    "file": "TalkNNpc_USen/B2_Ha/Approach/HA_ApproachE_MainSeq.msbt.json",
+    "label": "056",
+    "source": "{TAG:0e0028001e00040000cd0000}Hold up a rep!{TAG:0e000a00000002002800} Didn't {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} give\nyou a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff}?{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Why are\nyou still here?",
+    "new_proposal": "{TAG:0e0028001e00040000cd0000}Khoan đã nào!{TAG:0e000a00000002002800} Không phải {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff}\nđã đưa cho cậu một {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff} rồi sao?\n{TAG:0e000a00000002002800} {TAG:0e0028002400040000cd0000}Sao cậu vẫn còn ở đây thế?",
+    "reason": "Chuẩn hóa tên vật phẩm Vé Nook Miles"
+  },
+  "TalkNNpc_USen/B2_Ha/GEvent/HA_GEvent_Easter.msbt.json:102": {
+    "file": "TalkNNpc_USen/B2_Ha/GEvent/HA_GEvent_Easter.msbt.json",
+    "label": "102",
+    "source": "{TAG:0e0028003600040000cd0000}Bunny Day is the best. {TAG:0e000a0002000000}I mean, I get\n{TAG:0e00320000000400000403cd}stone eggs just for hitting the rocks\naround here?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}I do that all the time!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Oh, pro-tip!{TAG:0e000a0002000000} {TAG:0e0028002900040000cd0000}If you wanna find a\nwhole lot of {TAG:0e00320000000400000403cd}stone eggs, try going\non a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff} tour.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320000000400000403cd}Stone eggs are like free-range free\nweights,{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} and those islands are the\nfreest range there is, {TAG:0e006e0005000000}!",
+    "new_proposal": "{TAG:0e0028003600040000cd0000}Ngày Hội Thỏ là tuyệt nhất. {TAG:0e000a0002000000}Ý tớ là, tớ nhận được {TAG:0e00320000000400000403cd}trứng đá chỉ vì đập mấy cái đá quanh đây á?{TAG:0e000a00000002002800} {TAG:0e0028000200040000cd0000}Tớ làm chuyện đó suốt mà!{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Ồ, mánh nhỏ đây!{TAG:0e000a0002000000} {TAG:0e0028002900040000cd0000}Nếu cậu muốn kiếm thật nhiều {TAG:0e00320000000400000403cd}trứng đá, hãy thử đi chuyến\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff} xem sao.{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}{TAG:0e00320000000400000403cd}Trứng đá giống như tạ đơn tự do vậy,{TAG:0e000a0002000000}{TAG:0e0028001400040000cd0000} và mấy hòn đảo đó thì tự do hết nấc luôn, {TAG:0e006e0005000000}!",
+    "reason": "Chuẩn hóa Vé Nook Miles và ranh giới thẻ"
+  },
+  "TalkNNpc_USen/B3_Ko/Free/KO_FreeF_Easter.msbt.json:100": {
+    "file": "TalkNNpc_USen/B3_Ko/Free/KO_FreeF_Easter.msbt.json",
+    "label": "100",
+    "source": "{TAG:0e0028002600040000cd0000}Hey, {TAG:0e000a0002000000}you had any {TAG:0e00320000000400000403cd}stone eggs come\nout of rocks lately?{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}'Cause I sure\nhave. {TAG:0e000a0002000000}And it ain't just here either.{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}I had a chin-wag with {TAG:0e000000030002000300}Wilbur{TAG:0e00000003000200ffff}, and he\nmentioned the most peculiar thing{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}He flew someone to one of those\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff} islands and saw\neggs comin' from rocks all willy-nilly!{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}What's the world coming to when\nyou start gettin' eggs out of rocks,\n{TAG:0e006e0005000000}?{TAG:0e000a0002000000} I swear{TAG:0e006e0000000000}",
+    "new_proposal": "{TAG:0e0028002600040000cd0000}Này,{TAG:0e000a0002000000} dạo này cháu có thấy {TAG:0e00320000000400000403cd}trứng đá\nđào đâu ra từ mấy hòn đá không vậy?{TAG:0e000a00000002002800} {TAG:0e0028000b00040000cd0000}Vì bác bị suốt đấy.{TAG:0e000a0002000000} Mà không chỉ mỗi ở đây đâu nhé.\n{TAG:0e00000004000000}{TAG:0e0028003900040000cd0000}Bác có ngồi buôn chuyện với {TAG:0e000000030002000300}Wilbur{TAG:0e00000003000200ffff} rồi,\nhắn kể cho bác nghe chuyện kỳ quặc thế này này\n{TAG:0e006e0000000000}{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Hắn bay chở khách tới mấy hòn đảo {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff}\nấy và thấy trứng cứ rơi ra từ đá tá lả luôn!\n{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Cái thế giới này loạn đến nơi rồi hay sao mà\ntrứng lại chui ra từ đá thế hả,\n{TAG:0e006e0005000000}?{TAG:0e000a0002000000} Bác thề đấy{TAG:0e006e0000000000}",
+    "reason": "Chuẩn hóa Vé Nook Miles"
+  },
+  "TalkNNpc_USen/G2_Ge/Quest/GE_Quest_Delivery_End.msbt.json:007": {
+    "file": "TalkNNpc_USen/G2_Ge/Quest/GE_Quest_Delivery_End.msbt.json",
+    "label": "007",
+    "source": "Soooo, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}I'm giving you the\n{TAG:0e007d00000002000000}\nI bought with miles. Enjoy!",
+    "new_proposal": "Thế nên, {TAG:0e000a0002000000}{TAG:0e0028000700040000cd0000}tớ tặng cậu món\n{TAG:0e007d00000002000000}\nmà tớ đã đổi bằng Nook Miles đây. Tận hưởng nhé!",
+    "reason": "Chuẩn hóa thuật ngữ Nook Miles"
+  },
+  "TalkNNpc_USen/G4_An/Approach/AN_ApproachE_MainSeq.msbt.json:056": {
+    "file": "TalkNNpc_USen/G4_An/Approach/AN_ApproachE_MainSeq.msbt.json",
+    "label": "056",
+    "source": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}And guess what?{TAG:0e000a0002000000} I just happen to\nhave a {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff} for you!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Yep, I totally planned this.",
+    "new_proposal": "{TAG:0e0028001b00040000cd0000}{TAG:0e000a0002000000}Đố em biết gì không?{TAG:0e000a0002000000} Chị vừa hay lại đang có một {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff} cho em đấy!{TAG:0e000a00000002002800}\n{TAG:0e0028000200040000cd0000}Ừm, chị đã tính toán kỹ hết rồi đấy.",
+    "reason": "Chuẩn hóa Vé Nook Miles và vai chị-em"
+  },
+  "TalkNNpc_USen/G4_An/Approach/AN_ApproachE_MainSeq.msbt.json:058": {
+    "file": "TalkNNpc_USen/G4_An/Approach/AN_ApproachE_MainSeq.msbt.json",
+    "label": "058",
+    "source": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Hey!{TAG:0e000a0002000000} Didn't {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} give you a\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff} when you built\nyour house, {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Why not use that next time you do\none of those Mystery Tours?{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Could\nbe pretty fun!",
+    "new_proposal": "{TAG:0e0028001e00040000cd0000}{TAG:0e000a0002000000}Này!{TAG:0e000a0002000000} Không phải {TAG:0e000000030002000300}Tom Nook{TAG:0e00000003000200ffff} đã tặng em một {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff} khi em xây nhà xong rồi sao, {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028000000040000cd0000}Sao lần tới tham gia mấy Chuyến tham quan bí ẩn đó không mang ra dùng luôn đi?{TAG:0e000a0002000000} {TAG:0e0028002400040000cd0000}Chắc sẽ vui phết đấy!",
+    "reason": "Chuẩn hóa Vé Nook Miles và vai chị-em"
+  },
+  "TalkNNpc_USen/G4_An/GEvent/AN_GEvent_Easter.msbt.json:102": {
+    "file": "TalkNNpc_USen/G4_An/GEvent/AN_GEvent_Easter.msbt.json",
+    "label": "102",
+    "source": "{TAG:0e0028002600040000cd0000}Hey, have you been on one of those\n{TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Nook Miles Ticket{TAG:0e00000003000200ffff} island-tour dealies\nlately, {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Word is that eggs have been poppin'\nout of rocks out there! {TAG:0e0028003700040000cd0000}So wild! {TAG:0e000a0002000000}Think\nit's, like, a deserted-island thing?{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}But, wait{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000} I'm pretty sure I saw eggs\ncomin' out of the rocks here too. {TAG:0e000a0002000000}So\nmaybe it's just{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}an island thing. {TAG:0e000a0002000000}Huh!",
+    "new_proposal": "{TAG:0e0028002600040000cd0000}Này, dạo gần đây em có đi chuyến tham quan đảo bằng {TAG:0e000000030002000100}{TAG:0e00320000000400000103cd}Vé Nook Miles{TAG:0e00000003000200ffff} nào chưa, {TAG:0e006e0005000000}?{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Nghe đồn là ngoài đó trứng cứ rơi ra từ mấy cục đá đấy! {TAG:0e0028003700040000cd0000}Ảo thật chứ! {TAG:0e000a0002000000}Không biết có phải là kiểu đặc trưng của đảo hoang không nhỉ?{TAG:0e00000004000000}{TAG:0e0028002000040000cd0000}{TAG:0e000a0002000000}Nhưng mà, đợi đã{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028002700040000cd0000} chị nhớ hình như mình cũng thấy trứng rớt ra từ mấy hòn đá ở đây mà. {TAG:0e000a0002000000}Nên chắc chỉ là{TAG:0e006e0000000000}{TAG:0e000a0002000000}{TAG:0e0028001200040000cd0000}đặc trưng chung của mấy hòn đảo thôi. {TAG:0e000a0002000000}Hừm!",
+    "reason": "Chuẩn hóa Vé Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:002_a": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "002_a",
+    "source": "Redeem Nook Miles",
+    "new_proposal": "Đổi Nook Miles",
+    "reason": "Chuẩn hóa nút Đổi Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:016": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "016",
+    "source": "{TAG:0e000000030002000000}System Notification:{TAG:0e00000004000000}Your account is now registered for\nmiles-redemption services.{TAG:0e00000004000000}We hope you continue to enjoy the\nmany benefits of the Nook Mileage Program. Thank you.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Thông báo hệ thống:{TAG:0e00000004000000}Tài khoản của bạn đã được đăng ký dịch vụ đổi điểm.{TAG:0e00000004000000}Chúc bạn tiếp tục tận hưởng nhiều tiện ích từ Chương trình Nook Miles. Xin cảm ơn.{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:016_01": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "016_01",
+    "source": "{TAG:0e000000030002000000}System Notification:{TAG:0e00000004000000}Congratulations on upgrading to the\nNook Miles+ program!{TAG:0e00000004000000}With this upgrade, you'll have access\nto even more redemption options.{TAG:0e00000004000000}We hope you continue to enjoy the\nmany benefits of the Nook Mileage Program. Thank you.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Thông báo hệ thống:{TAG:0e00000004000000}Chúc mừng bạn đã nâng cấp lên chương trình Nook Miles+{TAG:0e00000004000000}Với bản nâng cấp này, bạn sẽ có quyền truy cập vào nhiều tùy chọn đổi quà hơn nữa.{TAG:0e00000004000000}Chúc bạn tiếp tục tận hưởng nhiều tiện ích từ Chương trình Nook Miles. Xin cảm ơn.{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:102_01": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "102_01",
+    "source": "{TAG:0e000000030002000000}A notice from the\nNook Mileage Program:{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Thông báo từ Chương trình\nNook Miles:{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:102_02": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "102_02",
+    "source": "{TAG:0e000000030002000000}A New Year's greeting from the\nNook Mileage Program:{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Lời chúc Năm mới từ Chương trình\nNook Miles:{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:106_01": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "106_01",
+    "source": "{TAG:0e000000030002000000}We hope you'll continue to use this\nNook Stop and the Nook Mileage Program in the future.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Hy vọng bạn sẽ tiếp tục sử dụng Nook Stop và Chương trình Nook Miles trong thời gian tới.{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkObj_USen/OBJ_RcoMachine.msbt.json:106_02": {
+    "file": "TalkObj_USen/OBJ_RcoMachine.msbt.json",
+    "label": "106_02",
+    "source": "{TAG:0e000000030002000000}We hope you'll continue to use this\nNook Stop and the Nook Mileage Program in the new year.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000000}Hy vọng bạn sẽ tiếp tục sử dụng Nook Stop và Chương trình Nook Miles trong năm mới.{TAG:0e00000003000200ffff}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkSNpc_USen/rco/SP_rco_01_StartingMaingame.msbt.json:009_a": {
+    "file": "TalkSNpc_USen/rco/SP_rco_01_StartingMaingame.msbt.json",
+    "label": "009_a",
+    "source": "{TAG:0e0028002600040001cd0000}Mileage?",
+    "new_proposal": "{TAG:0e0028002600040001cd0000}Nook Miles á?",
+    "reason": "Chuẩn hóa thuật ngữ Nook Miles"
+  },
+  "TalkSNpc_USen/rco/SP_rco_01_StartingMaingame.msbt.json:010": {
+    "file": "TalkSNpc_USen/rco/SP_rco_01_StartingMaingame.msbt.json",
+    "label": "010",
+    "source": "{TAG:0e0028002500040000cd0000}Well, it's quite extraordinary, if I\ndo say so myself.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}With the Nook Mileage Program,\nyou can earn miles by simply living\nyour life here on {TAG:0e006e0008000000}!\n{TAG:0e0028000300040000cd0000}I daresay, the more you enjoy your\nisland life, the more Nook Miles you\ncan earn.\n{TAG:0e0028000200040000cd0000}And you can use them to pay back\nyour move-in fees{TAG:0e006e0000000000}and much more!",
+    "new_proposal": "{TAG:0e0028002500040000cd0000}À chà, nói ra thì đúng là tuyệt vời ông mặt trời.{TAG:0e00000004000000}{TAG:0e0028002900040000cd0000}Với Chương trình Nook Miles,\ncậu có thể tích lũy điểm chỉ bằng cách\nsinh sống trên đảo {TAG:0e006e0008000000} này đấy!\n{TAG:0e0028000300040000cd0000}Tôi dám cá là càng tận hưởng cuộc sống\ntrên đảo bao nhiêu, cậu càng kiếm được\nnhiều Nook Miles bấy nhiêu.\n{TAG:0e0028000200040000cd0000}Và cậu có thể dùng chúng để trả phí\ndọn đến ở{TAG:0e006e0000000000} cùng nhiều thứ khác nữa!",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkSNpc_USen/rco/SP_rco_01_StartingMaingame.msbt.json:012": {
+    "file": "TalkSNpc_USen/rco/SP_rco_01_StartingMaingame.msbt.json",
+    "label": "012",
+    "source": "{TAG:0e0028001200040000cd0000}Yes, yes, but there are more details\navailable within your NookPhone.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Just open the {TAG:0e000000030002000100}Nook Miles{TAG:0e00000003000200ffff} app!\n{TAG:0e0028000300040000cd0000}And you'll see that you've earned\nsome miles just for traveling to the\nisland and joining the program!",
+    "new_proposal": "{TAG:0e0028001200040000cd0000}Vâng, vâng! Nhưng vẫn còn nhiều chi tiết\nkhác có sẵn trong NookPhone của cậu.{TAG:0e000a0002000000}\n{TAG:0e0028002500040000cd0000}Cứ mở ứng dụng {TAG:0e000000030002000100}Nook Miles{TAG:0e00000003000200ffff} lên nhé!\n{TAG:0e0028000300040000cd0000}Và cậu sẽ thấy mình đã kiếm được một số\nđiểm thưởng chỉ nhờ việc du ngoạn đến hòn đảo\nvà tham gia chương trình này rồi đấy!",
+    "reason": "Chuẩn hóa Nook Miles giữ nguyên thương hiệu"
+  },
+  "TalkSNpc_USen/rco/SP_rco_03_PcHouseTent.msbt.json:108_03": {
+    "file": "TalkSNpc_USen/rco/SP_rco_03_PcHouseTent.msbt.json",
+    "label": "108_03",
+    "source": "{TAG:0e0028000700040000cd0000}Well, did you know that owning a\nhome makes you eligible for a new\nlevel in the {TAG:0e000000030002000100}Nook Mileage Program{TAG:0e00000003000200ffff}?\n{TAG:0e0028000300040000cd0000}Yes, yes! {TAG:0e000a0002000000}It's just one of the many\nbenefits of home ownership.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}You'll have to pardon my enthusiasm.{TAG:0e000a00000002002800}\n{TAG:0e0028000400040000cd0000}It's just that the real-estate business\nis my first love{TAG:0e006e0000000000}",
+    "new_proposal": "{TAG:0e0028000700040000cd0000}À, cậu có biết sở hữu một ngôi nhà\nsẽ giúp cậu đủ điều kiện đạt cấp độ\nmới trong {TAG:0e000000030002000100}Chương trình Nook Miles{TAG:0e00000003000200ffff} không?\n{TAG:0e0028000300040000cd0000}Vâng, vâng! {TAG:0e000a0002000000}Đó chỉ là một trong\nnhững lợi ích của việc sở hữu nhà thôi.{TAG:0e00000004000000}{TAG:0e0028001200040000cd0000}Mong cậu thông cảm cho sự nhiệt tình này nhé.{TAG:0e000a00000002002800}\n{TAG:0e0028000400040000cd0000}Chỉ là kinh doanh bất động sản\nluôn là chân ái đời tôi{TAG:0e006e0000000000}",
+    "reason": "Chuẩn hóa Chương trình Nook Miles"
+  },
+  "TalkSNpc_USen/rco/SP_rco_91_BreakInSpeak.msbt.json:032": {
+    "file": "TalkSNpc_USen/rco/SP_rco_91_BreakInSpeak.msbt.json",
+    "label": "032",
+    "source": "I've started offering {TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}fencing recipes{TAG:0e00000003000200ffff}{TAG:0e000a0002000000}\nas a miles-redemption option at the\n{TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff}!\n{TAG:0e0028003100040000cd0000}You could use fencing to surround\nyour home,{TAG:0e000a0002000000} parcel off a bit of land to\ncreate a park,{TAG:0e000a0001000000} and more.\n{TAG:0e0028000200040000cd0000}I hope you redeem some miles for\nfencing recipes. It'll be fun to see\nwhat you do with them!",
+    "new_proposal": "Tôi vừa bắt đầu cung cấp các {TAG:0e0028000200040000cd0000}{TAG:0e000000030002000100}công thức làm hàng rào{TAG:0e00000003000200ffff}{TAG:0e000a0002000000} như một tùy chọn đổi Nook Miles tại {TAG:0e000000030002000100}Nook Stop{TAG:0e00000003000200ffff}! {TAG:0e0028003100040000cd0000}Cậu có thể dùng hàng rào để bao quanh nhà của mình,{TAG:0e000a0002000000} khoanh một khoảng đất để làm công viên,{TAG:0e000a0001000000} và nhiều thứ khác nữa. {TAG:0e0028000200040000cd0000}Mong là cậu sẽ dùng điểm để đổi lấy các công thức hàng rào nhé. Sẽ rất thú vị khi xem cậu dùng chúng làm gì đấy!",
+    "reason": "Chuẩn hóa Nook Miles và Nook Stop"
+  },
+  "TalkSys_USen/SYS_PhoneApp.msbt.json:064_03": {
+    "file": "TalkSys_USen/SYS_PhoneApp.msbt.json",
+    "label": "064_03",
+    "source": "{TAG:0e00640005000000}So. Nook Miles, right?{TAG:0e000a0002000000} There are\nways to stack 'em up, and it ain't\nrocket science!{TAG:0e00000004000000}To begin with, {TAG:0e000a0001000000}ya get miles just by\naccessing the {TAG:0e000000030002000100}Nook Stop {TAG:0e00000003000200ffff}on the\ndaily.{TAG:0e000a0002000000} Remember that!{TAG:0f0064000500}",
+    "new_proposal": "{TAG:0e00640005000000}Rồi. Nook Miles phải không nào?{TAG:0e000a0002000000} Có rất nhiều\ncách để tích lũy chúng, và việc đó dễ như ăn kẹo!\n{TAG:0e00000004000000}Trước tiên, {TAG:0e000a0001000000}bạn sẽ nhận được điểm chỉ bằng cách truy cập\n{TAG:0e000000030002000100}Nook Stop {TAG:0e00000003000200ffff}hàng ngày đấy.{TAG:0e000a0002000000} Hãy nhớ lấy điều đó nhé!{TAG:0f0064000500}",
+    "reason": "Chuẩn hóa Nook Miles và Nook Stop"
+  },
+  "TalkSNpc_USen/bey/SP_bey_Spot_WherearenGarden.msbt.json:016_01": {
+    "file": "TalkSNpc_USen/bey/SP_bey_Spot_WherearenGarden.msbt.json",
+    "label": "016_01",
+    "source": "{TAG:0e0028001500040000cd0000}This vacation home rules!{TAG:0e000a0003000000} {TAG:0e0028000700040000cd0000}You really\ntook me to school—design school,\nthat is! {TAG:0e000a0002000000}Loved watchin' you work.",
+    "new_proposal": "{TAG:0e0028001500040000cd0000}Ngôi nhà nghỉ dưỡng này đỉnh thật sự!{TAG:0e000a0003000000} {TAG:0e0028000700040000cd0000}Cậu đúng là đã mở cho tớ một lớp học luôn—ý tớ là lớp thiết kế đỉnh cao ấy mà! {TAG:0e000a0002000000}Thích mê khi được ngắm nhìn cậu làm việc.",
+    "reason": "Sửa lỗi dịch máy took me to school"
+  },
+  "TalkNNpc_USen/G4_An/Quest/AN_Quest_Delivery_After.msbt.json:405": {
+    "file": "TalkNNpc_USen/G4_An/Quest/AN_Quest_Delivery_After.msbt.json",
+    "label": "405",
+    "source": "{TAG:0e0028001d00040000cd0000}Get outta here{TAG:0e006e0000000000}{TAG:0e000a0002000000} You OPENED it?!{TAG:0e000a0002000000}\nDon't you get what that box meant\nto me and {TAG:0e0073000100020000cd}?{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Everything might be square between\nme and {TAG:0e0073000100020000cd}, {TAG:0e000a0002000000}{TAG:0e0028000800040000cd0000}but you\nand me are on thin ice, {TAG:0e006e0005000000}!",
+    "new_proposal": "{TAG:0e0028001d00040000cd0000}Bỏ cái tay ra xem nào!{TAG:0e006e0000000000}{TAG:0e000a0002000000} Em MỞ nó ra á?!{TAG:0e000a0002000000}\nEm không hiểu cái hộp đó có ý nghĩa thế nào đối với chị và {TAG:0e0073000100020000cd} à?{TAG:0e00000004000000}{TAG:0e0028000800040000cd0000}Giữa chị và {TAG:0e0073000100020000cd} thì có thể xong chuyện rồi đấy,{TAG:0e000a0002000000}{TAG:0e0028000800040000cd0000} nhưng em\nvới chị thì sắp rắc rối to đấy nhé, {TAG:0e006e0005000000}!",
+    "reason": "Sửa lỗi dịch máy thin ice thành tự nhiên"
+  },
+  "TalkSNpc_USen/seo/SP_seo_word.msbt.json:103": {
+    "file": "TalkSNpc_USen/seo/SP_seo_word.msbt.json",
+    "label": "103",
+    "source": "{TAG:0e000000030002000100}Rule of thumb, maaan. {TAG:0e000a0002000000}Spend more\ntime {TAG:0e0087000800020000cd} than you do\nthinkin' about work.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000100}Mẹo nằm lòng nhé, người anh em. {TAG:0e000a0002000000}Dành nhiều thời gian {TAG:0e0087000800020000cd} hơn là thời gian cậu nghĩ về công việc ấy.{TAG:0e00000003000200ffff}",
+    "reason": "Sửa thành ngữ rule of thumb của Pascal"
+  },
+  "TalkSNpc_USen/seo/SP_seo_word.msbt.json:150": {
+    "file": "TalkSNpc_USen/seo/SP_seo_word.msbt.json",
+    "label": "150",
+    "source": "{TAG:0e000000030002000100}If you can walk a mile in someone\nelse's shoes, you totally should. {TAG:0e000a0002000000}Free\nshoes for a whole mile, maaan!{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000100}Nếu cậu đi bộ được một dặm bằng đôi giày của người khác, cậu hoàn toàn nên thử.{TAG:0e000a0002000000} Được xỏ giày miễn phí suốt cả một dặm luôn đấy, bạn hiền à!{TAG:0e00000003000200ffff}",
+    "reason": "Sửa lỗi ông anh em trong câu đùa Pascal"
+  },
+  "TalkSNpc_USen/seo/SP_seo_word.msbt.json:218": {
+    "file": "TalkSNpc_USen/seo/SP_seo_word.msbt.json",
+    "label": "218",
+    "source": "{TAG:0e000000030002000100}They say not to cry over spilled milk.{TAG:0e000a0002000000}\nI say go ahead. {TAG:0e000a0002000000}Cry over whatever\nyou need to. {TAG:0e000a0002000000}Maaan, just let it out.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000100}Người ta bảo đừng khóc vì bát sữa đã đổ.{TAG:0e000a0002000000} Còn tôi thì bảo cứ khóc đi.{TAG:0e000a0002000000} Cứ khóc vì bất cứ điều gì cậu muốn.{TAG:0e000a0002000000} Bạn hiền ơi, cứ xả hết ra đi.{TAG:0e00000003000200ffff}",
+    "reason": "Sửa xưng hô bạn hiền ơi cho Pascal"
+  },
+  "TalkSNpc_USen/seo/SP_seo_word.msbt.json:221": {
+    "file": "TalkSNpc_USen/seo/SP_seo_word.msbt.json",
+    "label": "221",
+    "source": "{TAG:0e000000030002000100}You ever thought about how hard it\nis to have an unbiased opinion about\nyour own brain?{TAG:0e000a0002000000} Maaan, don't.{TAG:0e00000003000200ffff}",
+    "new_proposal": "{TAG:0e000000030002000100}Cậu đã bao giờ nghĩ việc có một góc nhìn khách quan về chính bộ não của mình khó đến thế nào chưa?{TAG:0e000a0002000000} Bạn hiền ơi, đừng nghĩ nữa.{TAG:0e00000003000200ffff}",
+    "reason": "Sửa xưng hô bạn hiền ơi cho Pascal"
   }
 }
